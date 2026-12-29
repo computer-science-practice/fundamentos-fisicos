@@ -1,0 +1,7 @@
+nombre: { es: "Dispersión", en: "Dispersion" }
+tipo: definicion
+definicion:
+  es: "La separación de los colores al refractarse, porque el índice cambia un poco con cada uno."
+  en: "The separation of colours on refraction, because the index changes slightly with each one."
+alias: { es: ["prisma", "arcoíris"], en: ["prism", "rainbow"] }
+relacionados: [ley-de-snell, espectro-electromagnetico]

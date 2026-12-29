@@ -1,0 +1,7 @@
+nombre: { es: "Parte reflejada", en: "Reflected part" }
+tipo: regla
+definicion:
+  es: "La fracción de la intensidad que rebota al cambiar de medio, cuando la luz llega de frente."
+  en: "The fraction of the intensity that bounces on changing medium, when light arrives head-on."
+formula: "$R = \\left(\\dfrac{n_1 - n_2}{n_1 + n_2}\\right)^2$"
+relacionados: [indice-de-refraccion, intensidad-de-una-onda]

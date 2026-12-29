@@ -1,0 +1,7 @@
+nombre: { es: "Ley de la reflexión", en: "Law of reflection" }
+tipo: ley
+definicion:
+  es: "La luz sale de un espejo con el mismo ángulo con el que llega."
+  en: "Light leaves a mirror at the same angle at which it arrives."
+formula: "$θ_r = θ_i$"
+relacionados: [rayo-de-luz, reflexion-total]

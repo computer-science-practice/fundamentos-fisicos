@@ -1,0 +1,7 @@
+nombre: { es: "Atenuación", en: "Attenuation" }
+tipo: definicion
+definicion:
+  es: "La potencia que se pierde por el camino, en decibelios por kilómetro."
+  en: "The power lost along the way, in decibels per kilometre."
+formula: "$\\dfrac{P_2}{P_1} = 10^{-α\\,L/10}$"
+relacionados: [decibelio, fibra-optica]

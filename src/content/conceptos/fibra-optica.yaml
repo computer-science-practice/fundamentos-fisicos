@@ -1,0 +1,7 @@
+nombre: { es: "Fibra óptica", en: "Optical fibre" }
+tipo: definicion
+definicion:
+  es: "Un hilo con un núcleo y un revestimiento de índice menor, por el que la luz avanza con reflexiones totales."
+  en: "A thread with a core and a cladding of lower index, along which light moves by total internal reflection."
+alias: { es: ["núcleo", "revestimiento"], en: ["core", "cladding"] }
+relacionados: [reflexion-total, apertura-numerica, modos-de-una-fibra, atenuacion-de-la-fibra]

@@ -1,0 +1,10 @@
+nombre: { es: "Rayo de luz", en: "Light ray" }
+tipo: definicion
+definicion:
+  es: "Una línea que marca hacia dónde avanza la luz. Sus ángulos se miden desde la normal a la superficie."
+  en: "A line showing which way light moves. Its angles are measured from the normal to the surface."
+alias: { es: ["normal", "ángulo de incidencia"], en: ["normal", "angle of incidence"] }
+relacionados: [onda-electromagnetica, ley-de-la-reflexion, ley-de-snell]
+errores:
+  - es: "Medir el ángulo desde la superficie."
+    en: "Measuring the angle from the surface."

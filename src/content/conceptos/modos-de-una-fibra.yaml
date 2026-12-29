@@ -1,0 +1,8 @@
+nombre: { es: "Modos de una fibra", en: "Modes of a fibre" }
+tipo: definicion
+definicion:
+  es: "Los caminos que puede seguir la luz. En una fibra multimodo llegan a destiempo y ensanchan los destellos."
+  en: "The paths that light can follow. In a multimode fibre they arrive at different times and broaden the flashes."
+formula: "$Δt = \\dfrac{n_1\\,L}{c}\\left(\\dfrac{n_1}{n_2} - 1\\right)$"
+alias: { es: ["multimodo", "monomodo"], en: ["multimode", "single-mode"] }
+relacionados: [fibra-optica, modulacion]

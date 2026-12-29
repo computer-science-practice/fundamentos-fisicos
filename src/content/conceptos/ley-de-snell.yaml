@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Snell", en: "Snell's law" }
+tipo: ley
+definicion:
+  es: "Dice cuánto se tuerce la luz al pasar de un medio a otro."
+  en: "It says how much light bends on going from one medium to another."
+formula: "$n_1 \\operatorname{sen} θ_1 = n_2 \\operatorname{sen} θ_2$"
+alias: { es: ["refracción"], en: ["refraction"] }
+relacionados: [indice-de-refraccion, reflexion-total, dispersion-de-la-luz]
+errores:
+  - es: "Poner cada índice con el ángulo del otro medio."
+    en: "Putting each index with the angle of the other medium."

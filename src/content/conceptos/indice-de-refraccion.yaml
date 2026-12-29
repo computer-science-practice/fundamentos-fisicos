@@ -1,0 +1,10 @@
+nombre: { es: "Índice de refracción", en: "Refractive index" }
+tipo: definicion
+definicion:
+  es: "Cuántas veces más despacio va la luz en un medio que en el vacío."
+  en: "How many times more slowly light goes in a medium than in a vacuum."
+formula: "$n = \\dfrac{c}{v}$"
+relacionados: [longitud-de-onda, ley-de-snell, onda-electromagnetica]
+errores:
+  - es: "Creer que la frecuencia cambia al entrar en el medio."
+    en: "Believing that the frequency changes on entering the medium."

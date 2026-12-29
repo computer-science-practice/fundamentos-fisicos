@@ -1,0 +1,7 @@
+nombre: { es: "Apertura numérica", en: "Numerical aperture" }
+tipo: definicion
+definicion:
+  es: "El seno del mayor ángulo con el que puede entrar la luz en una fibra y quedarse dentro."
+  en: "The sine of the largest angle at which light can enter a fibre and stay inside."
+formula: "$\\operatorname{sen} θ = \\sqrt{n_1^2 - n_2^2}$"
+relacionados: [fibra-optica, ley-de-snell, reflexion-total]

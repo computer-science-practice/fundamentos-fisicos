@@ -1,0 +1,10 @@
+tipo: rayos
+medios:
+- n: 1
+  nombre: aire|air
+- n: 1.33
+  nombre: agua|water
+angulo: 40
+angulos:
+- θ_1
+- θ_2

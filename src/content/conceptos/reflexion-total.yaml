@@ -1,0 +1,11 @@
+nombre: { es: "Reflexión total", en: "Total internal reflection" }
+tipo: definicion
+definicion:
+  es: "Al ir hacia un medio de índice menor con un ángulo mayor que el límite, toda la luz se refleja."
+  en: "On heading for a medium of lower index at an angle larger than the critical one, all the light is reflected."
+formula: "$\\operatorname{sen} θ_L = \\dfrac{n_2}{n_1}$"
+alias: { es: ["ángulo límite", "ángulo crítico"], en: ["critical angle"] }
+relacionados: [ley-de-snell, fibra-optica]
+errores:
+  - es: "Buscarla al pasar a un medio de índice mayor: ahí siempre hay refracción."
+    en: "Looking for it on going into a medium of higher index: there is always refraction there."

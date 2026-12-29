@@ -1,0 +1,12 @@
+tipo: rayos
+medios:
+- n: 1.5
+  nombre: vidrio|glass
+- n: 1
+  nombre: aire|air
+angulo: 55
+angulos:
+- 55°
+- 55°
+haciaArriba: true
+x: 125

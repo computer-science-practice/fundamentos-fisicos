@@ -1,0 +1,207 @@
+---
+title: 'Topic 19. Reflection, refraction and optical fibre'
+description: 'Light rays, refractive index, reflection, Snell''s law, total internal reflection, dispersion and optical fibre: aperture, attenuation and modes.'
+sidebar:
+  label: '19. Reflection, refraction and optical fibre'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The router now has the photo, and your friend lives on another continent. The photo gets there turned into light, along a glass thread thinner than a hair that crosses the ocean floor. Glass is transparent and the thread bends. Why does the light not leave through the sides?
+
+## Light in a straight line
+
+<Explica concepto="rayo-de-luz">
+
+A **ray** is a line showing which way light moves. It holds when everything it meets is much **larger** than its wavelength; otherwise it must be treated as a wave (topic 20).
+
+At surfaces, angles are always measured from the **normal**, the line perpendicular to the surface at the point the ray reaches.
+
+**Example.** A ray at $30^\circ $ to the surface of a table has an angle of incidence of $90^\circ  - 30^\circ  = 60^\circ $.
+
+</Explica>
+
+<Explica concepto="indice-de-refraccion">
+
+Light goes more slowly inside matter. The **refractive index** of a medium says how many times more slowly:
+
+$$
+n = \frac{c}{v}
+$$
+
+| Medium | vacuum | air | water | glass | diamond |
+|---|---|---|---|---|---|
+| $n$ | $1$ | $1,0003$ | $1,33$ | about $1,5$ | $2,42$ |
+
+The frequency does not change on entering, so the wavelength gets shorter: inside it is $\dfrac{λ}{n}$, with $λ$ the one in a vacuum.
+
+**Example.** In a glass with $n = 1,5$ light goes at $\dfrac{3·10^8 m/s}{1,5} = 2·10^8 m/s$, and a light of $600 nm$ measures $\dfrac{600 nm}{1,5} = 400 nm$ inside. It is still seen in the same colour, because colour depends on the frequency.
+
+</Explica>
+
+## Bouncing
+
+<Explica concepto="ley-de-la-reflexion">
+
+When it bounces, light leaves at the **same angle** at which it arrives, on the other side of the normal and in the same plane:
+
+$$
+θ_r = θ_i
+$$
+
+<Diagrama nombre="tema-19/espejo" />
+
+On a smooth surface, a mirror, all the rays leave in order and an image is seen. On a rough one, each little piece is tilted and light leaves in all directions: that is why a sheet of paper can be seen from anywhere.
+
+**Example.** A ray reaches a mirror at $50^\circ $ and leaves at $50^\circ $. Between the two rays there are $100^\circ $.
+
+</Explica>
+
+<Explica concepto="luz-reflejada">
+
+On going from one medium to another, a part **always** bounces. If light arrives head-on, the fraction of intensity reflected is
+
+$$
+R = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2
+$$
+
+and the part that goes through, $1 - R$. It does not matter which way it crosses.
+
+**Example.** From air into a glass with $n = 1,5$: $R = \left(\dfrac{1 - 1,5}{1 + 1,5}\right)^2 = 0,04$. $4$% is reflected on entering and as much again on leaving. At night, with the light on, that $4$% is enough to see yourself in the window.
+
+</Explica>
+
+## Changing medium
+
+<Explica concepto="ley-de-snell">
+
+**Refraction** is the change of direction of light on going from one medium to another. **Snell's law** says how much:
+
+$$
+n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2
+$$
+
+- Going into a medium of **higher** index, it bends towards the normal.
+- Going into one of **lower** index, it bends away.
+- If it arrives head-on, at $0^\circ $, it goes straight on.
+
+<Diagrama nombre="tema-19/snell" />
+
+**Example.** From air into water at $40^\circ $: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 40^\circ }{1{,}33} = 0{,}483$, and $θ_2 = 28{,}9^\circ $.
+
+</Explica>
+
+The cause is the change of speed. When a cart goes at an angle from tarmac onto sand, the wheel that enters first slows down before the other, and the cart turns. The same happens to the crest of a wave.
+
+<Explica concepto="dispersion-de-la-luz">
+
+The index depends slightly on the **colour**: in glass it is a little higher for violet than for red. On refraction, each colour leaves at a different angle. This is **dispersion**, and it gives the colours of a prism and of the rainbow.
+
+**Example.** White light enters a glass at $50^\circ $. For red, $n = 1{,}51$ and the angle is $30{,}5^\circ $; for violet, $n = 1{,}53$ and it is $30^\circ $. Violet is bent more.
+
+</Explica>
+
+## Trapping light
+
+On going into a medium of lower index, the ray bends away from the normal. As the angle grows, there comes a point at which the ray leaving runs along the surface. And if it grows further?
+
+<Explica concepto="reflexion-total">
+
+The **critical angle** is the one that makes the refracted ray leave at $90^\circ $:
+
+$$
+\operatorname{sen} θ_L = \frac{n_2}{n_1} \qquad (n_1 > n_2)
+$$
+
+With a larger angle there is no refraction: **all** the light is reflected. This is **total internal reflection**. It only happens when heading for a medium of **lower** index.
+
+<Diagrama nombre="tema-19/total" />
+
+**Example.** From glass ($n = 1,5$) to air, $\operatorname{sen} θ_L = \dfrac{1}{1,5} = 0,667$ and $θ_L = 41,8°$. At the $55°$ of the drawing nothing gets out. An ordinary mirror keeps a little light at each bounce; total internal reflection, none.
+
+</Explica>
+
+<Explica concepto="fibra-optica">
+
+An **optical fibre** is a glass thread with two parts: a **core**, of index $n_1$, and a **cladding** around it, of slightly **lower** index $n_2$. Light going along the core reaches the wall at a very large angle and is totally reflected, again and again.
+
+<Diagrama nombre="tema-19/fibra" />
+
+(In the drawing, the angles are the real ones, but the fibre is much shorter.)
+
+**Example.** With $n_1 = 1,48$ and $n_2 = 1,46$, $\operatorname{sen} θ_L = \dfrac{1,46}{1,48} = 0,986$ and $θ_L = 80,6°$. Rays that stray from the axis by no more than $90° - 80,6° = 9,4°$ stay inside.
+
+</Explica>
+
+If it is bent a lot, the angle with the wall falls below the critical one and light escapes. That is why fibre cables have a minimum bending radius, of a few centimetres.
+
+<Explica concepto="apertura-numerica">
+
+Not all the rays entering at the end stay. The largest angle $θ$ to the axis, measured in **air**, satisfies
+
+$$
+\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}
+$$
+
+That root is the **numerical aperture**, and it says how much light can be put into the fibre.
+
+**Example.** With $1{,}48$ and $1{,}46$: $\sqrt{1{,}48^2 - 1{,}46^2} = 0{,}242$, and $θ = 14^\circ $.
+
+</Explica>
+
+It comes from putting both laws together. On entering, $\operatorname{sen} θ = n_1 \operatorname{sen} θ'$, with $θ'$ the angle to the axis once inside. At the limit, $\operatorname{sen}(90^\circ  - θ') = \dfrac{n_2}{n_1}$, that is, $\cos θ' = \dfrac{n_2}{n_1}$. With $\operatorname{sen}^2 θ' + \cos^2 θ' = 1$ the formula follows.
+
+## How far and how fast
+
+<Explica concepto="atenuacion-de-la-fibra">
+
+Glass keeps a little light along the way. **Attenuation** is given in decibels per kilometre, and decibels add up: over a length $L$, $α\,L$ are lost. As it is a power,
+
+$$
+\frac{P_{final}}{P_{initial}} = 10^{-α\,L/10}
+$$
+
+It is smallest in the infrared, at about $1550\ \text{nm}$: about $0{,}2$ dB per kilometre. With visible light it would be ten times larger or more, and that is why fibre uses infrared.
+
+**Example.** Over $80\ \text{km}$, $0{,}2 \cdot 80 = 16$ dB are lost. $10^{-1{,}6} = 0{,}0251$ arrives, $2{,}5$% of the power: an amplifier is needed there.
+
+</Explica>
+
+<Explica concepto="modos-de-una-fibra">
+
+Rays that go at a steep slant cover more distance than the one along the axis, and arrive later. A short flash comes out **broadened**. In a fibre of length $L$, between the first and the last there are
+
+$$
+Δt = \frac{n_1\,L}{c}\left(\frac{n_1}{n_2} - 1\right)
+$$
+
+If the flashes come closer together than that, they get mixed: at most about $\dfrac{1}{Δt}$ fit in a second.
+
+Each possible path is a **mode**. A **multimode** fibre has a core of about $50 µm$ and many modes: it is good for short distances. A **single-mode** one, of about $9 µm$, allows only one and does not have that problem: it is the one used for long distances.
+
+**Example.** With $1,48$, $1,46$ and $1 km$, $Δt = \dfrac{1,48 · 1 km}{3·10^8 m/s} · \left(\dfrac{1,48}{1,46} - 1\right) = 67,6 ns$. About $15$ million flashes per second fit.
+
+</Explica>
+
+In a $9 µm$ core, a few wavelengths, rays no longer describe well what happens: light must be treated as a wave. Real multimode fibres have a core whose index falls little by little towards the edge, so the long rays go through faster regions and almost catch up.
+
+## The phone: from one continent to another
+
+1. In the router, a tiny laser switches on and off according to the bits (topic 21).
+2. The light enters a single-mode fibre. It goes along the core without leaving, because the cladding has a lower index.
+3. Every $80 km$, an amplifier gives back the $16$ dB lost.
+4. $6000 km$ of fibre with $n = 1,47$ are covered in $\dfrac{1,47 · 6000 km}{3·10^8 m/s} = 29,4 ms$.
+5. At the other end, a sensor turns the flashes into current (topic 23).
+
+It does not leave because it never reaches the wall at a small enough angle. No mirror is even needed.
+
+(The real way also has dozens of devices that read the data and send it on, and each one adds some time.)
+
+## Practice
+
+- Which way does light bend on leaving water into air?
+- Can there be total internal reflection on going from air into glass?
+- Why does the cladding have a lower index than the core?
+- What percentage of the light is left after losing $3$ dB? And after $30$ dB?

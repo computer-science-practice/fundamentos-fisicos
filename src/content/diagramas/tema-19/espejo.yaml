@@ -1,0 +1,8 @@
+tipo: rayos
+medios:
+- n: 1
+  sinIndice: true
+angulo: 50
+angulos:
+- θ_i
+- θ_r

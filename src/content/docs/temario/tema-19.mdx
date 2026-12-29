@@ -1,0 +1,207 @@
+---
+title: 'Tema 19. Reflexión, refracción y fibra óptica'
+description: 'Rayos de luz, índice de refracción, reflexión, ley de Snell, reflexión total, dispersión y fibra óptica: apertura, atenuación y modos.'
+sidebar:
+  label: '19. Reflexión, refracción y fibra óptica'
+  order: 19
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El router ya tiene la foto, y tu amiga vive en otro continente. Hasta allí la foto va convertida en luz, por un hilo de vidrio más fino que un pelo que cruza el fondo del océano. El vidrio es transparente y el hilo se dobla. ¿Por qué la luz no se sale por los lados?
+
+## La luz en línea recta
+
+<Explica concepto="rayo-de-luz">
+
+Un **rayo** es una línea que marca hacia dónde avanza la luz. Vale cuando todo lo que se encuentra es mucho **mayor** que su longitud de onda; si no, hace falta tratarla como onda (tema 20).
+
+En las superficies, los ángulos se miden siempre desde la **normal**, la línea perpendicular a la superficie en el punto al que llega el rayo.
+
+**Ejemplo.** Un rayo que forma $30^\circ $ con la superficie de una mesa tiene un ángulo de incidencia de $90^\circ  - 30^\circ  = 60^\circ $.
+
+</Explica>
+
+<Explica concepto="indice-de-refraccion">
+
+La luz va más despacio dentro de la materia. El **índice de refracción** de un medio dice cuántas veces:
+
+$$
+n = \frac{c}{v}
+$$
+
+| Medio | vacío | aire | agua | vidrio | diamante |
+|---|---|---|---|---|---|
+| $n$ | $1$ | $1{,}0003$ | $1{,}33$ | alrededor de $1{,}5$ | $2{,}42$ |
+
+La frecuencia no cambia al entrar, así que la longitud de onda se acorta: dentro es $\dfrac{λ}{n}$, con $λ$ la del vacío.
+
+**Ejemplo.** En un vidrio con $n = 1{,}5$ la luz va a $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1{,}5} = 2 \cdot 10^8\ \text{m}/\text{s}$, y una luz de $600\ \text{nm}$ mide dentro $\dfrac{600\ \text{nm}}{1{,}5} = 400\ \text{nm}$. Se sigue viendo del mismo color, porque el color depende de la frecuencia.
+
+</Explica>
+
+## Rebotar
+
+<Explica concepto="ley-de-la-reflexion">
+
+Al rebotar, la luz sale con el **mismo ángulo** con el que llega, al otro lado de la normal y en el mismo plano:
+
+$$
+θ_r = θ_i
+$$
+
+<Diagrama nombre="tema-19/espejo" />
+
+En una superficie lisa, un espejo, todos los rayos salen ordenados y se ve una imagen. En una rugosa, cada trocito está girado y la luz sale hacia todas partes: por eso se ve una hoja de papel desde cualquier sitio.
+
+**Ejemplo.** Un rayo llega a un espejo con $50^\circ $ y sale con $50^\circ $. Entre los dos rayos hay $100^\circ $.
+
+</Explica>
+
+<Explica concepto="luz-reflejada">
+
+Al pasar de un medio a otro, **siempre** rebota una parte. Si la luz llega de frente, la fracción de intensidad reflejada es
+
+$$
+R = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2
+$$
+
+y la que pasa, $1 - R$. Da igual en qué sentido se cruce.
+
+**Ejemplo.** Del aire a un vidrio de $n = 1{,}5$: $R = \left(\dfrac{1 - 1{,}5}{1 + 1{,}5}\right)^2 = 0{,}04$. Se refleja un $4$ % al entrar y otro tanto al salir. De noche, con la luz encendida, ese $4$ % basta para verse en la ventana.
+
+</Explica>
+
+## Cambiar de medio
+
+<Explica concepto="ley-de-snell">
+
+La **refracción** es el cambio de dirección de la luz al pasar de un medio a otro. La **ley de Snell** dice cuánto:
+
+$$
+n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2
+$$
+
+- Si pasa a un medio de índice **mayor**, se acerca a la normal.
+- Si pasa a uno de índice **menor**, se aleja.
+- Si llega de frente, con $0^\circ $, sigue recta.
+
+<Diagrama nombre="tema-19/snell" />
+
+**Ejemplo.** Del aire al agua con $40^\circ $: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 40^\circ }{1{,}33} = 0{,}483$, y $θ_2 = 28{,}9^\circ $.
+
+</Explica>
+
+La causa es el cambio de velocidad. Cuando un carrito pasa de lado del asfalto a la arena, la rueda que entra primero se frena antes que la otra, y el carrito gira. A la cresta de una onda le ocurre lo mismo.
+
+<Explica concepto="dispersion-de-la-luz">
+
+El índice depende un poco del **color**: en el vidrio es algo mayor para el violeta que para el rojo. Al refractarse, cada color sale con un ángulo distinto. Es la **dispersión**, y así salen los colores de un prisma y del arcoíris.
+
+**Ejemplo.** Luz blanca entra en un vidrio con $50^\circ $. Para el rojo, $n = 1{,}51$ y el ángulo es de $30{,}5^\circ $; para el violeta, $n = 1{,}53$ y es de $30^\circ $. El violeta se desvía más.
+
+</Explica>
+
+## Encerrar la luz
+
+Al pasar a un medio de índice menor, el rayo se aleja de la normal. Si el ángulo crece, llega un momento en que el rayo que sale va pegado a la superficie. ¿Y si crece más?
+
+<Explica concepto="reflexion-total">
+
+El **ángulo límite** es el que hace que el rayo refractado salga a $90^\circ $:
+
+$$
+\operatorname{sen} θ_L = \frac{n_2}{n_1} \qquad (n_1 > n_2)
+$$
+
+Con un ángulo mayor no hay refracción: **toda** la luz se refleja. Es la **reflexión total**. Solo ocurre al ir hacia un medio de índice **menor**.
+
+<Diagrama nombre="tema-19/total" />
+
+**Ejemplo.** Del vidrio ($n = 1{,}5$) al aire, $\operatorname{sen} θ_L = \dfrac{1}{1{,}5} = 0{,}667$ y $θ_L = 41{,}8^\circ $. Con los $55^\circ $ del dibujo no sale nada. Un espejo corriente se queda con un poco de luz en cada rebote; la reflexión total, con nada.
+
+</Explica>
+
+<Explica concepto="fibra-optica">
+
+Una **fibra óptica** es un hilo de vidrio con dos partes: un **núcleo**, de índice $n_1$, y un **revestimiento** alrededor, de índice $n_2$ algo **menor**. La luz que va por el núcleo llega a la pared con un ángulo muy grande y se refleja del todo, una y otra vez.
+
+<Diagrama nombre="tema-19/fibra" />
+
+(En el dibujo, los ángulos son los de verdad, pero la fibra es mucho más corta).
+
+**Ejemplo.** Con $n_1 = 1{,}48$ y $n_2 = 1{,}46$, $\operatorname{sen} θ_L = \dfrac{1{,}46}{1{,}48} = 0{,}986$ y $θ_L = 80{,}6^\circ $. Se quedan dentro los rayos que no se separan del eje más de $90^\circ  - 80{,}6^\circ  = 9{,}4^\circ $.
+
+</Explica>
+
+Si se dobla mucho, el ángulo con la pared baja del límite y se escapa luz. Por eso los cables de fibra tienen un radio mínimo de curvatura, de unos centímetros.
+
+<Explica concepto="apertura-numerica">
+
+No todos los rayos que entran por el extremo se quedan. El mayor ángulo $θ$ con el eje, medido en el **aire**, cumple
+
+$$
+\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}
+$$
+
+Esa raíz es la **apertura numérica**, y dice cuánta luz se puede meter en la fibra.
+
+**Ejemplo.** Con $1{,}48$ y $1{,}46$: $\sqrt{1{,}48^2 - 1{,}46^2} = 0{,}242$, y $θ = 14^\circ $.
+
+</Explica>
+
+Sale de juntar las dos leyes. Al entrar, $\operatorname{sen} θ = n_1 \operatorname{sen} θ'$, con $θ'$ el ángulo con el eje ya dentro. En el límite, $\operatorname{sen}(90^\circ  - θ') = \dfrac{n_2}{n_1}$, es decir, $\cos θ' = \dfrac{n_2}{n_1}$. Con $\operatorname{sen}^2 θ' + \cos^2 θ' = 1$ queda la fórmula.
+
+## Hasta dónde y a qué velocidad
+
+<Explica concepto="atenuacion-de-la-fibra">
+
+El vidrio se queda con un poco de luz por el camino. La **atenuación** se da en decibelios por kilómetro, y los decibelios se suman: en una longitud $L$ se pierden $α\,L$. Como es una potencia,
+
+$$
+\frac{P_{final}}{P_{inicial}} = 10^{-α\,L/10}
+$$
+
+Es mínima en el infrarrojo, a unos $1550\ \text{nm}$: unos $0{,}2$ dB por kilómetro. Con la luz visible sería diez veces mayor o más, y por eso la fibra usa infrarrojo.
+
+**Ejemplo.** En $80\ \text{km}$ se pierden $0{,}2 \cdot 80 = 16$ dB. Llega $10^{-1{,}6} = 0{,}0251$, un $2{,}5$ % de la potencia: ahí hace falta un amplificador.
+
+</Explica>
+
+<Explica concepto="modos-de-una-fibra">
+
+Los rayos que van muy inclinados recorren más camino que el que va por el eje, y llegan más tarde. Un destello corto sale **ensanchado**. En una fibra de longitud $L$, entre el primero y el último pasan
+
+$$
+Δt = \frac{n_1\,L}{c}\left(\frac{n_1}{n_2} - 1\right)
+$$
+
+Si los destellos van más seguidos que eso, se mezclan: como mucho caben unos $\dfrac{1}{Δt}$ por segundo.
+
+Cada camino posible es un **modo**. Una fibra **multimodo** tiene un núcleo de unos $50\ \mu \text{m}$ y muchos modos: sirve para distancias cortas. Una **monomodo**, de unos $9\ \mu \text{m}$, solo deja uno, y no tiene ese problema: es la de las distancias largas.
+
+**Ejemplo.** Con $1{,}48$, $1{,}46$ y $1\ \text{km}$, $Δt = \dfrac{1{,}48 \cdot 1\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} \cdot \left(\dfrac{1{,}48}{1{,}46} - 1\right) = 67{,}6\ \text{ns}$. Caben unos $15$ millones de destellos por segundo.
+
+</Explica>
+
+En un núcleo de $9\ \mu \text{m}$, unas pocas longitudes de onda, los rayos ya no describen bien lo que pasa: hay que tratar la luz como onda. Las multimodo reales tienen un núcleo cuyo índice baja poco a poco hacia el borde, y así los rayos largos van por zonas más rápidas y casi se igualan.
+
+## El móvil: de un continente a otro
+
+1. En el router, un láser diminuto se enciende y se apaga según los bits (tema 21).
+2. La luz entra en una fibra monomodo. Va por el núcleo sin salirse, porque el revestimiento tiene un índice menor.
+3. Cada $80\ \text{km}$, un amplificador le devuelve los $16$ dB perdidos.
+4. $6000\ \text{km}$ de fibra con $n = 1{,}47$ se recorren en $\dfrac{1{,}47 \cdot 6000\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} = 29{,}4\ \text{ms}$.
+5. Al otro lado, un sensor convierte los destellos en corriente (tema 23).
+
+No se sale porque nunca llega a la pared con un ángulo lo bastante pequeño. Ni siquiera hace falta un espejo.
+
+(El camino real tiene además decenas de equipos que leen y reenvían los datos, y cada uno añade algo de tiempo).
+
+## Para practicar
+
+- ¿Hacia dónde se tuerce la luz al salir del agua al aire?
+- ¿Puede haber reflexión total al pasar del aire al vidrio?
+- ¿Por qué el revestimiento tiene un índice menor que el núcleo?
+- ¿Qué porcentaje de la luz queda tras perder $3$ dB? ¿Y tras $30$ dB?
