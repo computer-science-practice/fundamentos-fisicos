@@ -1,0 +1,167 @@
+---
+title: 'Topic 9. Superposition, Thévenin and Norton'
+description: 'Superposition of sources, the Thévenin equivalent, the Norton equivalent, source transformation and maximum power transfer.'
+sidebar:
+  label: '9. Superposition, Thévenin and Norton'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The phone charges quickly with the short cable and slowly with a long, cheap one, even though the charger is the same. How does the phone find out, if it cannot see what is on the other side of the socket?
+
+This topic's answer: however complicated the thing behind two wires is, from outside it behaves like **one battery and one resistor**.
+
+## One source at a time
+
+<Explica concepto="superposicion-de-fuentes">
+
+In a circuit of resistors and sources, everything is **linear**: if a source gives twice as much, its share of each current doubles. That is why you can work out what each source does **on its own** and add, with the signs.
+
+1. Leave a single source and turn off the others.
+2. Work out the current or voltage you want. The circuit usually ends up in series and parallel.
+3. Repeat with each source.
+4. Add the results, all with the same chosen direction.
+
+<Diagrama nombre="tema-9/super" />
+
+**Example.** What is $I_3$?
+
+- With $V_1$ only: $R_2$ and $R_3$ are left in parallel, $2\ \Omega $. At A there are $24\ \text{V} \cdot \dfrac{2\ \Omega }{6\ \Omega  + 2\ \Omega } = 6\ \text{V}$, and $1\ \text{A}$ goes through $R_3$.
+- With $V_2$ only: $R_1$ and $R_3$ are left in parallel, $3\ \Omega $. At A there are $6\ \text{V} \cdot \dfrac{3\ \Omega }{3\ \Omega  + 3\ \Omega } = 3\ \text{V}$, and $0{,}5\ \text{A}$ go through $R_3$.
+- With both: $I_3 = 1\ \text{A} + 0{,}5\ \text{A} = 1{,}5\ \text{A}$.
+
+**Powers do not add up**, because they go with the square of the current: $R_3$ uses $(1{,}5\ \text{A})^2 \cdot 6\ \Omega  = 13{,}5\ \text{W}$, not $6\ \text{W} + 1{,}5\ \text{W}$.
+
+</Explica>
+
+<Explica concepto="apagar-una-fuente">
+
+Turning a source off means setting to zero what it fixes:
+
+- A **battery** turned off has $0\ \text{V}$ between its terminals: it is replaced by a **wire**.
+- A **current source** turned off lets $0\ \text{A}$ through: it is replaced by a **gap**.
+
+If the source has internal resistance, that resistance stays.
+
+</Explica>
+
+## Thévenin
+
+<Explica concepto="equivalente-de-thevenin">
+
+A circuit of sources and resistors with two terminals, A and B, behaves from outside like a battery $V_{th}$ in series with a resistor $R_{th}$. It is the **Thévenin equivalent**. Whatever is connected between A and B is called the **load**, and it does not notice the difference.
+
+- $V_{th}$: the voltage between A and B **with nothing connected**.
+- $R_{th}$: the resistance seen from A and B with all the sources [[apagar-una-fuente|turned off]].
+
+<Diagrama nombre="tema-9/original" />
+
+**Example.** With no load, $R_1$ and $R_2$ are a [[divisor-de-tension|voltage divider]]: $V_{th} = 12\ \text{V} \cdot \dfrac{12\ \Omega }{4\ \Omega  + 12\ \Omega } = 9\ \text{V}$. With the battery replaced by a wire, from A and B the two are seen in parallel: $R_{th} = \dfrac{4\ \Omega \cdot 12\ \Omega }{4\ \Omega  + 12\ \Omega } = 3\ \Omega $.
+
+<Diagrama nombre="tema-9/thevenin" />
+
+Now, with any load $R_L$ the sum takes one line: $I = \dfrac{V_{th}}{R_{th} + R_L}$. With $6\ \Omega $, $\dfrac{9\ \text{V}}{3\ \Omega  + 6\ \Omega } = 1\ \text{A}$ flows; with $15\ \Omega $, $0{,}5\ \text{A}$.
+
+They are only equal **from outside**. Inside they are not: with no load, the real circuit uses $\dfrac{(12\ \text{V})^2}{16\ \Omega } = 9\ \text{W}$ in $R_1$ and $R_2$, and its equivalent, nothing.
+
+</Explica>
+
+A battery with its [[resistencia-interna|internal resistance]] is the Thévenin equivalent of what happens inside the real battery.
+
+<Explica concepto="medir-el-equivalente">
+
+The equivalent can also be found by **measuring**, without knowing what is inside. With a load, the voltage between the terminals falls in a straight line:
+
+$$
+V = V_{th} - I\,R_{th}
+$$
+
+Two measurements are enough. The voltage with no load gives $V_{th}$, and how much it falls when a current is drawn gives $R_{th}$:
+
+$$
+R_{th} = \frac{V_{th} - V}{I}
+$$
+
+**Example.** A box gives $9\ \text{V}$ with nothing connected and $6\ \text{V}$ when it supplies $1\ \text{A}$: $R_{th} = \dfrac{9\ \text{V} - 6\ \text{V}}{1\ \text{A}} = 3\ \Omega $.
+
+</Explica>
+
+## Norton
+
+<Explica concepto="equivalente-de-norton">
+
+The same circuit can also be replaced by a **current source** $I_N$ with a resistor $R_N$ in **parallel**: the **Norton equivalent**.
+
+- $I_N$: the current going from A to B if they are joined with a wire.
+- $R_N$: the same Thévenin resistance.
+
+<Diagrama nombre="tema-9/norton" />
+
+**Example.** In the circuit above, a wire between A and B leaves $R_2$ with no voltage, and $I_N = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$ flows.
+
+</Explica>
+
+<Explica concepto="cambio-de-fuente">
+
+Both equivalents describe the same thing, so you can go from one to the other:
+
+$$
+V_{th} = I_N\,R_{th} \qquad R_N = R_{th}
+$$
+
+A battery **in series** with a resistor is replaced by a current source **in parallel** with that same resistor, and the other way round. It is useful for simplifying piece by piece: current sources in parallel add up, and so do batteries in series.
+
+**Example.** $9 V$ with $3 Ω$ in series is the same as $\dfrac{9 V}{3 Ω} = 3 A$ with $3 Ω$ in parallel. The arrow of the source points to where the $+$ of the battery was.
+
+An ideal battery, with no resistor in series, cannot be replaced: it would have to give an infinite current.
+
+</Explica>
+
+## Getting the most power
+
+<Explica concepto="maxima-transferencia-de-potencia">
+
+Which load takes the most power from a circuit? With a very small $R_L$ there is almost no voltage across it; with a very large $R_L$ there is almost no current. The maximum is in between:
+
+$$
+R_L = R_{th} \qquad P_{\text{max}} = \frac{V_{th}^2}{4\,R_{th}}
+$$
+
+<Grafica
+	descripcion="Power in the load against its resistance, for 9 V and 3 ohms. It rises quickly from zero, reaches a maximum of 6.75 watts when the load is 3 ohms, and then falls slowly."
+	x={[0, 15]} y={[0, 8]} paso={[3, 2]}
+	ejes={['R (Ω)', 'P (W)']}
+	curvas={[
+		{ f: '81*x/((3 + x)*(3 + x))', desde: 0, hasta: 15 },
+	]}
+/>
+
+It comes from differentiating $P = \dfrac{V_{th}^2\,R_L}{(R_{th} + R_L)^2}$ and setting it to zero, as in [Calculus](https://computer-science-practice.github.io/calculo/en/).
+
+**Example.** With $V_{th} = 9 V$ and $R_{th} = 3 Ω$, the maximum power is $\dfrac{(9 V)^2}{4 · 3 Ω} = 6,75 W$, with a $3 Ω$ load.
+
+**Maximum power is not maximum efficiency.** At that point $R_{th}$ uses as much as the load: half is lost. It is of interest in an antenna, which receives a very weak signal; not in a charger or the power grid, where $R_{th}$ should be much smaller than the load.
+
+</Explica>
+
+## The phone: how it knows what the charger can take
+
+For the phone, the charger, the socket and the cable are a box with two terminals: $V_{th}$ and $R_{th}$. And it can measure them as in [[medir-el-equivalente|the example of the box]], drawing two different currents:
+
+- At $0,5 A$ it gets $5 V$; at $2 A$, $4,7 V$.
+- The voltage has fallen by $0,3 V$ with $1,5 A$ more: $R_{th} = \dfrac{0,3 V}{1,5 A} = 0,2 Ω$.
+- With no load it would be $V_{th} = 5 V + 0,5 A · 0,2 Ω = 5,1 V$.
+
+If the phone needs at least $4,5 V$, it can draw up to $\dfrac{5,1 V - 4,5 V}{0,2 Ω} = 3 A$. With a long, thin cable the resistance rises, for example, to $0,6 Ω$, and it is left with $\dfrac{5,1 V - 4,5 V}{0,6 Ω} = 1 A$: it charges **three times more slowly**, with the same charger.
+
+(The numbers are made up. Phones also talk to the charger over the cable to agree on the voltage, but many still check in this way that it does not fall too much.)
+
+## Practice
+
+- In the first example, work out the current of $R_1$ by superposition. Do the two parts add or subtract?
+- What are $V_{th}$ and $R_{th}$ if $R_2$ is removed from the second example?
+- With $V_{th} = 9 V$ and $R_{th} = 3 Ω$, compare the power of a $1 Ω$ load with that of a $9 Ω$ one.
+- Why must you never measure $I_N$ at a wall socket by joining the two holes with a wire?

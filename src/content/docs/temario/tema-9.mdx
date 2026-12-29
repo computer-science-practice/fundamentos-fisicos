@@ -1,0 +1,167 @@
+---
+title: 'Tema 9. Superposición, Thévenin y Norton'
+description: 'Superposición de fuentes, equivalente de Thévenin, equivalente de Norton, cambio entre fuentes y máxima transferencia de potencia.'
+sidebar:
+  label: '9. Superposición, Thévenin y Norton'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El móvil carga deprisa con el cable corto y despacio con uno largo y barato, aunque el cargador sea el mismo. ¿Cómo se entera el móvil, si no puede ver qué hay al otro lado del enchufe?
+
+La respuesta de este tema: por complicado que sea lo que hay detrás de dos cables, desde fuera se comporta como **una pila y una resistencia**.
+
+## Una fuente cada vez
+
+<Explica concepto="superposicion-de-fuentes">
+
+En un circuito de resistencias y fuentes, todo es **lineal**: si una fuente da el doble, su parte de cada corriente es el doble. Por eso se puede calcular lo que hace cada fuente **sola** y sumar, con sus signos.
+
+1. Deja una sola fuente y apaga las demás.
+2. Calcula la corriente o la tensión que buscas. El circuito suele quedar en serie y paralelo.
+3. Repite con cada fuente.
+4. Suma los resultados, todos con el mismo sentido elegido.
+
+<Diagrama nombre="tema-9/super" />
+
+**Ejemplo.** ¿Cuánto vale $I_3$?
+
+- Solo con $V_1$: $R_2$ y $R_3$ quedan en paralelo, $2\ \Omega $. En A hay $24\ \text{V} \cdot \dfrac{2\ \Omega }{6\ \Omega  + 2\ \Omega } = 6\ \text{V}$, y por $R_3$ pasa $1\ \text{A}$.
+- Solo con $V_2$: $R_1$ y $R_3$ quedan en paralelo, $3\ \Omega $. En A hay $6\ \text{V} \cdot \dfrac{3\ \Omega }{3\ \Omega  + 3\ \Omega } = 3\ \text{V}$, y por $R_3$ pasan $0{,}5\ \text{A}$.
+- Con las dos: $I_3 = 1\ \text{A} + 0{,}5\ \text{A} = 1{,}5\ \text{A}$.
+
+Las **potencias no se suman**, porque van con el cuadrado de la corriente: $R_3$ gasta $(1{,}5\ \text{A})^2 \cdot 6\ \Omega  = 13{,}5\ \text{W}$, y no $6\ \text{W} + 1{,}5\ \text{W}$.
+
+</Explica>
+
+<Explica concepto="apagar-una-fuente">
+
+Apagar una fuente es poner a cero lo que fija:
+
+- Una **pila** apagada tiene $0\ \text{V}$ entre sus polos: se cambia por un **cable**.
+- Una **fuente de corriente** apagada deja pasar $0\ \text{A}$: se cambia por un **hueco**.
+
+Si la fuente tiene resistencia interna, esa resistencia se queda.
+
+</Explica>
+
+## Thévenin
+
+<Explica concepto="equivalente-de-thevenin">
+
+Un circuito de fuentes y resistencias con dos terminales, A y B, se comporta desde fuera como una pila $V_{th}$ en serie con una resistencia $R_{th}$. Es el **equivalente de Thévenin**. Lo que se conecta entre A y B se llama **carga**, y no nota la diferencia.
+
+- $V_{th}$: la tensión entre A y B **sin nada conectado**.
+- $R_{th}$: la resistencia que se ve desde A y B con todas las fuentes [[apagar-una-fuente|apagadas]].
+
+<Diagrama nombre="tema-9/original" />
+
+**Ejemplo.** Sin carga, $R_1$ y $R_2$ son un [[divisor-de-tension|divisor de tensión]]: $V_{th} = 12\ \text{V} \cdot \dfrac{12\ \Omega }{4\ \Omega  + 12\ \Omega } = 9\ \text{V}$. Con la pila cambiada por un cable, desde A y B se ven las dos en paralelo: $R_{th} = \dfrac{4\ \Omega \cdot 12\ \Omega }{4\ \Omega  + 12\ \Omega } = 3\ \Omega $.
+
+<Diagrama nombre="tema-9/thevenin" />
+
+Ahora, con cualquier carga $R_L$ la cuenta es de una línea: $I = \dfrac{V_{th}}{R_{th} + R_L}$. Con $6\ \Omega $ pasa $\dfrac{9\ \text{V}}{3\ \Omega  + 6\ \Omega } = 1\ \text{A}$; con $15\ \Omega $, $0{,}5\ \text{A}$.
+
+La igualdad es solo **desde fuera**. Dentro no: sin carga, el circuito de verdad gasta $\dfrac{(12\ \text{V})^2}{16\ \Omega } = 9\ \text{W}$ en $R_1$ y $R_2$, y su equivalente, nada.
+
+</Explica>
+
+Una pila con su [[resistencia-interna|resistencia interna]] es el equivalente de Thévenin de lo que pasa dentro de la pila de verdad.
+
+<Explica concepto="medir-el-equivalente">
+
+El equivalente también se saca **midiendo**, sin saber qué hay dentro. Con carga, la tensión entre los terminales baja en línea recta:
+
+$$
+V = V_{th} - I\,R_{th}
+$$
+
+Con dos medidas basta. La tensión sin carga da $V_{th}$, y lo que baja la tensión al sacar una corriente da $R_{th}$:
+
+$$
+R_{th} = \frac{V_{th} - V}{I}
+$$
+
+**Ejemplo.** Una caja da $9\ \text{V}$ sin nada y $6\ \text{V}$ cuando saca $1\ \text{A}$: $R_{th} = \dfrac{9\ \text{V} - 6\ \text{V}}{1\ \text{A}} = 3\ \Omega $.
+
+</Explica>
+
+## Norton
+
+<Explica concepto="equivalente-de-norton">
+
+El mismo circuito también se puede cambiar por una **fuente de corriente** $I_N$ con una resistencia $R_N$ en **paralelo**: el **equivalente de Norton**.
+
+- $I_N$: la corriente que pasa de A a B si se unen con un cable.
+- $R_N$: la misma resistencia de Thévenin.
+
+<Diagrama nombre="tema-9/norton" />
+
+**Ejemplo.** En el circuito de antes, un cable entre A y B deja a $R_2$ sin tensión, y pasa $I_N = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$.
+
+</Explica>
+
+<Explica concepto="cambio-de-fuente">
+
+Los dos equivalentes describen lo mismo, así que se puede pasar de uno a otro:
+
+$$
+V_{th} = I_N\,R_{th} \qquad R_N = R_{th}
+$$
+
+Una pila **en serie** con una resistencia se cambia por una fuente de corriente **en paralelo** con esa misma resistencia, y al revés. Sirve para simplificar por trozos: las fuentes de corriente en paralelo se suman, y las pilas en serie también.
+
+**Ejemplo.** $9\ \text{V}$ con $3\ \Omega $ en serie es lo mismo que $\dfrac{9\ \text{V}}{3\ \Omega } = 3\ \text{A}$ con $3\ \Omega $ en paralelo. La flecha de la fuente apunta hacia donde estaba el $+$ de la pila.
+
+Una pila ideal, sin resistencia en serie, no se puede cambiar: tendría que dar una corriente infinita.
+
+</Explica>
+
+## Sacar la máxima potencia
+
+<Explica concepto="maxima-transferencia-de-potencia">
+
+¿Qué carga se lleva más potencia de un circuito? Con $R_L$ muy pequeña casi no hay tensión en ella; con $R_L$ muy grande casi no hay corriente. El máximo está en medio:
+
+$$
+R_L = R_{th} \qquad P_{\text{máx}} = \frac{V_{th}^2}{4\,R_{th}}
+$$
+
+<Grafica
+	descripcion="Potencia en la carga según su resistencia, para 9 V y 3 ohmios. Sube deprisa desde cero, llega a un máximo de 6,75 vatios cuando la carga vale 3 ohmios y después baja despacio."
+	x={[0, 15]} y={[0, 8]} paso={[3, 2]}
+	ejes={['R (Ω)', 'P (W)']}
+	curvas={[
+		{ f: '81*x/((3 + x)*(3 + x))', desde: 0, hasta: 15 },
+	]}
+/>
+
+Sale de derivar $P = \dfrac{V_{th}^2\,R_L}{(R_{th} + R_L)^2}$ e igualar a cero, como en [Cálculo](https://computer-science-practice.github.io/calculo/).
+
+**Ejemplo.** Con $V_{th} = 9\ \text{V}$ y $R_{th} = 3\ \Omega $, la potencia máxima es $\dfrac{(9\ \text{V})^2}{4 \cdot 3\ \Omega } = 6{,}75\ \text{W}$, con una carga de $3\ \Omega $.
+
+**Máxima potencia no es máximo rendimiento.** En ese punto, $R_{th}$ gasta lo mismo que la carga: se pierde la mitad. Interesa en una antena, que recibe muy poca señal; no en un cargador ni en la red eléctrica, donde se busca que $R_{th}$ sea mucho menor que la carga.
+
+</Explica>
+
+## El móvil: cómo sabe lo que aguanta el cargador
+
+Para el móvil, el cargador, el enchufe y el cable son una caja con dos terminales: $V_{th}$ y $R_{th}$. Y puede medirlos como en [[medir-el-equivalente|el ejemplo de la caja]], sacando dos corrientes distintas:
+
+- Con $0{,}5\ \text{A}$ le llegan $5\ \text{V}$; con $2\ \text{A}$, $4{,}7\ \text{V}$.
+- La tensión ha bajado $0{,}3\ \text{V}$ con $1{,}5\ \text{A}$ más: $R_{th} = \dfrac{0{,}3\ \text{V}}{1{,}5\ \text{A}} = 0{,}2\ \Omega $.
+- Sin carga serían $V_{th} = 5\ \text{V} + 0{,}5\ \text{A} \cdot 0{,}2\ \Omega  = 5{,}1\ \text{V}$.
+
+Si el móvil necesita al menos $4{,}5\ \text{V}$, puede sacar hasta $\dfrac{5{,}1\ \text{V} - 4{,}5\ \text{V}}{0{,}2\ \Omega } = 3\ \text{A}$. Con un cable largo y fino, la resistencia sube, por ejemplo, a $0{,}6\ \Omega $, y se queda en $\dfrac{5{,}1\ \text{V} - 4{,}5\ \text{V}}{0{,}6\ \Omega } = 1\ \text{A}$: carga **tres veces más despacio**, con el mismo cargador.
+
+(Los números son inventados. Los móviles, además, hablan con el cargador por el cable para acordar la tensión, pero muchos siguen vigilando así que no baje demasiado).
+
+## Para practicar
+
+- En el primer ejemplo, calcula por superposición la corriente de $R_1$. ¿Suman o restan las dos partes?
+- ¿Cuánto valen $V_{th}$ y $R_{th}$ si en el segundo ejemplo se quita $R_2$?
+- Con $V_{th} = 9\ \text{V}$ y $R_{th} = 3\ \Omega $, compara la potencia de una carga de $1\ \Omega $ con la de una de $9\ \Omega $.
+- ¿Por qué no se debe medir nunca $I_N$ en un enchufe de casa uniendo los dos agujeros con un cable?

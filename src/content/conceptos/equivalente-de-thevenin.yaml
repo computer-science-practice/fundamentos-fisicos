@@ -1,0 +1,11 @@
+nombre: { es: "Equivalente de Thévenin", en: "Thévenin equivalent" }
+tipo: teorema
+definicion:
+  es: "Todo circuito de fuentes y resistencias con dos terminales equivale a una pila en serie con una resistencia."
+  en: "Any circuit of sources and resistors with two terminals is equivalent to a battery in series with a resistor."
+formula: "$I = \\dfrac{V_{th}}{R_{th} + R_L}$"
+alias: { es: ["teorema de Thévenin", "tensión en vacío", "carga"], en: ["Thévenin's theorem", "open-circuit voltage", "load"] }
+relacionados: [equivalente-de-norton, resistencia-interna, medir-el-equivalente, maxima-transferencia-de-potencia]
+errores:
+  - es: "Dejar la carga puesta al calcular la tensión o la resistencia equivalentes."
+    en: "Leaving the load connected when working out the equivalent voltage or resistance."

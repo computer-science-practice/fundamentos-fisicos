@@ -1,0 +1,11 @@
+nombre: { es: "Máxima transferencia de potencia", en: "Maximum power transfer" }
+tipo: teorema
+definicion:
+  es: "La carga que más potencia recibe es la que vale lo mismo que la resistencia de Thévenin."
+  en: "The load that receives the most power is the one equal to the Thévenin resistance."
+formula: "$P_{\\text{máx}} = \\dfrac{V_{th}^2}{4\\,R_{th}}$ || $P_{\\text{max}} = \\dfrac{V_{th}^2}{4\\,R_{th}}$"
+alias: { es: ["adaptación de carga", "carga adaptada"], en: ["load matching", "matched load"] }
+relacionados: [equivalente-de-thevenin, potencia-electrica]
+errores:
+  - es: "Creer que es también el punto de más rendimiento: se pierde la mitad."
+    en: "Believing it is also the point of highest efficiency: half is lost."

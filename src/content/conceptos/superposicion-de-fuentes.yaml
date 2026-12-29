@@ -1,0 +1,10 @@
+nombre: { es: "Superposición de fuentes", en: "Superposition of sources" }
+tipo: metodo
+definicion:
+  es: "En un circuito lineal, cada corriente y cada tensión es la suma de las que daría cada fuente sola."
+  en: "In a linear circuit, each current and voltage is the sum of those each source would give on its own."
+alias: { es: ["teorema de superposición", "circuito lineal"], en: ["superposition theorem", "linear circuit"] }
+relacionados: [apagar-una-fuente, principio-de-superposicion, metodo-de-nudos]
+errores:
+  - es: "Sumar también las potencias: van con el cuadrado."
+    en: "Adding the powers too: they go with the square."

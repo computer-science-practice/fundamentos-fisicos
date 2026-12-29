@@ -1,0 +1,42 @@
+tipo: electrico
+piezas:
+- tipo: fuente-corriente
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: I_N
+  valor: 3 A
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: R_N
+  valor: 3 Ω
+cables:
+- - - 0
+    - 0
+  - - 3
+    - 0
+- - - 0
+    - 2
+  - - 3
+    - 2
+nudos:
+- en:
+  - 3
+  - 0
+  nombre: A
+  lado: e
+  terminal: true
+- en:
+  - 3
+  - 2
+  nombre: B
+  lado: e
+  terminal: true

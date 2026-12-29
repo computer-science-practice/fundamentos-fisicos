@@ -1,0 +1,11 @@
+nombre: { es: "Cambio de fuente", en: "Source transformation" }
+tipo: metodo
+definicion:
+  es: "Una pila en serie con una resistencia se cambia por una fuente de corriente en paralelo con la misma resistencia, y al revés."
+  en: "A battery in series with a resistor is replaced by a current source in parallel with the same resistor, and the other way round."
+formula: "$V_{th} = I_N\\,R_{th}$"
+alias: { es: ["transformación de fuentes", "fuentes equivalentes"], en: ["source conversion", "equivalent sources"] }
+relacionados: [equivalente-de-thevenin, equivalente-de-norton]
+errores:
+  - es: "Cambiar el valor de la resistencia: es la misma, solo cambia de sitio."
+    en: "Changing the value of the resistor: it is the same, only its place changes."

@@ -1,0 +1,59 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V_1
+  valor: 24 V
+- tipo: resistencia
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R_1
+  valor: 6 Ω
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: R_3
+  valor: 6 Ω
+  corriente: I_3
+- tipo: resistencia
+  de:
+  - 4
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R_2
+  valor: 3 Ω
+- tipo: bateria
+  de:
+  - 4
+  - 2
+  a:
+  - 4
+  - 0
+  nombre: V_2
+  valor: 6 V
+cables:
+- - - 0
+    - 2
+  - - 4
+    - 2
+nudos:
+- en:
+  - 2
+  - 0
+  nombre: A
+  lado: n

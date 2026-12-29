@@ -1,0 +1,8 @@
+nombre: { es: "Medir el equivalente", en: "Measuring the equivalent" }
+tipo: metodo
+definicion:
+  es: "La tensión en vacío da la pila equivalente, y lo que baja al sacar corriente da la resistencia."
+  en: "The open-circuit voltage gives the equivalent battery, and how much it falls when current is drawn gives the resistance."
+formula: "$R_{th} = \\dfrac{V_{th} - V}{I}$"
+alias: { es: ["recta de carga", "resistencia de salida"], en: ["load line", "output resistance"] }
+relacionados: [equivalente-de-thevenin, resistencia-interna]

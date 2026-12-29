@@ -1,0 +1,42 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V_{th}
+  valor: 9 V
+- tipo: resistencia
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R_{th}
+  valor: 3 Ω
+cables:
+- - - 2
+    - 0
+  - - 3
+    - 0
+- - - 0
+    - 2
+  - - 3
+    - 2
+nudos:
+- en:
+  - 3
+  - 0
+  nombre: A
+  lado: e
+  terminal: true
+- en:
+  - 3
+  - 2
+  nombre: B
+  lado: e
+  terminal: true

@@ -1,0 +1,8 @@
+nombre: { es: "Equivalente de Norton", en: "Norton equivalent" }
+tipo: teorema
+definicion:
+  es: "Todo circuito de fuentes y resistencias con dos terminales equivale a una fuente de corriente en paralelo con una resistencia."
+  en: "Any circuit of sources and resistors with two terminals is equivalent to a current source in parallel with a resistor."
+formula: "$I_N = \\dfrac{V_{th}}{R_{th}}$"
+alias: { es: ["teorema de Norton", "corriente de cortocircuito"], en: ["Norton's theorem", "short-circuit current"] }
+relacionados: [equivalente-de-thevenin, cambio-de-fuente, fuente-de-corriente]

@@ -1,0 +1,7 @@
+nombre: { es: "Apagar una fuente", en: "Turning off a source" }
+tipo: regla
+definicion:
+  es: "Una pila apagada es un cable; una fuente de corriente apagada, un hueco."
+  en: "A battery turned off is a wire; a current source turned off, a gap."
+alias: { es: ["anular una fuente", "pasivar"], en: ["zeroing a source", "deactivating a source"] }
+relacionados: [superposicion-de-fuentes, equivalente-de-thevenin, fuente-de-corriente, cortocircuito-y-circuito-abierto]
