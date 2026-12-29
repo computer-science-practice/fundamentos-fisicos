@@ -1,0 +1,8 @@
+nombre: { es: "Condensadores en paralelo", en: "Capacitors in parallel" }
+tipo: metodo
+definicion:
+  es: "Conectados a los mismos dos puntos. Tienen la misma tensión, y las capacidades se suman."
+  en: "Connected to the same two points. They have the same voltage, and the capacitances add up."
+formula: "$C = C_1 + C_2 + \\dots$"
+alias: { es: ["asociación de condensadores", "capacidad equivalente"], en: ["combining capacitors", "equivalent capacitance"] }
+relacionados: [condensadores-en-serie, capacidad]

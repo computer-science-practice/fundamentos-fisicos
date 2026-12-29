@@ -1,0 +1,10 @@
+nombre: { es: "Condensador conectado o aislado", en: "Connected or isolated capacitor" }
+tipo: regla
+definicion:
+  es: "Si cambia la capacidad con la pila puesta, no cambia la tensión; si está desconectado, no cambia la carga."
+  en: "If the capacitance changes with the battery on, the voltage does not change; if it is disconnected, the charge does not change."
+alias: { es: ["separar las placas", "meter un dieléctrico"], en: ["separating the plates", "inserting a dielectric"] }
+relacionados: [capacidad, dielectrico, conservacion-de-la-carga, energia-de-un-condensador]
+errores:
+  - es: "Suponer que la tensión sigue igual después de desconectarlo."
+    en: "Assuming that the voltage stays the same after disconnecting it."

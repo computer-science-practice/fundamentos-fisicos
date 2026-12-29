@@ -1,0 +1,87 @@
+tipo: campo
+descripcion: Un campo eléctrico hacia la derecha empuja los electrones de una caja metálica hacia la izquierda.
+  La cara izquierda queda negativa y la derecha, positiva. Dentro del hueco el campo es cero|An electric
+  field to the right pushes the electrons of a metal box to the left. The left face becomes negative and
+  the right one, positive. Inside the hollow the field is zero
+x:
+- -4
+- 4
+y:
+- -1.7
+- 1.7
+conductores:
+- de:
+  - -1.7
+  - -1.4
+  a:
+  - 1.7
+  - 1.4
+  hueco: 0.5
+vectores:
+- en:
+  - -3.8
+  - -0.9
+  v:
+  - 2
+  - 0
+- en:
+  - -3.8
+  - 0
+  v:
+  - 2
+  - 0
+- en:
+  - -3.8
+  - 0.9
+  v:
+  - 2
+  - 0
+- en:
+  - 1.8
+  - -0.9
+  v:
+  - 2
+  - 0
+- en:
+  - 1.8
+  - 0
+  v:
+  - 2
+  - 0
+  nombre: E
+  lado: n
+- en:
+  - 1.8
+  - 0.9
+  v:
+  - 2
+  - 0
+textos:
+- en:
+  - 0
+  - 0
+  texto: E = 0
+- en:
+  - -1.45
+  - -0.9
+  texto: −
+- en:
+  - -1.45
+  - 0
+  texto: −
+- en:
+  - -1.45
+  - 0.9
+  texto: −
+- en:
+  - 1.45
+  - -0.9
+  texto: +
+- en:
+  - 1.45
+  - 0
+  texto: +
+- en:
+  - 1.45
+  - 0.9
+  texto: +

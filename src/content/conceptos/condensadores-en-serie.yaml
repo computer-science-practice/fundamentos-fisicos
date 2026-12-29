@@ -1,0 +1,11 @@
+nombre: { es: "Condensadores en serie", en: "Capacitors in series" }
+tipo: metodo
+definicion:
+  es: "Uno detrás de otro. Tienen la misma carga, y el total es menor que el más pequeño."
+  en: "One after the other. They have the same charge, and the total is smaller than the smallest one."
+formula: "$\\dfrac{1}{C} = \\dfrac{1}{C_1} + \\dfrac{1}{C_2} + \\dots \\qquad C = \\dfrac{C_1 C_2}{C_1 + C_2}$ (con dos) || $\\dfrac{1}{C} = \\dfrac{1}{C_1} + \\dfrac{1}{C_2} + \\dots \\qquad C = \\dfrac{C_1 C_2}{C_1 + C_2}$ (with two)"
+alias: { es: ["asociación de condensadores", "capacidad equivalente"], en: ["combining capacitors", "equivalent capacitance"] }
+relacionados: [condensadores-en-paralelo, capacidad]
+errores:
+  - es: "Sumar las capacidades, que es lo que se hace en paralelo."
+    en: "Adding the capacitances, which is what is done in parallel."

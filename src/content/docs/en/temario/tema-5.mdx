@@ -1,0 +1,172 @@
+---
+title: 'Topic 5. Conductors, dielectrics and capacitors'
+description: 'Conductors in equilibrium, the Faraday cage, capacitance, parallel-plate capacitors, dielectrics, series and parallel combinations and the energy of a capacitor.'
+sidebar:
+  label: '5. Conductors, dielectrics and capacitors'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The phone screen notices your finger without you pressing. With a woollen glove it does not, nor with a plastic pen. What does your finger have that the pen does not? It is a **conductor**, and when it comes near it changes the charge that fits in some tiny **capacitors** under the glass.
+
+## Conductors
+
+<Explica concepto="conductor-en-equilibrio">
+
+A conductor has free electrons. If there were a field inside, it would push them, and they would move until it was cancelled. They take far less than the blink of an eye. Once at rest (**in equilibrium**):
+
+- **There is no field inside**: $E = 0$.
+- **All the excess charge is on the surface.** Gauss's law says so: with no field inside, there is no flux and no enclosed charge.
+- **The whole conductor is at the same potential**, including the surface, which is an equipotential.
+- Just outside, the field is **perpendicular** to the surface and equals $E = \dfrac{σ}{ε_0}$.
+
+It does not matter whether it is solid or hollow. At pointed parts the charge gathers more and the field is larger: that is why lightning rods end in a point.
+
+</Explica>
+
+<Explica concepto="jaula-de-faraday">
+
+If a conductor has a hollow with no charges inside, there is no field in the hollow either, however strong the one outside is. It is a **Faraday cage**.
+
+<Diagrama nombre="tema-5/jaula" />
+
+That is how a car protects you from lightning, and metal boxes and meshes protect chips and cables from interference. It is why you lose signal in a metal lift (although there the field changes quickly, and thickness and gaps count too).
+
+</Explica>
+
+## Capacitors
+
+<Explica concepto="capacidad">
+
+A **capacitor** is two conductors, its **plates**, separated by an insulator. When it is connected to a battery, some electrons move from one plate to the other: they end up with charges $+Q$ and $-Q$. The more voltage, the more charge, always in the same proportion, which is called **capacitance**:
+
+$$
+C = \frac{Q}{V} \qquad Q = C\,V
+$$
+
+It is measured in **farads** (F): $1 F = 1 C/V$. A farad is huge; `µF`, `nF` and `pF` are the usual ones.
+
+Capacitance **does not depend** on the charge or the voltage, only on the shape and size of the plates and on what is between them. In diagrams it is drawn as two equal lines: the place where the wire is cut.
+
+</Explica>
+
+<Explica concepto="condensador-de-placas">
+
+With two plates of area $S$ at a distance $d$ (much smaller than the plates), the field is $E = \dfrac{σ}{ε_0} = \dfrac{Q}{ε_0 S}$ and the voltage, $V = E\,d$. Dividing:
+
+$$
+C = ε_0\,\frac{S}{d}
+$$
+
+More area, more capacitance. **Closer, more capacitance.**
+
+<Diagrama nombre="tema-5/placas" />
+
+**Example.** Plates of $1\ \text{cm}^2$ at $0{,}1\ \text{mm}$:
+
+$$
+C = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \frac{10^{-4}\ \text{m}^2}{10^{-4}\ \text{m}} = 8{,}85 \cdot 10^{-12}\ \text{F} = 8{,}85\ \text{pF}
+$$
+
+(`F/m` is another way of writing the unit of $ε_0$, `C²/(N \cdot m²)`).
+
+</Explica>
+
+<Explica concepto="dielectrico">
+
+An insulator is usually placed between the plates, called a **dielectric** here. Its molecules are polarised: negative charges end up next to the positive plate and the other way round, and that **weakens the field**. With the same charge there is less voltage, so more charge fits per volt:
+
+$$
+C = ε_r\,ε_0\,\frac{S}{d}
+$$
+
+$ε_r$ is the **relative permittivity**, a number with no units: how many times the capacitance is multiplied.
+
+| Material | $ε_r$ (approx.) |
+|---|---|
+| Vacuum | 1 |
+| Air | 1,0006 |
+| Paper | 3 |
+| Silicon oxide | 3,9 |
+| Glass | 5 to 10 |
+| Water | 80 |
+
+If the field is too strong, it tears electrons away and the insulator conducts: this is **breakdown**, a spark. In air it takes about $3 \cdot 10^6\ \text{V}/\text{m}$. That is why every capacitor has its maximum voltage written on it.
+
+</Explica>
+
+<Explica concepto="condensador-conectado-o-aislado">
+
+When changing a capacitor that is already charged (separating the plates, inserting a dielectric), first look at **what does not change**:
+
+- **Connected** to the battery: the **voltage** does not change. If $C$ rises, more charge comes in.
+- **Disconnected**: the **charge** does not change, as it has nowhere to go. If $C$ rises, the voltage falls.
+
+**Example.** One of $10\ \text{pF}$ charged to $6\ \text{V}$ is disconnected and filled with a plastic of $ε_r = 3$. The charge is still $60\ \text{pC}$, the capacitance becomes $30\ \text{pF}$ and the voltage, $\dfrac{60\ \text{pC}}{30\ \text{pF}} = 2\ \text{V}$.
+
+</Explica>
+
+## Combining capacitors
+
+<Explica concepto="condensadores-en-paralelo">
+
+**In parallel**, both are connected to the same two points: they have the **same voltage**. The charges add up, so the capacitances do too:
+
+$$
+C = C_1 + C_2 + \dots
+$$
+
+<Diagrama nombre="tema-5/paralelo" />
+
+It is like having larger plates. Here, $3 µF + 6 µF = 9 µF$, and each has $12 V$: $Q_1 = 3 µF · 12 V = 36 µC$ and $Q_2 = 6 µF · 12 V = 72 µC$.
+
+</Explica>
+
+<Explica concepto="condensadores-en-serie">
+
+**In series**, one comes after the other. The two plates in the middle are joined only to each other, and what enters one leaves the other: both have the **same charge**. The voltages add up:
+
+$$
+\frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2} + \dots \qquad \text{with two:} \quad C = \frac{C_1\,C_2}{C_1 + C_2}
+$$
+
+<Diagrama nombre="tema-5/serie" />
+
+The total capacitance is **smaller than the smallest one**. It is like moving the plates further apart.
+
+**Example.** $C = \dfrac{3 µF · 6 µF}{3 µF + 6 µF} = 2 µF$. With $12 V$, the charge on both is $Q = 2 µF · 12 V = 24 µC$. The voltages, $V_1 = \dfrac{24 µC}{3 µF} = 8 V$ and $V_2 = \dfrac{24 µC}{6 µF} = 4 V$: the smaller one takes more.
+
+</Explica>
+
+## Energy
+
+<Explica concepto="energia-de-un-condensador">
+
+Charging a capacitor takes work: each charge that arrives is repelled by those already there. The voltage starts at zero and ends at $V$, so on average the charge $Q$ is raised by $V/2$:
+
+$$
+U = \frac{1}{2}\,Q\,V = \frac{1}{2}\,C\,V^2 = \frac{Q^2}{2\,C}
+$$
+
+**Example.** One of $100\ \mu \text{F}$ at $5\ \text{V}$: $U = \frac{1}{2} \cdot 100 \cdot 10^{-6}\ \text{F} \cdot (5\ \text{V})^2 = 1{,}25 \cdot 10^{-3}\ \text{J}$. It is very little compared with a battery, but it is released in an instant.
+
+That energy is in the **field** between the plates. Each cubic metre holds $u = \frac{1}{2} ε_0 E^2$ joules (in a vacuum).
+
+</Explica>
+
+## The phone: why it notices your finger
+
+Under the glass there is a grid of transparent strips, some horizontal and some vertical. At each crossing, the two strips form a capacitor of about $1\ \text{pF}$.
+
+When you bring your finger near, which conducts because the body is full of salty water, part of the field lines that went from one strip to the other end up on it. The second strip is left with less charge at the same voltage: its **capacitance falls**, perhaps to $0{,}9\ \text{pF}$. The phone measures every crossing about a hundred times a second and knows where it has fallen.
+
+Plastic and wool are insulators: they hardly change the field. Phone gloves have conducting threads in the fingertips. (The numbers are made up, of the same size as the real ones.)
+
+## Practice
+
+- What charge does a $47\ \text{nF}$ capacitor have at $3{,}3\ \text{V}$?
+- We want $10\ \text{pF}$ with plates of $2\ \text{cm}^2$ and air. How far apart must they be?
+- Three $6\ \mu \text{F}$ capacitors: which capacitances can be made using all three?
+- A charged capacitor is disconnected and its plates are moved apart. What happens to its energy? Where does it come from?

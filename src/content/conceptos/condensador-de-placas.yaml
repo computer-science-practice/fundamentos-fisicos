@@ -1,0 +1,8 @@
+nombre: { es: "Condensador de placas paralelas", en: "Parallel-plate capacitor" }
+tipo: teorema
+definicion:
+  es: "Dos láminas de área $S$ a una distancia $d$ pequeña. Su capacidad crece con el área y baja con la distancia."
+  en: "Two sheets of area $S$ at a small distance $d$. Its capacitance grows with the area and falls with the distance."
+formula: "$C = ε_r\\,ε_0\\,\\dfrac{S}{d}$"
+alias: { es: ["condensador plano", "placas paralelas"], en: ["plate capacitor", "parallel plates"] }
+relacionados: [capacidad, dielectrico, campo-entre-placas]

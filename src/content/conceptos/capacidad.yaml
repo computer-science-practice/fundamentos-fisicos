@@ -1,0 +1,11 @@
+nombre: { es: "Capacidad", en: "Capacitance" }
+tipo: definicion
+definicion:
+  es: "Carga que guarda un condensador por cada voltio. Depende solo de su forma y del aislante. Se mide en faradios."
+  en: "Charge a capacitor stores per volt. It depends only on its shape and on the insulator. It is measured in farads."
+formula: "$C = \\dfrac{Q}{V} \\qquad 1\\ \\text{F} = 1\\ \\text{C}/\\text{V}$"
+alias: { es: ["condensador", "faradio", "armaduras"], en: ["capacitor", "farad", "plates"] }
+relacionados: [condensador-de-placas, energia-de-un-condensador, diferencia-de-potencial]
+errores:
+  - es: "Creer que cambia al subir la tensión: sube la carga, y la capacidad sigue igual."
+    en: "Believing that it changes when the voltage rises: the charge rises, and the capacitance stays the same."

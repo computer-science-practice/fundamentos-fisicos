@@ -1,0 +1,11 @@
+nombre: { es: "Conductor en equilibrio", en: "Conductor in equilibrium" }
+tipo: teorema
+definicion:
+  es: "Con las cargas quietas, dentro no hay campo, la carga que sobra está en la superficie y todo el conductor está al mismo potencial."
+  en: "With the charges at rest, there is no field inside, the excess charge is on the surface and the whole conductor is at the same potential."
+formula: "$E_{\\text{dentro}} = 0 \\qquad E_{\\text{fuera}} = \\dfrac{σ}{ε_0}$ || $E_{\\text{inside}} = 0 \\qquad E_{\\text{outside}} = \\dfrac{σ}{ε_0}$"
+alias: { es: ["carga en la superficie", "efecto de las puntas", "equilibrio electrostático"], en: ["charge on the surface", "pointed parts", "electrostatic equilibrium"] }
+relacionados: [conductor-y-aislante, jaula-de-faraday, ley-de-gauss, superficie-equipotencial]
+errores:
+  - es: "Creer que el potencial dentro es cero: lo que es cero es el campo."
+    en: "Believing that the potential inside is zero: what is zero is the field."

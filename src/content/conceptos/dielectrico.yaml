@@ -1,0 +1,8 @@
+nombre: { es: "Dieléctrico", en: "Dielectric" }
+tipo: definicion
+definicion:
+  es: "Aislante que se pone entre las placas de un condensador. Se polariza, debilita el campo y multiplica la capacidad por $ε_r$."
+  en: "An insulator placed between the plates of a capacitor. It is polarised, weakens the field and multiplies the capacitance by $ε_r$."
+formula: "$C = ε_r\\,C_0$"
+alias: { es: ["permitividad relativa", "constante dieléctrica", "ruptura", "rigidez dieléctrica"], en: ["relative permittivity", "dielectric constant", "breakdown", "dielectric strength"] }
+relacionados: [condensador-de-placas, dipolo-electrico, conductor-y-aislante]

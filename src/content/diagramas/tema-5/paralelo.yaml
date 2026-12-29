@@ -1,0 +1,38 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V
+  valor: 12 V
+- tipo: condensador
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: C_1
+  valor: 3 µF
+- tipo: condensador
+  de:
+  - 4
+  - 0
+  a:
+  - 4
+  - 2
+  nombre: C_2
+  valor: 6 µF
+cables:
+- - - 0
+    - 0
+  - - 4
+    - 0
+- - - 0
+    - 2
+  - - 4
+    - 2

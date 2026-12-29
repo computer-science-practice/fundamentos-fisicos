@@ -1,0 +1,172 @@
+---
+title: 'Tema 5. Conductores, dieléctricos y condensadores'
+description: 'Conductores en equilibrio, jaula de Faraday, capacidad, condensador de placas, dieléctricos, asociación en serie y en paralelo y energía de un condensador.'
+sidebar:
+  label: '5. Conductores, dieléctricos y condensadores'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La pantalla del móvil nota tu dedo sin que aprietes. Con un guante de lana no se entera, y con un bolígrafo de plástico tampoco. ¿Qué tiene tu dedo que no tenga el bolígrafo? Es un **conductor**, y al acercarse cambia la carga que cabe en unos **condensadores** diminutos que hay bajo el cristal.
+
+## Conductores
+
+<Explica concepto="conductor-en-equilibrio">
+
+En un conductor hay electrones libres. Si dentro hubiera campo, los empujaría, y se moverían hasta anularlo. Tardan muchísimo menos que un parpadeo. Una vez quietos (**en equilibrio**):
+
+- **Dentro no hay campo**: $E = 0$.
+- **Toda la carga que sobra está en la superficie.** Lo dice la ley de Gauss: sin campo dentro, no hay flujo ni carga encerrada.
+- **Todo el conductor está al mismo potencial**, también la superficie, que es una equipotencial.
+- Justo fuera, el campo es **perpendicular** a la superficie y vale $E = \dfrac{σ}{ε_0}$.
+
+Da igual que sea macizo o hueco. En las zonas picudas la carga se junta más y el campo es mayor: por eso los pararrayos acaban en punta.
+
+</Explica>
+
+<Explica concepto="jaula-de-faraday">
+
+Si un conductor tiene un hueco sin cargas dentro, en el hueco tampoco hay campo, por muy fuerte que sea el de fuera. Es una **jaula de Faraday**.
+
+<Diagrama nombre="tema-5/jaula" />
+
+Un coche protege así de un rayo, y las cajas y mallas metálicas protegen de interferencias a los chips y los cables. Por eso se pierde la cobertura en un ascensor de metal (aunque ahí el campo cambia deprisa, y también cuentan el grosor y las rendijas).
+
+</Explica>
+
+## Condensadores
+
+<Explica concepto="capacidad">
+
+Un **condensador** son dos conductores, las **armaduras**, separados por un aislante. Al conectarlo a una pila, unos electrones pasan de una armadura a la otra: quedan con cargas $+Q$ y $-Q$. Cuanta más tensión, más carga, siempre en la misma proporción, que se llama **capacidad**:
+
+$$
+C = \frac{Q}{V} \qquad Q = C\,V
+$$
+
+Se mide en **faradios** (F): $1\ \text{F} = 1\ \text{C}/\text{V}$. Un faradio es enorme; lo normal son `µF`, `nF` y `pF`.
+
+La capacidad **no depende** de la carga ni de la tensión, solo de la forma y el tamaño de las armaduras y de lo que haya entre ellas. En los esquemas se dibuja con dos rayas iguales: el sitio donde el cable se corta.
+
+</Explica>
+
+<Explica concepto="condensador-de-placas">
+
+Con dos placas de área $S$ a una distancia $d$ (mucho menor que las placas), el campo es $E = \dfrac{σ}{ε_0} = \dfrac{Q}{ε_0\ \text{S}}$ y la tensión, $V = E\,d$. Dividiendo:
+
+$$
+C = ε_0\,\frac{S}{d}
+$$
+
+Más área, más capacidad. **Más cerca, más capacidad.**
+
+<Diagrama nombre="tema-5/placas" />
+
+**Ejemplo.** Placas de $1\ \text{cm}^2$ a $0{,}1\ \text{mm}$:
+
+$$
+C = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \frac{10^{-4}\ \text{m}^2}{10^{-4}\ \text{m}} = 8{,}85 \cdot 10^{-12}\ \text{F} = 8{,}85\ \text{pF}
+$$
+
+(`F/m` es otra forma de escribir la unidad de $ε_0$, `C²/(N·m²)`).
+
+</Explica>
+
+<Explica concepto="dielectrico">
+
+Entre las placas se suele poner un aislante, que aquí se llama **dieléctrico**. Sus moléculas se polarizan: quedan cargas negativas junto a la placa positiva y al revés, y eso **debilita el campo**. Con la misma carga hay menos tensión, así que cabe más carga por voltio:
+
+$$
+C = ε_r\,ε_0\,\frac{S}{d}
+$$
+
+$ε_r$ es la **permitividad relativa**, un número sin unidades: cuántas veces se multiplica la capacidad.
+
+| Material | $ε_r$ (aprox.) |
+|---|---|
+| Vacío | 1 |
+| Aire | 1,0006 |
+| Papel | 3 |
+| Óxido de silicio | 3,9 |
+| Vidrio | 5 a 10 |
+| Agua | 80 |
+
+Si el campo es demasiado fuerte, arranca electrones y el aislante conduce: es la **ruptura**, una chispa. En el aire hacen falta unos $3 \cdot 10^6\ \text{V}/\text{m}$. Por eso cada condensador lleva escrita la tensión máxima.
+
+</Explica>
+
+<Explica concepto="condensador-conectado-o-aislado">
+
+Al cambiar un condensador ya cargado (separar las placas, meter un dieléctrico), hay que mirar primero **qué no cambia**:
+
+- **Conectado** a la pila: no cambia la **tensión**. Si $C$ sube, entra más carga.
+- **Desconectado**: no cambia la **carga**, que no tiene por dónde irse. Si $C$ sube, la tensión baja.
+
+**Ejemplo.** Uno de $10\ \text{pF}$ cargado a $6\ \text{V}$ se desconecta y se llena con un plástico de $ε_r = 3$. La carga sigue en $60\ \text{pC}$, la capacidad pasa a $30\ \text{pF}$ y la tensión, a $\dfrac{60\ \text{pC}}{30\ \text{pF}} = 2\ \text{V}$.
+
+</Explica>
+
+## Juntar condensadores
+
+<Explica concepto="condensadores-en-paralelo">
+
+**En paralelo**, los dos están conectados a los mismos dos puntos: tienen la **misma tensión**. Las cargas se suman, así que las capacidades también:
+
+$$
+C = C_1 + C_2 + \dots
+$$
+
+<Diagrama nombre="tema-5/paralelo" />
+
+Es como poner placas más grandes. Aquí, $3\ \mu \text{F} + 6\ \mu \text{F} = 9\ \mu \text{F}$, y cada uno tiene $12\ \text{V}$: $Q_1 = 3\ \mu \text{F} \cdot 12\ \text{V} = 36\ \mu \text{C}$ y $Q_2 = 6\ \mu \text{F} \cdot 12\ \text{V} = 72\ \mu \text{C}$.
+
+</Explica>
+
+<Explica concepto="condensadores-en-serie">
+
+**En serie**, van uno detrás de otro. Las dos armaduras de en medio están unidas solo entre sí, y lo que entra en una sale de la otra: los dos tienen la **misma carga**. Las tensiones se suman:
+
+$$
+\frac{1}{C} = \frac{1}{C_1} + \frac{1}{C_2} + \dots \qquad \text{con dos:} \quad C = \frac{C_1\,C_2}{C_1 + C_2}
+$$
+
+<Diagrama nombre="tema-5/serie" />
+
+La capacidad total es **menor que la más pequeña**. Es como separar más las placas.
+
+**Ejemplo.** $C = \dfrac{3\ \mu \text{F} \cdot 6\ \mu \text{F}}{3\ \mu \text{F} + 6\ \mu \text{F}} = 2\ \mu \text{F}$. Con $12\ \text{V}$, la carga de los dos es $Q = 2\ \mu \text{F} \cdot 12\ \text{V} = 24\ \mu \text{C}$. Las tensiones, $V_1 = \dfrac{24\ \mu \text{C}}{3\ \mu \text{F}} = 8\ \text{V}$ y $V_2 = \dfrac{24\ \mu \text{C}}{6\ \mu \text{F}} = 4\ \text{V}$: el más pequeño se queda con más.
+
+</Explica>
+
+## Energía
+
+<Explica concepto="energia-de-un-condensador">
+
+Cargar un condensador cuesta trabajo: cada carga que llega es repelida por las que ya están. La tensión empieza en cero y acaba en $V$, así que de media la carga $Q$ sube $V/2$:
+
+$$
+U = \frac{1}{2}\,Q\,V = \frac{1}{2}\,C\,V^2 = \frac{Q^2}{2\,C}
+$$
+
+**Ejemplo.** Uno de $100\ \mu \text{F}$ a $5\ \text{V}$: $U = \frac{1}{2} \cdot 100 \cdot 10^{-6}\ \text{F} \cdot (5\ \text{V})^2 = 1{,}25 \cdot 10^{-3}\ \text{J}$. Es muy poco comparado con una batería, pero la suelta en un instante.
+
+Esa energía está en el **campo** que hay entre las placas. En cada metro cúbico hay $u = \frac{1}{2} ε_0 E^2$ julios (en el vacío).
+
+</Explica>
+
+## El móvil: por qué nota el dedo
+
+Bajo el cristal hay una rejilla de cintas transparentes, unas en horizontal y otras en vertical. En cada cruce, las dos cintas forman un condensador de más o menos $1\ \text{pF}$.
+
+Al acercar el dedo, que conduce porque el cuerpo está lleno de agua con sales, parte de las líneas de campo que iban de una cinta a otra acaban en él. En la segunda cinta queda menos carga con la misma tensión: su **capacidad baja**, quizá a $0{,}9\ \text{pF}$. El móvil mide todos los cruces unas cien veces por segundo y sabe en cuáles ha bajado.
+
+El plástico y la lana son aislantes: apenas cambian el campo. Los guantes para móvil llevan hilos conductores en la punta. (Los números son inventados, del tamaño de los de verdad).
+
+## Para practicar
+
+- ¿Qué carga tiene un condensador de $47\ \text{nF}$ a $3{,}3\ \text{V}$?
+- Se quieren $10\ \text{pF}$ con placas de $2\ \text{cm}^2$ y aire. ¿A qué distancia hay que ponerlas?
+- Tres condensadores de $6\ \mu \text{F}$: ¿qué capacidades se pueden conseguir usando los tres?
+- Un condensador cargado se desconecta y se separan sus placas. ¿Qué pasa con su energía? ¿De dónde sale?

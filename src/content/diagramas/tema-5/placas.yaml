@@ -1,0 +1,47 @@
+tipo: campo
+descripcion: 'Un condensador de placas: dos láminas de área S con cargas +Q y -Q, a una distancia d. El
+  campo va de la positiva a la negativa|A parallel-plate capacitor: two sheets of area S with charges
+  +Q and -Q, a distance d apart. The field goes from the positive one to the negative one'
+x:
+- -1.3
+- 5.3
+y:
+- -0.7
+- 2.7
+placas:
+- de:
+  - 0
+  - 2
+  a:
+  - 4
+  - 2
+  signo: +
+  nombre: +Q
+  lado: e
+- de:
+  - 0
+  - 0
+  a:
+  - 4
+  - 0
+  signo: '-'
+  fuera: -1
+  nombre: -Q
+  lado: e
+uniforme:
+  angulo: -90
+  region:
+  - 0
+  - 0.1
+  - 4
+  - 1.9
+  separacion: 0.8
+cotas:
+- de:
+  - -0.4
+  - 0
+  a:
+  - -0.4
+  - 2
+  nombre: d
+  lado: o

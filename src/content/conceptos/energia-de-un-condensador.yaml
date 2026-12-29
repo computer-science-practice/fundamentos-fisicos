@@ -1,0 +1,11 @@
+nombre: { es: "Energía de un condensador", en: "Energy of a capacitor" }
+tipo: teorema
+definicion:
+  es: "La que cuesta cargarlo, guardada en el campo entre sus placas."
+  en: "The energy it takes to charge it, stored in the field between its plates."
+formula: "$U = \\dfrac{1}{2} Q V = \\dfrac{1}{2}\\ \\text{C} V^2 = \\dfrac{Q^2}{2\\ \\text{C}}$"
+alias: { es: ["energía almacenada", "densidad de energía"], en: ["stored energy", "energy density"] }
+relacionados: [capacidad, energia-potencial-electrica, condensador-conectado-o-aislado]
+errores:
+  - es: "Poner $U = Q V$: falta el $\\frac{1}{2}$, porque la tensión sube poco a poco."
+    en: "Writing $U = Q V$: the $\\frac{1}{2}$ is missing, because the voltage rises gradually."

@@ -1,0 +1,10 @@
+nombre: { es: "Jaula de Faraday", en: "Faraday cage" }
+tipo: definicion
+definicion:
+  es: "Hueco dentro de un conductor: si no hay cargas en él, no hay campo, por fuerte que sea el de fuera."
+  en: "A hollow inside a conductor: if it contains no charges, there is no field, however strong the one outside is."
+alias: { es: ["blindaje", "apantallamiento", "interferencias"], en: ["shielding", "screening", "interference"] }
+relacionados: [conductor-en-equilibrio]
+errores:
+  - es: "Creer que también tapa hacia fuera el campo de una carga puesta dentro: el conductor sin conectar a tierra no lo hace."
+    en: "Believing that it also hides the field of a charge placed inside: a conductor not connected to ground does not."
