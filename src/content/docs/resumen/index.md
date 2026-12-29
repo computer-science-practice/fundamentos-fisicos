@@ -50,6 +50,6 @@ Versión condensada de cada tema, pensada para repasar.
 ## Semiconductores
 
 22. [Semiconductores: bandas y dopaje](tema-22/)
-23. La unión p-n: diodos, LED y fotodiodos
+23. [La unión p-n: diodos, LED y fotodiodos](tema-23/)
 24. El transistor MOSFET
 25. De los transistores a las puertas lógicas y las memorias

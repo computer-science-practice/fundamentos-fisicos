@@ -1,0 +1,74 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: Una pila de $9\ \text{V}$ y otra de $5\ \text{V}$ alimentan la misma resistencia de $1\ \text{k}\Omega
+    $, cada una a través de un diodo de $0{,}7\ \text{V}$. ¿Qué tensión hay en la resistencia?
+  en: A $9\ \text{V}$ battery and a $5\ \text{V}$ one feed the same $1\ \text{k}\Omega $ resistor, each
+    through a $0{,}7\ \text{V}$ diode. What is the voltage across the resistor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      valor: 9 V
+    - tipo: diodo
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: D_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 1 kΩ
+    - tipo: diodo
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: D_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      valor: 5 V
+      lado: e
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 8,3 V
+tolerancia: 0.01
+pistas:
+- es: Supón que conduce el de $9\ \text{V}$.
+  en: Assume the $9\ \text{V}$ one conducts.
+- es: Comprueba si el otro queda en directa o en inversa.
+  en: Check whether the other is forward or reverse biased.
+explicacion:
+  es: '$9\ \text{V} - 0{,}7\ \text{V} = 8{,}3\ \text{V}$. El otro diodo tiene $5\ \text{V}$ en un lado
+    y $8{,}3\ \text{V}$ en el otro: en inversa. Manda la pila de más tensión, y si se gasta entra la otra
+    sin cortes ([[modelo-del-diodo|diodo de 0,7 V]]).'
+  en: '$9\ \text{V} - 0{,}7\ \text{V} = 8{,}3\ \text{V}$. The other diode has $5\ \text{V}$ on one side
+    and $8{,}3\ \text{V}$ on the other: reverse biased. The battery with more voltage rules, and if it
+    runs out the other takes over seamlessly ([[modelo-del-diodo|0.7 V diode]]).'

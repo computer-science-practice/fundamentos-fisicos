@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- led
+- fotodiodo
+enunciado:
+  es: Un LED rojo ($1{,}9\ \text{eV}$) conectado a un voltímetro da tensión con luz azul y nada con infrarroja.
+    ¿Por qué?
+  en: A red LED ($1{,}9\ \text{eV}$) connected to a voltmeter gives a voltage with blue light and nothing
+    with infrared. Why?
+opciones:
+- texto:
+    es: Solo absorbe la luz de color contrario al suyo
+    en: It only absorbs light of the opposite colour
+  porque:
+    es: Cuenta la energía.
+    en: Energy is what counts.
+- texto:
+    es: Solo los fotones de más de $1{,}9\ \text{eV}$ crean parejas
+    en: Only photons above $1{,}9\ \text{eV}$ create pairs
+  correcta: true
+  porque:
+    es: Funciona como fotodiodo.
+    en: It works as a photodiode.
+- texto:
+    es: La luz infrarroja no puede entrar en el plástico
+    en: Infrared light cannot get into the plastic
+  porque:
+    es: Entra; no la absorbe la unión.
+    en: It gets in; the junction does not absorb it.
+- texto:
+    es: La luz azul es siempre más intensa que la infrarroja
+    en: Blue light is always more intense than infrared
+  porque:
+    es: Con infrarroja intensa, tampoco.
+    en: Intense infrared does nothing either.
+pistas:
+- es: Un LED es también una unión p-n.
+  en: An LED is a p-n junction too.
+- es: ¿Qué energía lleva cada fotón?
+  en: What energy does each photon carry?
+explicacion:
+  es: El azul lleva unos $2{,}7\ \text{eV}$ y el infrarrojo, menos de $1{,}7\ \text{eV}$ ([[fotodiodo|fotodiodo]]).
+  en: Blue carries about $2{,}7\ \text{eV}$ and infrared less than $1{,}7\ \text{eV}$ ([[fotodiodo|photodiode]]).

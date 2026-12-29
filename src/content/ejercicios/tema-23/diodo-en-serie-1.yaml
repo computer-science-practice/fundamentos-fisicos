@@ -1,0 +1,55 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: ¿Qué corriente pasa por el circuito, con el diodo de $0{,}7\ \text{V}$?
+  en: What current flows in the circuit, with the $0{,}7\ \text{V}$ diode?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 3 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      corriente: I
+      valor: 1 kΩ
+    - tipo: diodo
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 2,3 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: La resistencia se queda con $V - 0{,}7\ \text{V}$.
+  en: The resistor takes $V - 0{,}7\ \text{V}$.
+explicacion:
+  es: $I = \dfrac{3\ \text{V} - 0{,}7\ \text{V}}{1\ \text{k}\Omega } = 2{,}3\ \text{mA}$ ([[modelo-del-diodo|diodo
+    de 0,7 V]]).
+  en: $I = \dfrac{3\ \text{V} - 0{,}7\ \text{V}}{1\ \text{k}\Omega } = 2{,}3\ \text{mA}$ ([[modelo-del-diodo|0.7 V
+    diode]]).

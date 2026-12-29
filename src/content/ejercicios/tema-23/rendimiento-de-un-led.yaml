@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- led
+enunciado:
+  es: Un LED de $3\ \text{V}$ y $0{,}35\ \text{A}$ da $0{,}42\ \text{W}$ de luz. ¿Qué porcentaje de la
+    electricidad convierte en luz?
+  en: An LED at $3\ \text{V}$ and $0{,}35\ \text{A}$ gives $0{,}42\ \text{W}$ of light. What percentage
+    of the electricity does it turn into light?
+respuesta: 40 %
+tolerancia: 0.02
+pistas:
+- es: Calcula la potencia eléctrica.
+  en: Work out the electric power.
+- es: Divide la de la luz entre la eléctrica.
+  en: Divide the light's by the electric one.
+explicacion:
+  es: $3\ \text{V} \cdot 0{,}35\ \text{A} = 1{,}05\ \text{W}$ y $\dfrac{0{,}42\ \text{W}}{1{,}05\ \text{W}}
+    = 0{,}4$. El resto es calor ([[led|LED]]).
+  en: $3\ \text{V} \cdot 0{,}35\ \text{A} = 1{,}05\ \text{W}$ and $\dfrac{0{,}42\ \text{W}}{1{,}05\ \text{W}}
+    = 0{,}4$. The rest is heat ([[led|LED]]).

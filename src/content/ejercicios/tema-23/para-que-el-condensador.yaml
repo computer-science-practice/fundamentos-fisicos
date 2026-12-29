@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rectificador
+enunciado:
+  es: ¿Para qué se pone un condensador a la salida de un rectificador?
+  en: What is a capacitor at the output of a rectifier for?
+opciones:
+- texto:
+    es: Para que los diodos no se calienten al conducir
+    en: To keep diodes from heating up when conducting
+  porque:
+    es: No es su papel.
+    en: That is not its role.
+- texto:
+    es: Para dar la vuelta a la mitad negativa de la onda
+    en: To turn round the negative half of the wave
+  porque:
+    es: Eso lo hace el puente.
+    en: The bridge does that.
+- texto:
+    es: Para sostener la tensión entre un pico y el siguiente
+    en: To hold the voltage between one peak and the next
+  correcta: true
+  porque:
+    es: Se carga en el pico y se descarga despacio.
+    en: It charges at the peak and discharges slowly.
+- texto:
+    es: Para subir la tensión por encima del pico
+    en: To raise the voltage above the peak
+  porque:
+    es: No pasa del pico.
+    en: It does not exceed the peak.
+pistas:
+- es: Sin él, la tensión baja a cero una y otra vez.
+  en: Without it, the voltage falls to zero again and again.
+explicacion:
+  es: Es un depósito que se rellena en cada pico ([[rectificador|rectificador]]).
+  en: It is a tank that is refilled at each peak ([[rectificador|rectifier]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: Por un diodo pasan $0{,}1\ \text{mA}$ con $0{,}58\ \text{V}$. Se sube la tensión $120\ \text{mV}$.
+    ¿Qué corriente pasa, más o menos?
+  en: $0{,}1\ \text{mA}$ flows through a diode at $0{,}58\ \text{V}$. The voltage is raised by $120\ \text{mV}$.
+    What current flows, roughly?
+opciones:
+- texto:
+    es: Unos $0{,}2\ \text{mA}$
+    en: About $0{,}2\ \text{mA}$
+  porque:
+    es: Se multiplica por diez cada $60\ \text{mV}$.
+    en: It is multiplied by ten every $60\ \text{mV}$.
+- texto:
+    es: Unos $0{,}12\ \text{mA}$
+    en: About $0{,}12\ \text{mA}$
+  porque:
+    es: No es proporcional.
+    en: It is not proportional.
+- texto:
+    es: Unos $10\ \text{mA}$
+    en: About $10\ \text{mA}$
+  correcta: true
+  porque:
+    es: Dos veces por diez.
+    en: Ten times, twice.
+- texto:
+    es: Unos $1\ \text{mA}$
+    en: About $1\ \text{mA}$
+  porque:
+    es: Eso, con $60\ \text{mV}$.
+    en: That is with $60\ \text{mV}$.
+pistas:
+- es: Cada $60\ \text{mV}$, diez veces más.
+  en: Every $60\ \text{mV}$, ten times more.
+explicacion:
+  es: $0{,}1\ \text{mA} \cdot 10 \cdot 10 = 10\ \text{mA}$ ([[ecuacion-del-diodo|ecuación del diodo]]).
+  en: $0{,}1\ \text{mA} \cdot 10 \cdot 10 = 10\ \text{mA}$ ([[ecuacion-del-diodo|diode equation]]).

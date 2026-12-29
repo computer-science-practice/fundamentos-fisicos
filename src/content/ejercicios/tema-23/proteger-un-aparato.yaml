@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- diodo
+enunciado:
+  es: Un aparato lleva un diodo en serie a la entrada. ¿Qué gana y qué pierde?
+  en: A device has a diode in series at its input. What does it gain and lose?
+opciones:
+- texto:
+    es: Si se pone la pila al revés no se estropea, pero pierde $0{,}7\ \text{V}$
+    en: A battery put in the wrong way does no harm, but $0{,}7\ \text{V}$ is lost
+  correcta: true
+  porque:
+    es: El diodo no deja pasar la corriente al revés.
+    en: The diode does not let reverse current through.
+- texto:
+    es: Si se pone la pila al revés funciona igual, pero gasta el doble
+    en: A battery put in the wrong way works the same, but uses twice as much
+  porque:
+    es: Para eso haría falta un puente.
+    en: That would take a bridge.
+- texto:
+    es: Nunca recibe más de $0{,}7\ \text{V}$, pero se calienta mucho más
+    en: It never gets more than $0{,}7\ \text{V}$, but it heats up much more
+  porque:
+    es: Los $0{,}7\ \text{V}$ se quedan en el diodo.
+    en: The $0{,}7\ \text{V}$ stays on the diode.
+- texto:
+    es: La corriente no puede subir demasiado, pero tarda en encender
+    en: The current cannot rise too much, but it takes time to start
+  porque:
+    es: Un diodo no limita la corriente.
+    en: A diode does not limit the current.
+pistas:
+- es: ¿Qué hace el diodo en cada sentido?
+  en: What does the diode do in each direction?
+- es: Cuando conduce, ¿es un cable perfecto?
+  en: When it conducts, is it a perfect wire?
+explicacion:
+  es: Es una válvula que cobra $0{,}7\ \text{V}$ de peaje ([[diodo|diodo]]).
+  en: It is a valve that charges a toll of $0{,}7\ \text{V}$ ([[diodo|diode]]).

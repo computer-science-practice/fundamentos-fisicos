@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- led
+enunciado:
+  es: Una tira tiene dos LED de $1{,}8\ \text{V}$ en serie y se alimenta con $5\ \text{V}$. ¿Qué resistencia
+    deja pasar $15\ \text{mA}$? ¿Y qué potencia gasta esa resistencia?
+  en: A strip has two LEDs of $1{,}8\ \text{V}$ in series and is powered with $5\ \text{V}$. What resistor
+    lets $15\ \text{mA}$ through? And what power does that resistor use?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 93,3 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $P$
+    en: $P$
+  respuesta: 21 mW
+  tolerancia: 0.02
+pistas:
+- es: Los LED se quedan con $2 \cdot 1{,}8\ \text{V}$.
+  en: The LEDs take $2 \cdot 1{,}8\ \text{V}$.
+- es: $P = V_R\,I$.
+  en: $P = V_R\,I$.
+explicacion:
+  es: 'Sobran $5\ \text{V} - 3{,}6\ \text{V} = 1{,}4\ \text{V}$: $R = \dfrac{1{,}4\ \text{V}}{15\ \text{mA}}
+    = 93{,}3\ \Omega $ y $P = 1{,}4\ \text{V} \cdot 15\ \text{mA} = 21\ \text{mW}$ ([[led|LED]]).'
+  en: '$5\ \text{V} - 3{,}6\ \text{V} = 1{,}4\ \text{V}$ is left: $R = \dfrac{1{,}4\ \text{V}}{15\ \text{mA}}
+    = 93{,}3\ \Omega $ and $P = 1{,}4\ \text{V} \cdot 15\ \text{mA} = 21\ \text{mW}$ ([[led|LED]]).'

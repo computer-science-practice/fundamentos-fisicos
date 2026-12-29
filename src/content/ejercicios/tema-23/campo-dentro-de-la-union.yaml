@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- zona-de-carga
+- barrera-de-potencial
+enunciado:
+  es: Una unión tiene una barrera de $0{,}8\ \text{V}$ y una zona de carga de $0{,}2\ \mu \text{m}$. ¿Cuánto
+    vale el campo eléctrico **medio** en ella?
+  en: A junction has a barrier of $0{,}8\ \text{V}$ and a depletion region of $0{,}2\ \mu \text{m}$. What
+    is the **average** electric field in it?
+opciones:
+- texto:
+    es: Unos $4000\ \text{V}/\text{m}$, como el que hay cerca de un enchufe de casa
+    en: About $4000\ \text{V}/\text{m}$, like the one near a socket at home
+  porque:
+    es: $1\ \mu \text{m} = 10^{-6}\ \text{m}$.
+    en: $1\ \mu \text{m} = 10^{-6}\ \text{m}$.
+- texto:
+    es: Es cero, porque la unión en su conjunto no tiene carga
+    en: It is zero, because the junction as a whole has no charge
+  porque:
+    es: Hay carga a cada lado.
+    en: There is charge on each side.
+- texto:
+    es: Unos $4 \cdot 10^6\ \text{V}/\text{m}$, más del que hace saltar una chispa en el aire
+    en: About $4 \cdot 10^6\ \text{V}/\text{m}$, more than makes a spark jump in air
+  correcta: true
+  porque:
+    es: En el aire salta con unos $3 \cdot 10^6\ \text{V}/\text{m}$.
+    en: In air it jumps at about $3 \cdot 10^6\ \text{V}/\text{m}$.
+- texto:
+    es: Unos $0{,}16\ \text{V}/\text{m}$, tan pequeño que casi no se nota en los electrones
+    en: About $0{,}16\ \text{V}/\text{m}$, so small that electrons hardly notice it
+  porque:
+    es: Se divide, no se multiplica.
+    en: You divide, not multiply.
+pistas:
+- es: $E = \dfrac{V}{d}$.
+  en: $E = \dfrac{V}{d}$.
+- es: Pasa la anchura a metros.
+  en: Turn the width into metres.
+explicacion:
+  es: '$\dfrac{0{,}8\ \text{V}}{0{,}2\ \mu \text{m}} = 4 \cdot 10^6\ \text{V}/\text{m}$: con menos de
+    un voltio, un campo enorme, porque la distancia es mínima ([[zona-de-carga|zona de carga]]).'
+  en: '$\dfrac{0{,}8\ \text{V}}{0{,}2\ \mu \text{m}} = 4 \cdot 10^6\ \text{V}/\text{m}$: with less than
+    a volt, a huge field, because the distance is tiny ([[zona-de-carga|depletion region]]).'

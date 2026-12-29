@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- rectificador
+enunciado:
+  es: La red es de $50\ \text{Hz}$. Tras un puente de diodos, ¿cuántos picos por segundo hay?
+  en: The mains is at $50\ \text{Hz}$. After a diode bridge, how many peaks per second are there?
+respuesta: '100'
+pistas:
+- es: En cada periodo hay un pico positivo y uno negativo.
+  en: In each period there is a positive peak and a negative one.
+- es: El puente da la vuelta a los negativos.
+  en: The bridge turns the negative ones round.
+explicacion:
+  es: $2 \cdot 50 = 100$ picos por segundo, uno cada $10\ \text{ms}$ ([[rectificador|puente]]).
+  en: $2 \cdot 50 = 100$ peaks per second, one every $10\ \text{ms}$ ([[rectificador|bridge]]).

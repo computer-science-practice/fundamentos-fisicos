@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- rectificador
+enunciado:
+  es: Una tensión alterna de $6\ \text{V}$ de pico se rectifica con un puente de cuatro diodos de $0{,}7\
+    \text{V}$. ¿Cuál es el pico a la salida?
+  en: An alternating voltage with a peak of $6\ \text{V}$ is rectified with a bridge of four diodes of
+    $0{,}7\ \text{V}$. What is the peak at the output?
+respuesta: 4,6 V
+pistas:
+- es: ¿Cuántos diodos cruza la corriente?
+  en: How many diodes does the current go through?
+explicacion:
+  es: 'Cruza dos: $6\ \text{V} - 1{,}4\ \text{V} = 4{,}6\ \text{V}$ ([[rectificador|rectificador]]).'
+  en: 'It goes through two: $6\ \text{V} - 1{,}4\ \text{V} = 4{,}6\ \text{V}$ ([[rectificador|rectifier]]).'

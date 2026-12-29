@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ecuacion-del-diodo
+- modelo-del-diodo
+enunciado:
+  es: Una pila de $5\ \text{V}$, una resistencia de $1\ \text{k}\Omega $ y un diodo con $I_S = 10^{-14}\
+    \text{A}$ están en serie. Con el modelo de $0{,}7\ \text{V}$ salen $4{,}3\ \text{mA}$. Según la ecuación,
+    ¿qué tensión tiene el diodo con esa corriente? ($V_T = 25{,}9\ \text{mV}$).
+  en: A $5\ \text{V}$ battery, a $1\ \text{k}\Omega $ resistor and a diode with $I_S = 10^{-14}\ \text{A}$
+    are in series. The $0{,}7\ \text{V}$ model gives $4{,}3\ \text{mA}$. According to the equation, what
+    voltage does the diode have with that current? ($V_T = 25{,}9\ \text{mV}$).
+respuesta: 0,694 V
+tolerancia: 0.01
+pistas:
+- es: 'Despeja $V$: $V = V_T \ln \dfrac{I}{I_S}$.'
+  en: 'Solve for $V$: $V = V_T \ln \dfrac{I}{I_S}$.'
+- es: $\dfrac{4{,}3\ \text{mA}}{10^{-14}\ \text{A}} = 4{,}3 \cdot 10^{11}$.
+  en: $\dfrac{4{,}3\ \text{mA}}{10^{-14}\ \text{A}} = 4{,}3 \cdot 10^{11}$.
+explicacion:
+  es: '$25{,}9\ \text{mV} \cdot \ln(4{,}3 \cdot 10^{11}) = 0{,}694\ \text{V}$. Con ese valor, la corriente
+    sería $4{,}306\ \text{mA}$: el modelo sencillo acierta ([[ecuacion-del-diodo|ecuación del diodo]]).'
+  en: '$25{,}9\ \text{mV} \cdot \ln(4{,}3 \cdot 10^{11}) = 0{,}694\ \text{V}$. With that value, the current
+    would be $4{,}306\ \text{mA}$: the simple model gets it right ([[ecuacion-del-diodo|diode equation]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fotodiodo
+- zona-de-carga
+enunciado:
+  es: En un fotodiodo, la luz crea electrones y huecos. ¿Qué los separa antes de que se junten otra vez?
+  en: In a photodiode, light creates electrons and holes. What separates them before they meet again?
+opciones:
+- texto:
+    es: El peso distinto de los dos
+    en: Their different weight
+  porque:
+    es: Los separa su carga.
+    en: Their charge separates them.
+- texto:
+    es: El campo de la zona de carga
+    en: The field of the depletion region
+  correcta: true
+  porque:
+    es: Manda a cada uno a su lado.
+    en: It sends each to its side.
+- texto:
+    es: La gravedad del cristal
+    en: The gravity of the crystal
+  porque:
+    es: No influye.
+    en: It has no effect.
+- texto:
+    es: La energía que le sobra al fotón
+    en: The energy the photon has left over
+  porque:
+    es: Se pierde en calor.
+    en: It is lost as heat.
+pistas:
+- es: Tienen cargas contrarias.
+  en: They have opposite charges.
+explicacion:
+  es: Los electrones van al lado n y los huecos, al p ([[fotodiodo|fotodiodo]]).
+  en: Electrons go to the n side and holes to the p side ([[fotodiodo|photodiode]]).

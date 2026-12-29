@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- celula-solar
+enunciado:
+  es: Los mejores paneles apilan dos células de *gap* distinto. ¿Cuál va arriba, donde primero da el sol,
+    y por qué?
+  en: The best panels stack two cells of different gaps. Which goes on top, where the sun hits first,
+    and why?
+opciones:
+- texto:
+    es: 'La de *gap* mayor: absorbe toda la luz y calienta a la de abajo'
+    en: 'The larger-gap one: it absorbs all the light and heats the one below'
+  porque:
+    es: Deja pasar los fotones pequeños.
+    en: It lets small photons through.
+- texto:
+    es: 'Da igual: a las dos les llegan los mismos fotones del sol'
+    en: 'It does not matter: both get the same photons from the sun'
+  porque:
+    es: La de abajo recibe lo que deja la de arriba.
+    en: The one below gets what the top one leaves.
+- texto:
+    es: 'La de *gap* menor: absorbe toda la luz y no deja que se pierda nada'
+    en: 'The smaller-gap one: it absorbs all the light and lets nothing be lost'
+  porque:
+    es: A la de abajo no le llegaría nada.
+    en: Nothing would reach the one below.
+- texto:
+    es: 'La de *gap* mayor: aprovecha bien los azules y deja pasar los rojos'
+    en: 'The larger-gap one: it makes good use of blue light and lets red through'
+  correcta: true
+  porque:
+    es: Los que no absorbe los recoge la de abajo.
+    en: What it does not absorb is collected by the one below.
+pistas:
+- es: ¿Qué fotones deja pasar cada una?
+  en: Which photons does each let through?
+- es: ¿En cuál se pierde menos calor con un fotón azul?
+  en: In which is less heat lost with a blue photon?
+explicacion:
+  es: Arriba los fotones grandes, con poca pérdida; abajo, los pequeños que han pasado ([[celula-solar|célula
+    solar]]).
+  en: Large photons on top, with little loss; below, the small ones that got through ([[celula-solar|solar
+    cell]]).

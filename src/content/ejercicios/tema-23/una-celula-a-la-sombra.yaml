@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- celula-solar
+enunciado:
+  es: En un panel de células en **serie**, una hoja tapa una sola. ¿Qué pasa?
+  en: In a panel of cells in **series**, a leaf covers just one. What happens?
+opciones:
+- texto:
+    es: La corriente de todo el panel cae casi a cero
+    en: The current of the whole panel falls almost to zero
+  correcta: true
+  porque:
+    es: Por todas pasa la misma, y la tapada apenas da.
+    en: The same one flows through all, and the covered one gives hardly any.
+- texto:
+    es: El panel pierde solo la parte de la célula tapada
+    en: The panel loses only the share of the covered cell
+  porque:
+    es: Eso sería en paralelo.
+    en: That would be in parallel.
+- texto:
+    es: La célula tapada se carga con la luz de las otras
+    en: The covered cell is charged by the light of the others
+  porque:
+    es: Lo que hace es estorbar, y se calienta.
+    en: What it does is get in the way, and heat up.
+- texto:
+    es: Las otras dan más corriente para compensarla
+    en: The others give more current to make up for it
+  porque:
+    es: Dan la que pone su luz.
+    en: They give what their light sets.
+pistas:
+- es: ¿Qué tienen en común los elementos en serie?
+  en: What do elements in series have in common?
+- es: ¿Qué corriente puede dar la célula tapada?
+  en: What current can the covered cell give?
+explicacion:
+  es: Por eso los paneles llevan diodos que dan un rodeo a cada grupo de células ([[celula-solar|célula
+    solar]]).
+  en: That is why panels have diodes that provide a detour round each group of cells ([[celula-solar|solar
+    cell]]).

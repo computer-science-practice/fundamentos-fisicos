@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- led
+enunciado:
+  es: Un LED está hecho de un semiconductor con un *gap* de $2\ \text{eV}$. ¿Qué longitud de onda tiene
+    su luz?
+  en: An LED is made of a semiconductor with a gap of $2\ \text{eV}$. What is the wavelength of its light?
+respuesta: 620 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $λ \approx \dfrac{1240}{E_g}$, en nanómetros.
+  en: $λ \approx \dfrac{1240}{E_g}$, in nanometres.
+explicacion:
+  es: $\dfrac{1240}{2} = 620$ nanómetros ([[led|LED]]).
+  en: $\dfrac{1240}{2} = 620$ nanometres ([[led|LED]]).

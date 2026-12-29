@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- zona-de-carga
+enunciado:
+  es: Una unión tiene $N_A = 5 \cdot 10^{23}\ 1/\text{m}^3$ y $N_D = 10^{22}\ 1/\text{m}^3$. Su zona de
+    carga mide $255\ \text{nm}$ en total. ¿Cuánto entra en el lado **n**?
+  en: A junction has $N_A = 5 \cdot 10^{23}\ 1/\text{m}^3$ and $N_D = 10^{22}\ 1/\text{m}^3$. Its depletion
+    region is $255\ \text{nm}$ wide in all. How far does it go into the **n** side?
+respuesta: 250 nm
+etiqueta:
+  es: $x_n =$
+  en: $x_n =$
+tolerancia: 0.02
+pistas:
+- es: $N_A\,x_p = N_D\,x_n$.
+  en: $N_A\,x_p = N_D\,x_n$.
+- es: $x_p + x_n = W$.
+  en: $x_p + x_n = W$.
+explicacion:
+  es: '$x_n = W\,\dfrac{N_A}{N_A + N_D} = 255\ \text{nm} \cdot 0{,}9804 = 250\ \text{nm}$: el lado n,
+    menos dopado, se lleva la mayor parte ([[zona-de-carga|zona de carga]]).'
+  en: '$x_n = W\,\dfrac{N_A}{N_A + N_D} = 255\ \text{nm} \cdot 0{,}9804 = 250\ \text{nm}$: the n side,
+    less doped, takes most of it ([[zona-de-carga|depletion region]]).'

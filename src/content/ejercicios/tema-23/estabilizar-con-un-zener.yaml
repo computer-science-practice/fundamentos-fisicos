@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- diodo
+enunciado:
+  es: Un Zener de $5{,}1\ \text{V}$ (en inversa mantiene esa tensión) está en paralelo con un aparato
+    que gasta $20\ \text{mA}$. Se alimenta con $9\ \text{V}$ a través de $100\ \Omega $. ¿Qué corriente
+    pasa por el Zener?
+  en: A $5{,}1\ \text{V}$ Zener (in reverse it keeps that voltage) is in parallel with a device that takes
+    $20\ \text{mA}$. It is powered with $9\ \text{V}$ through $100\ \Omega $. What current flows through
+    the Zener?
+respuesta: 19 mA
+tolerancia: 0.02
+pistas:
+- es: La resistencia se queda con lo que sobra de $9\ \text{V}$.
+  en: The resistor takes what is left of the $9\ \text{V}$.
+- es: Esa corriente se reparte entre el aparato y el Zener.
+  en: That current is shared between the device and the Zener.
+explicacion:
+  es: $\dfrac{9\ \text{V} - 5{,}1\ \text{V}}{100\ \Omega } = 39\ \text{mA}$, y $39\ \text{mA} - 20\ \text{mA}
+    = 19\ \text{mA}$. Si el aparato gasta menos, el Zener se lleva la diferencia y la tensión no cambia
+    ([[diodo|diodo Zener]]).
+  en: $\dfrac{9\ \text{V} - 5{,}1\ \text{V}}{100\ \Omega } = 39\ \text{mA}$, and $39\ \text{mA} - 20\
+    \text{mA} = 19\ \text{mA}$. If the device takes less, the Zener takes the difference and the voltage
+    does not change ([[diodo|Zener diode]]).

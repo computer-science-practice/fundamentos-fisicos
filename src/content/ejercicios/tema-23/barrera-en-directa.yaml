@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- barrera-de-potencial
+- diodo
+enunciado:
+  es: Al conectar una batería **en directa**, la barrera de la unión…
+  en: When a battery is connected in **forward** bias, the junction barrier…
+opciones:
+- texto:
+    es: baja
+    en: goes down
+  correcta: true
+  porque:
+    es: Por eso cruzan más portadores.
+    en: That is why more carriers cross.
+- texto:
+    es: sube
+    en: goes up
+  porque:
+    es: Eso es en inversa.
+    en: That is in reverse.
+- texto:
+    es: no cambia
+    en: does not change
+  porque:
+    es: La tensión de la batería cae casi toda ahí.
+    en: Almost all the battery voltage drops there.
+- texto:
+    es: cambia de lado
+    en: changes sides
+  porque:
+    es: Sigue en la unión.
+    en: It is still at the junction.
+pistas:
+- es: ¿En qué caso conduce?
+  en: In which case does it conduct?
+explicacion:
+  es: La tensión directa se resta de la barrera ([[diodo|diodo]]).
+  en: Forward voltage is subtracted from the barrier ([[diodo|diode]]).

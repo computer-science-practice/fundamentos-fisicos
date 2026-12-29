@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: Un diodo tiene $I_S = 10^{-12}\ \text{A}$. ¿Qué corriente pasa con $0{,}5\ \text{V}$ en directa?
+    ($V_T = 25{,}9\ \text{mV}$).
+  en: A diode has $I_S = 10^{-12}\ \text{A}$. What current flows at $0{,}5\ \text{V}$ in forward bias?
+    ($V_T = 25{,}9\ \text{mV}$).
+respuesta: 242 µA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.03
+pistas:
+- es: $I = I_S\,(e^{V/V_T} - 1)$.
+  en: $I = I_S\,(e^{V/V_T} - 1)$.
+- es: Pasa $V_T$ a voltios antes de dividir.
+  en: Turn $V_T$ into volts before dividing.
+explicacion:
+  es: $\dfrac{0{,}5}{0{,}0259} = 19{,}31$, y $10^{-12}\ \text{A} \cdot e^{19{,}31} = 242\ \mu \text{A}$.
+    El $-1$ no se nota ([[ecuacion-del-diodo|ecuación del diodo]]).
+  en: $\dfrac{0{,}5}{0{,}0259} = 19{,}31$, and $10^{-12}\ \text{A} \cdot e^{19{,}31} = 242\ \mu \text{A}$.
+    The $-1$ goes unnoticed ([[ecuacion-del-diodo|diode equation]]).

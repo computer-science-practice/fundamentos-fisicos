@@ -1,0 +1,64 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: ¿Qué corriente pasa por el circuito, con diodos de $0{,}7\ \text{V}$?
+  en: What current flows in the circuit, with $0{,}7\ \text{V}$ diodes?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 3,3 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      corriente: I
+      valor: 470 Ω
+    - tipo: diodo
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+    - tipo: diodo
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 4,04 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: Todos llevan la misma corriente y cada uno se queda con $0{,}7\ \text{V}$.
+  en: They all carry the same current and each takes $0{,}7\ \text{V}$.
+- es: El resto cae en la resistencia.
+  en: The rest drops across the resistor.
+explicacion:
+  es: $I = \dfrac{3{,}3\ \text{V} - 2 \cdot 0{,}7\ \text{V}}{470\ \Omega } = 4{,}04\ \text{mA}$ ([[modelo-del-diodo|diodo
+    de 0,7 V]]).
+  en: $I = \dfrac{3{,}3\ \text{V} - 2 \cdot 0{,}7\ \text{V}}{470\ \Omega } = 4{,}04\ \text{mA}$ ([[modelo-del-diodo|0.7 V
+    diode]]).

@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- celula-solar
+- ecuacion-del-diodo
+enunciado:
+  es: Una célula solar tiene $I_L = 8\ \text{A}$ e $I_S = 10^{-9}\ \text{A}$. ¿Qué corriente y qué potencia
+    da a $0{,}55\ \text{V}$? ($V_T = 25{,}9\ \text{mV}$).
+  en: A solar cell has $I_L = 8\ \text{A}$ and $I_S = 10^{-9}\ \text{A}$. What current and what power
+    does it give at $0{,}55\ \text{V}$? ($V_T = 25{,}9\ \text{mV}$).
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 6,33 A
+  tolerancia: 0.03
+- nombre:
+    es: $P$
+    en: $P$
+  respuesta: 3,48 W
+  tolerancia: 0.03
+pistas:
+- es: $I = I_L - I_S\,(e^{V/V_T} - 1)$.
+  en: $I = I_L - I_S\,(e^{V/V_T} - 1)$.
+- es: El exponente es $\dfrac{0{,}55}{0{,}0259} = 21{,}24$.
+  en: The exponent is $\dfrac{0{,}55}{0{,}0259} = 21{,}24$.
+explicacion:
+  es: Por el diodo se escapan $10^{-9}\ \text{A} \cdot e^{21{,}24} = 1{,}67\ \text{A}$. Quedan $8\ \text{A}
+    - 1{,}67\ \text{A} = 6{,}33\ \text{A}$, y $P = 0{,}55\ \text{V} \cdot 6{,}33\ \text{A} = 3{,}48\ \text{W}$
+    ([[celula-solar|célula solar]]).
+  en: $10^{-9}\ \text{A} \cdot e^{21{,}24} = 1{,}67\ \text{A}$ leaks through the diode. $8\ \text{A} -
+    1{,}67\ \text{A} = 6{,}33\ \text{A}$ is left, and $P = 0{,}55\ \text{V} \cdot 6{,}33\ \text{A} = 3{,}48\
+    \text{W}$ ([[celula-solar|solar cell]]).

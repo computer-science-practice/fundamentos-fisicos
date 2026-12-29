@@ -50,6 +50,6 @@ A full explanation of each topic in the subject.
 ## Semiconductors
 
 22. [Semiconductors: bands and doping](tema-22/)
-23. The p-n junction: diodes, LEDs and photodiodes
+23. [The p-n junction: diodes, LEDs and photodiodes](tema-23/)
 24. The MOSFET transistor
 25. From transistors to logic gates and memories

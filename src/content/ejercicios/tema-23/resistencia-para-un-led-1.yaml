@@ -1,0 +1,56 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- led
+- modelo-del-diodo
+enunciado:
+  es: Se quiere encender un LED rojo de $2\ \text{V}$ con $10\ \text{mA}$ y una fuente de $5\ \text{V}$.
+    ¿Qué resistencia hay que ponerle en serie?
+  en: A red LED of $2\ \text{V}$ is to be lit with $10\ \text{mA}$ from a $5\ \text{V}$ supply. What resistor
+    must be put in series?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      corriente: 10 mA
+    - tipo: led
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      tension: 2 V
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 300 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: La resistencia se queda con la tensión que sobra.
+  en: The resistor takes the voltage left over.
+explicacion:
+  es: $R = \dfrac{5\ \text{V} - 2\ \text{V}}{10\ \text{mA}} = 300\ \Omega $ ([[led|LED]]).
+  en: $R = \dfrac{5\ \text{V} - 2\ \text{V}}{10\ \text{mA}} = 300\ \Omega $ ([[led|LED]]).

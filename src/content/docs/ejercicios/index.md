@@ -52,3 +52,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Semiconductores
 
 22. [Semiconductores: bandas y dopaje](tema-22/) · [examen](tema-22/examen/)
+23. [La unión p-n: diodos, LED y fotodiodos](tema-23/) · [examen](tema-23/examen/)

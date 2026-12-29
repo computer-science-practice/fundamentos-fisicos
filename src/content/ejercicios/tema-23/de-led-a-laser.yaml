@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- led
+- laser
+enunciado:
+  es: Un diodo láser da poca luz hasta que la corriente pasa de cierto valor, y desde ahí sube muy deprisa.
+    ¿Qué ocurre en ese valor?
+  en: A laser diode gives little light until the current exceeds a certain value, and from there it rises
+    very fast. What happens at that value?
+opciones:
+- texto:
+    es: Hay bastantes parejas para que la luz gane más de lo que pierde por vuelta
+    en: There are enough pairs for light to gain more than it loses per round trip
+  correcta: true
+  porque:
+    es: Antes es solo un LED.
+    en: Before that it is just an LED.
+- texto:
+    es: El diodo llega a la ruptura y la corriente se dispara en sentido contrario
+    en: The diode reaches breakdown and the current shoots up the other way
+  porque:
+    es: Está en directa.
+    en: It is forward biased.
+- texto:
+    es: Los espejos se calientan y empiezan a reflejar la luz que antes dejaban pasar
+    en: The mirrors heat up and start to reflect light they used to let through
+  porque:
+    es: Los espejos no cambian.
+    en: The mirrors do not change.
+- texto:
+    es: La tensión supera el *gap* y empiezan a recombinarse electrones y huecos
+    en: The voltage exceeds the gap and electrons and holes start to recombine
+  porque:
+    es: 'Ya se recombinaban: daba algo de luz.'
+    en: 'They already did: it gave some light.'
+pistas:
+- es: ¿Qué necesita un láser para arrancar?
+  en: What does a laser need to start?
+- es: La corriente hace de bombeo.
+  en: The current acts as the pump.
+explicacion:
+  es: Hace falta inversión de población y que la ganancia compense las pérdidas ([[led|diodo láser]]).
+  en: Population inversion is needed, and gain that makes up for losses ([[led|laser diode]]).

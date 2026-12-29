@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: ¿Cuánto hay que subir la tensión de un diodo para que la corriente se multiplique por $100$? ($V_T
+    = 25{,}9\ \text{mV}$).
+  en: By how much must the voltage of a diode be raised for the current to be multiplied by $100$? ($V_T
+    = 25{,}9\ \text{mV}$).
+respuesta: 119 mV
+tolerancia: 0.02
+pistas:
+- es: $e^{ΔV/V_T} = 100$.
+  en: $e^{ΔV/V_T} = 100$.
+- es: Toma logaritmos neperianos.
+  en: Take natural logarithms.
+explicacion:
+  es: $ΔV = 25{,}9\ \text{mV} \cdot \ln(100) = 119\ \text{mV}$ ([[ecuacion-del-diodo|ecuación del diodo]]).
+  en: $ΔV = 25{,}9\ \text{mV} \cdot \ln(100) = 119\ \text{mV}$ ([[ecuacion-del-diodo|diode equation]]).

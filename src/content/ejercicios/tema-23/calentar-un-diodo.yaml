@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: Al calentarse, la tensión de un diodo con la misma corriente **baja** unos $2\ \text{mV}$ por grado.
+    Por un diodo pasa $1\ \text{mA}$ con $0{,}65\ \text{V}$ a $25$ °C. Si con esa misma corriente se miden
+    $0{,}56\ \text{V}$, ¿a qué temperatura está, en grados Celsius? Escribe solo el número.
+  en: As it heats up, the voltage of a diode with the same current **drops** by about $2\ \text{mV}$ per
+    degree. $1\ \text{mA}$ flows through a diode at $0{,}65\ \text{V}$ at $25$ °C. If $0{,}56\ \text{V}$
+    is measured with that same current, what is its temperature, in degrees Celsius? Write only the number.
+respuesta: '70'
+pistas:
+- es: ¿Cuánto ha bajado la tensión?
+  en: How much has the voltage dropped?
+- es: Divide entre $2\ \text{mV}$ y suma a la temperatura inicial.
+  en: Divide by $2\ \text{mV}$ and add it to the initial temperature.
+explicacion:
+  es: 'Ha bajado $0{,}65\ \text{V} - 0{,}56\ \text{V} = 90\ \text{mV}$: $\dfrac{90\ \text{mV}}{2\ \text{mV}}
+    = 45$ grados más, $25 + 45 = 70$ °C. Así mide su temperatura el propio procesador: $I_S$ crece mucho
+    con el calor ([[ecuacion-del-diodo|ecuación del diodo]]).'
+  en: 'It has dropped by $0{,}65\ \text{V} - 0{,}56\ \text{V} = 90\ \text{mV}$: $\dfrac{90\ \text{mV}}{2\
+    \text{mV}} = 45$ degrees more, $25 + 45 = 70$ °C. This is how a processor measures its own temperature:
+    $I_S$ grows a lot with heat ([[ecuacion-del-diodo|diode equation]]).'

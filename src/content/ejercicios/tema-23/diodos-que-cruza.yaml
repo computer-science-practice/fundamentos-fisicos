@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- rectificador
+enunciado:
+  es: En un puente de cuatro diodos, ¿cuántos conducen a la vez?
+  en: In a bridge of four diodes, how many conduct at the same time?
+opciones:
+- texto:
+    es: Los cuatro
+    en: All four
+  porque:
+    es: Sería un cortocircuito.
+    en: It would be a short circuit.
+- texto:
+    es: Tres
+    en: Three
+  porque:
+    es: Van por parejas.
+    en: They go in pairs.
+- texto:
+    es: Dos
+    en: Two
+  correcta: true
+  porque:
+    es: Una pareja en cada mitad de la onda.
+    en: One pair in each half of the wave.
+- texto:
+    es: Uno
+    en: One
+  porque:
+    es: Uno solo es el de media onda.
+    en: A single one is the half-wave rectifier.
+pistas:
+- es: La corriente va y vuelve por el puente.
+  en: Current goes out and back through the bridge.
+explicacion:
+  es: Uno a la ida y otro a la vuelta ([[rectificador|rectificador]]).
+  en: One on the way out and one on the way back ([[rectificador|rectifier]]).

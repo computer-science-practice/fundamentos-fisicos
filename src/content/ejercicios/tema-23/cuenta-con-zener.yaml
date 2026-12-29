@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- diodo
+enunciado:
+  es: Un diodo Zener mantiene $3{,}3\ \text{V}$ en inversa. Se conecta a una pila de $12\ \text{V}$ con
+    una resistencia en serie, y se quieren $10\ \text{mA}$. ¿Qué resistencia hace falta?
+  en: A Zener diode keeps $3{,}3\ \text{V}$ in reverse. It is connected to a $12\ \text{V}$ battery with
+    a resistor in series, and $10\ \text{mA}$ is wanted. What resistance is needed?
+respuesta: 870 Ω
+tolerancia: 0.01
+pistas:
+- es: La resistencia se queda con lo que no tiene el Zener.
+  en: The resistor takes what the Zener does not.
+- es: $R = \dfrac{V_R}{I}$.
+  en: $R = \dfrac{V_R}{I}$.
+explicacion:
+  es: $\dfrac{12\ \text{V} - 3{,}3\ \text{V}}{10\ \text{mA}} = 870\ \Omega $ ([[diodo|diodo Zener]]).
+  en: $\dfrac{12\ \text{V} - 3{,}3\ \text{V}}{10\ \text{mA}} = 870\ \Omega $ ([[diodo|Zener diode]]).

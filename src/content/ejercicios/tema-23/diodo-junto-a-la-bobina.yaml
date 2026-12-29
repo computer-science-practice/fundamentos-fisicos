@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- diodo
+enunciado:
+  es: Junto al motor de un dron se pone un diodo que normalmente está en inversa. ¿Para qué sirve?
+  en: Next to the motor of a drone there is a diode that is normally reverse biased. What is it for?
+opciones:
+- texto:
+    es: Al cortar, da camino a la corriente de la bobina y evita una chispa
+    en: On switching off, it gives the coil's current a path and avoids a spark
+  correcta: true
+  porque:
+    es: La bobina no deja que la corriente pare de golpe.
+    en: The coil does not let the current stop at once.
+- texto:
+    es: Al frenar, convierte el giro del motor en luz para avisar
+    en: On braking, it turns the motor's spin into light as a warning
+  porque:
+    es: No es un LED.
+    en: It is not an LED.
+- texto:
+    es: Al arrancar, sube la tensión para que el motor gire antes
+    en: On starting, it raises the voltage so that the motor turns sooner
+  porque:
+    es: Un diodo no sube la tensión.
+    en: A diode does not raise the voltage.
+- texto:
+    es: Mientras gira, impide que la corriente del motor pase de cierto valor
+    en: While turning, it keeps the motor's current from exceeding a certain value
+  porque:
+    es: En inversa no hace nada mientras gira.
+    en: Reverse biased, it does nothing while turning.
+pistas:
+- es: El motor tiene bobinas. ¿Qué hace una bobina si se abre el circuito?
+  en: The motor has coils. What does a coil do if the circuit is opened?
+- es: La tensión inducida tiene el sentido contrario a la de la pila.
+  en: The induced voltage is opposite to that of the battery.
+explicacion:
+  es: La corriente sigue dando vueltas por el diodo hasta apagarse, con solo $0{,}7\ \text{V}$ en vez
+    de cientos ([[diodo|diodo]]).
+  en: The current keeps going round through the diode until it dies away, with just $0{,}7\ \text{V}$
+    instead of hundreds ([[diodo|diode]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: Por un diodo pasan $20\ \text{mA}$ con $0{,}68\ \text{V}$. ¿Cuánto vale su corriente de saturación?
+    ($V_T = 25{,}9\ \text{mV}$).
+  en: $20\ \text{mA}$ flows through a diode at $0{,}68\ \text{V}$. What is its saturation current? ($V_T
+    = 25{,}9\ \text{mV}$).
+respuesta: 7,93·10^-14 A
+etiqueta:
+  es: $I_S =$
+  en: $I_S =$
+tolerancia: 0.04
+pistas:
+- es: Despeja $I_S$ de la ecuación.
+  en: Solve the equation for $I_S$.
+- es: $e^{0{,}68/0{,}0259} = e^{26{,}25}$.
+  en: $e^{0{,}68/0{,}0259} = e^{26{,}25}$.
+explicacion:
+  es: $I_S = \dfrac{20\ \text{mA}}{e^{26{,}25} - 1} = 7{,}93 \cdot 10^{-14}\ \text{A}$ ([[ecuacion-del-diodo|ecuación
+    del diodo]]).
+  en: $I_S = \dfrac{20\ \text{mA}}{e^{26{,}25} - 1} = 7{,}93 \cdot 10^{-14}\ \text{A}$ ([[ecuacion-del-diodo|diode
+    equation]]).

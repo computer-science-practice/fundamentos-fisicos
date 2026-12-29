@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- zona-de-carga
+- barrera-de-potencial
+enunciado:
+  es: ¿Hacia dónde apunta el campo eléctrico en la zona de carga, y a quién frena?
+  en: Which way does the electric field in the depletion region point, and what does it hold back?
+opciones:
+- texto:
+    es: Del lado n al p, y frena a los portadores mayoritarios
+    en: From the n side to the p side, and it holds back majority carriers
+  correcta: true
+  porque:
+    es: De los iones positivos a los negativos.
+    en: From positive ions to negative ones.
+- texto:
+    es: Del lado p al n, y empuja a los mayoritarios a cruzar
+    en: From the p side to the n side, and it pushes majority carriers across
+  porque:
+    es: Entonces no habría equilibrio.
+    en: Then there would be no equilibrium.
+- texto:
+    es: Del lado n al p, y empuja a los mayoritarios a cruzar
+    en: From the n side to the p side, and it pushes majority carriers across
+  porque:
+    es: Empuja a los electrones hacia el n.
+    en: It pushes electrons towards the n side.
+- texto:
+    es: Del lado p al n, y frena a los portadores mayoritarios
+    en: From the p side to the n side, and it holds back majority carriers
+  porque:
+    es: Los iones positivos están en el n.
+    en: The positive ions are on the n side.
+pistas:
+- es: ¿Dónde están los iones positivos?
+  en: Where are the positive ions?
+- es: Los electrones van al revés que el campo.
+  en: Electrons go against the field.
+explicacion:
+  es: Va de n a p, y devuelve los electrones al n y los huecos al p ([[zona-de-carga|zona de carga]]).
+  en: It goes from n to p, and sends electrons back to n and holes to p ([[zona-de-carga|depletion region]]).

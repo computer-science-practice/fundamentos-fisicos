@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- zona-de-carga
+enunciado:
+  es: En una unión p-n sin batería, ¿qué hay en la parte de la zona de carga que está en el lado **p**?
+  en: In a p-n junction with no battery, what is there in the part of the depletion region on the **p**
+    side?
+opciones:
+- texto:
+    es: Iones positivos fijos
+    en: Fixed positive ions
+  porque:
+    es: Esos son los donadores, en el lado n.
+    en: Those are the donors, on the n side.
+- texto:
+    es: Muchos electrones libres
+    en: Many free electrons
+  porque:
+    es: El campo los devuelve al lado n.
+    en: The field sends them back to the n side.
+- texto:
+    es: Iones negativos fijos
+    en: Fixed negative ions
+  correcta: true
+  porque:
+    es: Son los aceptores, que se han quedado con un electrón.
+    en: They are the acceptors, which have kept an electron.
+- texto:
+    es: Muchos huecos libres
+    en: Many free holes
+  porque:
+    es: En esa zona no quedan portadores.
+    en: No carriers are left in that region.
+pistas:
+- es: ¿Qué es un aceptor después de coger su electrón?
+  en: What is an acceptor after taking its electron?
+explicacion:
+  es: 'Aceptores ionizados: carga negativa fija ([[zona-de-carga|zona de carga]]).'
+  en: 'Ionised acceptors: fixed negative charge ([[zona-de-carga|depletion region]]).'

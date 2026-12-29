@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- led
+- flujo-de-fotones
+enunciado:
+  es: Un LED de $450\ \text{nm}$ trabaja a $3\ \text{V}$ y $20\ \text{mA}$. De cada $100$ electrones que
+    pasan, $50$ dan un fotón que sale. ¿Qué potencia tiene su luz y qué porcentaje de la potencia eléctrica
+    es?
+  en: A $450\ \text{nm}$ LED works at $3\ \text{V}$ and $20\ \text{mA}$. Out of every $100$ electrons
+    that go through, $50$ give a photon that gets out. What is the power of its light, and what percentage
+    of the electric power is it?
+casillas:
+- nombre:
+    es: luz
+    en: light
+  respuesta: 27,6 mW
+  tolerancia: 0.02
+- nombre:
+    es: porcentaje
+    en: percentage
+  respuesta: 45,9 %
+  tolerancia: 0.02
+pistas:
+- es: Cada fotón lleva $\dfrac{1240}{450}$ electronvoltios.
+  en: Each photon carries $\dfrac{1240}{450}$ electronvolts.
+- es: Un amperio de electrones, a $E$ electronvoltios cada uno, son $E$ vatios.
+  en: One ampere of electrons, at $E$ electronvolts each, is $E$ watts.
+explicacion:
+  es: 'Un fotón lleva $\dfrac{1240}{450} = 2{,}756$ electronvoltios: la luz tiene $0{,}5 \cdot 20\ \text{mA}
+    \cdot 2{,}756\ \text{V} = 27{,}6\ \text{mW}$. La eléctrica es $3\ \text{V} \cdot 20\ \text{mA} = 60\
+    \text{mW}$, y $\dfrac{27{,}56\ \text{mW}}{60\ \text{mW}} = 0{,}459$ ([[led|LED]]).'
+  en: 'A photon carries $\dfrac{1240}{450} = 2{,}756$ electronvolts: the light has $0{,}5 \cdot 20\ \text{mA}
+    \cdot 2{,}756\ \text{V} = 27{,}6\ \text{mW}$. The electric power is $3\ \text{V} \cdot 20\ \text{mA}
+    = 60\ \text{mW}$, and $\dfrac{27{,}56\ \text{mW}}{60\ \text{mW}} = 0{,}459$ ([[led|LED]]).'

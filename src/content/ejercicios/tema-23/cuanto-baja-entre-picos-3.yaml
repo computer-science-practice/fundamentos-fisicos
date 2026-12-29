@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- rectificador
+enunciado:
+  es: Una alterna de $17\ \text{V}$ de pico y $50\ \text{Hz}$ pasa por un puente (diodos de $0{,}7\ \text{V}$)
+    y carga un condensador de $4{,}7\ \text{mF}$ que alimenta un aparato de $500\ \text{mA}$. ¿Cuál es
+    la tensión máxima en el condensador y cuánto baja, como mucho, entre dos picos?
+  en: An alternating voltage of $17\ \text{V}$ peak and $50\ \text{Hz}$ goes through a bridge ($0{,}7\
+    \text{V}$ diodes) and charges a $4{,}7\ \text{mF}$ capacitor that feeds a device taking $500\ \text{mA}$.
+    What is the largest voltage on the capacitor, and how much does it drop, at most, between two peaks?
+casillas:
+- nombre:
+    es: máxima
+    en: largest
+  respuesta: 15,6 V
+  tolerancia: 0.02
+- nombre:
+    es: bajada
+    en: drop
+  respuesta: 1,06 V
+  tolerancia: 0.02
+pistas:
+- es: ¿Cuánto tiempo pasa entre dos picos?
+  en: How long is there between two peaks?
+- es: En ese tiempo, el aparato se lleva $Q = I\,t$, y la tensión baja $\dfrac{Q}{C}$.
+  en: In that time the device takes $Q = I\,t$, and the voltage drops by $\dfrac{Q}{C}$.
+explicacion:
+  es: 'El pico es $17\ \text{V} - 1{,}4\ \text{V} = 15{,}6\ \text{V}$. Hay un pico cada $10\ \text{ms}$:
+    se van $500\ \text{mA} \cdot 10\ \text{ms} = 5\ \text{mC}$ y la tensión baja $\dfrac{5\ \text{mC}}{4{,}7\
+    \text{mF}} = 1{,}06\ \text{V}$ ([[rectificador|rectificador]]).'
+  en: 'The peak is $17\ \text{V} - 1{,}4\ \text{V} = 15{,}6\ \text{V}$. There is a peak every $10\ \text{ms}$:
+    $500\ \text{mA} \cdot 10\ \text{ms} = 5\ \text{mC}$ leaves and the voltage drops by $\dfrac{5\ \text{mC}}{4{,}7\
+    \text{mF}} = 1{,}06\ \text{V}$ ([[rectificador|rectifier]]).'

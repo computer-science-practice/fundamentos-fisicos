@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- rectificador
+- modelo-del-diodo
+enunciado:
+  es: Una alterna de $1{,}4\ \text{V}$ de pico se aplica a un diodo de $0{,}7\ \text{V}$ en serie con
+    una resistencia. ¿Qué porcentaje del tiempo conduce el diodo?
+  en: An alternating voltage with a $1{,}4\ \text{V}$ peak is applied to a $0{,}7\ \text{V}$ diode in
+    series with a resistor. What percentage of the time does the diode conduct?
+respuesta: 33,3 %
+tolerancia: 0.02
+pistas:
+- es: Conduce mientras la tensión pase de $0{,}7\ \text{V}$, la mitad del pico.
+  en: It conducts while the voltage exceeds $0{,}7\ \text{V}$, half the peak.
+- es: El seno vale $0{,}5$ a $30^\circ $ y a $150^\circ $.
+  en: The sine is $0{,}5$ at $30^\circ $ and at $150^\circ $.
+explicacion:
+  es: 'Conduce de $30^\circ $ a $150^\circ $: $\dfrac{120^\circ }{360^\circ } = 0{,}333$. Con un pico
+    grande se acercaría al $50$ % ([[rectificador|media onda]]).'
+  en: 'It conducts from $30^\circ $ to $150^\circ $: $\dfrac{120^\circ }{360^\circ } = 0{,}333$. With
+    a large peak it would get close to $50$% ([[rectificador|half-wave]]).'

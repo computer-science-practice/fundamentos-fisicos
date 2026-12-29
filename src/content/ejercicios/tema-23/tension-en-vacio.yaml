@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- celula-solar
+- ecuacion-del-diodo
+enunciado:
+  es: Una célula tiene $I_L = 6\ \text{A}$ e $I_S = 2 \cdot 10^{-10}\ \text{A}$. ¿Qué tensión da en circuito
+    abierto? ($V_T = 25{,}9\ \text{mV}$).
+  en: A cell has $I_L = 6\ \text{A}$ and $I_S = 2 \cdot 10^{-10}\ \text{A}$. What voltage does it give
+    in open circuit? ($V_T = 25{,}9\ \text{mV}$).
+respuesta: 0,625 V
+tolerancia: 0.01
+pistas:
+- es: En circuito abierto, $I = 0$.
+  en: In open circuit, $I = 0$.
+- es: $e^{V/V_T} \approx \dfrac{I_L}{I_S}$.
+  en: $e^{V/V_T} \approx \dfrac{I_L}{I_S}$.
+explicacion:
+  es: '$V = 0{,}0259\ \text{V} \cdot \ln(3 \cdot 10^{10}) = 0{,}625\ \text{V}$: toda la corriente de la
+    luz vuelve por el propio diodo ([[celula-solar|célula solar]]).'
+  en: '$V = 0{,}0259\ \text{V} \cdot \ln(3 \cdot 10^{10}) = 0{,}625\ \text{V}$: all the current due to
+    light goes back through the diode itself ([[celula-solar|solar cell]]).'

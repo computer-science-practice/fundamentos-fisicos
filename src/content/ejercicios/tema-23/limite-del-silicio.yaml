@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- celula-solar
+- generacion-y-recombinacion
+enunciado:
+  es: Una célula de silicio ideal aprovecha $1{,}12\ \text{eV}$ de cada fotón que absorbe, tenga la energía
+    que tenga. ¿Qué porcentaje de la energía de una luz de $400\ \text{nm}$ aprovecha?
+  en: An ideal silicon cell uses $1{,}12\ \text{eV}$ from each photon it absorbs, whatever its energy.
+    What percentage of the energy of $400\ \text{nm}$ light does it use?
+respuesta: 36,1 %
+tolerancia: 0.02
+pistas:
+- es: ¿Qué energía lleva cada fotón?
+  en: What energy does each photon carry?
+- es: Lo que sobra del *gap* se pierde en calor.
+  en: What exceeds the gap is lost as heat.
+explicacion:
+  es: $\dfrac{1240}{400} = 3{,}1$ electronvoltios y $\dfrac{1{,}12}{3{,}1} = 0{,}361$. Con la luz de $1000\
+    \text{nm}$ aprovecharía mucho más ([[celula-solar|célula solar]]).
+  en: $\dfrac{1240}{400} = 3{,}1$ electronvolts and $\dfrac{1{,}12}{3{,}1} = 0{,}361$. With $1000\ \text{nm}$
+    light it would use far more ([[celula-solar|solar cell]]).

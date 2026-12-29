@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- celula-solar
+enunciado:
+  es: El panel de una mochila de $0{,}04\ \text{m}^2$ convierte en electricidad el $18$ % de la luz. Recibe
+    $800\ \text{W}/\text{m}^2$ durante $3\ \text{h}$. ¿Cuánta energía da, en $kWh$?
+  en: The panel on a backpack of $0{,}04\ \text{m}^2$ turns $18$% of the light into electricity. It gets
+    $800\ \text{W}/\text{m}^2$ for $3\ \text{h}$. How much energy does it give, in $kWh$?
+respuesta: 0,0173 kWh
+tolerancia: 0.02
+pistas:
+- es: La potencia de la luz es intensidad por superficie.
+  en: The power of the light is intensity times area.
+- es: Aplica el rendimiento y multiplica por las horas.
+  en: Apply the efficiency and multiply by the hours.
+explicacion:
+  es: $800\ \text{W}/\text{m}^2 \cdot 0{,}04\ \text{m}^2 \cdot 0{,}18 = 5{,}76\ \text{W}$, y $5{,}76\
+    \text{W} \cdot 3\ \text{h} = 0{,}0173\ \text{kWh}$ ([[celula-solar|célula solar]]).
+  en: $800\ \text{W}/\text{m}^2 \cdot 0{,}04\ \text{m}^2 \cdot 0{,}18 = 5{,}76\ \text{W}$, and $5{,}76\
+    \text{W} \cdot 3\ \text{h} = 0{,}0173\ \text{kWh}$ ([[celula-solar|solar cell]]).

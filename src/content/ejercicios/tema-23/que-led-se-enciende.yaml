@@ -1,0 +1,89 @@
+tipo: test
+dificultad: media
+conceptos:
+- diodo
+- led
+enunciado:
+  es: ¿Qué LED se encienden en el circuito del dibujo?
+  en: Which LEDs light up in the circuit in the drawing?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+    - tipo: led
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - tipo: led
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: B
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: Ninguno
+    en: Neither
+  porque:
+    es: Hay un camino por el A.
+    en: There is a path through A.
+- texto:
+    es: Solo el A
+    en: Only A
+  correcta: true
+  porque:
+    es: Es el único que apunta hacia el negativo de la pila.
+    en: It is the only one pointing to the negative terminal of the battery.
+- texto:
+    es: Solo el B
+    en: Only B
+  porque:
+    es: Está en inversa.
+    en: It is reverse biased.
+- texto:
+    es: Los dos
+    en: Both
+  porque:
+    es: Están en sentidos contrarios.
+    en: They point opposite ways.
+pistas:
+- es: El positivo de la pila está arriba.
+  en: The positive terminal of the battery is at the top.
+- es: La corriente baja por las dos ramas, si puede.
+  en: Current goes down both branches, if it can.
+explicacion:
+  es: El A está en directa y el B, en inversa. Al dar la vuelta a la pila se encendería el B ([[diodo|diodo]]).
+  en: A is forward biased and B reverse biased. Turning the battery round would light B ([[diodo|diode]]).

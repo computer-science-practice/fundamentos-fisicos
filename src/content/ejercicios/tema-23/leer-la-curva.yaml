@@ -1,0 +1,43 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: La gráfica es la de un LED. ¿Qué potencia gasta en el punto A?
+  en: The graph is that of an LED. What power does it use at point A?
+figura:
+  grafica:
+    descripcion: Corriente de un LED según la tensión. Es casi cero hasta 1,8 voltios y sube muy deprisa.
+      El punto A está a 2 voltios y 20 miliamperios.|Current of an LED against voltage. It is almost zero
+      up to 1.8 volts and rises very fast. Point A is at 2 volts and 20 milliamperes.
+    x:
+    - 0
+    - 2.5
+    y:
+    - 0
+    - 40
+    paso:
+    - 0.5
+    - 10
+    ejes:
+    - V (V)
+    - I (mA)
+    curvas:
+    - f: 20*e^(19.3*(x-2))
+      desde: 0
+      hasta: 2.0359
+    puntos:
+    - en:
+      - 2
+      - 20
+      etiqueta: A
+      lado: o
+respuesta: 40 mW
+pistas:
+- es: Lee la tensión y la corriente.
+  en: Read the voltage and the current.
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: $2\ \text{V} \cdot 20\ \text{mA} = 40\ \text{mW}$ ([[ecuacion-del-diodo|curva de un diodo]]).
+  en: $2\ \text{V} \cdot 20\ \text{mA} = 40\ \text{mW}$ ([[ecuacion-del-diodo|curve of a diode]]).

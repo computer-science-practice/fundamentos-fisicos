@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- modelo-del-diodo
+- rectificador
+enunciado:
+  es: Un puente de diodos de $0{,}7\ \text{V}$ da $3\ \text{A}$ de corriente continua. ¿Cuánta potencia
+    se pierde en los diodos?
+  en: A bridge of $0{,}7\ \text{V}$ diodes gives $3\ \text{A}$ of direct current. How much power is lost
+    in the diodes?
+respuesta: 4,2 W
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántos diodos lleva en cada momento la corriente?
+  en: How many diodes carry the current at each moment?
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: 'Cruza dos: $2 \cdot 0{,}7\ \text{V} \cdot 3\ \text{A} = 4{,}2\ \text{W}$. Por eso los cargadores
+    potentes usan transistores en su lugar ([[rectificador|puente]]).'
+  en: 'It goes through two: $2 \cdot 0{,}7\ \text{V} \cdot 3\ \text{A} = 4{,}2\ \text{W}$. That is why
+    powerful chargers use transistors instead ([[rectificador|bridge]]).'

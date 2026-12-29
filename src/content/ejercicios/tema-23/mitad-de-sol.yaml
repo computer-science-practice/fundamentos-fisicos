@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- celula-solar
+enunciado:
+  es: A mediodía, una célula da $8\ \text{A}$ en cortocircuito. Pasa una nube y llega la **mitad** de
+    luz. ¿Qué cambia?
+  en: At noon, a cell gives $8\ \text{A}$ in short circuit. A cloud passes and **half** the light arrives.
+    What changes?
+opciones:
+- texto:
+    es: Da $4\ \text{A}$, y la tensión en vacío baja muy poco
+    en: It gives $4\ \text{A}$, and the open-circuit voltage hardly drops
+  correcta: true
+  porque:
+    es: La corriente va con la luz; la tensión, con su logaritmo.
+    en: Current goes with light; voltage with its logarithm.
+- texto:
+    es: Da $2\ \text{A}$, y la tensión en vacío no cambia nada
+    en: It gives $2\ \text{A}$, and the open-circuit voltage does not change at all
+  porque:
+    es: La corriente es proporcional a la luz.
+    en: Current is proportional to light.
+- texto:
+    es: Da $4\ \text{A}$, y la tensión en vacío se queda en la mitad
+    en: It gives $4\ \text{A}$, and the open-circuit voltage is halved
+  porque:
+    es: La exponencial hace que apenas cambie.
+    en: The exponential makes it hardly change.
+- texto:
+    es: Da $8\ \text{A}$, y la tensión en vacío se queda en la mitad
+    en: It gives $8\ \text{A}$, and the open-circuit voltage is halved
+  porque:
+    es: Hay la mitad de fotones.
+    en: There are half as many photons.
+pistas:
+- es: La corriente cuenta fotones.
+  en: Current counts photons.
+- es: En vacío, $I_S\,e^{V/V_T} \approx I_L$.
+  en: In open circuit, $I_S\,e^{V/V_T} \approx I_L$.
+explicacion:
+  es: La mitad de fotones, la mitad de corriente; la tensión solo pierde $25{,}9\ \text{mV} \cdot \ln(2)
+    = 18\ \text{mV}$ ([[celula-solar|célula solar]]).
+  en: Half the photons, half the current; the voltage loses only $25{,}9\ \text{mV} \cdot \ln(2) = 18\
+    \text{mV}$ ([[celula-solar|solar cell]]).

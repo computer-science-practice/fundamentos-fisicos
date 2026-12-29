@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- fotodiodo
+- generacion-y-recombinacion
+enunciado:
+  es: El receptor de una fibra trabaja con luz de $1550\ \text{nm}$. ¿Por qué no sirve un fotodiodo de
+    silicio, con su *gap* de $1{,}12\ \text{eV}$?
+  en: The receiver of a fibre works with $1550\ \text{nm}$ light. Why is a silicon photodiode, with its
+    gap of $1{,}12\ \text{eV}$, no good?
+opciones:
+- texto:
+    es: La luz de la fibra es demasiado débil para el silicio
+    en: The light in the fibre is too weak for silicon
+  porque:
+    es: Con más luz tampoco.
+    en: More light would not help.
+- texto:
+    es: El silicio solo responde a la luz que cambia despacio
+    en: Silicon only responds to light that changes slowly
+  porque:
+    es: Responde muy deprisa.
+    en: It responds very fast.
+- texto:
+    es: Cada fotón lleva $1{,}92\ \text{eV}$, y rompe el cristal
+    en: Each photon carries $1{,}92\ \text{eV}$, and breaks the crystal
+  porque:
+    es: $\dfrac{1240}{1550} = 0{,}8$.
+    en: $\dfrac{1240}{1550} = 0{,}8$.
+- texto:
+    es: Cada fotón lleva $0{,}8\ \text{eV}$, y no llega al *gap*
+    en: Each photon carries $0{,}8\ \text{eV}$, short of the gap
+  correcta: true
+  porque:
+    es: El silicio es transparente a esa luz.
+    en: Silicon is transparent to that light.
+pistas:
+- es: ¿Qué energía lleva un fotón?
+  en: What energy does a photon carry?
+- es: Compárala con el *gap*.
+  en: Compare it with the gap.
+explicacion:
+  es: Se usan otros semiconductores, con un *gap* de unos $0{,}75\ \text{eV}$ ([[fotodiodo|fotodiodo]]).
+  en: Other semiconductors are used, with a gap of about $0{,}75\ \text{eV}$ ([[fotodiodo|photodiode]]).

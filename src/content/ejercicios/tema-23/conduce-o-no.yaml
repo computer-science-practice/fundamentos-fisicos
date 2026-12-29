@@ -1,0 +1,92 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: ¿Conduce el diodo de $0{,}7\ \text{V}$ del dibujo?
+  en: Does the $0{,}7\ \text{V}$ diode in the drawing conduct?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 4 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 9 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 1 kΩ
+      lado: o
+    - tipo: diodo
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: D
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: 'Sí: está conectado en directa'
+    en: 'Yes: it is forward biased'
+  porque:
+    es: Además hacen falta $0{,}7\ \text{V}$.
+    en: $0{,}7\ \text{V}$ is needed as well.
+- texto:
+    es: 'No: está conectado en inversa'
+    en: 'No: it is reverse biased'
+  porque:
+    es: Apunta bien, pero le falta tensión.
+    en: It points the right way, but it lacks voltage.
+- texto:
+    es: 'Sí: la pila da más de $0{,}7\ \text{V}$'
+    en: 'Yes: the battery gives more than $0{,}7\ \text{V}$'
+  porque:
+    es: Cuenta la tensión en el diodo.
+    en: What counts is the voltage on the diode.
+- texto:
+    es: 'No: solo tendría $0{,}4\ \text{V}$'
+    en: 'No: it would only have $0{,}4\ \text{V}$'
+  correcta: true
+  porque:
+    es: No llega a $0{,}7\ \text{V}$.
+    en: It falls short of $0{,}7\ \text{V}$.
+pistas:
+- es: Supón que no conduce, y quítalo.
+  en: Assume it does not conduct, and remove it.
+- es: ¿Qué tensión da el divisor?
+  en: What voltage does the divider give?
+explicacion:
+  es: 'Sin él, $4\ \text{V} \cdot \dfrac{1}{9 + 1} = 0{,}4\ \text{V}$, menos de $0{,}7\ \text{V}$: la
+    suposición era buena ([[modelo-del-diodo|diodo de 0,7 V]]).'
+  en: 'Without it, $4\ \text{V} \cdot \dfrac{1}{9 + 1} = 0{,}4\ \text{V}$, less than $0{,}7\ \text{V}$:
+    the assumption was right ([[modelo-del-diodo|0.7 V diode]]).'

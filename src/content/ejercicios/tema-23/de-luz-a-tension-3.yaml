@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fotodiodo
+enunciado:
+  es: A un fotodiodo con $η = 0{,}9$ le llegan $50\ \mu \text{W}$ de luz de $620\ \text{nm}$. Su corriente
+    pasa por una resistencia de $2\ \text{k}\Omega $. ¿Qué tensión aparece en ella?
+  en: $50\ \mu \text{W}$ of $620\ \text{nm}$ light reaches a photodiode with $η = 0{,}9$. Its current
+    flows through a $2\ \text{k}\Omega $ resistor. What voltage appears across it?
+respuesta: 45 mV
+tolerancia: 0.02
+pistas:
+- es: La corriente es $η$ por la potencia entre la energía del fotón en electronvoltios.
+  en: The current is $η$ times the power over the photon's energy in electronvolts.
+- es: Después, ley de Ohm.
+  en: Then, Ohm's law.
+explicacion:
+  es: 'El fotón lleva $\dfrac{1240}{620} = 2$ electronvoltios: $I = \dfrac{0{,}9 \cdot 50\ \mu \text{W}}{2\
+    \text{V}} = 22{,}5\ \mu \text{A}$ y $V = 22{,}5\ \mu \text{A} \cdot 2\ \text{k}\Omega  = 45\ \text{mV}$
+    ([[fotodiodo|fotodiodo]]).'
+  en: 'The photon carries $\dfrac{1240}{620} = 2$ electronvolts: $I = \dfrac{0{,}9 \cdot 50\ \mu \text{W}}{2\
+    \text{V}} = 22{,}5\ \mu \text{A}$ and $V = 22{,}5\ \mu \text{A} \cdot 2\ \text{k}\Omega  = 45\ \text{mV}$
+    ([[fotodiodo|photodiode]]).'

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-del-diodo
+enunciado:
+  es: Un diodo tiene $I_S = 5 \cdot 10^{-15}\ \text{A}$. ¿Qué corriente pasa con $0{,}72\ \text{V}$ en
+    directa? ($V_T = 25{,}9\ \text{mV}$).
+  en: A diode has $I_S = 5 \cdot 10^{-15}\ \text{A}$. What current flows at $0{,}72\ \text{V}$ in forward
+    bias? ($V_T = 25{,}9\ \text{mV}$).
+respuesta: 5,92 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.03
+pistas:
+- es: $I = I_S\,(e^{V/V_T} - 1)$.
+  en: $I = I_S\,(e^{V/V_T} - 1)$.
+- es: Pasa $V_T$ a voltios antes de dividir.
+  en: Turn $V_T$ into volts before dividing.
+explicacion:
+  es: $\dfrac{0{,}72}{0{,}0259} = 27{,}8$, y $5 \cdot 10^{-15}\ \text{A} \cdot e^{27{,}8} = 5{,}92\ \text{mA}$.
+    El $-1$ no se nota ([[ecuacion-del-diodo|ecuación del diodo]]).
+  en: $\dfrac{0{,}72}{0{,}0259} = 27{,}8$, and $5 \cdot 10^{-15}\ \text{A} \cdot e^{27{,}8} = 5{,}92\
+    \text{mA}$. The $-1$ goes unnoticed ([[ecuacion-del-diodo|diode equation]]).

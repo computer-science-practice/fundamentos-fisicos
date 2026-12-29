@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fotodiodo
+enunciado:
+  es: A un fotodiodo de $η = 0{,}8$ le llega luz de $1550\ \text{nm}$ con una potencia de $1\ \mu \text{W}$.
+    ¿Cuántos electrones da en un bit de $0{,}1\ \text{ns}$?
+  en: Light of $1550\ \text{nm}$ with a power of $1\ \mu \text{W}$ reaches a photodiode with $η = 0{,}8$.
+    How many electrons does it give in a $0{,}1\ \text{ns}$ bit?
+respuesta: '625'
+tolerancia: 0.02
+pistas:
+- es: Cuenta los fotones que llegan en $0{,}1\ \text{ns}$.
+  en: Count the photons arriving in $0{,}1\ \text{ns}$.
+- es: El fotón lleva $0{,}8\ \text{eV}$.
+  en: The photon carries $0{,}8\ \text{eV}$.
+explicacion:
+  es: 'Llegan $1\ \mu \text{W} \cdot 0{,}1\ \text{ns} = 10^{-16}\ \text{J}$; cada fotón lleva $0{,}8 \cdot
+    1{,}6 \cdot 10^{-19}\ \text{J} = 1{,}28 \cdot 10^{-19}\ \text{J}$: son $781$, y $0{,}8 \cdot 781 =
+    625$. El azar los cambia en $\pm 25$: se distingue bien de cero ([[fotodiodo|fotodiodo]]).'
+  en: '$1\ \mu \text{W} \cdot 0{,}1\ \text{ns} = 10^{-16}\ \text{J}$ arrives; each photon carries $0{,}8
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{J} = 1{,}28 \cdot 10^{-19}\ \text{J}$: that is $781$, and $0{,}8
+    \cdot 781 = 625$. Chance changes them by $\pm 25$: easily told apart from zero ([[fotodiodo|photodiode]]).'

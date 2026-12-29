@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diodo
+enunciado:
+  es: En el símbolo del diodo, el triángulo apunta…
+  en: In the symbol of a diode, the triangle points…
+opciones:
+- texto:
+    es: hacia el polo positivo de la batería
+    en: towards the positive terminal of the battery
+  porque:
+    es: En directa apunta hacia el negativo.
+    en: In forward bias it points to the negative one.
+- texto:
+    es: hacia donde se mueven los electrones
+    en: the way electrons move
+  porque:
+    es: Los electrones van al revés que la corriente.
+    en: Electrons go the opposite way to current.
+- texto:
+    es: hacia donde deja pasar la corriente
+    en: the way it lets current through
+  correcta: true
+  porque:
+    es: Del lado p al n.
+    en: From the p side to the n side.
+- texto:
+    es: hacia el lado p
+    en: towards the p side
+  porque:
+    es: Apunta al lado n, el cátodo.
+    en: It points to the n side, the cathode.
+pistas:
+- es: La corriente entra por el ánodo.
+  en: Current goes in at the anode.
+explicacion:
+  es: De ánodo (p) a cátodo (n) ([[diodo|diodo]]).
+  en: From anode (p) to cathode (n) ([[diodo|diode]]).

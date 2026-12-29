@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- zona-de-carga
+enunciado:
+  es: ¿Por qué pasan electrones del lado n al p al juntarlos, si al principio no hay campo?
+  en: Why do electrons go from the n side to the p side when they are joined, if at first there is no
+    field?
+opciones:
+- texto:
+    es: Porque el lado p tiene carga positiva
+    en: Because the p side has a positive charge
+  porque:
+    es: Antes de juntarlos, los dos son neutros.
+    en: Before joining, both are neutral.
+- texto:
+    es: Porque en el lado n hay muchos más
+    en: Because there are many more on the n side
+  correcta: true
+  porque:
+    es: 'Se reparten solos: es la difusión.'
+    en: 'They spread out on their own: it is diffusion.'
+- texto:
+    es: Porque los donadores los empujan
+    en: Because donors push them
+  porque:
+    es: 'Los donadores quedan positivos: tiran de ellos.'
+    en: 'Donors are left positive: they pull on them.'
+- texto:
+    es: Porque el lado p está más caliente
+    en: Because the p side is hotter
+  porque:
+    es: Están a la misma temperatura.
+    en: They are at the same temperature.
+pistas:
+- es: Piensa en una gota de tinta en agua.
+  en: Think of a drop of ink in water.
+explicacion:
+  es: De donde hay muchos salen más de los que vuelven ([[zona-de-carga|zona de carga]]).
+  en: More leave where there are many than come back ([[zona-de-carga|depletion region]]).

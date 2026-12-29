@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- led
+enunciado:
+  es: ¿Por qué no se hacen LED de silicio?
+  en: Why are LEDs not made of silicon?
+opciones:
+- texto:
+    es: El silicio es demasiado caro
+    en: Silicon is too expensive
+  porque:
+    es: Es de los más baratos.
+    en: It is among the cheapest.
+- texto:
+    es: Casi toda su energía sale como calor
+    en: Almost all its energy leaves as heat
+  correcta: true
+  porque:
+    es: Es por cómo son sus bandas.
+    en: It is because of the way its bands are.
+- texto:
+    es: El silicio no se puede dopar
+    en: Silicon cannot be doped
+  porque:
+    es: Es el que más se dopa.
+    en: It is the one most often doped.
+- texto:
+    es: El silicio no conduce en directa
+    en: Silicon does not conduct in forward bias
+  porque:
+    es: Los diodos normales son de silicio.
+    en: Ordinary diodes are made of silicon.
+pistas:
+- es: Los diodos de silicio conducen y no se iluminan.
+  en: Silicon diodes conduct and do not light up.
+explicacion:
+  es: Se usan compuestos de galio ([[led|LED]]).
+  en: Gallium compounds are used ([[led|LED]]).

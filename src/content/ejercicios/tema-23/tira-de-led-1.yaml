@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- led
+enunciado:
+  es: Una tira tiene tres LED de $3\ \text{V}$ en serie y se alimenta con $12\ \text{V}$. ¿Qué resistencia
+    deja pasar $20\ \text{mA}$? ¿Y qué potencia gasta esa resistencia?
+  en: A strip has three LEDs of $3\ \text{V}$ in series and is powered with $12\ \text{V}$. What resistor
+    lets $20\ \text{mA}$ through? And what power does that resistor use?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 150 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $P$
+    en: $P$
+  respuesta: 60 mW
+  tolerancia: 0.02
+pistas:
+- es: Los LED se quedan con $3 \cdot 3\ \text{V}$.
+  en: The LEDs take $3 \cdot 3\ \text{V}$.
+- es: $P = V_R\,I$.
+  en: $P = V_R\,I$.
+explicacion:
+  es: 'Sobran $12\ \text{V} - 9\ \text{V} = 3\ \text{V}$: $R = \dfrac{3\ \text{V}}{20\ \text{mA}} = 150\
+    \Omega $ y $P = 3\ \text{V} \cdot 20\ \text{mA} = 60\ \text{mW}$ ([[led|LED]]).'
+  en: '$12\ \text{V} - 9\ \text{V} = 3\ \text{V}$ is left: $R = \dfrac{3\ \text{V}}{20\ \text{mA}} = 150\
+    \Omega $ and $P = 3\ \text{V} \cdot 20\ \text{mA} = 60\ \text{mW}$ ([[led|LED]]).'

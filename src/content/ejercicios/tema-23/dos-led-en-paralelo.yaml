@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- led
+- ecuacion-del-diodo
+enunciado:
+  es: ¿Por qué no conviene poner dos LED en **paralelo** con una sola resistencia para los dos?
+  en: Why is it not advisable to put two LEDs in **parallel** with a single resistor for both?
+opciones:
+- texto:
+    es: En paralelo cada uno recibe solo la mitad de la tensión que necesita para lucir
+    en: In parallel each gets only half the voltage it needs to shine
+  porque:
+    es: En paralelo la tensión es la misma.
+    en: In parallel the voltage is the same.
+- texto:
+    es: Una diferencia mínima entre ellos hace que uno se lleve casi toda la corriente
+    en: A tiny difference between them makes one take almost all the current
+  correcta: true
+  porque:
+    es: La corriente es exponencial.
+    en: Current is exponential.
+- texto:
+    es: En paralelo la luz de uno hace que el otro deje de conducir
+    en: In parallel the light of one makes the other stop conducting
+  porque:
+    es: No lo apaga.
+    en: It does not turn it off.
+- texto:
+    es: En paralelo la resistencia no limita la corriente total
+    en: In parallel the resistor does not limit the total current
+  porque:
+    es: Sí limita la total.
+    en: It does limit the total.
+pistas:
+- es: Los dos tienen la misma tensión.
+  en: Both have the same voltage.
+- es: ¿Y si a uno le bastan $60\ \text{mV}$ menos?
+  en: What if one needs $60\ \text{mV}$ less?
+explicacion:
+  es: 'Con $60\ \text{mV}$ de diferencia, uno lleva diez veces más: mejor en serie, o cada uno con su
+    resistencia ([[ecuacion-del-diodo|ecuación del diodo]]).'
+  en: 'With a difference of $60\ \text{mV}$, one carries ten times more: better in series, or each with
+    its own resistor ([[ecuacion-del-diodo|diode equation]]).'

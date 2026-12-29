@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- led
+enunciado:
+  es: ¿Verdadero o falso? Un LED azul necesita más tensión que uno rojo.
+  en: True or false? A blue LED needs more voltage than a red one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $V \approx \dfrac{E_g}{e}$.
+  en: $V \approx \dfrac{E_g}{e}$.
+explicacion:
+  es: Un fotón azul lleva más energía, y el *gap* tiene que ser mayor ([[led|LED]]).
+  en: A blue photon carries more energy, and the gap must be larger ([[led|LED]]).

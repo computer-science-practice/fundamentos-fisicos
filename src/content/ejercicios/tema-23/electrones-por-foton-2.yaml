@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fotodiodo
+enunciado:
+  es: A un fotodiodo le llegan $2 \cdot 10^{14}$ fotones por segundo, con eficiencia cuántica $η = 0{,}6$.
+    ¿Qué corriente da?
+  en: A photodiode gets $2 \cdot 10^{14}$ photons per second, with quantum efficiency $η = 0{,}6$. What
+    current does it give?
+respuesta: 19,2 µA
+etiqueta:
+  es: $I_L =$
+  en: $I_L =$
+tolerancia: 0.02
+pistas:
+- es: Cuenta los electrones que salen por segundo.
+  en: Count the electrons that come out per second.
+explicacion:
+  es: $0{,}6 \cdot 2 \cdot 10^{14} = 1{,}2 \cdot 10^{14}$ electrones por segundo, y $1{,}2 \cdot 10^{14}\
+    \text{Hz} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 19{,}2\ \mu \text{A}$ ([[fotodiodo|fotodiodo]]).
+  en: $0{,}6 \cdot 2 \cdot 10^{14} = 1{,}2 \cdot 10^{14}$ electrons per second, and $1{,}2 \cdot 10^{14}\
+    \text{Hz} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 19{,}2\ \mu \text{A}$ ([[fotodiodo|photodiode]]).

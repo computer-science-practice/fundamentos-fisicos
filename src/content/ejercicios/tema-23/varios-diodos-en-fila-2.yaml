@@ -1,0 +1,71 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: ¿Qué corriente pasa por el circuito, con diodos de $0{,}7\ \text{V}$?
+  en: What current flows in the circuit, with $0{,}7\ \text{V}$ diodes?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      corriente: I
+      valor: 1 kΩ
+    - tipo: diodo
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+    - tipo: diodo
+      de:
+      - 4
+      - 0
+      a:
+      - 6
+      - 0
+    - tipo: diodo
+      de:
+      - 6
+      - 0
+      a:
+      - 6
+      - 2
+    cables:
+    - - - 0
+        - 2
+      - - 6
+        - 2
+respuesta: 9,9 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: Todos llevan la misma corriente y cada uno se queda con $0{,}7\ \text{V}$.
+  en: They all carry the same current and each takes $0{,}7\ \text{V}$.
+- es: El resto cae en la resistencia.
+  en: The rest drops across the resistor.
+explicacion:
+  es: $I = \dfrac{12\ \text{V} - 3 \cdot 0{,}7\ \text{V}}{1\ \text{k}\Omega } = 9{,}9\ \text{mA}$ ([[modelo-del-diodo|diodo
+    de 0,7 V]]).
+  en: $I = \dfrac{12\ \text{V} - 3 \cdot 0{,}7\ \text{V}}{1\ \text{k}\Omega } = 9{,}9\ \text{mA}$ ([[modelo-del-diodo|0.7 V
+    diode]]).

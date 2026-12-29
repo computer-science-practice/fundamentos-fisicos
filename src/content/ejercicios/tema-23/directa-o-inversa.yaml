@@ -1,0 +1,48 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diodo
+enunciado:
+  es: ¿Cómo está polarizada la unión del dibujo?
+  en: How is the junction in the drawing biased?
+figura:
+  diagrama:
+    tipo: union
+    polarizacion: inversa
+    rotulo: false
+    campo: false
+    descripcion: 'Una unión p-n con una batería: el polo negativo está conectado al lado p, a la izquierda,
+      y el positivo, al lado n.|A p-n junction with a battery: the negative terminal is connected to the
+      p side, on the left, and the positive one to the n side.'
+opciones:
+- texto:
+    es: 'En inversa: no pasa casi corriente'
+    en: 'In reverse: hardly any current flows'
+  correcta: true
+  porque:
+    es: El positivo está en el lado n.
+    en: The positive terminal is on the n side.
+- texto:
+    es: 'En directa: pasa corriente'
+    en: 'Forward: current flows'
+  porque:
+    es: El positivo tendría que estar en el lado p.
+    en: The positive terminal should be on the p side.
+- texto:
+    es: 'Está sin polarizar: la corriente es cero'
+    en: 'It has no bias: the current is zero'
+  porque:
+    es: Hay una batería.
+    en: There is a battery.
+- texto:
+    es: 'En inversa: pasa mucha corriente'
+    en: 'In reverse: a lot of current flows'
+  porque:
+    es: En inversa casi no pasa.
+    en: In reverse hardly any flows.
+pistas:
+- es: Mira a qué lado va el polo positivo.
+  en: See which side the positive terminal goes to.
+explicacion:
+  es: 'Positivo en n: la barrera sube y la zona de carga se ensancha ([[diodo|diodo]]).'
+  en: 'Positive on n: the barrier rises and the depletion region widens ([[diodo|diode]]).'

@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- zona-de-carga
+- barrera-de-potencial
+enunciado:
+  es: La anchura de la zona de carga es $W = \sqrt{\dfrac{2\,ε}{e} \left(\dfrac{1}{N_A} + \dfrac{1}{N_D}\right)
+    V_{bi}}$. En el silicio, $ε = 1{,}04 \cdot 10^{-10}\ \text{F}/\text{m}$ y $n_i = 10^{16}\ 1/\text{m}^3$.
+    Con $N_A = 10^{24}\ 1/\text{m}^3$ y $N_D = 10^{22}\ 1/\text{m}^3$, ¿cuánto valen $V_{bi}$ y $W$? ($\dfrac{k_B
+    T}{e} = 25{,}9\ \text{mV}$).
+  en: The width of the depletion region is $W = \sqrt{\dfrac{2\,ε}{e} \left(\dfrac{1}{N_A} + \dfrac{1}{N_D}\right)
+    V_{bi}}$. In silicon, $ε = 1{,}04 \cdot 10^{-10}\ \text{F}/\text{m}$ and $n_i = 10^{16}\ 1/\text{m}^3$.
+    With $N_A = 10^{24}\ 1/\text{m}^3$ and $N_D = 10^{22}\ 1/\text{m}^3$, what are $V_{bi}$ and $W$? ($\dfrac{k_B
+    T}{e} = 25{,}9\ \text{mV}$).
+casillas:
+- nombre:
+    es: $V_{bi}$
+    en: $V_{bi}$
+  respuesta: 0,835 V
+  tolerancia: 0.02
+- nombre:
+    es: $W$
+    en: $W$
+  respuesta: 330 nm
+  tolerancia: 0.02
+pistas:
+- es: 'Primero la barrera: $\dfrac{k_B T}{e} \ln \dfrac{N_A\,N_D}{n_i^2}$.'
+  en: 'First the barrier: $\dfrac{k_B T}{e} \ln \dfrac{N_A\,N_D}{n_i^2}$.'
+- es: $\dfrac{1}{N_A} + \dfrac{1}{N_D}$ lo marca el lado menos dopado.
+  en: $\dfrac{1}{N_A} + \dfrac{1}{N_D}$ is set by the less doped side.
+explicacion:
+  es: $V_{bi} = 0{,}0259\ \text{V} \cdot \ln(10^{14}) = 0{,}835\ \text{V}$. Los inversos suman $1{,}01
+    \cdot 10^{-22}\ \text{m}^3$, y $W = \sqrt{\dfrac{2 \cdot 1{,}04 \cdot 10^{-10}\ \text{F}/\text{m}}{1{,}6
+    \cdot 10^{-19}\ \text{C}} \cdot 1{,}01 \cdot 10^{-22}\ \text{m}^3 \cdot 0{,}835\ \text{V}} = 330\
+    \text{nm}$ ([[zona-de-carga|zona de carga]]).
+  en: $V_{bi} = 0{,}0259\ \text{V} \cdot \ln(10^{14}) = 0{,}835\ \text{V}$. The inverses add up to $1{,}01
+    \cdot 10^{-22}\ \text{m}^3$, and $W = \sqrt{\dfrac{2 \cdot 1{,}04 \cdot 10^{-10}\ \text{F}/\text{m}}{1{,}6
+    \cdot 10^{-19}\ \text{C}} \cdot 1{,}01 \cdot 10^{-22}\ \text{m}^3 \cdot 0{,}835\ \text{V}} = 330\
+    \text{nm}$ ([[zona-de-carga|depletion region]]).

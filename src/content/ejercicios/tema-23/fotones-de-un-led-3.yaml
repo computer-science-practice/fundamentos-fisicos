@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- led
+- flujo-de-fotones
+enunciado:
+  es: Un LED de $940\ \text{nm}$ trabaja a $1{,}5\ \text{V}$ y $100\ \text{mA}$. De cada $100$ electrones
+    que pasan, $40$ dan un fotón que sale. ¿Qué potencia tiene su luz y qué porcentaje de la potencia
+    eléctrica es?
+  en: A $940\ \text{nm}$ LED works at $1{,}5\ \text{V}$ and $100\ \text{mA}$. Out of every $100$ electrons
+    that go through, $40$ give a photon that gets out. What is the power of its light, and what percentage
+    of the electric power is it?
+casillas:
+- nombre:
+    es: luz
+    en: light
+  respuesta: 52,8 mW
+  tolerancia: 0.02
+- nombre:
+    es: porcentaje
+    en: percentage
+  respuesta: 35,2 %
+  tolerancia: 0.02
+pistas:
+- es: Cada fotón lleva $\dfrac{1240}{940}$ electronvoltios.
+  en: Each photon carries $\dfrac{1240}{940}$ electronvolts.
+- es: Un amperio de electrones, a $E$ electronvoltios cada uno, son $E$ vatios.
+  en: One ampere of electrons, at $E$ electronvolts each, is $E$ watts.
+explicacion:
+  es: 'Un fotón lleva $\dfrac{1240}{940} = 1{,}319$ electronvoltios: la luz tiene $0{,}4 \cdot 100\ \text{mA}
+    \cdot 1{,}319\ \text{V} = 52{,}8\ \text{mW}$. La eléctrica es $1{,}5\ \text{V} \cdot 100\ \text{mA}
+    = 150\ \text{mW}$, y $\dfrac{52{,}77\ \text{mW}}{150\ \text{mW}} = 0{,}352$ ([[led|LED]]).'
+  en: 'A photon carries $\dfrac{1240}{940} = 1{,}319$ electronvolts: the light has $0{,}4 \cdot 100\ \text{mA}
+    \cdot 1{,}319\ \text{V} = 52{,}8\ \text{mW}$. The electric power is $1{,}5\ \text{V} \cdot 100\ \text{mA}
+    = 150\ \text{mW}$, and $\dfrac{52{,}77\ \text{mW}}{150\ \text{mW}} = 0{,}352$ ([[led|LED]]).'

@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- led
+enunciado:
+  es: Una tira tiene siete LED de $3\ \text{V}$ en serie y se alimenta con $24\ \text{V}$. ¿Qué resistencia
+    deja pasar $100\ \text{mA}$? ¿Y qué potencia gasta esa resistencia?
+  en: A strip has seven LEDs of $3\ \text{V}$ in series and is powered with $24\ \text{V}$. What resistor
+    lets $100\ \text{mA}$ through? And what power does that resistor use?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 30 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $P$
+    en: $P$
+  respuesta: 300 mW
+  tolerancia: 0.02
+pistas:
+- es: Los LED se quedan con $7 \cdot 3\ \text{V}$.
+  en: The LEDs take $7 \cdot 3\ \text{V}$.
+- es: $P = V_R\,I$.
+  en: $P = V_R\,I$.
+explicacion:
+  es: 'Sobran $24\ \text{V} - 21\ \text{V} = 3\ \text{V}$: $R = \dfrac{3\ \text{V}}{100\ \text{mA}} =
+    30\ \Omega $ y $P = 3\ \text{V} \cdot 100\ \text{mA} = 300\ \text{mW}$ ([[led|LED]]).'
+  en: '$24\ \text{V} - 21\ \text{V} = 3\ \text{V}$ is left: $R = \dfrac{3\ \text{V}}{100\ \text{mA}} =
+    30\ \Omega $ and $P = 3\ \text{V} \cdot 100\ \text{mA} = 300\ \text{mW}$ ([[led|LED]]).'

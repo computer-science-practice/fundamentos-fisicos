@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- zona-de-carga
+enunciado:
+  es: La zona de carga, sin portadores entre dos zonas que conducen, hace de condensador. ¿Qué le pasa
+    a su capacidad al subir la tensión **inversa**?
+  en: The depletion region, with no carriers between two areas that conduct, acts as a capacitor. What
+    happens to its capacitance as **reverse** voltage increases?
+opciones:
+- texto:
+    es: No cambia, porque el material es el mismo
+    en: It does not change, because the material is the same
+  porque:
+    es: Cambia la anchura.
+    en: The width changes.
+- texto:
+    es: Se hace cero, porque no pasa corriente
+    en: It becomes zero, because no current flows
+  porque:
+    es: Un condensador tampoco deja pasar la continua.
+    en: A capacitor does not let direct current through either.
+- texto:
+    es: Baja, porque la zona se ensancha
+    en: It drops, because the region widens
+  correcta: true
+  porque:
+    es: $C = ε\,\dfrac{S}{d}$.
+    en: $C = ε\,\dfrac{S}{d}$.
+- texto:
+    es: Sube, porque hay más carga fija
+    en: It rises, because there is more fixed charge
+  porque:
+    es: Cuenta la distancia entre las placas.
+    en: What counts is the distance between plates.
+pistas:
+- es: ¿Qué hace la tensión inversa con la anchura?
+  en: What does reverse voltage do to the width?
+- es: Es la separación entre las "placas".
+  en: It is the separation between the "plates".
+explicacion:
+  es: Mayor $d$, menor $C$. Así se sintoniza una radio cambiando solo una tensión ([[zona-de-carga|zona
+    de carga]]).
+  en: Larger $d$, smaller $C$. This is how a radio is tuned by changing just a voltage ([[zona-de-carga|depletion
+    region]]).

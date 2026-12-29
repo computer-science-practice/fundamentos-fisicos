@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- led
+enunciado:
+  es: ¿Qué pasa si se conecta un LED rojo, de $1{,}9\ \text{V}$, directamente a una pila de $9\ \text{V}$,
+    en directa?
+  en: What happens if a red $1{,}9\ \text{V}$ LED is connected directly to a $9\ \text{V}$ battery, forward
+    biased?
+opciones:
+- texto:
+    es: Se vuelve azul, porque recibe más energía
+    en: It turns blue, because it gets more energy
+  porque:
+    es: El color lo pone el *gap*.
+    en: The gap sets the colour.
+- texto:
+    es: No se enciende, porque le sobra tensión
+    en: It does not light, because there is too much voltage
+  porque:
+    es: Se enciende un instante.
+    en: It lights for an instant.
+- texto:
+    es: Brilla igual que con $1{,}9\ \text{V}$
+    en: It shines the same as with $1{,}9\ \text{V}$
+  porque:
+    es: La corriente es exponencial.
+    en: Current is exponential.
+- texto:
+    es: La corriente se dispara y se quema
+    en: The current shoots up and it burns out
+  correcta: true
+  porque:
+    es: No hay nada que la limite.
+    en: Nothing limits it.
+pistas:
+- es: ¿Qué se quedaría con los $7{,}1\ \text{V}$ que sobran?
+  en: What would take the $7{,}1\ \text{V}$ left over?
+explicacion:
+  es: Hace falta una resistencia en serie ([[led|LED]]).
+  en: A resistor in series is needed ([[led|LED]]).

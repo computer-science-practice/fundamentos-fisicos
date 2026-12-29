@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- led
+enunciado:
+  es: El flash de un móvil trabaja a $3\ \text{V}$ y $1\ \text{A}$ durante $0{,}2\ \text{s}$. La batería,
+    de $3{,}7\ \text{V}$, tiene $4\ \text{Ah}$. Si un circuito sin pérdidas adapta la tensión, ¿qué porcentaje
+    de la batería gasta una foto con flash?
+  en: The flash of a phone works at $3\ \text{V}$ and $1\ \text{A}$ for $0{,}2\ \text{s}$. The $3{,}7\
+    \text{V}$ battery holds $4\ \text{Ah}$. If a lossless circuit adapts the voltage, what percentage
+    of the battery does one flash photo use?
+opciones:
+- texto:
+    es: Alrededor del $4$ %
+    en: About $4$%
+  porque:
+    es: Hay que contar el tiempo.
+    en: The time must be counted.
+- texto:
+    es: Alrededor del $0{,}1$ %
+    en: About $0{,}1$%
+  porque:
+    es: La batería guarda $53\ \text{kJ}$.
+    en: The battery stores $53\ \text{kJ}$.
+- texto:
+    es: Alrededor del $15$ %
+    en: About $15$%
+  porque:
+    es: Dura solo $0{,}2\ \text{s}$.
+    en: It only lasts $0{,}2\ \text{s}$.
+- texto:
+    es: Alrededor del $0{,}001$ %
+    en: About $0{,}001$%
+  correcta: true
+  porque:
+    es: $\dfrac{0{,}6\ \text{J}}{53\,280\ \text{J}}$.
+    en: $\dfrac{0{,}6\ \text{J}}{53\,280\ \text{J}}$.
+pistas:
+- es: 'Energía del flash: $V\,I\,t$.'
+  en: 'Energy of the flash: $V\,I\,t$.'
+- es: 'Energía de la batería: $3{,}7\ \text{V} \cdot 4\ \text{Ah}$.'
+  en: 'Energy of the battery: $3{,}7\ \text{V} \cdot 4\ \text{Ah}$.'
+explicacion:
+  es: $3\ \text{V} \cdot 1\ \text{A} \cdot 0{,}2\ \text{s} = 0{,}6\ \text{J}$; la batería, $3{,}7\ \text{V}
+    \cdot 4\ \text{A} \cdot 3600\ \text{s} = 53280\ \text{J}$. Hacen falta casi mil fotos para gastar
+    un $1$ % ([[led|LED]]).
+  en: $3\ \text{V} \cdot 1\ \text{A} \cdot 0{,}2\ \text{s} = 0{,}6\ \text{J}$; the battery, $3{,}7\ \text{V}
+    \cdot 4\ \text{A} \cdot 3600\ \text{s} = 53280\ \text{J}$. It takes almost a thousand photos to use
+    up $1$% ([[led|LED]]).

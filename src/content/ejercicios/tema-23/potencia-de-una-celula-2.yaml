@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- celula-solar
+- ecuacion-del-diodo
+enunciado:
+  es: Una célula solar tiene $I_L = 3\ \text{A}$ e $I_S = 5 \cdot 10^{-10}\ \text{A}$. ¿Qué corriente
+    y qué potencia da a $0{,}54\ \text{V}$? ($V_T = 25{,}9\ \text{mV}$).
+  en: A solar cell has $I_L = 3\ \text{A}$ and $I_S = 5 \cdot 10^{-10}\ \text{A}$. What current and what
+    power does it give at $0{,}54\ \text{V}$? ($V_T = 25{,}9\ \text{mV}$).
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 2,43 A
+  tolerancia: 0.03
+- nombre:
+    es: $P$
+    en: $P$
+  respuesta: 1,31 W
+  tolerancia: 0.03
+pistas:
+- es: $I = I_L - I_S\,(e^{V/V_T} - 1)$.
+  en: $I = I_L - I_S\,(e^{V/V_T} - 1)$.
+- es: El exponente es $\dfrac{0{,}54}{0{,}0259} = 20{,}85$.
+  en: The exponent is $\dfrac{0{,}54}{0{,}0259} = 20{,}85$.
+explicacion:
+  es: Por el diodo se escapan $5 \cdot 10^{-10}\ \text{A} \cdot e^{20{,}85} = 567\ \text{mA}$. Quedan
+    $3\ \text{A} - 567\ \text{mA} = 2{,}43\ \text{A}$, y $P = 0{,}54\ \text{V} \cdot 2{,}43\ \text{A}
+    = 1{,}31\ \text{W}$ ([[celula-solar|célula solar]]).
+  en: $5 \cdot 10^{-10}\ \text{A} \cdot e^{20{,}85} = 567\ \text{mA}$ leaks through the diode. $3\ \text{A}
+    - 567\ \text{mA} = 2{,}43\ \text{A}$ is left, and $P = 0{,}54\ \text{V} \cdot 2{,}43\ \text{A} = 1{,}31\
+    \text{W}$ ([[celula-solar|solar cell]]).

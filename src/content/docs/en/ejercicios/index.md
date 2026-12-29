@@ -52,3 +52,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Semiconductors
 
 22. [Semiconductors: bands and doping](tema-22/) · [exam](tema-22/examen/)
+23. [The p-n junction: diodes, LEDs and photodiodes](tema-23/) · [exam](tema-23/examen/)

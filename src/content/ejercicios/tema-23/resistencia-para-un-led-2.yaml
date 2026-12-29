@@ -1,0 +1,56 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- led
+- modelo-del-diodo
+enunciado:
+  es: Se quiere encender un LED blanco de $3\ \text{V}$ con $20\ \text{mA}$ y una fuente de $9\ \text{V}$.
+    ¿Qué resistencia hay que ponerle en serie?
+  en: A white LED of $3\ \text{V}$ is to be lit with $20\ \text{mA}$ from a $9\ \text{V}$ supply. What
+    resistor must be put in series?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      corriente: 20 mA
+    - tipo: led
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      tension: 3 V
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 300 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: La resistencia se queda con la tensión que sobra.
+  en: The resistor takes the voltage left over.
+explicacion:
+  es: $R = \dfrac{9\ \text{V} - 3\ \text{V}}{20\ \text{mA}} = 300\ \Omega $ ([[led|LED]]).
+  en: $R = \dfrac{9\ \text{V} - 3\ \text{V}}{20\ \text{mA}} = 300\ \Omega $ ([[led|LED]]).

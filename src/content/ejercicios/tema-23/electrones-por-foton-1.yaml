@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fotodiodo
+enunciado:
+  es: A un fotodiodo le llegan $5 \cdot 10^{15}$ fotones por segundo, con eficiencia cuántica $η = 0{,}8$.
+    ¿Qué corriente da?
+  en: A photodiode gets $5 \cdot 10^{15}$ photons per second, with quantum efficiency $η = 0{,}8$. What
+    current does it give?
+respuesta: 640 µA
+etiqueta:
+  es: $I_L =$
+  en: $I_L =$
+tolerancia: 0.02
+pistas:
+- es: Cuenta los electrones que salen por segundo.
+  en: Count the electrons that come out per second.
+explicacion:
+  es: $0{,}8 \cdot 5 \cdot 10^{15} = 4 \cdot 10^{15}$ electrones por segundo, y $4 \cdot 10^{15}\ \text{Hz}
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 640\ \mu \text{A}$ ([[fotodiodo|fotodiodo]]).
+  en: $0{,}8 \cdot 5 \cdot 10^{15} = 4 \cdot 10^{15}$ electrons per second, and $4 \cdot 10^{15}\ \text{Hz}
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 640\ \mu \text{A}$ ([[fotodiodo|photodiode]]).

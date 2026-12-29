@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- led
+- flujo-de-fotones
+enunciado:
+  es: Un LED de $640\ \text{nm}$ trabaja a $2\ \text{V}$ y $50\ \text{mA}$. De cada $100$ electrones que
+    pasan, $30$ dan un fotón que sale. ¿Qué potencia tiene su luz y qué porcentaje de la potencia eléctrica
+    es?
+  en: A $640\ \text{nm}$ LED works at $2\ \text{V}$ and $50\ \text{mA}$. Out of every $100$ electrons
+    that go through, $30$ give a photon that gets out. What is the power of its light, and what percentage
+    of the electric power is it?
+casillas:
+- nombre:
+    es: luz
+    en: light
+  respuesta: 29,1 mW
+  tolerancia: 0.02
+- nombre:
+    es: porcentaje
+    en: percentage
+  respuesta: 29,1 %
+  tolerancia: 0.02
+pistas:
+- es: Cada fotón lleva $\dfrac{1240}{640}$ electronvoltios.
+  en: Each photon carries $\dfrac{1240}{640}$ electronvolts.
+- es: Un amperio de electrones, a $E$ electronvoltios cada uno, son $E$ vatios.
+  en: One ampere of electrons, at $E$ electronvolts each, is $E$ watts.
+explicacion:
+  es: 'Un fotón lleva $\dfrac{1240}{640} = 1{,}938$ electronvoltios: la luz tiene $0{,}3 \cdot 50\ \text{mA}
+    \cdot 1{,}938\ \text{V} = 29{,}1\ \text{mW}$. La eléctrica es $2\ \text{V} \cdot 50\ \text{mA} = 100\
+    \text{mW}$, y $\dfrac{29{,}06\ \text{mW}}{100\ \text{mW}} = 0{,}291$ ([[led|LED]]).'
+  en: 'A photon carries $\dfrac{1240}{640} = 1{,}938$ electronvolts: the light has $0{,}3 \cdot 50\ \text{mA}
+    \cdot 1{,}938\ \text{V} = 29{,}1\ \text{mW}$. The electric power is $2\ \text{V} \cdot 50\ \text{mA}
+    = 100\ \text{mW}$, and $\dfrac{29{,}06\ \text{mW}}{100\ \text{mW}} = 0{,}291$ ([[led|LED]]).'

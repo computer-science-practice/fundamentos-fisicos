@@ -1,0 +1,87 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- modelo-del-diodo
+enunciado:
+  es: En el circuito del dibujo, el diodo es de $0{,}7\ \text{V}$. Calcula las tres corrientes.
+  en: In the circuit in the drawing, the diode is a $0{,}7\ \text{V}$ one. Work out the three currents.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 kΩ
+      corriente: I_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 500 Ω
+      corriente: I_2
+      lado: o
+    - tipo: diodo
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: D
+      corriente: I_D
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 4,15 mA
+  tolerancia: 0.02
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 1,4 mA
+  tolerancia: 0.02
+- nombre:
+    es: $I_D$
+    en: $I_D$
+  respuesta: 2,75 mA
+  tolerancia: 0.02
+pistas:
+- es: Si conduce, $R_2$ tiene también $0{,}7\ \text{V}$.
+  en: If it conducts, $R_2$ has $0{,}7\ \text{V}$ as well.
+- es: La del diodo sale de la ley de nudos; tiene que ser positiva.
+  en: That of the diode comes from the current law; it must be positive.
+explicacion:
+  es: '$I_1 = \dfrac{9\ \text{V} - 0{,}7\ \text{V}}{2\ \text{k}\Omega } = 4{,}15\ \text{mA}$, $I_2 = \dfrac{0{,}7\
+    \text{V}}{500\ \Omega } = 1{,}4\ \text{mA}$ e $I_D = 4{,}15\ \text{mA} - 1{,}4\ \text{mA} = 2{,}75\
+    \text{mA}$, positiva: conduce ([[modelo-del-diodo|diodo de 0,7 V]]).'
+  en: '$I_1 = \dfrac{9\ \text{V} - 0{,}7\ \text{V}}{2\ \text{k}\Omega } = 4{,}15\ \text{mA}$, $I_2 = \dfrac{0{,}7\
+    \text{V}}{500\ \Omega } = 1{,}4\ \text{mA}$ and $I_D = 4{,}15\ \text{mA} - 1{,}4\ \text{mA} = 2{,}75\
+    \text{mA}$, positive: it conducts ([[modelo-del-diodo|0.7 V diode]]).'

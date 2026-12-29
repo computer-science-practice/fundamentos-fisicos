@@ -1,0 +1,79 @@
+tipo: test
+dificultad: media
+conceptos:
+- modelo-del-diodo
+- diodo
+enunciado:
+  es: En el circuito del dibujo, ¿cuánto vale la tensión entre los extremos del **diodo**?
+  en: In the circuit in the drawing, what is the voltage between the ends of the **diode**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 1 kΩ
+    - tipo: diodo
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 0
+      nombre: D
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+opciones:
+- texto:
+    es: $0{,}7\ \text{V}$, y pasan $5{,}3\ \text{mA}$
+    en: $0{,}7\ \text{V}$, and $5{,}3\ \text{mA}$ flows
+  porque:
+    es: 'Está al revés: no conduce.'
+    en: 'It is the wrong way round: it does not conduct.'
+- texto:
+    es: $6\ \text{V}$, y no pasa corriente
+    en: $6\ \text{V}$, and no current flows
+  correcta: true
+  porque:
+    es: Es un circuito abierto.
+    en: It is an open circuit.
+- texto:
+    es: $0\ \text{V}$, y no pasa corriente
+    en: $0\ \text{V}$, and no current flows
+  porque:
+    es: La tensión de la pila tiene que caer en algún sitio.
+    en: The battery voltage has to drop somewhere.
+- texto:
+    es: $0\ \text{V}$, y pasan $6\ \text{mA}$
+    en: $0\ \text{V}$, and $6\ \text{mA}$ flows
+  porque:
+    es: No es un cable.
+    en: It is not a wire.
+pistas:
+- es: ¿Hacia dónde apunta el triángulo?
+  en: Which way does the triangle point?
+- es: Sin corriente, ¿cuánto cae en la resistencia?
+  en: With no current, what drops across the resistor?
+explicacion:
+  es: 'En la resistencia, $1\ \text{k}\Omega \cdot 0\ \text{A} = 0\ \text{V}$: toda la tensión queda en
+    el diodo ([[modelo-del-diodo|circuito abierto]]).'
+  en: 'Across the resistor, $1\ \text{k}\Omega \cdot 0\ \text{A} = 0\ \text{V}$: all the voltage is left
+    on the diode ([[modelo-del-diodo|open circuit]]).'

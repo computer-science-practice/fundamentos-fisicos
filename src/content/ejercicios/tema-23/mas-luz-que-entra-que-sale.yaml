@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fotodiodo
+- flujo-de-fotones
+enunciado:
+  es: Dos luces de la misma potencia, una de $450\ \text{nm}$ y otra de $900\ \text{nm}$, dan en un fotodiodo
+    de silicio con la misma eficiencia cuántica. ¿Cuál da más corriente?
+  en: Two lights of the same power, one of $450\ \text{nm}$ and one of $900\ \text{nm}$, hit a silicon
+    photodiode with the same quantum efficiency. Which gives more current?
+opciones:
+- texto:
+    es: La de $900\ \text{nm}$, el doble
+    en: The $900\ \text{nm}$ one, twice as much
+  correcta: true
+  porque:
+    es: Tiene el doble de fotones.
+    en: It has twice as many photons.
+- texto:
+    es: La de $450\ \text{nm}$, el doble
+    en: The $450\ \text{nm}$ one, twice as much
+  porque:
+    es: Sus fotones llevan más, pero hay menos.
+    en: Its photons carry more, but there are fewer.
+- texto:
+    es: Las dos igual
+    en: Both the same
+  porque:
+    es: Misma potencia no son los mismos fotones.
+    en: The same power does not mean the same photons.
+- texto:
+    es: 'La de $450\ \text{nm}$: la otra no llega al *gap*'
+    en: 'The $450\ \text{nm}$ one: the other falls short of the gap'
+  porque:
+    es: '$\dfrac{1240}{900} = 1{,}38$: sí llega.'
+    en: '$\dfrac{1240}{900} = 1{,}38$: it does reach it.'
+pistas:
+- es: Cada fotón da, como mucho, un electrón.
+  en: Each photon gives one electron at most.
+- es: ¿Cuántos fotones hay en cada luz?
+  en: How many photons are there in each light?
+explicacion:
+  es: $I_L = η\,e\,\dfrac{P\,λ}{h\,c}$, proporcional a $λ$ mientras se supere el *gap* ([[fotodiodo|fotodiodo]]).
+  en: $I_L = η\,e\,\dfrac{P\,λ}{h\,c}$, proportional to $λ$ as long as the gap is exceeded ([[fotodiodo|photodiode]]).

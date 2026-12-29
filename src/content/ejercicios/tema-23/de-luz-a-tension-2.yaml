@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fotodiodo
+enunciado:
+  es: A un fotodiodo con $η = 0{,}8$ le llegan $1\ \mu \text{W}$ de luz de $1550\ \text{nm}$. Su corriente
+    pasa por una resistencia de $100\ \text{k}\Omega $. ¿Qué tensión aparece en ella?
+  en: $1\ \mu \text{W}$ of $1550\ \text{nm}$ light reaches a photodiode with $η = 0{,}8$. Its current
+    flows through a $100\ \text{k}\Omega $ resistor. What voltage appears across it?
+respuesta: 100 mV
+tolerancia: 0.02
+pistas:
+- es: La corriente es $η$ por la potencia entre la energía del fotón en electronvoltios.
+  en: The current is $η$ times the power over the photon's energy in electronvolts.
+- es: Después, ley de Ohm.
+  en: Then, Ohm's law.
+explicacion:
+  es: 'El fotón lleva $\dfrac{1240}{1550} = 0{,}8$ electronvoltios: $I = \dfrac{0{,}8 \cdot 1\ \mu \text{W}}{0{,}8\
+    \text{V}} = 1\ \mu \text{A}$ y $V = 1\ \mu \text{A} \cdot 100\ \text{k}\Omega  = 100\ \text{mV}$ ([[fotodiodo|fotodiodo]]).'
+  en: 'The photon carries $\dfrac{1240}{1550} = 0{,}8$ electronvolts: $I = \dfrac{0{,}8 \cdot 1\ \mu \text{W}}{0{,}8\
+    \text{V}} = 1\ \mu \text{A}$ and $V = 1\ \mu \text{A} \cdot 100\ \text{k}\Omega  = 100\ \text{mV}$
+    ([[fotodiodo|photodiode]]).'

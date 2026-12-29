@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- barrera-de-potencial
+enunciado:
+  es: Una unión de silicio ($n_i = 10^{16}\ 1/\text{m}^3$) tiene $N_A = 10^{22}\ 1/\text{m}^3$ y $N_D
+    = 10^{22}\ 1/\text{m}^3$. ¿Cuánto vale su barrera, con $\dfrac{k_B T}{e} = 25{,}9\ \text{mV}$?
+  en: A silicon junction ($n_i = 10^{16}\ 1/\text{m}^3$) has $N_A = 10^{22}\ 1/\text{m}^3$ and $N_D =
+    10^{22}\ 1/\text{m}^3$. What is its barrier, with $\dfrac{k_B T}{e} = 25{,}9\ \text{mV}$?
+respuesta: 0,716 V
+etiqueta:
+  es: $V_{bi} =$
+  en: $V_{bi} =$
+tolerancia: 0.02
+pistas:
+- es: $V_{bi} = \dfrac{k_B T}{e} \ln \dfrac{N_A\,N_D}{n_i^2}$.
+  en: $V_{bi} = \dfrac{k_B T}{e} \ln \dfrac{N_A\,N_D}{n_i^2}$.
+- es: El logaritmo es el neperiano.
+  en: The logarithm is the natural one.
+explicacion:
+  es: $\dfrac{N_A\,N_D}{n_i^2} = \dfrac{10^{22} \cdot 10^{22}}{10^{32}} = 10^{12}$, y $0{,}0259\ \text{V}
+    \cdot \ln(10^{12}) = 0{,}716\ \text{V}$ ([[barrera-de-potencial|barrera]]).
+  en: $\dfrac{N_A\,N_D}{n_i^2} = \dfrac{10^{22} \cdot 10^{22}}{10^{32}} = 10^{12}$, and $0{,}0259\ \text{V}
+    \cdot \ln(10^{12}) = 0{,}716\ \text{V}$ ([[barrera-de-potencial|barrier]]).

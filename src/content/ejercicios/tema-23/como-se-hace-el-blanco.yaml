@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- led
+enunciado:
+  es: ¿Cómo da luz blanca el LED de una linterna?
+  en: How does the LED of a torch give white light?
+opciones:
+- texto:
+    es: Se calienta mucho, como una bombilla
+    en: It gets very hot, like a bulb
+  porque:
+    es: Un LED no brilla por calor.
+    en: An LED does not shine from heat.
+- texto:
+    es: El semiconductor tiene un *gap* blanco
+    en: The semiconductor has a white gap
+  porque:
+    es: Un *gap* da un color, y el blanco es una mezcla.
+    en: A gap gives one colour, and white is a mixture.
+- texto:
+    es: Cambia de color tan deprisa que se ve blanco
+    en: It changes colour so fast that it looks white
+  porque:
+    es: Su color no cambia.
+    en: Its colour does not change.
+- texto:
+    es: Un LED azul ilumina una capa que da luz amarilla
+    en: A blue LED lights a layer that gives yellow light
+  correcta: true
+  porque:
+    es: Azul más amarillo se ve blanco.
+    en: Blue plus yellow looks white.
+pistas:
+- es: Un *gap* da un solo color.
+  en: One gap gives a single colour.
+- es: ¿De qué está hecho el blanco?
+  en: What is white made of?
+explicacion:
+  es: 'Es una mezcla: luz azul y la que emite la capa ([[led|LED]]).'
+  en: 'It is a mixture: blue light and that given off by the layer ([[led|LED]]).'

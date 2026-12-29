@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- celula-solar
+enunciado:
+  es: ¿Cuántas células de $0{,}55\ \text{V}$ hay que poner en serie para tener $22\ \text{V}$?
+  en: How many $0{,}55\ \text{V}$ cells must be put in series to get $22\ \text{V}$?
+respuesta: '40'
+pistas:
+- es: En serie se suman las tensiones.
+  en: In series voltages add up.
+explicacion:
+  es: $\dfrac{22\ \text{V}}{0{,}55\ \text{V}} = 40$ ([[celula-solar|célula solar]]).
+  en: $\dfrac{22\ \text{V}}{0{,}55\ \text{V}} = 40$ ([[celula-solar|solar cell]]).

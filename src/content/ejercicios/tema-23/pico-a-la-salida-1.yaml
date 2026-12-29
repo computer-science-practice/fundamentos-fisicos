@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- rectificador
+enunciado:
+  es: Una tensión alterna de $12\ \text{V}$ de pico se rectifica con un solo diodo en serie de $0{,}7\
+    \text{V}$. ¿Cuál es el pico a la salida?
+  en: An alternating voltage with a peak of $12\ \text{V}$ is rectified with a single diode in series
+    of $0{,}7\ \text{V}$. What is the peak at the output?
+respuesta: 11,3 V
+pistas:
+- es: ¿Cuántos diodos cruza la corriente?
+  en: How many diodes does the current go through?
+explicacion:
+  es: 'Cruza uno: $12\ \text{V} - 0{,}7\ \text{V} = 11{,}3\ \text{V}$ ([[rectificador|rectificador]]).'
+  en: 'It goes through one: $12\ \text{V} - 0{,}7\ \text{V} = 11{,}3\ \text{V}$ ([[rectificador|rectifier]]).'

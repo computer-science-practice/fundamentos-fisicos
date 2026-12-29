@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- barrera-de-potencial
+enunciado:
+  es: ¿Verdadero o falso? La barrera de una unión p-n es de unos $0{,}7\ \text{V}$. Uniendo sus extremos
+    con un cable, sin luz ni batería, pasa corriente.
+  en: True or false? The barrier of a p-n junction is about $0{,}7\ \text{V}$. If its ends are joined
+    with a wire, with no light and no battery, a current flows.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De dónde saldría la energía?
+  en: Where would the energy come from?
+explicacion:
+  es: Los contactos con el metal tienen sus propias barreras, y en todo el circuito suman cero ([[barrera-de-potencial|barrera]]).
+  en: The contacts with the metal have their own barriers, and around the circuit they add up to zero
+    ([[barrera-de-potencial|barrier]]).
