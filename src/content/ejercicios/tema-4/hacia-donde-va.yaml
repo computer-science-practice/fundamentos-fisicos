@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencial-electrico
+enunciado:
+  es: Se suelta un electrón entre un punto a $0\ \text{V}$ y otro a $10\ \text{V}$. ¿Hacia dónde va?
+  en: An electron is released between a point at $0\ \text{V}$ and another at $10\ \text{V}$. Which way
+    does it go?
+opciones:
+- texto:
+    es: Hacia el de $10\ \text{V}$
+    en: Towards the one at $10\ \text{V}$
+  correcta: true
+  porque:
+    es: Las cargas negativas van hacia el potencial alto.
+    en: Negative charges go towards the high potential.
+- texto:
+    es: Depende de su masa
+    en: It depends on its mass
+  porque:
+    es: La masa cambia la aceleración, no el sentido.
+    en: Mass changes the acceleration, not the way it goes.
+- texto:
+    es: Se queda quieto
+    en: It stays still
+  porque:
+    es: 'Hay una diferencia de potencial: hay campo que lo empuja.'
+    en: 'There is a potential difference: there is a field pushing it.'
+- texto:
+    es: Hacia el de $0\ \text{V}$
+    en: Towards the one at $0\ \text{V}$
+  porque:
+    es: Así iría un protón.
+    en: That is where a proton would go.
+pistas:
+- es: Los electrones van en contra del campo.
+  en: Electrons go against the field.
+explicacion:
+  es: El campo va de $10\ \text{V}$ a $0\ \text{V}$, y el electrón va en contra ([[potencial-electrico|potencial]]).
+  en: The field goes from $10\ \text{V}$ to $0\ \text{V}$, and the electron goes against it ([[potencial-electrico|potential]]).

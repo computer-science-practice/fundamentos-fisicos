@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: En un campo uniforme de $1500\ \text{V}/\text{m}$ hay un punto a $12\ \text{V}$. ¿Qué potencial
+    hay $2\ \text{cm}$ más allá, a favor del campo?
+  en: In a uniform field of $1500\ \text{V}/\text{m}$ there is a point at $12\ \text{V}$. What is the
+    potential $2\ \text{cm}$ further on, along the field?
+respuesta: -18 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Yendo a favor del campo, ¿el potencial sube o baja?
+  en: Going along the field, does the potential rise or fall?
+- es: El cambio es $E\,d$.
+  en: The change is $E\,d$.
+explicacion:
+  es: 'Baja $E\,d = 1500\ \text{V}/\text{m} \cdot 0{,}02\ \text{m} = 30\ \text{V}$: queda en $12\ \text{V}
+    - 30\ \text{V} = -18\ \text{V}$ ([[campo-y-potencial|campo y potencial]]).'
+  en: 'It falls by $E\,d = 1500\ \text{V}/\text{m} \cdot 0{,}02\ \text{m} = 30\ \text{V}$: it becomes
+    $12\ \text{V} - 30\ \text{V} = -18\ \text{V}$ ([[campo-y-potencial|field and potential]]).'

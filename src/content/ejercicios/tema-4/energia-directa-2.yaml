@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-potencial-electrica
+enunciado:
+  es: ¿Qué energía potencial tienen dos cargas de $4\ \mu \text{C}$ y $-2\ \mu \text{C}$ a $10\ \text{cm}$?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: What is the potential energy of two charges of $4\ \mu \text{C}$ and $-2\ \mu \text{C}$ at $10\
+    \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: -0,72 J
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Se parece a la fuerza, pero con $r$ sin elevar y con los signos puestos.
+  en: It is like the force, but with $r$ not squared and with the signs in.
+explicacion:
+  es: '$U = K\,\dfrac{q_1 q_2}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(4
+    \cdot 10^{-6}\ \text{C}) \cdot (-2 \cdot 10^{-6}\ \text{C})}{0{,}1\ \text{m}} = -0{,}72\ \text{J}$
+    ([[energia-potencial-electrica|energía potencial]]). Es negativa: se atraen.'
+  en: '$U = K\,\dfrac{q_1 q_2}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(4
+    \cdot 10^{-6}\ \text{C}) \cdot (-2 \cdot 10^{-6}\ \text{C})}{0{,}1\ \text{m}} = -0{,}72\ \text{J}$
+    ([[energia-potencial-electrica|potential energy]]). It is negative: they attract.'

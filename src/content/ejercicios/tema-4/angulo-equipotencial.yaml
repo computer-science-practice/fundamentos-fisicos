@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- superficie-equipotencial
+enunciado:
+  es: ¿Qué ángulo forman las líneas de campo con las equipotenciales?
+  en: What angle do field lines make with equipotentials?
+respuesta: 90°
+pistas:
+- es: 'Moverse por una equipotencial no cuesta trabajo: la fuerza no empuja en esa dirección.'
+  en: 'Moving along an equipotential takes no work: the force does not push in that direction.'
+explicacion:
+  es: 'Son [[superficie-equipotencial|perpendiculares]]: si el campo tuviera una parte a lo largo, haría
+    trabajo.'
+  en: 'They are [[superficie-equipotencial|perpendicular]]: if the field had a part along them, it would
+    do work.'

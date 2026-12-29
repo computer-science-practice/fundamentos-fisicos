@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Dos cargas positivas iguales crean, cada una, $60\ \text{V}$ en el punto medio entre ellas. ¿Qué
+    hay allí?
+  en: Two equal positive charges each create $60\ \text{V}$ at the midpoint between them. What is there?
+opciones:
+- texto:
+    es: $0\ \text{V}$ y campo cero
+    en: $0\ \text{V}$ and zero field
+  porque:
+    es: Los dos potenciales son positivos.
+    en: Both potentials are positive.
+- texto:
+    es: $120\ \text{V}$ y campo distinto de cero
+    en: $120\ \text{V}$ and a non-zero field
+  porque:
+    es: Los campos van en sentidos opuestos.
+    en: The fields point opposite ways.
+- texto:
+    es: $120\ \text{V}$ y campo cero
+    en: $120\ \text{V}$ and zero field
+  correcta: true
+  porque:
+    es: Los potenciales se suman y los campos se anulan.
+    en: The potentials add up and the fields cancel.
+- texto:
+    es: $60\ \text{V}$ y campo cero
+    en: $60\ \text{V}$ and zero field
+  porque:
+    es: Hay que sumar los dos.
+    en: Both must be added.
+pistas:
+- es: El potencial es un número y el campo, un vector.
+  en: Potential is a number and the field, a vector.
+- es: Suma cada cosa como le toca.
+  en: Add each one in its own way.
+explicacion:
+  es: $60\ \text{V} + 60\ \text{V} = 120\ \text{V}$; los campos, iguales y opuestos, se anulan ([[potencial-de-una-carga-puntual|varias
+    cargas]]).
+  en: $60\ \text{V} + 60\ \text{V} = 120\ \text{V}$; the fields, equal and opposite, cancel ([[potencial-de-una-carga-puntual|several
+    charges]]).

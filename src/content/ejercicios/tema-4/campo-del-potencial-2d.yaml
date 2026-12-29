@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: El potencial en un plano es $V = 6x - 8y$ (en voltios, con las distancias en metros). ¿Cuánto vale
+    el módulo del campo?
+  en: The potential on a plane is $V = 6x - 8y$ (in volts, with distances in metres). What is the magnitude
+    of the field?
+respuesta: 10 V/m
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Cada componente es una derivada, con un menos.
+  en: Each component is a derivative, with a minus sign.
+- es: $E_x = -6$ y $E_y = 8$.
+  en: $E_x = -6$ and $E_y = 8$.
+explicacion:
+  es: '$\vec E = (-6; 8)$, en `V/m`: es uniforme, y su módulo es $\sqrt{6^2 + 8^2} = 10$ ([[campo-y-potencial|campo
+    y potencial]]).'
+  en: '$\vec E = (-6; 8)$, in `V/m`: it is uniform, and its magnitude is $\sqrt{6^2 + 8^2} = 10$ ([[campo-y-potencial|field
+    and potential]]).'

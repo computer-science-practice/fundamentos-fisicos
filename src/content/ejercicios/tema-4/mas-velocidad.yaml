@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- conservacion-de-la-energia
+enunciado:
+  es: Un electrón parte parado y cruza una tensión $V$. ¿Por cuánto hay que multiplicar $V$ para que llegue
+    al doble de velocidad?
+  en: An electron starts at rest and crosses a voltage $V$. By how much must $V$ be multiplied for it
+    to arrive at twice the speed?
+respuesta:
+  valor: '4'
+pistas:
+- es: La energía va con el cuadrado de la velocidad.
+  en: Energy goes with the square of the speed.
+- es: $|q| V = \frac{1}{2}\ \text{m} v^2$.
+  en: $|q| V = \frac{1}{2}\ \text{m} v^2$.
+explicacion:
+  es: Al duplicar $v$, $\frac{1}{2}\ \text{m} v^2$ se multiplica por 4, y la tensión también ([[conservacion-de-la-energia|conservación
+    de la energía]]).
+  en: On doubling $v$, $\frac{1}{2}\ \text{m} v^2$ is multiplied by 4, and so is the voltage ([[conservacion-de-la-energia|conservation
+    of energy]]).

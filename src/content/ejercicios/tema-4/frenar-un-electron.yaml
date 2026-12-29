@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- conservacion-de-la-energia
+enunciado:
+  es: Un electrón con una energía cinética de $40\ \text{eV}$ entra en un campo que lo frena. ¿Qué diferencia
+    de potencial lo para?
+  en: An electron with a kinetic energy of $40\ \text{eV}$ enters a field that slows it down. What potential
+    difference stops it?
+opciones:
+- texto:
+    es: Depende de lo larga que sea la zona
+    en: It depends on how long the region is
+  porque:
+    es: La energía depende de la tensión, no de la distancia.
+    en: Energy depends on the voltage, not on the distance.
+- texto:
+    es: Una de $80\ \text{V}$
+    en: One of $80\ \text{V}$
+  porque:
+    es: Se pararía a la mitad.
+    en: It would stop halfway.
+- texto:
+    es: Una de $40\ \text{V}$
+    en: One of $40\ \text{V}$
+  correcta: true
+  porque:
+    es: Pierde $1\ \text{eV}$ por cada voltio.
+    en: It loses $1\ \text{eV}$ per volt.
+- texto:
+    es: Una de $20\ \text{V}$
+    en: One of $20\ \text{V}$
+  porque:
+    es: Con esa llega con $20\ \text{eV}$ todavía.
+    en: With that it would still have $20\ \text{eV}$.
+pistas:
+- es: Es lo contrario de acelerarlo.
+  en: It is the opposite of speeding it up.
+- es: ¿Qué energía pierde al cruzar cada voltio?
+  en: How much energy does it lose when crossing each volt?
+explicacion:
+  es: Tiene que perder $|q| V = 40\ \text{eV}$, así que $V = 40\ \text{V}$ ([[electronvoltio|electronvoltio]]).
+  en: It must lose $|q| V = 40\ \text{eV}$, so $V = 40\ \text{V}$ ([[electronvoltio|electronvolt]]).

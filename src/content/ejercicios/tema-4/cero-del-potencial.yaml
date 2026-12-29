@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- diferencia-de-potencial
+enunciado:
+  es: En un circuito se cambia el punto al que se le da el valor $0\ \text{V}$. ¿Qué cambia?
+  en: In a circuit, the point given the value $0\ \text{V}$ is changed. What changes?
+opciones:
+- texto:
+    es: Las diferencias de potencial, pero no el de cada punto
+    en: The potential differences, but not that of each point
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: El potencial de cada punto, pero no las diferencias
+    en: The potential of each point, but not the differences
+  correcta: true
+  porque:
+    es: A todos se les suma lo mismo.
+    en: The same amount is added to all of them.
+- texto:
+    es: La energía que gastan las bombillas
+    en: The energy the bulbs use
+  porque:
+    es: Depende de las diferencias.
+    en: It depends on the differences.
+- texto:
+    es: Nada, los potenciales son fijos
+    en: Nothing, potentials are fixed
+  porque:
+    es: Solo tienen sentido respecto a un cero que se elige.
+    en: They only make sense with respect to a chosen zero.
+pistas:
+- es: Es como medir la altura desde el suelo o desde el nivel del mar.
+  en: It is like measuring height from the ground or from sea level.
+- es: ¿Cambia la diferencia de altura entre dos pisos?
+  en: Does the height difference between two floors change?
+explicacion:
+  es: Todos los potenciales suben o bajan lo mismo, así que al restar no se nota ([[diferencia-de-potencial|diferencia
+    de potencial]]).
+  en: All potentials go up or down by the same amount, so it is not noticed when subtracting ([[diferencia-de-potencial|potential
+    difference]]).

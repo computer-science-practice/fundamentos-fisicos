@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: En un campo uniforme de $80\ \text{V}/\text{m}$ hay un punto a $100\ \text{V}$. ¿Qué potencial hay
+    $25\ \text{cm}$ más allá, a favor del campo?
+  en: In a uniform field of $80\ \text{V}/\text{m}$ there is a point at $100\ \text{V}$. What is the potential
+    $25\ \text{cm}$ further on, along the field?
+respuesta: 80 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Yendo a favor del campo, ¿el potencial sube o baja?
+  en: Going along the field, does the potential rise or fall?
+- es: El cambio es $E\,d$.
+  en: The change is $E\,d$.
+explicacion:
+  es: 'Baja $E\,d = 80\ \text{V}/\text{m} \cdot 0{,}25\ \text{m} = 20\ \text{V}$: queda en $100\ \text{V}
+    - 20\ \text{V} = 80\ \text{V}$ ([[campo-y-potencial|campo y potencial]]).'
+  en: 'It falls by $E\,d = 80\ \text{V}/\text{m} \cdot 0{,}25\ \text{m} = 20\ \text{V}$: it becomes $100\
+    \text{V} - 20\ \text{V} = 80\ \text{V}$ ([[campo-y-potencial|field and potential]]).'

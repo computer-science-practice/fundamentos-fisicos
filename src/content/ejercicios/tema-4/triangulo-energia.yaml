@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-de-varias-cargas
+enunciado:
+  es: Tres cargas de $2\ \mu \text{C}$ están en los vértices de un triángulo equilátero de $30\ \text{cm}$
+    de lado. ¿Cuál es su energía? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Three charges of $2\ \mu \text{C}$ are at the vertices of an equilateral triangle with $30\ \text{cm}$
+    sides. What is their energy? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 0,36 J
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: ¿Cuántas parejas hay?
+  en: How many pairs are there?
+- es: Las tres están a la misma distancia.
+  en: All three are at the same distance.
+explicacion:
+  es: 'Cada pareja: $9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(2 \cdot 10^{-6}\
+    \text{C})^2}{0{,}3\ \text{m}} = 0{,}12\ \text{J}$. Son tres: $0{,}36\ \text{J}$ ([[energia-de-varias-cargas|varias
+    cargas]]).'
+  en: 'Each pair: $9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(2 \cdot 10^{-6}\ \text{C})^2}{0{,}3\
+    \text{m}} = 0{,}12\ \text{J}$. There are three: $0{,}36\ \text{J}$ ([[energia-de-varias-cargas|several
+    charges]]).'

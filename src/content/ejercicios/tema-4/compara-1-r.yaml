@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Al triplicar la distancia a una carga puntual, ¿qué les pasa a $V$ y a $E$?
+  en: On tripling the distance to a point charge, what happens to $V$ and $E$?
+opciones:
+- texto:
+    es: Los dos se dividen entre 9
+    en: Both are divided by 9
+  porque:
+    es: El potencial lleva $r$, sin elevar.
+    en: Potential has $r$, not squared.
+- texto:
+    es: Los dos se dividen entre 3
+    en: Both are divided by 3
+  porque:
+    es: El campo lleva $r^2$.
+    en: The field has $r^2$.
+- texto:
+    es: $V$ se divide entre 9 y $E$, entre 3
+    en: $V$ is divided by 9 and $E$, by 3
+  porque:
+    es: Están cambiados.
+    en: They are swapped.
+- texto:
+    es: $V$ se divide entre 3 y $E$, entre 9
+    en: $V$ is divided by 3 and $E$, by 9
+  correcta: true
+  porque:
+    es: $V$ va con $1/r$ y $E$, con $1/r^2$.
+    en: $V$ goes with $1/r$ and $E$, with $1/r^2$.
+pistas:
+- es: ¿Qué potencia de $r$ lleva cada fórmula?
+  en: Which power of $r$ is in each formula?
+- es: $V = K Q/r$ y $E = K Q/r^2$.
+  en: $V = K Q/r$ and $E = K Q/r^2$.
+explicacion:
+  es: $V$ se divide entre $3$ y $E$, entre $3^2 = 9$ ([[potencial-de-una-carga-puntual|potencial de una
+    carga]]).
+  en: $V$ is divided by $3$ and $E$, by $3^2 = 9$ ([[potencial-de-una-carga-puntual|potential of a charge]]).

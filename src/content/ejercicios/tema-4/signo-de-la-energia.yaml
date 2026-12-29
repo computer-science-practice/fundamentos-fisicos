@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-potencial-electrica
+enunciado:
+  es: ¿Cuándo es negativa la energía potencial de dos cargas?
+  en: When is the potential energy of two charges negative?
+opciones:
+- texto:
+    es: 'Nunca: la energía no puede ser negativa'
+    en: 'Never: energy cannot be negative'
+  porque:
+    es: La potencial sí, según dónde se ponga el cero.
+    en: Potential energy can, depending on where the zero is placed.
+- texto:
+    es: Cuando tienen signos contrarios
+    en: When they have opposite signs
+  correcta: true
+  porque:
+    es: El producto $q_1 q_2$ sale negativo.
+    en: The product $q_1 q_2$ is negative.
+- texto:
+    es: Cuando las dos son negativas
+    en: When both are negative
+  porque:
+    es: El producto de dos negativas es positivo.
+    en: The product of two negatives is positive.
+- texto:
+    es: Cuando están muy lejos
+    en: When they are very far apart
+  porque:
+    es: Entonces es casi cero.
+    en: Then it is almost zero.
+pistas:
+- es: Mira el signo de $q_1 q_2$.
+  en: Look at the sign of $q_1 q_2$.
+explicacion:
+  es: Con signos contrarios se atraen, y hay que dar energía para separarlas hasta $U = 0$ ([[energia-potencial-electrica|energía
+    potencial]]).
+  en: With opposite signs they attract, and energy must be given to separate them up to $U = 0$ ([[energia-potencial-electrica|potential
+    energy]]).

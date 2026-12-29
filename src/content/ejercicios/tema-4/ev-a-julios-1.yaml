@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- electronvoltio
+enunciado:
+  es: ¿Cuántos julios son $2\ \text{eV}$?
+  en: How many joules are $2\ \text{eV}$?
+respuesta: 3,2·10^-19 J
+pide: J
+pistas:
+- es: $1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}$.
+  en: $1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}$.
+explicacion:
+  es: $2 \cdot 1{,}6 \cdot 10^{-19}\ \text{J} = 3{,}2 \cdot 10^{-19}\ \text{J}$ ([[electronvoltio|electronvoltio]]).
+  en: $2 \cdot 1{,}6 \cdot 10^{-19}\ \text{J} = 3{,}2 \cdot 10^{-19}\ \text{J}$ ([[electronvoltio|electronvolt]]).

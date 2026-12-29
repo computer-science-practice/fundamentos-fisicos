@@ -39,7 +39,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 2. [Charge, force and electric field](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. [Flux and Gauss's law](temario/tema-3/) · [summary](resumen/tema-3/) · [exercises](ejercicios/tema-3/) · [exam](ejercicios/tema-3/examen/)
-4. Electric energy and potential
+4. [Electric energy and potential](temario/tema-4/) · [summary](resumen/tema-4/) · [exercises](ejercicios/tema-4/) · [exam](ejercicios/tema-4/examen/)
 5. Conductors, dielectrics and capacitors
 
 ### Direct current circuits

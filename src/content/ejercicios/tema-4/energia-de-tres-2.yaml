@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-de-varias-cargas
+enunciado:
+  es: Tres cargas de $1\ \mu \text{C}$, $4\ \mu \text{C}$ y $4\ \mu \text{C}$ están en los vértices de
+    un triángulo equilátero de $20\ \text{cm}$ de lado. ¿Qué trabajo ha costado juntarlas desde muy lejos?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Three charges of $1\ \mu \text{C}$, $4\ \mu \text{C}$ and $4\ \mu \text{C}$ are at the vertices
+    of an equilateral triangle with sides of $20\ \text{cm}$. How much work did it take to bring them
+    together from very far away? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 1,08 J
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Ese trabajo es la energía potencial del conjunto.
+  en: That work is the potential energy of the group.
+- es: Suma las tres parejas, con sus signos.
+  en: Add the three pairs, with their signs.
+explicacion:
+  es: 'Las tres parejas están a la misma distancia: $U = \dfrac{K}{r} (q_1 q_2 + q_1 q_3 + q_2 q_3)$.
+    El paréntesis vale $24 \cdot 10^{-12}$ y $U = 1{,}08\ \text{J}$ ([[energia-de-varias-cargas|varias
+    cargas]]). Sale positivo: hubo que empujar.'
+  en: 'The three pairs are at the same distance: $U = \dfrac{K}{r} (q_1 q_2 + q_1 q_3 + q_2 q_3)$. The
+    brackets give $24 \cdot 10^{-12}$ and $U = 1{,}08\ \text{J}$ ([[energia-de-varias-cargas|several charges]]).
+    It is positive: we had to push.'

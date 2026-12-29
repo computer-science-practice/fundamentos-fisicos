@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-energia
+- energia-potencial-electrica
+enunciado:
+  es: Un protón se lanza desde muy lejos a $3 \cdot 10^{6}\ \text{m}/\text{s}$, directo hacia un núcleo
+    fijo con carga $+2e$. ¿A qué distancia se para? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$;
+    $e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+  en: A proton is fired from very far away at $3 \cdot 10^{6}\ \text{m}/\text{s}$, straight at a fixed
+    nucleus with charge $+2e$. At what distance does it stop? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$;
+    $e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+respuesta: 6,13·10^-14 m
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Al pararse, toda la energía cinética se ha vuelto potencial.
+  en: When it stops, all the kinetic energy has become potential.
+- es: '$\frac{1}{2}\ \text{m} v^2 = K \dfrac{q_1 q_2}{r}$: despeja $r$.'
+  en: '$\frac{1}{2}\ \text{m} v^2 = K \dfrac{q_1 q_2}{r}$: solve for $r$.'
+explicacion:
+  es: $E_c = \frac{1}{2} \cdot 1{,}67 \cdot 10^{-27}\ \text{kg} \cdot (3 \cdot 10^{6}\ \text{m}/\text{s})^2
+    = 7{,}52 \cdot 10^{-15}\ \text{J}$, y $r = \dfrac{K q_1 q_2}{E_c} \approx 6{,}13 \cdot 10^{-14}\ \text{m}$
+    ([[conservacion-de-la-energia|conservación de la energía]]).
+  en: $E_c = \frac{1}{2} \cdot 1{,}67 \cdot 10^{-27}\ \text{kg} \cdot (3 \cdot 10^{6}\ \text{m}/\text{s})^2
+    = 7{,}52 \cdot 10^{-15}\ \text{J}$, and $r = \dfrac{K q_1 q_2}{E_c} \approx 6{,}13 \cdot 10^{-14}\
+    \text{m}$ ([[conservacion-de-la-energia|conservation of energy]]).

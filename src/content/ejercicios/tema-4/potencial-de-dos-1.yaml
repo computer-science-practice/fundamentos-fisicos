@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: El punto $P$ está a $30\ \text{cm}$ de una carga de $6\ \text{nC}$ y a $20\ \text{cm}$ de otra de
+    $-4\ \text{nC}$. ¿Qué potencial hay en $P$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Point $P$ is $30\ \text{cm}$ from a charge of $6\ \text{nC}$ and $20\ \text{cm}$ from another of
+    $-4\ \text{nC}$. What is the potential at $P$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 0 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Halla el de cada una, con su signo.
+  en: Find that of each one, with its sign.
+- es: 'No hacen falta ángulos: se suman como números.'
+  en: 'No angles are needed: they are added as numbers.'
+explicacion:
+  es: $V_1 = 180\ \text{V}$ y $V_2 = -180\ \text{V}$. En total, $180\ \text{V} + (-180\ \text{V}) = 0\
+    \text{V}$ ([[potencial-de-una-carga-puntual|varias cargas]]).
+  en: $V_1 = 180\ \text{V}$ and $V_2 = -180\ \text{V}$. In total, $180\ \text{V} + (-180\ \text{V}) =
+    0\ \text{V}$ ([[potencial-de-una-carga-puntual|several charges]]).

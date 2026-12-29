@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencial-electrico
+enunciado:
+  es: La batería de una batería externa es de $10000\ \text{mAh}$ y $3{,}85\ \text{V}$. ¿Cuánta energía
+    guarda?
+  en: The battery of a power bank is rated $10000\ \text{mAh}$ and $3{,}85\ \text{V}$. How much energy
+    does it store?
+respuesta: 139 kJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Pasa primero los miliamperios hora a culombios.
+  en: First convert the milliampere hours to coulombs.
+- es: Cada culombio se lleva tantos julios como voltios tiene la batería.
+  en: Each coulomb takes as many joules as the battery has volts.
+explicacion:
+  es: $q = 10000 \cdot 10^{-3}\ \text{A} \cdot 3600\ \text{s} = 36000\ \text{C}$, y $U = q\,V = 36000\
+    \text{C} \cdot 3{,}85\ \text{V} \approx 139\ \text{kJ}$ ([[potencial-electrico|potencial]]).
+  en: $q = 10000 \cdot 10^{-3}\ \text{A} \cdot 3600\ \text{s} = 36000\ \text{C}$, and $U = q\,V = 36000\
+    \text{C} \cdot 3{,}85\ \text{V} \approx 139\ \text{kJ}$ ([[potencial-electrico|potential]]).

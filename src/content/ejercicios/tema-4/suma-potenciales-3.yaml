@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Tres cargas crean en un punto potenciales de $120\ \text{V}$, $60\ \text{V}$ y $-200\ \text{V}$.
+    ¿Cuánto vale el potencial allí?
+  en: Three charges create potentials of $120\ \text{V}$, $60\ \text{V}$ and $-200\ \text{V}$ at a point.
+    What is the potential there?
+respuesta: -20 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: 'El potencial es un número: no hay direcciones que mirar.'
+  en: 'Potential is a number: there are no directions to check.'
+explicacion:
+  es: 'Se suman con su signo: $120\ \text{V} + (60\ \text{V}) + (-200\ \text{V}) = -20\ \text{V}$ ([[potencial-de-una-carga-puntual|varias
+    cargas]]).'
+  en: 'They are added with their signs: $120\ \text{V} + (60\ \text{V}) + (-200\ \text{V}) = -20\ \text{V}$
+    ([[potencial-de-una-carga-puntual|several charges]]).'

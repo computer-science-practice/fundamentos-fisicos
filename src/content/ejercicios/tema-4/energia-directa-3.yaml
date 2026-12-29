@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-potencial-electrica
+enunciado:
+  es: ¿Qué energía potencial tienen dos cargas de $-6\ \mu \text{C}$ y $-1\ \mu \text{C}$ a $30\ \text{cm}$?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: What is the potential energy of two charges of $-6\ \mu \text{C}$ and $-1\ \mu \text{C}$ at $30\
+    \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 0,18 J
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Se parece a la fuerza, pero con $r$ sin elevar y con los signos puestos.
+  en: It is like the force, but with $r$ not squared and with the signs in.
+explicacion:
+  es: '$U = K\,\dfrac{q_1 q_2}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(-6
+    \cdot 10^{-6}\ \text{C}) \cdot (-1 \cdot 10^{-6}\ \text{C})}{0{,}3\ \text{m}} = 0{,}18\ \text{J}$
+    ([[energia-potencial-electrica|energía potencial]]). Es positiva: se repelen.'
+  en: '$U = K\,\dfrac{q_1 q_2}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(-6
+    \cdot 10^{-6}\ \text{C}) \cdot (-1 \cdot 10^{-6}\ \text{C})}{0{,}3\ \text{m}} = 0{,}18\ \text{J}$
+    ([[energia-potencial-electrica|potential energy]]). It is positive: they repel.'

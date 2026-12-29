@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- superficie-equipotencial
+enunciado:
+  es: ¿Cuánto trabajo hace el campo al mover una carga por una superficie equipotencial?
+  en: How much work does the field do when moving a charge along an equipotential surface?
+opciones:
+- texto:
+    es: Depende del signo de la carga
+    en: It depends on the sign of the charge
+  porque:
+    es: Con cualquier signo sale cero.
+    en: It is zero with either sign.
+- texto:
+    es: Ninguno
+    en: None
+  correcta: true
+  porque:
+    es: $V_A = V_B$, así que $W = 0$.
+    en: $V_A = V_B$, so $W = 0$.
+- texto:
+    es: El máximo posible
+    en: The largest possible
+  porque:
+    es: Sería máximo yendo en la dirección del campo.
+    en: It would be largest going along the field.
+- texto:
+    es: Depende de la distancia recorrida
+    en: It depends on the distance covered
+  porque:
+    es: Solo cuentan los potenciales del principio y del final.
+    en: Only the potentials at the start and the end count.
+pistas:
+- es: ¿Qué tienen en común todos sus puntos?
+  en: What do all its points have in common?
+explicacion:
+  es: 'Todos los puntos tienen el mismo potencial: $W = q\,(V_A - V_B) = 0$ ([[superficie-equipotencial|equipotencial]]).'
+  en: 'All points have the same potential: $W = q\,(V_A - V_B) = 0$ ([[superficie-equipotencial|equipotential]]).'

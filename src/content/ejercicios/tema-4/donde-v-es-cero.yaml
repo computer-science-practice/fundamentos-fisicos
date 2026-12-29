@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Una carga $+3\ \text{nC}$ está en $x = 0$ y otra $-1\ \text{nC}$, en $x = 40\ \text{cm}$. ¿En qué
+    punto **entre las dos** es cero el potencial?
+  en: A charge $+3\ \text{nC}$ is at $x = 0$ and another $-1\ \text{nC}$, at $x = 40\ \text{cm}$. At what
+    point **between them** is the potential zero?
+respuesta: 30 cm
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'Los dos potenciales tienen que medir lo mismo: $\dfrac{3}{x} = \dfrac{1}{40 - x}$.'
+  en: 'Both potentials must have the same size: $\dfrac{3}{x} = \dfrac{1}{40 - x}$.'
+- es: Aquí no hay cuadrados.
+  en: There are no squares here.
+explicacion:
+  es: $3\,(40 - x) = x$, así que $x = 30$ centímetros. (Hay otro punto fuera, en 60). El campo ahí no
+    es cero ([[potencial-de-una-carga-puntual|potencial de una carga]]).
+  en: $3\,(40 - x) = x$, so $x = 30$ centimetres. (There is another point outside, at 60.) The field there
+    is not zero ([[potencial-de-una-carga-puntual|potential of a charge]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-y-potencial
+- campo-de-una-esfera
+enunciado:
+  es: Una esfera hueca cargada crea en su superficie un potencial de $90\ \text{V}$. ¿Qué potencial hay
+    en el centro?
+  en: A charged hollow sphere creates a potential of $90\ \text{V}$ at its surface. What is the potential
+    at the centre?
+respuesta: 90 V
+pistas:
+- es: ¿Cuánto vale el campo dentro?
+  en: What is the field inside?
+- es: Si el campo es cero, el potencial no cambia.
+  en: If the field is zero, the potential does not change.
+explicacion:
+  es: 'Dentro $E = 0$, así que el potencial no cambia al entrar: sigue en $90\ \text{V}$. Que el campo
+    sea cero no quiere decir que lo sea el potencial ([[campo-y-potencial|campo y potencial]]).'
+  en: 'Inside $E = 0$, so the potential does not change on going in: it stays at $90\ \text{V}$. A zero
+    field does not mean a zero potential ([[campo-y-potencial|field and potential]]).'

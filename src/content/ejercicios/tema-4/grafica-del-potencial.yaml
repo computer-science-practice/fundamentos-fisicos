@@ -1,0 +1,72 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: Esta es la gráfica del potencial a lo largo del eje $x$. ¿En qué tramo es mayor el campo?
+  en: This is the graph of the potential along the $x$ axis. In which stretch is the field largest?
+figura:
+  grafica:
+    descripcion:
+      es: El potencial baja despacio de 10 a 6 voltios entre 0 y 4 metros, no cambia entre 4 y 7, y baja
+        deprisa de 6 a 0 entre 7 y 9
+      en: The potential falls slowly from 10 to 6 volts between 0 and 4 metres, does not change between
+        4 and 7, and falls quickly from 6 to 0 between 7 and 9
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 11
+    curvas:
+    - f: 10 - x
+      desde: 0
+      hasta: 4
+    - f: '6'
+      desde: 4
+      hasta: 7
+    - f: 6 - 3*(x - 7)
+      desde: 7
+      hasta: 9
+    ejes:
+    - x (m)
+    - V (V)
+    paso:
+    - 1
+    - 2
+opciones:
+- texto:
+    es: Entre 0 m y 4 m
+    en: Between 0 m and 4 m
+  porque:
+    es: Baja solo $1\ \text{V}$ por metro.
+    en: It only falls $1\ \text{V}$ per metre.
+- texto:
+    es: En $x = 0$, donde el potencial es mayor
+    en: At $x = 0$, where the potential is highest
+  porque:
+    es: No cuenta el valor, sino la pendiente.
+    en: The value does not count, only the slope.
+- texto:
+    es: Entre 7 m y 9 m
+    en: Between 7 m and 9 m
+  correcta: true
+  porque:
+    es: 'Es donde más empinada es la bajada: $3\ \text{V}/\text{m}$.'
+    en: 'It is the steepest slope: $3\ \text{V}/\text{m}$.'
+- texto:
+    es: Entre 4 m y 7 m
+    en: Between 4 m and 7 m
+  porque:
+    es: 'El potencial no cambia: el campo es cero.'
+    en: 'The potential does not change: the field is zero.'
+pistas:
+- es: El campo es la pendiente, con un menos.
+  en: The field is the slope, with a minus sign.
+- es: Busca el tramo que baja más deprisa.
+  en: Look for the stretch that falls fastest.
+explicacion:
+  es: $E_x = -\dfrac{dV}{dx}$. En el último tramo la pendiente es $-3$, así que $E_x = 3\ \text{V}/\text{m}$
+    ([[campo-y-potencial|campo y potencial]]).
+  en: $E_x = -\dfrac{dV}{dx}$. In the last stretch the slope is $-3$, so $E_x = 3\ \text{V}/\text{m}$
+    ([[campo-y-potencial|field and potential]]).

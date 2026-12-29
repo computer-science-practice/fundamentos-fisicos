@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- trabajo-del-campo
+enunciado:
+  es: Una carga de $3\ \mu \text{C}$ va de un punto a $20\ \text{V}$ a otro a $8\ \text{V}$. ¿Qué trabajo
+    hace el campo?
+  en: A charge of $3\ \mu \text{C}$ goes from a point at $20\ \text{V}$ to another at $8\ \text{V}$. How
+    much work does the field do?
+respuesta: 36 µJ
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Es el potencial del principio menos el del final.
+  en: It is the potential at the start minus that at the end.
+explicacion:
+  es: $W = q\,(V_A - V_B) = 3 \cdot 10^{-6}\ \text{C} \cdot (20\ \text{V} - (8\ \text{V})) = 36\ \mu \text{J}$
+    ([[trabajo-del-campo|trabajo del campo]]).
+  en: $W = q\,(V_A - V_B) = 3 \cdot 10^{-6}\ \text{C} \cdot (20\ \text{V} - (8\ \text{V})) = 36\ \mu \text{J}$
+    ([[trabajo-del-campo|work of the field]]).

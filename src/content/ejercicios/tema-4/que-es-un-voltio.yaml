@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencial-electrico
+enunciado:
+  es: ¿Qué quiere decir que una pila es de $1{,}5\ \text{V}$?
+  en: What does it mean that a cell is $1{,}5\ \text{V}$?
+opciones:
+- texto:
+    es: Que empuja con $1{,}5\ \text{N}$
+    en: That it pushes with $1{,}5\ \text{N}$
+  porque:
+    es: Los newtons miden fuerzas.
+    en: Newtons measure forces.
+- texto:
+    es: Que guarda $1{,}5\ \text{J}$ en total
+    en: That it stores $1{,}5\ \text{J}$ in total
+  porque:
+    es: La energía total depende también de la carga.
+    en: Total energy also depends on the charge.
+- texto:
+    es: Que da $1{,}5\ \text{J}$ por culombio
+    en: That it gives $1{,}5\ \text{J}$ per coulomb
+  correcta: true
+  porque:
+    es: Un voltio es un julio por culombio.
+    en: A volt is a joule per coulomb.
+- texto:
+    es: Que da $1{,}5\ \text{C}$ cada segundo
+    en: That it gives $1{,}5\ \text{C}$ every second
+  porque:
+    es: Eso sería una corriente.
+    en: That would be a current.
+pistas:
+- es: $1\ \text{V} = 1\ \text{J}/\text{C}$.
+  en: $1\ \text{V} = 1\ \text{J}/\text{C}$.
+explicacion:
+  es: El [[potencial-electrico|potencial]] es energía por cada culombio.
+  en: '[[potencial-electrico|Potential]] is energy per coulomb.'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- electronvoltio
+- conservacion-de-la-energia
+enunciado:
+  es: Un protón y un electrón, parados al principio, cruzan los dos $1000\ \text{V}$ (cada uno hacia su
+    lado). ¿Qué tienen igual al llegar?
+  en: A proton and an electron, both initially at rest, each cross $1000\ \text{V}$ (each going its own
+    way). What do they have in common on arrival?
+opciones:
+- texto:
+    es: El tiempo que han tardado
+    en: The time they have taken
+  porque:
+    es: El electrón llega mucho antes.
+    en: The electron arrives much earlier.
+- texto:
+    es: La aceleración
+    en: The acceleration
+  porque:
+    es: Depende de la masa.
+    en: It depends on the mass.
+- texto:
+    es: La velocidad
+    en: The speed
+  porque:
+    es: El protón es unas 1830 veces más pesado.
+    en: The proton is about 1830 times heavier.
+- texto:
+    es: La energía cinética
+    en: The kinetic energy
+  correcta: true
+  porque:
+    es: $1000\ \text{eV}$ los dos.
+    en: $1000\ \text{eV}$ each.
+pistas:
+- es: La energía que se gana es $|q| V$.
+  en: The energy gained is $|q| V$.
+- es: ¿Aparece la masa en $|q| V$?
+  en: Does the mass appear in $|q| V$?
+explicacion:
+  es: Ganan $|q| V = 1000\ \text{eV}$ cada uno. Con la misma energía, el más ligero va más deprisa ([[electronvoltio|electronvoltio]]).
+  en: Each gains $|q| V = 1000\ \text{eV}$. With the same energy, the lighter one goes faster ([[electronvoltio|electronvolt]]).

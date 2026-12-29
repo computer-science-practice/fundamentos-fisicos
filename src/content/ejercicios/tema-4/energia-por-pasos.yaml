@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- energia-de-varias-cargas
+- trabajo-del-campo
+enunciado:
+  es: Se juntan tres cargas iguales trayéndolas de una en una. ¿Cómo son los trabajos de cada paso?
+  en: Three equal charges are brought together one at a time. How do the works of each step compare?
+opciones:
+- texto:
+    es: Iguales los tres
+    en: The same for all three
+  porque:
+    es: Al traer la primera no hay nadie que la empuje.
+    en: When bringing the first, there is nobody to push it.
+- texto:
+    es: El doble cada vez, desde la primera
+    en: Twice as much each time, from the first
+  porque:
+    es: La primera no cuesta nada.
+    en: The first costs nothing.
+- texto:
+    es: Cero, después algo y después el doble
+    en: Zero, then some and then twice that
+  correcta: true
+  porque:
+    es: La tercera es empujada por las otras dos.
+    en: The third is pushed by the other two.
+- texto:
+    es: Cero la primera, y las otras dos iguales
+    en: Zero for the first, and the same for the other two
+  porque:
+    es: La tercera hace dos parejas y la segunda, una.
+    en: The third forms two pairs and the second, one.
+pistas:
+- es: ¿Cuántas cargas hay ya cuando llega cada una?
+  en: How many charges are already there when each one arrives?
+- es: 'Quedan en un triángulo equilátero: todas las distancias son iguales.'
+  en: 'They end up in an equilateral triangle: all distances are the same.'
+explicacion:
+  es: '$0$, $K q^2/r$ y $2\ \text{K} q^2/r$: en total, tres parejas ([[energia-de-varias-cargas|varias
+    cargas]]).'
+  en: '$0$, $K q^2/r$ and $2\ \text{K} q^2/r$: three pairs in total ([[energia-de-varias-cargas|several
+    charges]]).'

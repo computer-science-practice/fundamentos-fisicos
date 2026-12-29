@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-energia
+enunciado:
+  es: Dos bolitas iguales, con la misma carga, se sueltan a la vez y tienen entre las dos $0{,}4\ \text{J}$
+    de energía potencial. ¿Qué energía cinética tiene **cada una** cuando están muy lejos?
+  en: Two identical balls with the same charge are released at once and have $0{,}4\ \text{J}$ of potential
+    energy between them. What is the kinetic energy of **each one** when they are very far apart?
+respuesta: 0,2 J
+pistas:
+- es: La energía potencial es de la pareja, no de cada una.
+  en: The potential energy belongs to the pair, not to each one.
+- es: Al ser iguales, se la reparten a medias.
+  en: Being identical, they share it equally.
+explicacion:
+  es: Los $0{,}4\ \text{J}$ son de las dos juntas, así que a cada una le tocan $0{,}2\ \text{J}$ ([[conservacion-de-la-energia|conservación
+    de la energía]]).
+  en: The $0{,}4\ \text{J}$ belong to both together, so each gets $0{,}2\ \text{J}$ ([[conservacion-de-la-energia|conservation
+    of energy]]).

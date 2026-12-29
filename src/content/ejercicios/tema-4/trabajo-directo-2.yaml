@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- trabajo-del-campo
+enunciado:
+  es: Una carga de $2\ \text{nC}$ va de un punto a $5\ \text{V}$ a otro a $45\ \text{V}$. ¿Qué trabajo
+    hace el campo?
+  en: A charge of $2\ \text{nC}$ goes from a point at $5\ \text{V}$ to another at $45\ \text{V}$. How
+    much work does the field do?
+respuesta: -80 nJ
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Es el potencial del principio menos el del final.
+  en: It is the potential at the start minus that at the end.
+explicacion:
+  es: $W = q\,(V_A - V_B) = 2 \cdot 10^{-9}\ \text{C} \cdot (5\ \text{V} - (45\ \text{V})) = -80\ \text{nJ}$
+    ([[trabajo-del-campo|trabajo del campo]]).
+  en: $W = q\,(V_A - V_B) = 2 \cdot 10^{-9}\ \text{C} \cdot (5\ \text{V} - (45\ \text{V})) = -80\ \text{nJ}$
+    ([[trabajo-del-campo|work of the field]]).

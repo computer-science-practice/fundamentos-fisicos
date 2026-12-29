@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: En una zona, el potencial vale $8\ \text{V}$ en todos los puntos. ¿Cómo es allí el campo?
+  en: In a region, the potential is $8\ \text{V}$ at every point. What is the field there?
+opciones:
+- texto:
+    es: Depende del tamaño de la zona
+    en: It depends on the size of the region
+  porque:
+    es: En ningún punto hay cambio.
+    en: There is no change at any point.
+- texto:
+    es: Vale $8\ \text{V}/\text{m}$
+    en: It is $8\ \text{V}/\text{m}$
+  porque:
+    es: El campo depende de cómo cambia el potencial.
+    en: The field depends on how the potential changes.
+- texto:
+    es: Es uniforme, pero no cero
+    en: It is uniform, but not zero
+  porque:
+    es: En un campo uniforme el potencial baja.
+    en: In a uniform field the potential falls.
+- texto:
+    es: Vale cero
+    en: It is zero
+  correcta: true
+  porque:
+    es: El potencial no cambia, y su derivada es cero.
+    en: The potential does not change, and its derivative is zero.
+pistas:
+- es: Si mueves una carga por la zona, ¿hace trabajo el campo?
+  en: If you move a charge around the region, does the field do work?
+- es: $E_x = -dV/dx$.
+  en: $E_x = -dV/dx$.
+explicacion:
+  es: 'Sin diferencias de potencial no hay fuerza: el campo es cero. Es lo que pasa dentro de una esfera
+    hueca cargada ([[campo-y-potencial|campo y potencial]]).'
+  en: 'With no potential differences there is no force: the field is zero. That is what happens inside
+    a charged hollow sphere ([[campo-y-potencial|field and potential]]).'

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencial-de-una-carga-puntual
+- campo-de-una-carga-puntual
+enunciado:
+  es: A cierta distancia de una carga puntual positiva, el potencial es de $180\ \text{V}$ y el campo,
+    de $600\ \text{V}/\text{m}$. ¿A qué distancia está?
+  en: At a certain distance from a positive point charge, the potential is $180\ \text{V}$ and the field,
+    $600\ \text{V}/\text{m}$. What is the distance?
+respuesta: 30 cm
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Escribe las dos fórmulas y compáralas.
+  en: Write both formulas and compare them.
+- es: 'Divide una entre la otra: la carga se va.'
+  en: 'Divide one by the other: the charge cancels.'
+explicacion:
+  es: $\dfrac{V}{E} = \dfrac{K Q / r}{K Q / r^2} = r$, así que $r = \dfrac{180\ \text{V}}{600\ \text{V}/\text{m}}
+    = 0{,}3\ \text{m}$ ([[potencial-de-una-carga-puntual|potencial de una carga]]).
+  en: $\dfrac{V}{E} = \dfrac{K Q / r}{K Q / r^2} = r$, so $r = \dfrac{180\ \text{V}}{600\ \text{V}/\text{m}}
+    = 0{,}3\ \text{m}$ ([[potencial-de-una-carga-puntual|potential of a charge]]).

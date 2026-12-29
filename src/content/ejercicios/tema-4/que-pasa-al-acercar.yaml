@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-potencial-electrica
+enunciado:
+  es: Acercas dos cargas positivas. ¿Qué le pasa a su energía potencial?
+  en: You bring two positive charges closer. What happens to their potential energy?
+opciones:
+- texto:
+    es: Aumenta, porque hay que empujarlas
+    en: It grows, because they must be pushed
+  correcta: true
+  porque:
+    es: El trabajo que haces se guarda en la pareja.
+    en: The work you do is stored in the pair.
+- texto:
+    es: No cambia, porque la carga es la misma
+    en: It does not change, because the charge is the same
+  porque:
+    es: También cuenta la distancia.
+    en: Distance counts too.
+- texto:
+    es: Baja, porque están más cerca
+    en: It falls, because they are closer
+  porque:
+    es: '$r$ está en el denominador: al bajar, $U$ sube.'
+    en: '$r$ is in the denominator: as it falls, $U$ rises.'
+- texto:
+    es: Se vuelve negativa
+    en: It becomes negative
+  porque:
+    es: El producto de dos positivas es positivo.
+    en: The product of two positives is positive.
+pistas:
+- es: Mira qué pasa con $U = K q_1 q_2/r$ al bajar $r$.
+  en: See what happens to $U = K q_1 q_2/r$ as $r$ falls.
+explicacion:
+  es: Se repelen, así que juntarlas cuesta trabajo, y ese trabajo queda como [[energia-potencial-electrica|energía
+    potencial]].
+  en: They repel, so bringing them together takes work, and that work stays as [[energia-potencial-electrica|potential
+    energy]].

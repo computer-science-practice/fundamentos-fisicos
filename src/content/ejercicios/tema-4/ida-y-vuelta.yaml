@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- trabajo-del-campo
+enunciado:
+  es: Una carga recorre un camino cerrado cerca de otra fija y vuelve al punto de partida. ¿Qué trabajo
+    ha hecho el campo en total?
+  en: A charge follows a closed path near a fixed one and returns to its starting point. How much work
+    has the field done in total?
+opciones:
+- texto:
+    es: Depende de lo cerca que haya pasado
+    en: It depends on how close it passed
+  porque:
+    es: También se compensa al volver.
+    en: That also cancels on the way back.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Acaba con la misma energía potencial con la que empezó.
+    en: It ends with the same potential energy it started with.
+- texto:
+    es: Positivo, si la carga es positiva
+    en: Positive, if the charge is positive
+  porque:
+    es: Lo que gana en un tramo lo pierde en otro.
+    en: What it gains on one stretch it loses on another.
+- texto:
+    es: Depende de lo largo que sea el camino
+    en: It depends on how long the path is
+  porque:
+    es: El camino no cuenta.
+    en: The path does not count.
+pistas:
+- es: ¿Cuánto vale $V_A - V_B$ si $A$ y $B$ son el mismo punto?
+  en: What is $V_A - V_B$ if $A$ and $B$ are the same point?
+- es: Por eso el campo es conservativo.
+  en: That is why the field is conservative.
+explicacion:
+  es: '$W = q\,(V_A - V_A) = 0$: el campo eléctrico es [[trabajo-del-campo|conservativo]].'
+  en: '$W = q\,(V_A - V_A) = 0$: the electric field is [[trabajo-del-campo|conservative]].'

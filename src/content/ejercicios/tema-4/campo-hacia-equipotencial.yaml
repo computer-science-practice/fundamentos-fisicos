@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- superficie-equipotencial
+- campo-y-potencial
+enunciado:
+  es: Dos planos equipotenciales, de $20\ \text{V}$ y $5\ \text{V}$, están a $3\ \text{cm}$ (el de $20\
+    \text{V}$, a la izquierda). ¿Cómo es el campo entre ellos, si es uniforme?
+  en: Two equipotential planes, at $20\ \text{V}$ and $5\ \text{V}$, are $3\ \text{cm}$ apart (the $20\
+    \text{V}$ one on the left). What is the field between them, if it is uniform?
+opciones:
+- texto:
+    es: De $500\ \text{V}/\text{m}$, hacia la izquierda
+    en: $500\ \text{V}/\text{m}$, to the left
+  porque:
+    es: El campo va hacia donde baja el potencial.
+    en: The field points to where the potential falls.
+- texto:
+    es: De $500\ \text{V}/\text{m}$, hacia la derecha
+    en: $500\ \text{V}/\text{m}$, to the right
+  correcta: true
+  porque:
+    es: $\frac{20 - 5}{0{,}03} = 500$, y va de alto a bajo.
+    en: $\frac{20 - 5}{0{,}03} = 500$, going from high to low.
+- texto:
+    es: De $833\ \text{V}/\text{m}$, hacia la derecha
+    en: $833\ \text{V}/\text{m}$, to the right
+  porque:
+    es: Hay que restar los potenciales, no sumarlos.
+    en: The potentials must be subtracted, not added.
+- texto:
+    es: De $5\ \text{V}/\text{m}$, hacia la derecha
+    en: $5\ \text{V}/\text{m}$, to the right
+  porque:
+    es: Los centímetros se pasan a metros.
+    en: Centimetres must be converted to metres.
+pistas:
+- es: ¿Cuánto cambia el potencial y en qué distancia?
+  en: How much does the potential change, and over what distance?
+- es: Va de $20\ \text{V}$ hacia $5\ \text{V}$.
+  en: It goes from $20\ \text{V}$ towards $5\ \text{V}$.
+explicacion:
+  es: $E = \dfrac{20\ \text{V} - 5\ \text{V}}{0{,}03\ \text{m}} = 500\ \text{V}/\text{m}$, hacia el de
+    menos potencial ([[campo-y-potencial|campo y potencial]]).
+  en: $E = \dfrac{20\ \text{V} - 5\ \text{V}}{0{,}03\ \text{m}} = 500\ \text{V}/\text{m}$, towards the
+    lower potential ([[campo-y-potencial|field and potential]]).

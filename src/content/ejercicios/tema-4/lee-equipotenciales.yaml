@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- superficie-equipotencial
+- campo-y-potencial
+enunciado:
+  es: En un mapa de equipotenciales, las curvas de $10\ \text{V}$, $20\ \text{V}$ y $30\ \text{V}$ están
+    muy juntas a la izquierda y separadas a la derecha. ¿Dónde es mayor el campo?
+  en: On a map of equipotentials, the $10\ \text{V}$, $20\ \text{V}$ and $30\ \text{V}$ curves are very
+    close on the left and far apart on the right. Where is the field larger?
+opciones:
+- texto:
+    es: A la izquierda
+    en: On the left
+  correcta: true
+  porque:
+    es: El potencial cambia lo mismo en menos distancia.
+    en: The potential changes by the same amount in less distance.
+- texto:
+    es: A la derecha
+    en: On the right
+  porque:
+    es: Allí el potencial cambia más despacio.
+    en: There the potential changes more slowly.
+- texto:
+    es: Igual, porque los saltos son iguales
+    en: The same, because the steps are equal
+  porque:
+    es: Falta tener en cuenta la distancia.
+    en: The distance has not been taken into account.
+- texto:
+    es: Donde está la de $30\ \text{V}$
+    en: Where the $30\ \text{V}$ one is
+  porque:
+    es: No importa el valor, sino cómo cambia.
+    en: The value does not matter, only how it changes.
+pistas:
+- es: 'Piensa en un mapa de montaña: ¿dónde hay más cuesta?'
+  en: 'Think of a mountain map: where is it steeper?'
+- es: '$E = V/d$: el mismo salto en menos distancia.'
+  en: '$E = V/d$: the same step in less distance.'
+explicacion:
+  es: Curvas juntas quieren decir cuesta empinada, o sea, más campo ([[superficie-equipotencial|equipotenciales]]).
+  en: Close curves mean a steep slope, that is, more field ([[superficie-equipotencial|equipotentials]]).

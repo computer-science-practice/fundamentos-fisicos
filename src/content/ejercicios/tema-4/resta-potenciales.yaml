@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- diferencia-de-potencial
+enunciado:
+  es: El punto $A$ está a $-3\ \text{V}$ y el $B$, a $9\ \text{V}$. ¿Cuánto vale $V_{AB}$?
+  en: Point $A$ is at $-3\ \text{V}$ and point $B$, at $9\ \text{V}$. What is $V_{AB}$?
+respuesta: -12 V
+etiqueta:
+  es: $V_{AB} =$
+  en: $V_{AB} =$
+pistas:
+- es: $V_{AB} = V_A - V_B$.
+  en: $V_{AB} = V_A - V_B$.
+explicacion:
+  es: $V_{AB} = -3\ \text{V} - 9\ \text{V} = -12\ \text{V}$. Es negativo porque $A$ está más bajo ([[diferencia-de-potencial|diferencia
+    de potencial]]).
+  en: $V_{AB} = -3\ \text{V} - 9\ \text{V} = -12\ \text{V}$. It is negative because $A$ is lower ([[diferencia-de-potencial|potential
+    difference]]).

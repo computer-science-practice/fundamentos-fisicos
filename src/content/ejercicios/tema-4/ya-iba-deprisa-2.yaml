@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-energia
+enunciado:
+  es: Un electrón que va a $5 \cdot 10^{6}\ \text{m}/\text{s}$ cruza una tensión de $200\ \text{V}$ que
+    lo acelera. ¿A qué velocidad sale? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\
+    \text{kg}$)
+  en: An electron moving at $5 \cdot 10^{6}\ \text{m}/\text{s}$ crosses a voltage of $200\ \text{V}$ that
+    speeds it up. What speed does it leave with? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot
+    10^{-31}\ \text{kg}$)
+respuesta: 9,76·10^6 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: 'No parte parado: ya tenía energía cinética.'
+  en: 'It does not start at rest: it already had kinetic energy.'
+- es: Suma energías, no velocidades.
+  en: Add energies, not speeds.
+explicacion:
+  es: '$\frac{1}{2}\ \text{m} v^2 = \frac{1}{2}\ \text{m} v_0^2 + |q| V$. Al principio tiene $1{,}14 \cdot
+    10^{-17}\ \text{J}$ y gana $3{,}2 \cdot 10^{-17}\ \text{J}$: en total $4{,}34 \cdot 10^{-17}\ \text{J}$,
+    que son $v \approx 9{,}76 \cdot 10^{6}\ \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservación
+    de la energía]]).'
+  en: '$\frac{1}{2}\ \text{m} v^2 = \frac{1}{2}\ \text{m} v_0^2 + |q| V$. At the start it has $1{,}14
+    \cdot 10^{-17}\ \text{J}$ and it gains $3{,}2 \cdot 10^{-17}\ \text{J}$: in total $4{,}34 \cdot 10^{-17}\
+    \text{J}$, which gives $v \approx 9{,}76 \cdot 10^{6}\ \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservation
+    of energy]]).'

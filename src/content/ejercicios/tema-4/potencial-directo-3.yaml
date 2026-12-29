@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencial-de-una-carga-puntual
+enunciado:
+  es: ¿Qué potencial crea una carga de $3\ \text{nC}$ a $6\ \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+  en: What potential does a charge of $3\ \text{nC}$ create at $6\ \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+respuesta: 450 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: El signo de la carga sí se pone, y la distancia no va al cuadrado.
+  en: The sign of the charge does go in, and the distance is not squared.
+explicacion:
+  es: $V = K\,\dfrac{Q}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{3 \cdot 10^{-9}\
+    \text{C}}{0{,}06\ \text{m}} = 450\ \text{V}$ ([[potencial-de-una-carga-puntual|potencial de una carga]]).
+  en: $V = K\,\dfrac{Q}{r} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{3 \cdot 10^{-9}\
+    \text{C}}{0{,}06\ \text{m}} = 450\ \text{V}$ ([[potencial-de-una-carga-puntual|potential of a charge]]).

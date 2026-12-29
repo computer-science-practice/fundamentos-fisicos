@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- potencial-de-una-carga-puntual
+- dipolo-electrico
+enunciado:
+  es: En el punto medio entre $+q$ y $-q$, ¿cómo son el campo y el potencial?
+  en: At the midpoint between $+q$ and $-q$, what are the field and the potential like?
+opciones:
+- texto:
+    es: Ninguno es cero
+    en: Neither is zero
+  porque:
+    es: $K q/r - K q/r = 0$.
+    en: $K q/r - K q/r = 0$.
+- texto:
+    es: El potencial es cero y el campo no
+    en: The potential is zero and the field is not
+  correcta: true
+  porque:
+    es: Los números se compensan; los vectores van hacia el mismo lado.
+    en: The numbers cancel; the vectors point the same way.
+- texto:
+    es: Los dos son cero
+    en: Both are zero
+  porque:
+    es: Los dos campos van hacia la negativa y se suman.
+    en: Both fields point to the negative one and add up.
+- texto:
+    es: El campo es cero y el potencial no
+    en: The field is zero and the potential is not
+  porque:
+    es: Eso pasa entre dos cargas iguales.
+    en: That happens between two equal charges.
+pistas:
+- es: Suma los potenciales con su signo.
+  en: Add the potentials with their signs.
+- es: Dibuja los dos campos en ese punto.
+  en: Draw both fields at that point.
+explicacion:
+  es: $V = K\,\dfrac{q}{r} - K\,\dfrac{q}{r} = 0$, pero los campos apuntan los dos hacia la carga negativa
+    ([[potencial-de-una-carga-puntual|potencial de una carga]]).
+  en: $V = K\,\dfrac{q}{r} - K\,\dfrac{q}{r} = 0$, but both fields point to the negative charge ([[potencial-de-una-carga-puntual|potential
+    of a charge]]).

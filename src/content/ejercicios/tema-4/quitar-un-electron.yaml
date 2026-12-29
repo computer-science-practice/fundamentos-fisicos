@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-potencial-electrica
+- electronvoltio
+enunciado:
+  es: En un modelo sencillo del átomo de hidrógeno, el electrón está a $5{,}3 \cdot 10^{-11}\ \text{m}$
+    del protón. ¿Cuánto vale la energía potencial, en electronvoltios? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$; $e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: In a simple model of the hydrogen atom, the electron is $5{,}3 \cdot 10^{-11}\ \text{m}$ from the
+    proton. What is the potential energy, in electronvolts? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$;
+    $e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+respuesta: -27,2 eV
+etiqueta:
+  es: $U =$
+  en: $U =$
+pide: eV
+pistas:
+- es: $U = K\,\dfrac{q_1 q_2}{r}$, con los signos.
+  en: $U = K\,\dfrac{q_1 q_2}{r}$, with the signs.
+- es: Para pasar a electronvoltios, divide entre $1{,}6 \cdot 10^{-19}$.
+  en: To convert to electronvolts, divide by $1{,}6 \cdot 10^{-19}$.
+explicacion:
+  es: '$U = -\dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot (1{,}6 \cdot 10^{-19}\ \text{C})^2}{5{,}3
+    \cdot 10^{-11}\ \text{m}} \approx -4{,}35 \cdot 10^{-18}\ \text{J}$, es decir, $-27{,}2\ \text{eV}$.
+    Es negativa: el electrón está atrapado ([[energia-potencial-electrica|energía potencial]]).'
+  en: '$U = -\dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot (1{,}6 \cdot 10^{-19}\ \text{C})^2}{5{,}3
+    \cdot 10^{-11}\ \text{m}} \approx -4{,}35 \cdot 10^{-18}\ \text{J}$, that is, $-27{,}2\ \text{eV}$.
+    It is negative: the electron is trapped ([[energia-potencial-electrica|potential energy]]).'

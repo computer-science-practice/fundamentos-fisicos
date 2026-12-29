@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: El aire seco deja saltar una chispa cuando el campo llega a unos $3 \cdot 10^6\ \text{V}/\text{m}$.
+    ¿Qué tensión hace falta para que salte entre dos puntas a $2\ \text{mm}$? (Toma el campo como uniforme).
+  en: Dry air lets a spark through when the field reaches about $3 \cdot 10^6\ \text{V}/\text{m}$. What
+    voltage is needed for a spark to jump between two tips $2\ \text{mm}$ apart? (Treat the field as uniform.)
+respuesta: 6 kV
+pistas:
+- es: Con el campo uniforme, $V = E\,d$.
+  en: With a uniform field, $V = E\,d$.
+- es: Pasa los milímetros a metros.
+  en: Convert the millimetres to metres.
+explicacion:
+  es: $V = 3 \cdot 10^6\ \text{V}/\text{m} \cdot 2 \cdot 10^{-3}\ \text{m} = 6000\ \text{V}$. Por eso
+    un calambre de una puerta son miles de voltios, con muy poca carga ([[campo-y-potencial|campo y potencial]]).
+  en: $V = 3 \cdot 10^6\ \text{V}/\text{m} \cdot 2 \cdot 10^{-3}\ \text{m} = 6000\ \text{V}$. That is
+    why a shock from a door is thousands of volts, with very little charge ([[campo-y-potencial|field
+    and potential]]).

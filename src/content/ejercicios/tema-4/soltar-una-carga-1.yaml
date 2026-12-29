@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-energia
+- energia-potencial-electrica
+enunciado:
+  es: Una bolita de $4\ \text{g}$ con $2\ \mu \text{C}$ se suelta a $30\ \text{cm}$ de una carga fija
+    de $5\ \mu \text{C}$. ¿Qué velocidad lleva cuando está muy lejos? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+  en: A ball of $4\ \text{g}$ with $2\ \mu \text{C}$ is released $30\ \text{cm}$ from a fixed charge of
+    $5\ \mu \text{C}$. What speed does it have when it is very far away? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+respuesta: 12,2 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: 'La fuerza cambia por el camino: usa la energía, no la aceleración.'
+  en: 'The force changes along the way: use energy, not acceleration.'
+- es: 'Muy lejos la energía potencial es cero: toda se ha vuelto cinética.'
+  en: 'Very far away the potential energy is zero: all of it has become kinetic.'
+explicacion:
+  es: '$U = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{2 \cdot 10^{-6}\ \text{C} \cdot
+    5 \cdot 10^{-6}\ \text{C}}{0{,}3\ \text{m}} = 0{,}3\ \text{J}$. Toda pasa a cinética: $v = \sqrt{\dfrac{2
+    \cdot 0{,}3\ \text{J}}{0{,}004\ \text{kg}}} \approx 12{,}2\ \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservación
+    de la energía]]).'
+  en: '$U = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{2 \cdot 10^{-6}\ \text{C} \cdot
+    5 \cdot 10^{-6}\ \text{C}}{0{,}3\ \text{m}} = 0{,}3\ \text{J}$. It all becomes kinetic: $v = \sqrt{\dfrac{2
+    \cdot 0{,}3\ \text{J}}{0{,}004\ \text{kg}}} \approx 12{,}2\ \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservation
+    of energy]]).'

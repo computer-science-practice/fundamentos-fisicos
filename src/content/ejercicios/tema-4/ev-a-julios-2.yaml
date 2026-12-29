@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- electronvoltio
+enunciado:
+  es: ¿Cuántos julios son $1{,}1\ \text{eV}$?
+  en: How many joules are $1{,}1\ \text{eV}$?
+respuesta: 1,76·10^-19 J
+pide: J
+pistas:
+- es: $1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}$.
+  en: $1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}$.
+explicacion:
+  es: $1{,}1 \cdot 1{,}6 \cdot 10^{-19}\ \text{J} = 1{,}76 \cdot 10^{-19}\ \text{J}$ ([[electronvoltio|electronvoltio]]).
+  en: $1{,}1 \cdot 1{,}6 \cdot 10^{-19}\ \text{J} = 1{,}76 \cdot 10^{-19}\ \text{J}$ ([[electronvoltio|electronvolt]]).

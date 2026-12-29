@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- energia-de-varias-cargas
+enunciado:
+  es: ¿Cuántas parejas hay que contar para hallar la energía de cuatro cargas?
+  en: How many pairs must be counted to find the energy of four charges?
+respuesta:
+  valor: '6'
+pistas:
+- es: Cuenta con quién hace pareja cada una, sin repetir.
+  en: Count who each one pairs with, without repeating.
+explicacion:
+  es: '1-2, 1-3, 1-4, 2-3, 2-4 y 3-4: seis ([[energia-de-varias-cargas|varias cargas]]).'
+  en: '1-2, 1-3, 1-4, 2-3, 2-4 and 3-4: six ([[energia-de-varias-cargas|several charges]]).'

@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- trabajo-del-campo
+enunciado:
+  es: Una carga va de $A$ a $B$ en línea recta y el campo hace $6\ \text{mJ}$. Otra igual va dando un
+    rodeo del doble de largo. ¿Qué trabajo hace el campo?
+  en: A charge goes from $A$ to $B$ in a straight line and the field does $6\ \text{mJ}$. An equal one
+    goes by a detour twice as long. How much work does the field do?
+respuesta: 6 mJ
+pistas:
+- es: ¿De qué depende $q\,(V_A - V_B)$?
+  en: What does $q\,(V_A - V_B)$ depend on?
+explicacion:
+  es: 'El mismo: solo cuentan el principio y el final ([[trabajo-del-campo|trabajo del campo]]).'
+  en: 'The same: only the start and the end count ([[trabajo-del-campo|work of the field]]).'

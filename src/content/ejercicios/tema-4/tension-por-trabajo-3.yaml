@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- trabajo-del-campo
+- diferencia-de-potencial
+enunciado:
+  es: El campo hace un trabajo de $4{,}5\ \text{nJ}$ al llevar una carga de $-0{,}9\ \text{nC}$ de $A$
+    a $B$. ¿Cuánto vale $V_A - V_B$?
+  en: The field does a work of $4{,}5\ \text{nJ}$ when taking a charge of $-0{,}9\ \text{nC}$ from $A$
+    to $B$. What is $V_A - V_B$?
+respuesta: -5 V
+etiqueta:
+  es: $V_{AB} =$
+  en: $V_{AB} =$
+pistas:
+- es: Despeja en $W = q\,(V_A - V_B)$.
+  en: Solve $W = q\,(V_A - V_B)$.
+- es: Pon la carga y el trabajo con su signo.
+  en: Use the charge and the work with their signs.
+explicacion:
+  es: $V_A - V_B = \dfrac{W}{q} = \dfrac{4{,}5 \cdot 10^{-9}\ \text{J}}{-9 \cdot 10^{-10}\ \text{C}} =
+    -5\ \text{V}$ ([[trabajo-del-campo|trabajo del campo]]).
+  en: $V_A - V_B = \dfrac{W}{q} = \dfrac{4{,}5 \cdot 10^{-9}\ \text{J}}{-9 \cdot 10^{-10}\ \text{C}} =
+    -5\ \text{V}$ ([[trabajo-del-campo|work of the field]]).

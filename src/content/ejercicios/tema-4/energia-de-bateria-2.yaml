@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencial-electrico
+enunciado:
+  es: La batería de un mando es de $600\ \text{mAh}$ y $1{,}2\ \text{V}$. ¿Cuánta energía guarda?
+  en: The battery of a remote control is rated $600\ \text{mAh}$ and $1{,}2\ \text{V}$. How much energy
+    does it store?
+respuesta: 2,59 kJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Pasa primero los miliamperios hora a culombios.
+  en: First convert the milliampere hours to coulombs.
+- es: Cada culombio se lleva tantos julios como voltios tiene la batería.
+  en: Each coulomb takes as many joules as the battery has volts.
+explicacion:
+  es: $q = 600 \cdot 10^{-3}\ \text{A} \cdot 3600\ \text{s} = 2160\ \text{C}$, y $U = q\,V = 2160\ \text{C}
+    \cdot 1{,}2\ \text{V} \approx 2{,}59\ \text{kJ}$ ([[potencial-electrico|potencial]]).
+  en: $q = 600 \cdot 10^{-3}\ \text{A} \cdot 3600\ \text{s} = 2160\ \text{C}$, and $U = q\,V = 2160\ \text{C}
+    \cdot 1{,}2\ \text{V} \approx 2{,}59\ \text{kJ}$ ([[potencial-electrico|potential]]).

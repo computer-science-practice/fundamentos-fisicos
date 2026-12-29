@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: El potencial a lo largo del eje $x$ es $V = 40 x^3$ (en voltios, con $x$ en metros). ¿Cuánto vale
+    $E_x$ en $x = 0{,}2\ \text{m}$?
+  en: The potential along the $x$ axis is $V = 40 x^3$ (in volts, with $x$ in metres). What is $E_x$ at
+    $x = 0{,}2\ \text{m}$?
+respuesta: -4,8 V/m
+etiqueta:
+  es: $E_x =$
+  en: $E_x =$
+pistas:
+- es: El campo es la derivada del potencial, con un menos.
+  en: The field is the derivative of the potential, with a minus sign.
+- es: Deriva y sustituye.
+  en: Differentiate and substitute.
+explicacion:
+  es: '$E_x = -\dfrac{dV}{dx} = -120 x^2$. En $x = 0{,}2$ vale $-4{,}8\ \text{V}/\text{m}$: apunta hacia
+    la izquierda, donde el potencial es menor ([[campo-y-potencial|campo y potencial]]).'
+  en: '$E_x = -\dfrac{dV}{dx} = -120 x^2$. At $x = 0{,}2$ it is $-4{,}8\ \text{V}/\text{m}$: it points
+    left, where the potential is lower ([[campo-y-potencial|field and potential]]).'

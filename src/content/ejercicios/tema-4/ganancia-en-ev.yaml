@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- electronvoltio
+enunciado:
+  es: Un electrón parte parado y cruza $250\ \text{V}$. ¿Qué energía gana, en electronvoltios?
+  en: An electron starts at rest and crosses $250\ \text{V}$. How much energy does it gain, in electronvolts?
+respuesta: 250 eV
+pistas:
+- es: Un electronvoltio por cada voltio.
+  en: One electronvolt for each volt.
+explicacion:
+  es: Por la definición de [[electronvoltio|electronvoltio]], $250\ \text{eV}$.
+  en: By the definition of the [[electronvoltio|electronvolt]], $250\ \text{eV}$.

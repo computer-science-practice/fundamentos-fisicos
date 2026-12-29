@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: En un campo uniforme de $400\ \text{V}/\text{m}$ hay un punto a $50\ \text{V}$. ¿Qué potencial hay
+    $5\ \text{cm}$ más allá, a favor del campo?
+  en: In a uniform field of $400\ \text{V}/\text{m}$ there is a point at $50\ \text{V}$. What is the potential
+    $5\ \text{cm}$ further on, along the field?
+respuesta: 30 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Yendo a favor del campo, ¿el potencial sube o baja?
+  en: Going along the field, does the potential rise or fall?
+- es: El cambio es $E\,d$.
+  en: The change is $E\,d$.
+explicacion:
+  es: 'Baja $E\,d = 400\ \text{V}/\text{m} \cdot 0{,}05\ \text{m} = 20\ \text{V}$: queda en $50\ \text{V}
+    - 20\ \text{V} = 30\ \text{V}$ ([[campo-y-potencial|campo y potencial]]).'
+  en: 'It falls by $E\,d = 400\ \text{V}/\text{m} \cdot 0{,}05\ \text{m} = 20\ \text{V}$: it becomes $50\
+    \text{V} - 20\ \text{V} = 30\ \text{V}$ ([[campo-y-potencial|field and potential]]).'

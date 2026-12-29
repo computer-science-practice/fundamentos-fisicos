@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- superficie-equipotencial
+- campo-de-un-hilo
+enunciado:
+  es: ¿Qué forma tienen las superficies equipotenciales de un hilo recto y muy largo con carga?
+  en: What shape are the equipotential surfaces of a straight, very long charged wire?
+opciones:
+- texto:
+    es: Cilindros con el hilo de eje
+    en: Cylinders with the wire as their axis
+  correcta: true
+  porque:
+    es: Son perpendiculares al campo, que sale recto del hilo.
+    en: They are perpendicular to the field, which leaves the wire at right angles.
+- texto:
+    es: Planos que contienen el hilo
+    en: Planes containing the wire
+  porque:
+    es: El campo está dentro de esos planos.
+    en: The field lies inside those planes.
+- texto:
+    es: Esferas con el centro en el hilo
+    en: Spheres centred on the wire
+  porque:
+    es: Esas son las de una carga puntual.
+    en: Those are the ones of a point charge.
+- texto:
+    es: Planos perpendiculares al hilo
+    en: Planes perpendicular to the wire
+  porque:
+    es: 'El campo va a lo largo de esos planos: cambiaría el potencial.'
+    en: 'The field goes along those planes: the potential would change.'
+pistas:
+- es: Tienen que ser perpendiculares a las líneas de campo.
+  en: They must be perpendicular to the field lines.
+- es: ¿Qué puntos están a la misma distancia del hilo?
+  en: Which points are at the same distance from the wire?
+explicacion:
+  es: El potencial solo depende de la distancia al hilo, y los puntos a la misma distancia forman un cilindro
+    ([[superficie-equipotencial|equipotenciales]]).
+  en: The potential only depends on the distance to the wire, and points at the same distance form a cylinder
+    ([[superficie-equipotencial|equipotentials]]).

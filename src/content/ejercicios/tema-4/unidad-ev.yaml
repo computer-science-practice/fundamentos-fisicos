@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- electronvoltio
+enunciado:
+  es: ¿De qué es unidad el electronvoltio?
+  en: What is the electronvolt a unit of?
+opciones:
+- texto:
+    es: De potencial
+    en: Of potential
+  porque:
+    es: Esa es el voltio.
+    en: That is the volt.
+- texto:
+    es: De carga
+    en: Of charge
+  porque:
+    es: Esa es el culombio.
+    en: That is the coulomb.
+- texto:
+    es: De energía
+    en: Of energy
+  correcta: true
+  porque:
+    es: 'Es una carga por un voltaje: julios.'
+    en: 'It is a charge times a voltage: joules.'
+- texto:
+    es: De campo eléctrico
+    en: Of electric field
+  porque:
+    es: Esa es el voltio por metro.
+    en: That is the volt per metre.
+pistas:
+- es: $U = q\,V$.
+  en: $U = q\,V$.
+explicacion:
+  es: Es la [[electronvoltio|energía]] que gana un electrón al cruzar un voltio.
+  en: It is the [[electronvoltio|energy]] an electron gains when crossing one volt.

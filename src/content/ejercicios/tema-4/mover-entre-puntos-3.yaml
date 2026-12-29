@@ -1,0 +1,60 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- trabajo-del-campo
+- potencial-de-una-carga-puntual
+enunciado:
+  es: $q_1 = 5\ \text{nC}$ y $q_2 = -5\ \text{nC}$ están a $40\ \text{cm}$. En la recta que las une, $A$
+    está a $10\ \text{cm}$ de $q_1$ y $B$, a $10\ \text{cm}$ de $q_2$, los dos entre ellas. ¿Qué trabajo
+    hace el campo al llevar $2\ \mu \text{C}$ de $A$ a $B$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: $q_1 = 5\ \text{nC}$ and $q_2 = -5\ \text{nC}$ are $40\ \text{cm}$ apart. On the line joining them,
+    $A$ is $10\ \text{cm}$ from $q_1$ and $B$, $10\ \text{cm}$ from $q_2$, both between them. How much
+    work does the field do in taking $2\ \mu \text{C}$ from $A$ to $B$? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: q1 a la izquierda y q2 a la derecha. Entre ellas, A está cerca de q1 y B, cerca de q2|q1
+      on the left and q2 on the right. Between them, A is close to q1 and B, close to q2
+    x:
+    - -0.7
+    - 5.5
+    y:
+    - -0.9
+    - 0.9
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 5
+      nombre: q_1
+      lado: s
+    - en:
+      - 4.8
+      - 0
+      q: -5
+      nombre: q_2
+      lado: s
+    puntos:
+    - en:
+      - 1.2
+      - 0
+      nombre: A
+    - en:
+      - 3.6
+      - 0
+      nombre: B
+respuesta: 1,2 mJ
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Halla el potencial en cada punto, sumando los de las dos cargas.
+  en: Find the potential at each point, adding those of both charges.
+- es: $A$ está a $30\ \text{cm}$ de $q_2$ y $B$, a $30\ \text{cm}$ de $q_1$.
+  en: $A$ is $30\ \text{cm}$ from $q_2$ and $B$, $30\ \text{cm}$ from $q_1$.
+explicacion:
+  es: $V_A = 300\ \text{V}$ y $V_B = -300\ \text{V}$. $W = q (V_A - V_B) = (2 \cdot 10^{-6}\ \text{C})
+    \cdot (300\ \text{V} - (-300\ \text{V})) = 1{,}2\ \text{mJ}$ ([[trabajo-del-campo|trabajo del campo]]).
+  en: $V_A = 300\ \text{V}$ and $V_B = -300\ \text{V}$. $W = q (V_A - V_B) = (2 \cdot 10^{-6}\ \text{C})
+    \cdot (300\ \text{V} - (-300\ \text{V})) = 1{,}2\ \text{mJ}$ ([[trabajo-del-campo|work of the field]]).

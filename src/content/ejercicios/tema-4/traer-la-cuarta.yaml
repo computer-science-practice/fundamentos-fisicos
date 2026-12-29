@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- trabajo-del-campo
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Tres cargas de $1\ \text{nC}$ están en tres vértices de un cuadrado de $10\ \text{cm}$ de lado.
+    ¿Qué trabajo cuesta traer otra igual desde muy lejos hasta el cuarto vértice? ($K = 9 \cdot 10^9\
+    \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Three charges of $1\ \text{nC}$ are at three vertices of a square with $10\ \text{cm}$ sides. How
+    much work does it take to bring an equal one from very far away to the fourth vertex? ($K = 9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 244 nJ
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Halla el potencial en el cuarto vértice.
+  en: Find the potential at the fourth vertex.
+- es: Dos cargas están a $10\ \text{cm}$ y la otra, en la diagonal, a $14{,}1\ \text{cm}$.
+  en: Two charges are at $10\ \text{cm}$ and the other, on the diagonal, at $14{,}1\ \text{cm}$.
+explicacion:
+  es: $V = 9 \cdot \left( \dfrac{2}{0{,}1} + \dfrac{1}{0{,}1 \sqrt{2}} \right) \approx 243{,}6$ voltios,
+    y $W = q\,V = 10^{-9}\ \text{C} \cdot 243{,}6\ \text{V} \approx 244\ \text{nJ}$ ([[potencial-de-una-carga-puntual|varias
+    cargas]]).
+  en: $V = 9 \cdot \left( \dfrac{2}{0{,}1} + \dfrac{1}{0{,}1 \sqrt{2}} \right) \approx 243{,}6$ volts,
+    and $W = q\,V = 10^{-9}\ \text{C} \cdot 243{,}6\ \text{V} \approx 244\ \text{nJ}$ ([[potencial-de-una-carga-puntual|several
+    charges]]).

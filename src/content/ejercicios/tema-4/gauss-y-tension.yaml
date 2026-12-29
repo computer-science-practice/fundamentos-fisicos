@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-y-potencial
+- campo-entre-placas
+enunciado:
+  es: Dos placas con $σ = ±17{,}7\ \text{nC}/\text{m}^2$ están a $5\ \text{mm}$. ¿Qué tensión hay entre
+    ellas? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: Two plates with $σ = ±17{,}7\ \text{nC}/\text{m}^2$ are $5\ \text{mm}$ apart. What is the voltage
+    between them? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 10 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Primero el campo, con la ley de Gauss.
+  en: First the field, using Gauss's law.
+- es: $E = σ/ε_0$ y $V = E\,d$.
+  en: $E = σ/ε_0$ and $V = E\,d$.
+explicacion:
+  es: $E = \dfrac{17{,}7 \cdot 10^{-9}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 2000\ \text{V}/\text{m}$, y $V = 2000\ \text{V}/\text{m} \cdot 5 \cdot 10^{-3}\ \text{m}
+    = 10\ \text{V}$ ([[campo-entre-placas|campo entre placas]]).
+  en: $E = \dfrac{17{,}7 \cdot 10^{-9}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 2000\ \text{V}/\text{m}$, and $V = 2000\ \text{V}/\text{m} \cdot 5 \cdot 10^{-3}\ \text{m}
+    = 10\ \text{V}$ ([[campo-entre-placas|field between plates]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-y-potencial
+- campo-entre-placas
+enunciado:
+  es: Dos placas cargadas y **desconectadas** se separan hasta el doble de distancia. ¿Qué les pasa al
+    campo y a la tensión entre ellas?
+  en: Two charged, **disconnected** plates are moved to twice the distance. What happens to the field
+    and the voltage between them?
+opciones:
+- texto:
+    es: El campo sigue igual y la tensión se duplica
+    en: The field stays the same and the voltage doubles
+  correcta: true
+  porque:
+    es: $E = σ/ε_0$ no depende de la distancia; $V = E d$ sí.
+    en: $E = σ/ε_0$ does not depend on distance; $V = E d$ does.
+- texto:
+    es: Los dos siguen igual
+    en: Both stay the same
+  porque:
+    es: Hay el doble de camino con el mismo campo.
+    en: There is twice the path with the same field.
+- texto:
+    es: El campo se reduce a la mitad y la tensión sigue igual
+    en: The field is halved and the voltage stays the same
+  porque:
+    es: Eso pasaría si siguieran conectadas a una pila.
+    en: That would happen if they were still connected to a battery.
+- texto:
+    es: Los dos se reducen a la mitad
+    en: Both are halved
+  porque:
+    es: La carga de las placas no ha cambiado.
+    en: The charge on the plates has not changed.
+pistas:
+- es: Desconectadas, la carga no puede cambiar.
+  en: Disconnected, the charge cannot change.
+- es: ¿De qué depende el campo entre dos placas?
+  en: What does the field between two plates depend on?
+explicacion:
+  es: La carga no cambia, así que $E = σ/ε_0$ tampoco, y $V = E\,d$ se duplica. La energía de más la pone
+    quien las separa ([[campo-y-potencial|campo y potencial]]).
+  en: The charge does not change, so $E = σ/ε_0$ does not either, and $V = E\,d$ doubles. The extra energy
+    comes from whoever separates them ([[campo-y-potencial|field and potential]]).

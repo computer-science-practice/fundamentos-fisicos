@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- trabajo-del-campo
+enunciado:
+  es: Una carga de $6\ \mu \text{C}$ va de un punto a $0\ \text{V}$ a otro a $-9\ \text{V}$. ¿Qué trabajo
+    hace el campo?
+  en: A charge of $6\ \mu \text{C}$ goes from a point at $0\ \text{V}$ to another at $-9\ \text{V}$. How
+    much work does the field do?
+respuesta: 54 µJ
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Es el potencial del principio menos el del final.
+  en: It is the potential at the start minus that at the end.
+explicacion:
+  es: $W = q\,(V_A - V_B) = 6 \cdot 10^{-6}\ \text{C} \cdot (0\ \text{V} - (-9\ \text{V})) = 54\ \mu \text{J}$
+    ([[trabajo-del-campo|trabajo del campo]]).
+  en: $W = q\,(V_A - V_B) = 6 \cdot 10^{-6}\ \text{C} \cdot (0\ \text{V} - (-9\ \text{V})) = 54\ \mu \text{J}$
+    ([[trabajo-del-campo|work of the field]]).

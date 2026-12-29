@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencial-de-una-carga-puntual
+- campo-de-una-carga-repartida
+enunciado:
+  es: Un anillo de $5\ \text{cm}$ de radio tiene $2\ \text{nC}$ repartidos. ¿Qué potencial hay en su centro?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A ring of radius $5\ \text{cm}$ has $2\ \text{nC}$ spread over it. What is the potential at its
+    centre? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 360 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: 'Aquí no se anula nada: el potencial no tiene dirección.'
+  en: 'Nothing cancels here: potential has no direction.'
+- es: Todos los trocitos están a $5\ \text{cm}$ del centro.
+  en: All the pieces are $5\ \text{cm}$ from the centre.
+explicacion:
+  es: 'Toda la carga está a la misma distancia, así que no hace falta integrar: $V = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2 \cdot \dfrac{2 \cdot 10^{-9}\ \text{C}}{0{,}05\ \text{m}} = 360\ \text{V}$.
+    El campo sí es cero ([[potencial-de-una-carga-puntual|potencial de una carga]]).'
+  en: 'All the charge is at the same distance, so there is no need to integrate: $V = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2 \cdot \dfrac{2 \cdot 10^{-9}\ \text{C}}{0{,}05\ \text{m}} = 360\ \text{V}$.
+    The field, however, is zero ([[potencial-de-una-carga-puntual|potential of a charge]]).'

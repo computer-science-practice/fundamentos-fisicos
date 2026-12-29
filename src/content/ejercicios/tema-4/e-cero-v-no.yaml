@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-y-potencial
+- potencial-de-una-carga-puntual
+enunciado:
+  es: ¿Cuál de estas afirmaciones es verdadera?
+  en: Which of these statements is true?
+opciones:
+- texto:
+    es: Donde el potencial es máximo, el campo también
+    en: Where the potential is highest, so is the field
+  porque:
+    es: En un máximo la derivada es cero.
+    en: At a maximum the derivative is zero.
+- texto:
+    es: Puede haber campo donde el potencial es cero
+    en: There can be a field where the potential is zero
+  correcta: true
+  porque:
+    es: En medio de un dipolo pasa eso.
+    en: That happens halfway along a dipole.
+- texto:
+    es: Si el campo es cero en un punto, el potencial también
+    en: If the field is zero at a point, so is the potential
+  porque:
+    es: Entre dos cargas iguales, el campo es cero y el potencial no.
+    en: Between two equal charges, the field is zero and the potential is not.
+- texto:
+    es: El potencial de dos cargas negativas puede ser cero en medio
+    en: The potential of two negative charges can be zero in between
+  porque:
+    es: 'Los dos son negativos: se suman.'
+    en: 'Both are negative: they add up.'
+pistas:
+- es: El campo es cómo cambia el potencial, no cuánto vale.
+  en: The field is how the potential changes, not its value.
+- es: Busca un ejemplo que rompa cada una.
+  en: Look for an example that breaks each one.
+explicacion:
+  es: El valor del potencial depende de dónde se ponga el cero; el campo, no ([[campo-y-potencial|campo
+    y potencial]]).
+  en: The value of the potential depends on where the zero is placed; the field does not ([[campo-y-potencial|field
+    and potential]]).

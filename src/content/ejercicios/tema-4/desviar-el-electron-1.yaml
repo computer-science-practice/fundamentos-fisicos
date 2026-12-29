@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-energia
+- carga-en-un-campo-uniforme
+enunciado:
+  es: Un electrón acelerado con $800\ \text{V}$ entra entre dos placas de $4\ \text{cm}$ de largo, separadas
+    $5\ \text{mm}$ y con $40\ \text{V}$ entre ellas. ¿Cuánto se ha desviado al salir? ($e = 1{,}6 \cdot
+    10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+  en: An electron accelerated through $800\ \text{V}$ enters between two plates $4\ \text{cm}$ long, $5\
+    \text{mm}$ apart and with $40\ \text{V}$ between them. How far has it been deflected when it leaves?
+    ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+respuesta: 4 mm
+etiqueta:
+  es: $y =$
+  en: $y =$
+tolerancia: 0.02
+pistas:
+- es: 'Tres pasos: la velocidad de entrada, el tiempo dentro y la caída hacia un lado.'
+  en: 'Three steps: the entry speed, the time inside and the fall to one side.'
+- es: $v = \sqrt{2 e V/m}$, $t = L/v$ y $y = \frac{1}{2} \dfrac{e E}{m} t^2$, con $E = 40\ \text{V}/d$.
+  en: $v = \sqrt{2 e V/m}$, $t = L/v$ and $y = \frac{1}{2} \dfrac{e E}{m} t^2$, with $E = 40\ \text{V}/d$.
+explicacion:
+  es: $v \approx 1{,}68 \cdot 10^{7}\ \text{m}/\text{s}$, $t = L/v \approx 2{,}39\ \text{ns}$ y $E = 8000\
+    \text{V}/\text{m}$. Queda $y = \frac{1}{2} \dfrac{e E}{m} t^2 \approx 4\ \text{mm}$. Así dibujaban
+    las pantallas de tubo ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).
+  en: $v \approx 1{,}68 \cdot 10^{7}\ \text{m}/\text{s}$, $t = L/v \approx 2{,}39\ \text{ns}$ and $E =
+    8000\ \text{V}/\text{m}$. We get $y = \frac{1}{2} \dfrac{e E}{m} t^2 \approx 4\ \text{mm}$. That is
+    how old tube screens drew the picture ([[carga-en-un-campo-uniforme|charge in a uniform field]]).

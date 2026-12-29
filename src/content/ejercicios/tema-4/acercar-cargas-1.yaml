@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-potencial-electrica
+- trabajo-del-campo
+enunciado:
+  es: Dos cargas de $2\ \mu \text{C}$ y $3\ \mu \text{C}$ están a $30\ \text{cm}$. ¿Qué trabajo hay que
+    hacer **desde fuera** para dejarlas a $10\ \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two charges of $2\ \mu \text{C}$ and $3\ \mu \text{C}$ are $30\ \text{cm}$ apart. How much work
+    must be done **from outside** to leave them at $10\ \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+respuesta: 0,36 J
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: El trabajo de fuera es lo que aumenta la energía potencial.
+  en: The outside work is the increase in potential energy.
+- es: Halla $U$ al principio y al final, y resta.
+  en: Find $U$ at the start and the end, and subtract.
+explicacion:
+  es: $U_A = 0{,}18\ \text{J}$ y $U_B = 0{,}54\ \text{J}$. Hay que poner $0{,}54\ \text{J} - (0{,}18\
+    \text{J}) = 0{,}36\ \text{J}$ ([[energia-potencial-electrica|energía potencial]]).
+  en: $U_A = 0{,}18\ \text{J}$ and $U_B = 0{,}54\ \text{J}$. We must put in $0{,}54\ \text{J} - (0{,}18\
+    \text{J}) = 0{,}36\ \text{J}$ ([[energia-potencial-electrica|potential energy]]).

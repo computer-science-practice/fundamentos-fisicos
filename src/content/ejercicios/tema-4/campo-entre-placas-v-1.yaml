@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-y-potencial
+enunciado:
+  es: Dos placas paralelas a $4\ \text{mm}$ tienen entre ellas una tensión de $12\ \text{V}$. ¿Qué campo
+    hay en medio?
+  en: Two parallel plates $4\ \text{mm}$ apart have a voltage of $12\ \text{V}$ between them. What is
+    the field in the middle?
+respuesta: 3000 V/m
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: ¿Cuántos voltios cambia el potencial en cada metro?
+  en: By how many volts does the potential change per metre?
+explicacion:
+  es: $E = \dfrac{V}{d} = \dfrac{12\ \text{V}}{0{,}004\ \text{m}} = 3000\ \text{V}/\text{m}$ ([[campo-y-potencial|campo
+    y potencial]]).
+  en: $E = \dfrac{V}{d} = \dfrac{12\ \text{V}}{0{,}004\ \text{m}} = 3000\ \text{V}/\text{m}$ ([[campo-y-potencial|field
+    and potential]]).

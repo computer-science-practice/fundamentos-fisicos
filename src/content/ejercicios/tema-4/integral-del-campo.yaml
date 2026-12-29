@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-y-potencial
+- campo-de-un-hilo
+enunciado:
+  es: El campo de un hilo es $E = 2\ \text{K} λ/r$. ¿Cómo es la diferencia de potencial entre las distancias
+    $a$ y $b$, con $b > a$?
+  en: The field of a wire is $E = 2\ \text{K} λ/r$. What is the potential difference between the distances
+    $a$ and $b$, with $b > a$?
+opciones:
+- texto:
+    es: Vale $2\ \text{K} λ \ln(b/a)$
+    en: It is $2\ \text{K} λ \ln(b/a)$
+  correcta: true
+  porque:
+    es: La primitiva de $1/r$ es un logaritmo.
+    en: The antiderivative of $1/r$ is a logarithm.
+- texto:
+    es: Vale $2\ \text{K} λ \left(\frac{1}{a} - \frac{1}{b}\right)$
+    en: It is $2\ \text{K} λ \left(\frac{1}{a} - \frac{1}{b}\right)$
+  porque:
+    es: Eso sale de integrar $1/r^2$.
+    en: That comes from integrating $1/r^2$.
+- texto:
+    es: Vale $2\ \text{K} λ (b - a)$
+    en: It is $2\ \text{K} λ (b - a)$
+  porque:
+    es: Eso sería con un campo uniforme.
+    en: That would be with a uniform field.
+- texto:
+    es: Vale $\frac{2\ \text{K} λ}{a}(b - a)$
+    en: It is $\frac{2\ \text{K} λ}{a}(b - a)$
+  porque:
+    es: El campo no vale lo mismo en todo el camino.
+    en: The field is not the same all along the way.
+pistas:
+- es: Si el campo cambia, en vez de $E\,d$ hay una integral.
+  en: If the field changes, instead of $E\,d$ there is an integral.
+- es: $\displaystyle\int_a^b \dfrac{dr}{r}$.
+  en: $\displaystyle\int_a^b \dfrac{dr}{r}$.
+explicacion:
+  es: $V_a - V_b = \displaystyle\int_a^b \dfrac{2\ \text{K} λ}{r}\,dr = 2\ \text{K} λ \ln\dfrac{b}{a}$
+    ([[campo-y-potencial|campo y potencial]]).
+  en: $V_a - V_b = \displaystyle\int_a^b \dfrac{2\ \text{K} λ}{r}\,dr = 2\ \text{K} λ \ln\dfrac{b}{a}$
+    ([[campo-y-potencial|field and potential]]).

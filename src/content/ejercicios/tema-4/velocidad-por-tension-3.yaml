@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- conservacion-de-la-energia
+enunciado:
+  es: Un electrón parte parado y cruza una diferencia de potencial de $5\ \text{V}$. ¿A qué velocidad
+    llega? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+  en: An electron starts at rest and crosses a potential difference of $5\ \text{V}$. What speed does
+    it reach? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+respuesta: 1,33·10^6 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: La energía que gana es $|q| V$.
+  en: The energy it gains is $|q| V$.
+- es: Iguálala a $\frac{1}{2}\ \text{m} v^2$ y despeja.
+  en: Set it equal to $\frac{1}{2}\ \text{m} v^2$ and solve.
+explicacion:
+  es: Gana $1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{V} = 8 \cdot 10^{-19}\ \text{J}$, y $v = \sqrt{\dfrac{2
+    \cdot 8 \cdot 10^{-19}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} \approx 1{,}33 \cdot 10^{6}\
+    \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservación de la energía]]).
+  en: It gains $1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{V} = 8 \cdot 10^{-19}\ \text{J}$, and $v
+    = \sqrt{\dfrac{2 \cdot 8 \cdot 10^{-19}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} \approx 1{,}33
+    \cdot 10^{6}\ \text{m}/\text{s}$ ([[conservacion-de-la-energia|conservation of energy]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- energia-de-varias-cargas
+enunciado:
+  es: Dos cargas $+q$ están a una distancia $d$, y en medio se pone otra $Q$. ¿Cuánto tiene que valer
+    $Q$ para que la energía de las tres sea cero?
+  en: Two charges $+q$ are a distance $d$ apart, and another, $Q$, is placed halfway. What must $Q$ be
+    for the energy of the three to be zero?
+opciones:
+- texto:
+    es: Vale $-2q$
+    en: It is $-2q$
+  porque:
+    es: Es todavía más negativa.
+    en: It is even more negative.
+- texto:
+    es: Vale $-q$
+    en: It is $-q$
+  porque:
+    es: Tendría demasiada energía negativa.
+    en: It would have too much negative energy.
+- texto:
+    es: Vale $-q/4$
+    en: It is $-q/4$
+  correcta: true
+  porque:
+    es: $\frac{q}{d} + 2 \cdot \frac{Q}{d/2} = 0$.
+    en: $\frac{q}{d} + 2 \cdot \frac{Q}{d/2} = 0$.
+- texto:
+    es: Vale $-q/2$
+    en: It is $-q/2$
+  porque:
+    es: Son dos parejas con $Q$, y están a la mitad de distancia.
+    en: There are two pairs with $Q$, at half the distance.
+pistas:
+- es: Escribe la energía de las tres parejas.
+  en: Write the energy of the three pairs.
+- es: $K \dfrac{q^2}{d} + 2\ \text{K} \dfrac{q Q}{d/2} = 0$.
+  en: $K \dfrac{q^2}{d} + 2\ \text{K} \dfrac{q Q}{d/2} = 0$.
+explicacion:
+  es: $\dfrac{q^2}{d} + \dfrac{4 q Q}{d} = 0$, así que $Q = -q/4$ ([[energia-de-varias-cargas|varias cargas]]).
+  en: $\dfrac{q^2}{d} + \dfrac{4 q Q}{d} = 0$, so $Q = -q/4$ ([[energia-de-varias-cargas|several charges]]).
