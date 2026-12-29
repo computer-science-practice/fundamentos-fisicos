@@ -1,0 +1,8 @@
+nombre: { es: "Tensión en una barra que se mueve", en: "Voltage in a moving bar" }
+tipo: ley
+definicion:
+  es: "Una barra que corta líneas de campo al moverse se comporta como una pila."
+  en: "A bar that cuts field lines as it moves behaves like a battery."
+formula: "$ε = B\\,L\\,v$"
+alias: { es: ["fem de movimiento", "raíles"], en: ["motional emf", "rails"] }
+relacionados: [ley-de-faraday, fuerza-de-lorentz, fuerza-sobre-un-cable]

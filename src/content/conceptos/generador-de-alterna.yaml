@@ -1,0 +1,11 @@
+nombre: { es: "Generador de alterna", en: "Alternating current generator" }
+tipo: definicion
+definicion:
+  es: "Una bobina que gira en un campo da una tensión que sube, baja y cambia de signo."
+  en: "A coil rotating in a field gives a voltage that rises, falls and changes sign."
+formula: "$ε = N\\,B\\,A\\,ω \\operatorname{sen} ω t$"
+alias: { es: ["alternador", "velocidad angular"], en: ["alternator", "angular velocity"] }
+relacionados: [ley-de-faraday, momento-sobre-una-espira, flujo-magnetico]
+errores:
+  - es: "Creer que la tensión es máxima cuando lo es el flujo: es al revés."
+    en: "Believing that the voltage is largest when the flux is: it is the opposite."

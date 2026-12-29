@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Faraday", en: "Faraday's law" }
+tipo: ley
+definicion:
+  es: "Un flujo magnético que cambia crea una fuerza electromotriz, tanto mayor cuanto más deprisa cambia."
+  en: "A changing magnetic flux creates an electromotive force, larger the faster it changes."
+formula: "$ε = -N\\,\\dfrac{dΦ}{dt}$"
+alias: { es: ["inducción electromagnética", "tensión inducida"], en: ["electromagnetic induction", "induced voltage"] }
+relacionados: [flujo-magnetico, ley-de-lenz, fem-en-una-barra, generador-de-alterna]
+errores:
+  - es: "Creer que basta con que haya flujo: tiene que cambiar."
+    en: "Believing that having a flux is enough: it must change."

@@ -1,0 +1,11 @@
+nombre: { es: "Flujo magnético", en: "Magnetic flux" }
+tipo: definicion
+definicion:
+  es: "Cuánto campo magnético atraviesa una superficie. Se mide en webers."
+  en: "How much magnetic field goes through a surface. It is measured in webers."
+formula: "$Φ = B\\,A \\cos θ$"
+alias: { es: ["weber"], en: ["weber"] }
+relacionados: [flujo-electrico, vector-superficie, ley-de-faraday]
+errores:
+  - es: "Medir el ángulo desde el plano de la espira."
+    en: "Measuring the angle from the plane of the loop."

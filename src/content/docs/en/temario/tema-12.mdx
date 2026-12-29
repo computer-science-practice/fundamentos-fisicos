@@ -1,0 +1,159 @@
+---
+title: 'Topic 12. Induction: the Faraday-Lenz law'
+description: 'Magnetic flux, Faraday''s law, Lenz''s law, a bar moving in a field, the alternating current generator, eddy currents and the induced electric field.'
+sidebar:
+  label: '12. Induction: the Faraday-Lenz law'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+You leave the phone on a base and it charges, with no metal contact. The base has a coil with a current; the phone, another coil that does not touch the first. How does the energy go from one to the other?
+
+A current creates a magnetic field. Here is the other half: a magnetic field that **changes** creates a voltage.
+
+## Magnetic flux
+
+<Explica concepto="flujo-magnetico">
+
+**Magnetic flux** measures how much field goes through a loop. It is worked out like the [[flujo-electrico|electric one]]: if the field is uniform,
+
+$$
+Φ = \vec B \cdot \vec A = B\,A \cos θ
+$$
+
+$θ$ is the angle between the field and the [[vector-superficie|area vector]], which is perpendicular to the loop. It is measured in **webers** (Wb): $1 Wb = 1 T·m^2$.
+
+**Example.** A loop of $20 cm^2$ in a field of $0,3 T$: if the field goes straight through it, $Φ = 0,3 T · 20 cm^2 = 0,6 mWb$; if the field is at $60°$ to the area vector, half of that; and if it lies in the plane of the loop, zero.
+
+</Explica>
+
+## Faraday's law
+
+<Explica concepto="ley-de-faraday">
+
+If the flux through a loop **changes**, an electromotive force appears in it, as if it had a battery inside. With $N$ turns:
+
+$$
+ε = -N\,\frac{dΦ}{dt}
+$$
+
+This is **Faraday's law**. What counts is how **fast** the flux changes, not how large it is. With a huge but steady field nothing happens.
+
+The flux changes in three ways: the field changes, the area changes or the loop turns. If the change is steady, or to find the average, $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$ is enough.
+
+**Example.** A coil of $200$ turns and $10\ \text{cm}^2$ faces a field that rises from $0$ to $0{,}3\ \text{T}$ in $0{,}1\ \text{s}$. The flux of each turn changes by $0{,}3\ \text{T} \cdot 10\ \text{cm}^2 = 0{,}3\ \text{mWb}$, and $200 \cdot \dfrac{0{,}3\ \text{mWb}}{0{,}1\ \text{s}} = 0{,}6\ \text{V}$ appear.
+
+</Explica>
+
+<Explica concepto="ley-de-lenz">
+
+The minus sign is **Lenz's law**: the induced current flows in the direction that **opposes the change** in the flux.
+
+1. See which way the field goes through the loop.
+2. Is the flux **rising**? The current creates an **opposite** field. **Falling**? It creates one in the **same** direction.
+3. With your right hand, thumb along that field: the fingers give the current.
+
+<Diagrama nombre="tema-12/lenz" />
+
+Here the north is approaching and the flux to the right is rising, so the loop creates a field $B_i$ to the **left**: it becomes a magnet that repels the one coming in. If the magnet moves away, the current reverses and attracts it.
+
+It is conservation of energy. If the loop helped the magnet, it would go faster and faster and give energy for free. Since it opposes it, you have to **push**, and that work is the electric energy that comes out.
+
+</Explica>
+
+## A moving bar
+
+<Explica concepto="fem-en-una-barra">
+
+A bar of length $L$ moves with velocity $v$, perpendicular to itself and to a field $B$. Its free charges feel the [[fuerza-de-lorentz|magnetic force]] and go to one end: the bar is a battery of
+
+$$
+ε = B\,L\,v
+$$
+
+If it slides along two rails joined by a resistor, a current flows. Faraday's law gives the same: every second, the area of the circuit grows by $L\,v$.
+
+<Diagrama nombre="tema-12/railes" />
+
+**Example.** With $B = 0,5 T$, $L = 20 cm$ and $v = 3 m/s$, $ε = 0,5 T · 0,2 m · 3 m/s = 0,3 V$. If $R = 0,6 Ω$, $0,5 A$ flow.
+
+That current feels a force $I\,L\,B = 0,5 A · 0,2 m · 0,5 T = 0,05 N$ that **slows** the bar. To keep it going you have to push with $0,05 N$, that is, supply $0,05 N · 3 m/s = 0,15 W$. And the resistor uses $(0,5 A)^2 · 0,6 Ω = 0,15 W$: it all adds up.
+
+</Explica>
+
+## The generator
+
+<Explica concepto="generador-de-alterna">
+
+A coil of $N$ turns rotating in a uniform field keeps changing its flux. If it makes $f$ turns per second, the angle is $θ = ω\,t$, with $ω = 2\pi\,f$, in radians per second. Differentiating the flux:
+
+$$
+Φ = B\,A \cos ω t \qquad ε = N\,B\,A\,ω \operatorname{sen} ω t
+$$
+
+The voltage rises, falls and changes sign: it is an **alternating** voltage. Its largest value is $N\,B\,A\,ω$, reached when the field lies in the plane of the coil: there the flux is zero, but that is where it **changes fastest**.
+
+<Grafica
+	descripcion="Voltage of a generator turning at 50 turns per second, with a maximum of 31.4 volts: a wave that repeats every 20 milliseconds"
+	x={[0, 40]} y={[-40, 40]} paso={[10, 20]} alto={220}
+	ejes={['t (ms)', 'ε (V)']}
+	curvas={[
+		{ f: '31.4*sin(0.314159*x)', desde: 0, hasta: 40 },
+	]}
+/>
+
+**Example.** $100$ turns of $50\ \text{cm}^2$ in $0{,}2\ \text{T}$, at $50$ turns per second: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$, and the maximum is $100 \cdot 0{,}2\ \text{T} \cdot 50\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 31{,}4\ \text{V}$.
+
+This is how almost all the electricity you use is made. What changes is what moves the coil: water, wind or steam. Solar panels are the exception (topic 23).
+
+</Explica>
+
+## Inside metals
+
+<Explica concepto="corrientes-de-foucault">
+
+A piece of metal is also a circuit. If the flux through it changes, swirls of current appear inside: **eddy currents**.
+
+- **Useful:** they heat the pan on an induction hob and brake trains without rubbing anything.
+- **Unwanted:** they heat the iron of motors and transformers. To reduce them it is made of thin sheets separated by varnish, which cut the swirls.
+
+</Explica>
+
+<Explica concepto="campo-electrico-inducido">
+
+What moves the charges in a loop **at rest**? The magnetic field cannot: they are not moving. A magnetic field that changes creates an **electric field** around it, with closed lines:
+
+$$
+\oint \vec E \cdot d\vec l = -\frac{dΦ}{dt}
+$$
+
+It is different from that of charges, whose lines start and end on them. Going round once, this one does do work, and it cannot be given a potential. It appears even if there is no loop, and it will be the key to radio waves and light (topic 18).
+
+</Explica>
+
+## The phone: charging without a cable
+
+A current that reverses about $100000$ times a second goes through the coil in the base. It creates a field that goes through the phone's coil and never stops changing.
+
+With $12$ turns of $12 cm^2$, and a field rising from $0$ to $1 mT$ in a quarter of a cycle, $2,5 µs$, the average voltage is
+
+$$
+|ε| = 12 \cdot \frac{1\ \text{mT} \cdot 12\ \text{cm}^2}{2{,}5\ \mu \text{s}} = 5{,}76\ \text{V}
+$$
+
+A small field and a few turns are enough because it changes **very fast**. The flaws of this system also come from there:
+
+- **It must be placed well.** If the coils do not face each other, part of the flux escapes.
+- **It gets hot.** The field also creates eddy currents in metal parts. That is why it does not charge with a metal case, and the base stops if it notices a coin.
+
+(The numbers are made up, but of that size.)
+
+## Practice
+
+- If you put a magnet into a coil and leave it there, what does the voltmeter read?
+- You drop a magnet inside a copper tube. Why does it fall slowly, if copper does not stick to magnets?
+- In the drawing of the rails, which way does the current go if the bar moves to the left?
+- If a coil turns twice as fast, which two things change in its voltage?

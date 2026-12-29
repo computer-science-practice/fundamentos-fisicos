@@ -1,0 +1,7 @@
+nombre: { es: "Corrientes de Foucault", en: "Eddy currents" }
+tipo: definicion
+definicion:
+  es: "Remolinos de corriente que aparecen dentro de un metal cuando cambia el flujo que lo atraviesa."
+  en: "Swirls of current that appear inside a metal when the flux through it changes."
+alias: { es: ["cocina de inducción", "freno magnético", "láminas"], en: ["induction hob", "magnetic brake", "laminations"] }
+relacionados: [ley-de-faraday, ley-de-lenz, efecto-joule]

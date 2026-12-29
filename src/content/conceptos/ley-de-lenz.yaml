@@ -1,0 +1,9 @@
+nombre: { es: "Ley de Lenz", en: "Lenz's law" }
+tipo: ley
+definicion:
+  es: "La corriente inducida va en el sentido que se opone al cambio del flujo."
+  en: "The induced current flows in the direction that opposes the change in the flux."
+relacionados: [ley-de-faraday, conservacion-de-la-energia, regla-de-la-mano-derecha]
+errores:
+  - es: "Oponerse siempre al campo: cuando el flujo baja, el campo inducido va en su mismo sentido."
+    en: "Always opposing the field: when the flux falls, the induced field points the same way."

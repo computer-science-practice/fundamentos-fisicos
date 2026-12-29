@@ -1,0 +1,159 @@
+---
+title: 'Tema 12. Inducción: ley de Faraday-Lenz'
+description: 'Flujo magnético, ley de Faraday, ley de Lenz, barra que se mueve en un campo, generador de corriente alterna, corrientes de Foucault y campo eléctrico inducido.'
+sidebar:
+  label: '12. Inducción: ley de Faraday-Lenz'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Dejas el móvil sobre una base y se carga, sin ningún contacto metálico. En la base hay una bobina con corriente; en el móvil, otra bobina que no toca a la primera. ¿Cómo pasa la energía de una a otra?
+
+Una corriente crea un campo magnético. Aquí está la otra mitad: un campo magnético que **cambia** crea una tensión.
+
+## El flujo magnético
+
+<Explica concepto="flujo-magnetico">
+
+El **flujo magnético** mide cuánto campo atraviesa una espira. Se calcula como el [[flujo-electrico|eléctrico]]: si el campo es uniforme,
+
+$$
+Φ = \vec B \cdot \vec A = B\,A \cos θ
+$$
+
+$θ$ es el ángulo entre el campo y el [[vector-superficie|vector superficie]], que es perpendicular a la espira. Se mide en **webers** (Wb): $1\ \text{Wb} = 1\ \text{T}\cdot \text{m}^2$.
+
+**Ejemplo.** Una espira de $20\ \text{cm}^2$ en un campo de $0{,}3\ \text{T}$: si la atraviesa de frente, $Φ = 0{,}3\ \text{T} \cdot 20\ \text{cm}^2 = 0{,}6\ \text{mWb}$; si el campo forma $60^\circ $ con el vector superficie, la mitad; y si va por el plano de la espira, cero.
+
+</Explica>
+
+## La ley de Faraday
+
+<Explica concepto="ley-de-faraday">
+
+Si el flujo que atraviesa una espira **cambia**, en ella aparece una fuerza electromotriz, como si tuviera una pila dentro. Con $N$ vueltas:
+
+$$
+ε = -N\,\frac{dΦ}{dt}
+$$
+
+Es la **ley de Faraday**. Lo que cuenta es lo **deprisa** que cambia el flujo, no lo grande que sea. Con un campo enorme pero quieto no pasa nada.
+
+El flujo cambia de tres formas: cambia el campo, cambia el área o gira la espira. Si el cambio es uniforme, o para hallar la media, basta con $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+
+**Ejemplo.** Una bobina de $200$ vueltas y $10\ \text{cm}^2$ está de frente a un campo que sube de $0$ a $0{,}3\ \text{T}$ en $0{,}1\ \text{s}$. El flujo de cada vuelta cambia $0{,}3\ \text{T} \cdot 10\ \text{cm}^2 = 0{,}3\ \text{mWb}$, y aparecen $200 \cdot \dfrac{0{,}3\ \text{mWb}}{0{,}1\ \text{s}} = 0{,}6\ \text{V}$.
+
+</Explica>
+
+<Explica concepto="ley-de-lenz">
+
+El signo menos es la **ley de Lenz**: la corriente inducida va en el sentido que **se opone al cambio** del flujo.
+
+1. Mira hacia dónde va el campo que atraviesa la espira.
+2. ¿El flujo **sube**? La corriente crea un campo **contrario**. ¿**Baja**? Crea uno en el **mismo** sentido.
+3. Con la mano derecha, el pulgar en ese campo: los dedos dan la corriente.
+
+<Diagrama nombre="tema-12/lenz" />
+
+Aquí el norte se acerca y el flujo hacia la derecha sube, así que la espira crea un campo $B_i$ hacia la **izquierda**: se convierte en un imán que repele al que llega. Si el imán se aleja, la corriente cambia de sentido y lo atrae.
+
+Es la conservación de la energía. Si la espira ayudara al imán, este iría cada vez más deprisa y daría energía gratis. Como se opone, hay que **empujar**, y ese trabajo es la energía eléctrica que sale.
+
+</Explica>
+
+## Una barra que se mueve
+
+<Explica concepto="fem-en-una-barra">
+
+Una barra de longitud $L$ se mueve a velocidad $v$, perpendicular a sí misma y a un campo $B$. Sus cargas libres notan la [[fuerza-de-lorentz|fuerza magnética]] y se van a un extremo: la barra es una pila de
+
+$$
+ε = B\,L\,v
+$$
+
+Si resbala por dos raíles unidos por una resistencia, pasa corriente. Con la ley de Faraday sale lo mismo: en cada segundo, el área del circuito crece $L\,v$.
+
+<Diagrama nombre="tema-12/railes" />
+
+**Ejemplo.** Con $B = 0{,}5\ \text{T}$, $L = 20\ \text{cm}$ y $v = 3\ \text{m}/\text{s}$, $ε = 0{,}5\ \text{T} \cdot 0{,}2\ \text{m} \cdot 3\ \text{m}/\text{s} = 0{,}3\ \text{V}$. Si $R = 0{,}6\ \Omega $, pasan $0{,}5\ \text{A}$.
+
+Esa corriente nota una fuerza $I\,L\,B = 0{,}5\ \text{A} \cdot 0{,}2\ \text{m} \cdot 0{,}5\ \text{T} = 0{,}05\ \text{N}$ que **frena** la barra. Para que siga igual hay que empujar con $0{,}05\ \text{N}$, es decir, dar $0{,}05\ \text{N} \cdot 3\ \text{m}/\text{s} = 0{,}15\ \text{W}$. Y la resistencia gasta $(0{,}5\ \text{A})^2 \cdot 0{,}6\ \Omega  = 0{,}15\ \text{W}$: todo cuadra.
+
+</Explica>
+
+## El generador
+
+<Explica concepto="generador-de-alterna">
+
+Una bobina de $N$ vueltas que gira en un campo uniforme cambia su flujo sin parar. Si da $f$ vueltas por segundo, el ángulo es $θ = ω\,t$, con $ω = 2\pi\,f$, en radianes por segundo. Derivando el flujo:
+
+$$
+Φ = B\,A \cos ω t \qquad ε = N\,B\,A\,ω \operatorname{sen} ω t
+$$
+
+La tensión sube, baja y cambia de signo: es una tensión **alterna**. Su valor máximo es $N\,B\,A\,ω$, y se da cuando el campo va por el plano de la bobina: ahí el flujo es cero, pero es donde **cambia más deprisa**.
+
+<Grafica
+	descripcion="Tensión de un generador que gira a 50 vueltas por segundo, con 31,4 voltios de máximo: una onda que se repite cada 20 milisegundos"
+	x={[0, 40]} y={[-40, 40]} paso={[10, 20]} alto={220}
+	ejes={['t (ms)', 'ε (V)']}
+	curvas={[
+		{ f: '31.4*sin(0.314159*x)', desde: 0, hasta: 40 },
+	]}
+/>
+
+**Ejemplo.** $100$ vueltas de $50\ \text{cm}^2$ en $0{,}2\ \text{T}$, a $50$ vueltas por segundo: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$, y el máximo es $100 \cdot 0{,}2\ \text{T} \cdot 50\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 31{,}4\ \text{V}$.
+
+Así se hace casi toda la electricidad que usas. Cambia lo que mueve la bobina: agua, viento o vapor. Los paneles solares son la excepción (tema 23).
+
+</Explica>
+
+## Dentro de los metales
+
+<Explica concepto="corrientes-de-foucault">
+
+Un trozo de metal también es un circuito. Si el flujo que lo atraviesa cambia, dentro aparecen remolinos de corriente: las **corrientes de Foucault**.
+
+- **Útiles:** calientan la sartén en una cocina de inducción y frenan trenes sin rozar nada.
+- **Molestas:** calientan el hierro de motores y transformadores. Para reducirlas se hace con láminas finas separadas por barniz, que cortan los remolinos.
+
+</Explica>
+
+<Explica concepto="campo-electrico-inducido">
+
+¿Qué mueve las cargas en una espira **quieta**? El campo magnético no puede: están en reposo. Un campo magnético que cambia crea un **campo eléctrico** a su alrededor, con las líneas cerradas:
+
+$$
+\oint \vec E \cdot d\vec l = -\frac{dΦ}{dt}
+$$
+
+Es distinto del de las cargas, cuyas líneas empiezan y acaban en ellas. Al dar una vuelta, este sí hace trabajo, y no se le puede asignar un potencial. Aparece aunque no haya espira, y será la clave de las ondas de radio y de la luz (tema 18).
+
+</Explica>
+
+## El móvil: cargar sin cable
+
+Por la bobina de la base pasa una corriente que cambia de sentido $100000$ veces por segundo, más o menos. Crea un campo que atraviesa la bobina del móvil y no para de cambiar.
+
+Con $12$ vueltas de $12\ \text{cm}^2$, y un campo que sube de $0$ a $1\ \text{mT}$ en un cuarto de ciclo, $2{,}5\ \mu \text{s}$, la tensión media es
+
+$$
+|ε| = 12 \cdot \frac{1\ \text{mT} \cdot 12\ \text{cm}^2}{2{,}5\ \mu \text{s}} = 5{,}76\ \text{V}
+$$
+
+Bastan un campo pequeño y pocas vueltas porque cambia **muy deprisa**. De ahí salen también los defectos de este sistema:
+
+- **Hay que colocarlo bien.** Si las bobinas no están una frente a otra, parte del flujo se escapa.
+- **Se calienta.** El campo también crea corrientes de Foucault en las piezas metálicas. Por eso no se carga con una funda de metal, y la base se para si nota una moneda.
+
+(Los números son inventados, pero de ese tamaño).
+
+## Para practicar
+
+- Si metes un imán en una bobina y lo dejas dentro, ¿cuánto marca el voltímetro?
+- Sueltas un imán dentro de un tubo de cobre. ¿Por qué cae despacio, si el cobre no se pega a los imanes?
+- En el dibujo de los raíles, ¿hacia dónde va la corriente si la barra se mueve hacia la izquierda?
+- Si una bobina gira el doble de rápido, ¿qué dos cosas cambian en su tensión?

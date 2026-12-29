@@ -1,0 +1,7 @@
+nombre: { es: "Campo eléctrico inducido", en: "Induced electric field" }
+tipo: definicion
+definicion:
+  es: "Un campo magnético que cambia crea un campo eléctrico de líneas cerradas, que hace trabajo al dar una vuelta."
+  en: "A magnetic field that changes creates an electric field with closed lines, which does work going round once."
+formula: "$\\oint \\vec E \\cdot d\\vec l = -\\dfrac{dΦ}{dt}$"
+relacionados: [ley-de-faraday, campo-electrico, trabajo-del-campo]
