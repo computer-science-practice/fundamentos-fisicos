@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- carga-de-un-condensador
+- constante-de-tiempo
+enunciado:
+  es: Un condensador vacío se conecta a $230\ \text{V}$ a través de una resistencia. ¿Qué tensión tiene
+    al cabo de $3τ$?
+  en: An empty capacitor is connected to $230\ \text{V}$ through a resistor. What voltage does it have
+    after $3τ$?
+respuesta: 219 V
+etiqueta:
+  es: $V_C =$
+  en: $V_C =$
+tolerancia: 0.02
+pistas:
+- es: $V_C = V\,(1 - e^{-t/τ})$, con $\dfrac{t}{τ} = 3$.
+  en: $V_C = V\,(1 - e^{-t/τ})$, with $\dfrac{t}{τ} = 3$.
+explicacion:
+  es: $V_C = 230\ \text{V} \cdot (1 - e^{-3}) = 230\ \text{V} \cdot 0{,}95 = 219\ \text{V}$ ([[carga-de-un-condensador|carga
+    de un condensador]]).
+  en: $V_C = 230\ \text{V} \cdot (1 - e^{-3}) = 230\ \text{V} \cdot 0{,}95 = 219\ \text{V}$ ([[carga-de-un-condensador|charging
+    a capacitor]]).

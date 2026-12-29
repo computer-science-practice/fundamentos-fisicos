@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- tres-valores
+enunciado:
+  es: Un condensador a $6\ \text{V}$ con $τ = 2\ \text{s}$ se descarga durante $2\ \text{s}$ y entonces
+    se conecta a $6\ \text{V}$ otra vez, con la misma resistencia. ¿Qué tensión tiene $2\ \text{s}$ después
+    de reconectarlo?
+  en: A capacitor at $6\ \text{V}$ with $τ = 2\ \text{s}$ discharges for $2\ \text{s}$ and is then connected
+    to $6\ \text{V}$ again, through the same resistor. What voltage does it have $2\ \text{s}$ after being
+    reconnected?
+respuesta: 4,6 V
+tolerancia: 0.02
+pistas:
+- es: 'Primer tramo: baja a $6\ \text{V} \cdot e^{-1}$.'
+  en: 'First stretch: it falls to $6\ \text{V} \cdot e^{-1}$.'
+- es: 'Segundo tramo: empieza ahí y acabaría en $6\ \text{V}$.'
+  en: 'Second stretch: it starts there and would end at $6\ \text{V}$.'
+explicacion:
+  es: Baja a $6\ \text{V} \cdot e^{-1} = 2{,}21\ \text{V}$. Después, $6\ \text{V} + (2{,}21\ \text{V}
+    - 6\ \text{V}) \cdot e^{-1} = 4{,}6\ \text{V}$ ([[tres-valores|método de los tres valores]]).
+  en: It falls to $6\ \text{V} \cdot e^{-1} = 2{,}21\ \text{V}$. Then, $6\ \text{V} + (2{,}21\ \text{V}
+    - 6\ \text{V}) \cdot e^{-1} = 4{,}6\ \text{V}$ ([[tres-valores|three-value method]]).

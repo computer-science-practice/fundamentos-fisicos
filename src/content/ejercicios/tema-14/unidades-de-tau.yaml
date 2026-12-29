@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: ¿En qué unidad sale $1\ \Omega \cdot 1\ \text{F}$?
+  en: What unit does $1\ \Omega \cdot 1\ \text{F}$ give?
+opciones:
+- texto:
+    es: En julios
+    en: Joules
+  porque:
+    es: No es una energía.
+    en: It is not an energy.
+- texto:
+    es: En voltios
+    en: Volts
+  porque:
+    es: Los voltios se van.
+    en: The volts cancel out.
+- texto:
+    es: En segundos
+    en: Seconds
+  correcta: true
+  porque:
+    es: $\dfrac{V}{A} \cdot \dfrac{C}{V} = \dfrac{C}{A} = s$.
+    en: $\dfrac{V}{A} \cdot \dfrac{C}{V} = \dfrac{C}{A} = s$.
+- texto:
+    es: En vatios
+    en: Watts
+  porque:
+    es: No es una potencia.
+    en: It is not a power.
+pistas:
+- es: $1\ \Omega  = 1\ \text{V}/\text{A}$ y $1\ \text{F} = 1\ \text{C}/\text{V}$.
+  en: $1\ \Omega  = 1\ \text{V}/\text{A}$ and $1\ \text{F} = 1\ \text{C}/\text{V}$.
+explicacion:
+  es: 'Un culombio por amperio es un segundo: $R\,C$ es un tiempo ([[constante-de-tiempo|constante de
+    tiempo]]).'
+  en: 'A coulomb per ampere is a second: $R\,C$ is a time ([[constante-de-tiempo|time constant]]).'

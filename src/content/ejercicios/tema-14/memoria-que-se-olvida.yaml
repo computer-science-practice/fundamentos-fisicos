@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- descarga-de-un-condensador
+- tiempo-hasta-un-valor
+enunciado:
+  es: Una celda de memoria guarda un bit como la carga de un condensador, que se pierde con $τ = 200\
+    \text{ms}$. El $1$ se lee bien mientras quede el $70 \%$ de la tensión. ¿Cada cuánto hay que volver
+    a escribirla, como mucho?
+  en: A memory cell stores a bit as the charge of a capacitor, which is lost with $τ = 200\ \text{ms}$.
+    The $1$ can be read while $70 \%$ of the voltage is left. How often must it be rewritten, at most?
+respuesta: 71,3 ms
+tolerancia: 0.02
+pistas:
+- es: $V_C = V_0\,e^{-t/τ}$, con $V_C = 0{,}7\,V_0$.
+  en: $V_C = V_0\,e^{-t/τ}$, with $V_C = 0{,}7\,V_0$.
+- es: $t = τ \ln \dfrac{1}{0{,}7}$.
+  en: $t = τ \ln \dfrac{1}{0{,}7}$.
+explicacion:
+  es: $t = 200\ \text{ms} \cdot \ln \dfrac{1}{0{,}7} = 200\ \text{ms} \cdot 0{,}357 = 71{,}3\ \text{ms}$.
+    La memoria de un ordenador se reescribe sin parar por esto (tema 25) ([[tiempo-hasta-un-valor|tiempo
+    hasta un valor]]).
+  en: $t = 200\ \text{ms} \cdot \ln \dfrac{1}{0{,}7} = 200\ \text{ms} \cdot 0{,}357 = 71{,}3\ \text{ms}$.
+    This is why a computer's memory is rewritten all the time (topic 25) ([[tiempo-hasta-un-valor|time
+    to reach a value]]).

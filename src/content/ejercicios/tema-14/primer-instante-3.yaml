@@ -1,0 +1,63 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tres-valores
+enunciado:
+  es: El condensador está vacío. **Justo** al cerrar $S$, ¿qué corriente circula?
+  en: The capacitor is empty. **Just** as $S$ is closed, what current flows?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 3 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 6 kΩ
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 10 µF
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+respuesta: 500 µA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Un condensador vacío se porta como un cable.
+  en: An empty capacitor behaves like a wire.
+explicacion:
+  es: '$V_C = 0$ en ese instante: $I = \dfrac{3\ \text{V}}{6\ \text{k}\Omega } = 500\ \mu \text{A}$ ([[tres-valores|método
+    de los tres valores]]).'
+  en: '$V_C = 0$ at that instant: $I = \dfrac{3\ \text{V}}{6\ \text{k}\Omega } = 500\ \mu \text{A}$ ([[tres-valores|three-value
+    method]]).'

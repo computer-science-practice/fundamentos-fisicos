@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- carga-de-un-condensador
+enunciado:
+  es: Al conectar un condensador vacío pasan $80\ \text{mA}$, y $30\ \text{ms}$ después, $20\ \text{mA}$.
+    ¿Cuál es la constante de tiempo?
+  en: When an empty capacitor is connected $80\ \text{mA}$ flow, and $30\ \text{ms}$ later, $20\ \text{mA}$.
+    What is the time constant?
+respuesta: 21,6 ms
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+tolerancia: 0.02
+pistas:
+- es: $I = I_0\,e^{-t/τ}$.
+  en: $I = I_0\,e^{-t/τ}$.
+- es: $\dfrac{t}{τ} = \ln \dfrac{80}{20}$.
+  en: $\dfrac{t}{τ} = \ln \dfrac{80}{20}$.
+explicacion:
+  es: $\dfrac{t}{τ} = \ln 4 = 1{,}386$, y $τ = \dfrac{30\ \text{ms}}{1{,}386} = 21{,}6\ \text{ms}$ ([[carga-de-un-condensador|carga
+    de un condensador]]).
+  en: $\dfrac{t}{τ} = \ln 4 = 1{,}386$, and $τ = \dfrac{30\ \text{ms}}{1{,}386} = 21{,}6\ \text{ms}$ ([[carga-de-un-condensador|charging
+    a capacitor]]).

@@ -1,0 +1,74 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-rl
+enunciado:
+  es: En $t = 0$ se cierra $S$. ¿Qué corriente pasa y qué tensión hay en la bobina a los $30\ \text{ms}$?
+  en: At $t = 0$ $S$ is closed. What current flows and what is the voltage across the coil at $30\ \text{ms}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 24 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 12 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 600 mH
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 902 mA
+  tolerancia: 0.02
+- nombre:
+    es: $V_L$
+    en: $V_L$
+  respuesta: 13,2 V
+  tolerancia: 0.02
+pistas:
+- es: $τ = \dfrac{L}{R}$, y el valor final es $\dfrac{V}{R}$.
+  en: $τ = \dfrac{L}{R}$, and the final value is $\dfrac{V}{R}$.
+- es: La bobina se queda con lo que no cae en la resistencia.
+  en: The coil gets what does not drop across the resistor.
+explicacion:
+  es: $τ = \dfrac{600\ \text{mH}}{12\ \Omega } = 50\ \text{ms}$. $I = \dfrac{24\ \text{V}}{12\ \Omega
+    } \cdot (1 - e^{-0{,}6}) = 902\ \text{mA}$ y $V_L = 24\ \text{V} \cdot e^{-0{,}6} = 13{,}2\ \text{V}$
+    ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{600\ \text{mH}}{12\ \Omega } = 50\ \text{ms}$. $I = \dfrac{24\ \text{V}}{12\ \Omega
+    } \cdot (1 - e^{-0{,}6}) = 902\ \text{mA}$ and $V_L = 24\ \text{V} \cdot e^{-0{,}6} = 13{,}2\ \text{V}$
+    ([[circuito-rl|RL circuit]]).

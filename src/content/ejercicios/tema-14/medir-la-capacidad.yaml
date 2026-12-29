@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- tiempo-hasta-un-valor
+enunciado:
+  es: 'Para saber cuánta capacidad tiene un sensor táctil, un chip lo carga desde $3{,}3\ \text{V}$ a
+    través de $1\ \text{M}\Omega $ y mide el tiempo hasta $1{,}65\ \text{V}$: $13{,}9\ \mu \text{s}$.
+    Con el dedo encima, $20{,}8\ \mu \text{s}$. ¿Cuánta capacidad ha añadido el dedo?'
+  en: 'To find the capacitance of a touch sensor, a chip charges it from $3{,}3\ \text{V}$ through $1\
+    \text{M}\Omega $ and measures the time to reach $1{,}65\ \text{V}$: $13{,}9\ \mu \text{s}$. With a
+    finger on it, $20{,}8\ \mu \text{s}$. How much capacitance has the finger added?'
+respuesta: 9,95 pF
+tolerancia: 0.03
+pistas:
+- es: 'Hasta la mitad: $t = R\,C \ln 2$.'
+  en: 'Up to half: $t = R\,C \ln 2$.'
+- es: Halla las dos capacidades, o resta los tiempos primero.
+  en: Find both capacitances, or subtract the times first.
+explicacion:
+  es: $C = \dfrac{t}{R \ln 2}$. La diferencia de tiempos es de $6{,}9\ \mu \text{s}$, y $\dfrac{6{,}9\
+    \mu \text{s}}{1\ \text{M}\Omega \cdot 0{,}693} = 9{,}96\ \text{pF}$. Así nota muchas veces el dedo
+    una pantalla táctil ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).
+  en: $C = \dfrac{t}{R \ln 2}$. The time difference is $6{,}9\ \mu \text{s}$, and $\dfrac{6{,}9\ \mu \text{s}}{1\
+    \text{M}\Omega \cdot 0{,}693} = 9{,}96\ \text{pF}$. This is often how a touch screen notices a finger
+    ([[tiempo-hasta-un-valor|time to reach a value]]).

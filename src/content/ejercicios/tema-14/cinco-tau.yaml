@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Un circuito tiene $τ = 8\ \text{ms}$. ¿En cuánto tiempo se da por terminado el cambio?
+  en: A circuit has $τ = 8\ \text{ms}$. After how long is the change taken as finished?
+respuesta: 40 ms
+pistas:
+- es: Se toman $5\,τ$.
+  en: $5\,τ$ are taken.
+explicacion:
+  es: '$5 \cdot 8\ \text{ms} = 40\ \text{ms}$: se ha recorrido el $99{,}3 \%$ ([[constante-de-tiempo|constante
+    de tiempo]]).'
+  en: '$5 \cdot 8\ \text{ms} = 40\ \text{ms}$: $99{,}3 \%$ has been covered ([[constante-de-tiempo|time
+    constant]]).'

@@ -1,0 +1,81 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- constante-de-tiempo
+- equivalente-de-thevenin
+enunciado:
+  es: El condensador está vacío cuando se conecta la fuente. ¿Qué tensión acaba teniendo y con qué constante
+    de tiempo se carga?
+  en: The capacitor is empty when the source is connected. What voltage does it end up with, and with
+    what time constant does it charge?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 6 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 3 kΩ
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 1 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos: []
+casillas:
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: 3 V
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 2 ms
+pistas:
+- es: 'Al final el condensador es un hueco: queda un divisor de tensión.'
+  en: 'At the end the capacitor is a gap: a voltage divider is left.'
+- es: Con la fuente apagada, desde el condensador $R_1$ y $R_2$ están en paralelo.
+  en: With the source off, from the capacitor $R_1$ and $R_2$ are in parallel.
+explicacion:
+  es: $V_C = 9\ \text{V} \cdot \dfrac{3\ \text{k}\Omega }{6\ \text{k}\Omega  + 3\ \text{k}\Omega } = 3\
+    \text{V}$. $R = \dfrac{R_1\,R_2}{R_1 + R_2} = 2\ \text{k}\Omega $ y $τ = 2\ \text{k}\Omega \cdot 1\
+    \mu \text{F} = 2\ \text{ms}$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $V_C = 9\ \text{V} \cdot \dfrac{3\ \text{k}\Omega }{6\ \text{k}\Omega  + 3\ \text{k}\Omega } = 3\
+    \text{V}$. $R = \dfrac{R_1\,R_2}{R_1 + R_2} = 2\ \text{k}\Omega $ and $τ = 2\ \text{k}\Omega \cdot
+    1\ \mu \text{F} = 2\ \text{ms}$ ([[constante-de-tiempo|time constant]]).

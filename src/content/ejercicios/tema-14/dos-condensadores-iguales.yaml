@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-al-cargar
+- conservacion-de-la-carga
+enunciado:
+  es: Un condensador de $20\ \mu \text{F}$ a $10\ \text{V}$ se une, a través de una resistencia, a otro
+    igual vacío. Cuando todo se calma, ¿cuánta energía se ha perdido?
+  en: A capacitor of $20\ \mu \text{F}$ at $10\ \text{V}$ is joined, through a resistor, to an identical
+    empty one. Once everything settles, how much energy has been lost?
+respuesta: 500 µJ
+pistas:
+- es: La carga se conserva y se reparte a partes iguales.
+  en: The charge is conserved and shared equally.
+- es: Compara la energía de antes con la de los dos después.
+  en: Compare the energy before with that of both after.
+explicacion:
+  es: Cada uno acaba a $5\ \text{V}$. Antes había $\dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (10\ \text{V})^2
+    = 1\ \text{mJ}$; después, $2 \cdot \dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (5\ \text{V})^2 = 500\
+    \mu \text{J}$. La otra mitad se ha ido en la resistencia ([[energia-al-cargar|energía al cargar]]).
+  en: Each ends up at $5\ \text{V}$. Before there was $\dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (10\
+    \text{V})^2 = 1\ \text{mJ}$; after, $2 \cdot \dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (5\ \text{V})^2
+    = 500\ \mu \text{J}$. The other half has gone in the resistor ([[energia-al-cargar|energy when charging]]).

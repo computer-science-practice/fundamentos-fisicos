@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-rl
+- constante-de-tiempo
+enunciado:
+  es: Un circuito RC tiene $R = 200\ \Omega $ y $C = 5\ \mu \text{F}$. Con la **misma** resistencia, ¿qué
+    bobina da la misma constante de tiempo?
+  en: An RC circuit has $R = 200\ \Omega $ and $C = 5\ \mu \text{F}$. With the **same** resistor, what
+    coil gives the same time constant?
+respuesta: 200 mH
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Iguala $R\,C$ con $\dfrac{L}{R}$.
+  en: Set $R\,C$ equal to $\dfrac{L}{R}$.
+- es: $L = R^2\,C$.
+  en: $L = R^2\,C$.
+explicacion:
+  es: $τ = 200\ \Omega \cdot 5\ \mu \text{F} = 1\ \text{ms}$, y $L = τ\,R = 1\ \text{ms} \cdot 200\ \Omega  =
+    200\ \text{mH}$ ([[circuito-rl|circuito RL]]).
+  en: $τ = 200\ \Omega \cdot 5\ \mu \text{F} = 1\ \text{ms}$, and $L = τ\,R = 1\ \text{ms} \cdot 200\
+    \Omega  = 200\ \text{mH}$ ([[circuito-rl|RL circuit]]).

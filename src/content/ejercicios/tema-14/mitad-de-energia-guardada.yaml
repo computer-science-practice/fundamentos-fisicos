@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- descarga-de-un-condensador
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador se descarga con $τ = 10\ \text{s}$. ¿Cuánto tarda en quedarse con la **mitad de su
+    energía**?
+  en: A capacitor discharges with $τ = 10\ \text{s}$. How long does it take to be left with **half of
+    its energy**?
+respuesta: 3,47 s
+tolerancia: 0.02
+pistas:
+- es: La energía va con el cuadrado de la tensión.
+  en: The energy goes with the square of the voltage.
+- es: Tiene que quedar $V_0/\sqrt{2}$.
+  en: $V_0/\sqrt{2}$ must be left.
+explicacion:
+  es: '$e^{-2\,t/τ} = \dfrac{1}{2}$, así que $t = \dfrac{10\ \text{s}}{2} \cdot \ln 2 = 3{,}47\ \text{s}$:
+    la mitad de lo que tarda en bajar a la mitad la tensión ([[descarga-de-un-condensador|descarga de
+    un condensador]]).'
+  en: '$e^{-2\,t/τ} = \dfrac{1}{2}$, so $t = \dfrac{10\ \text{s}}{2} \cdot \ln 2 = 3{,}47\ \text{s}$:
+    half the time the voltage takes to halve ([[descarga-de-un-condensador|discharging a capacitor]]).'

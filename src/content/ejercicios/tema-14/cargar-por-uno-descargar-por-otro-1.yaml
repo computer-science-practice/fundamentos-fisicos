@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- constante-de-tiempo
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador de $1\ \text{mF}$ se carga del todo a $9\ \text{V}$ a través de $1\ \text{k}\Omega
+    $. Después se pasa el conmutador y se descarga por $2\ \text{k}\Omega $. ¿Cuáles son las dos constantes
+    de tiempo, y qué corriente pasa a los $1\ \text{s}$ de empezar la descarga?
+  en: A capacitor of $1\ \text{mF}$ is fully charged to $9\ \text{V}$ through $1\ \text{k}\Omega $. Then
+    the switch is flipped and it discharges through $2\ \text{k}\Omega $. What are the two time constants,
+    and what current flows $1\ \text{s}$ after the discharge starts?
+casillas:
+- nombre:
+    es: de carga
+    en: charging
+  respuesta: 1 s
+- nombre:
+    es: de descarga
+    en: discharging
+  respuesta: 2 s
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 2,73 mA
+  tolerancia: 0.02
+pistas:
+- es: Cada tramo tiene su propia resistencia.
+  en: Each stretch has its own resistor.
+- es: Al empezar la descarga, $I = \dfrac{9\ \text{V}}{2\ \text{k}\Omega }$; después baja con $e^{-t/τ}$.
+  en: When the discharge starts, $I = \dfrac{9\ \text{V}}{2\ \text{k}\Omega }$; then it falls as $e^{-t/τ}$.
+explicacion:
+  es: $1\ \text{k}\Omega \cdot 1\ \text{mF} = 1\ \text{s}$ y $2\ \text{k}\Omega \cdot 1\ \text{mF} = 2\
+    \text{s}$. $I = \dfrac{9\ \text{V}}{2\ \text{k}\Omega } \cdot e^{-0{,}5} = 2{,}73\ \text{mA}$ ([[descarga-de-un-condensador|descarga
+    de un condensador]]).
+  en: $1\ \text{k}\Omega \cdot 1\ \text{mF} = 1\ \text{s}$ and $2\ \text{k}\Omega \cdot 1\ \text{mF} =
+    2\ \text{s}$. $I = \dfrac{9\ \text{V}}{2\ \text{k}\Omega } \cdot e^{-0{,}5} = 2{,}73\ \text{mA}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).

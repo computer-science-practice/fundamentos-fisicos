@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- tres-valores
+enunciado:
+  es: Un condensador vacío, con $R = 200\ \Omega $ y $C = 10\ \text{mF}$, se conecta a $3\ \text{V}$ durante
+    $2\ \text{s}$. Después la fuente pasa a $0\ \text{V}$, sin quitar la resistencia. ¿Qué tensión tiene
+    al cortar, y cuál $4\ \text{s}$ **después** de cortar?
+  en: An empty capacitor, with $R = 200\ \Omega $ and $C = 10\ \text{mF}$, is connected to $3\ \text{V}$
+    for $2\ \text{s}$. Then the source goes to $0\ \text{V}$, without removing the resistor. What voltage
+    does it have at the cut, and what $4\ \text{s}$ **after** the cut?
+casillas:
+- nombre:
+    es: al cortar
+    en: at the cut
+  respuesta: 1,9 V
+  tolerancia: 0.02
+- nombre:
+    es: después
+    en: after
+  respuesta: 0,257 V
+  tolerancia: 0.02
+pistas:
+- es: 'Son dos tramos: el final del primero es el principio del segundo.'
+  en: 'There are two stretches: the end of the first is the start of the second.'
+- es: En el segundo, el valor final es cero.
+  en: In the second, the final value is zero.
+explicacion:
+  es: $τ = 2\ \text{s}$. Al cortar, $3\ \text{V} \cdot (1 - e^{-1}) = 1{,}9\ \text{V}$. Después, $1{,}9\
+    \text{V} \cdot e^{-2} = 0{,}257\ \text{V}$ ([[tres-valores|método de los tres valores]]).
+  en: $τ = 2\ \text{s}$. At the cut, $3\ \text{V} \cdot (1 - e^{-1}) = 1{,}9\ \text{V}$. After, $1{,}9\
+    \text{V} \cdot e^{-2} = 0{,}257\ \text{V}$ ([[tres-valores|three-value method]]).

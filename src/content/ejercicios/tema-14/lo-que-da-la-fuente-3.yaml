@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: ¿Cuánta energía da una fuente de $5\ \text{V}$ para cargar del todo un condensador vacío de $20\
+    \text{mF}$ a través de una resistencia?
+  en: How much energy does a $5\ \text{V}$ source give to charge an empty $20\ \text{mF}$ capacitor completely
+    through a resistor?
+respuesta: 500 mJ
+pistas:
+- es: La carga $C\,V$ cruza toda la fuente.
+  en: The charge $C\,V$ goes through the whole source.
+explicacion:
+  es: '$C\,V^2 = 20\ \text{mF} \cdot (5\ \text{V})^2 = 500\ \text{mJ}$: la mitad se guarda y la otra mitad
+    se pierde ([[energia-al-cargar|energía al cargar]]).'
+  en: '$C\,V^2 = 20\ \text{mF} \cdot (5\ \text{V})^2 = 500\ \text{mJ}$: half is stored and the other half
+    is lost ([[energia-al-cargar|energy when charging]]).'

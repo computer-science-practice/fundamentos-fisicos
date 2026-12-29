@@ -1,0 +1,74 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-rl
+enunciado:
+  es: En $t = 0$ se cierra $S$. ¿Qué corriente pasa y qué tensión hay en la bobina a los $1\ \text{s}$?
+  en: At $t = 0$ $S$ is closed. What current flows and what is the voltage across the coil at $1\ \text{s}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 3 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 1,5 H
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 2,59 A
+  tolerancia: 0.02
+- nombre:
+    es: $V_L$
+    en: $V_L$
+  respuesta: 1,22 V
+  tolerancia: 0.02
+pistas:
+- es: $τ = \dfrac{L}{R}$, y el valor final es $\dfrac{V}{R}$.
+  en: $τ = \dfrac{L}{R}$, and the final value is $\dfrac{V}{R}$.
+- es: La bobina se queda con lo que no cae en la resistencia.
+  en: The coil gets what does not drop across the resistor.
+explicacion:
+  es: $τ = \dfrac{1{,}5\ \text{H}}{3\ \Omega } = 500\ \text{ms}$. $I = \dfrac{9\ \text{V}}{3\ \Omega }
+    \cdot (1 - e^{-2}) = 2{,}59\ \text{A}$ y $V_L = 9\ \text{V} \cdot e^{-2} = 1{,}22\ \text{V}$ ([[circuito-rl|circuito
+    RL]]).
+  en: $τ = \dfrac{1{,}5\ \text{H}}{3\ \Omega } = 500\ \text{ms}$. $I = \dfrac{9\ \text{V}}{3\ \Omega }
+    \cdot (1 - e^{-2}) = 2{,}59\ \text{A}$ and $V_L = 9\ \text{V} \cdot e^{-2} = 1{,}22\ \text{V}$ ([[circuito-rl|RL
+    circuit]]).

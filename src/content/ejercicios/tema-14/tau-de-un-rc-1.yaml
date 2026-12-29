@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Un condensador de $10\ \mu \text{F}$ se carga a través de $4{,}7\ \text{k}\Omega $. ¿Cuál es la
+    constante de tiempo?
+  en: A capacitor of $10\ \mu \text{F}$ is charged through $4{,}7\ \text{k}\Omega $. What is the time
+    constant?
+respuesta: 47 ms
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: $τ = R\,C$.
+  en: $τ = R\,C$.
+explicacion:
+  es: $τ = 4{,}7\ \text{k}\Omega \cdot 10\ \mu \text{F} = 47\ \text{ms}$ ([[constante-de-tiempo|constante
+    de tiempo]]).
+  en: $τ = 4{,}7\ \text{k}\Omega \cdot 10\ \mu \text{F} = 47\ \text{ms}$ ([[constante-de-tiempo|time constant]]).

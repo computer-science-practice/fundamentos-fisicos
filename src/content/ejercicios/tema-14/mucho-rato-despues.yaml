@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- carga-de-un-condensador
+- tres-valores
+enunciado:
+  es: Un condensador lleva mucho rato conectado a $9\ \text{V}$ a través de $1\ \text{k}\Omega $. ¿Qué
+    corriente pasa?
+  en: A capacitor has been connected to $9\ \text{V}$ through $1\ \text{k}\Omega $ for a long time. What
+    current flows?
+respuesta: 0 A
+pistas:
+- es: ¿Cómo se porta un condensador cargado?
+  en: How does a charged capacitor behave?
+explicacion:
+  es: 'Es un hueco: $V_C = 9\ \text{V}$, y en la resistencia no cae nada ([[carga-de-un-condensador|carga
+    de un condensador]]).'
+  en: 'It is a gap: $V_C = 9\ \text{V}$, and nothing drops across the resistor ([[carga-de-un-condensador|charging
+    a capacitor]]).'

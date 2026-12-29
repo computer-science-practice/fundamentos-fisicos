@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ecuacion-diferencial
+- carga-de-un-condensador
+enunciado:
+  es: Un condensador vacío de $4\ \mu \text{F}$ se conecta a $20\ \text{V}$ a través de $5\ \text{k}\Omega
+    $. ¿A qué ritmo sube su tensión en el primer instante?
+  en: An empty capacitor of $4\ \mu \text{F}$ is connected to $20\ \text{V}$ through $5\ \text{k}\Omega
+    $. At what rate does its voltage rise at the first instant?
+respuesta: 1000 V/s
+pistas:
+- es: $\dfrac{dV_C}{dt} = \dfrac{V - V_C}{R\,C}$.
+  en: $\dfrac{dV_C}{dt} = \dfrac{V - V_C}{R\,C}$.
+- es: Al principio, $V_C = 0$.
+  en: At the start, $V_C = 0$.
+explicacion:
+  es: $\dfrac{20\ \text{V}}{5\ \text{k}\Omega \cdot 4\ \mu \text{F}} = \dfrac{20\ \text{V}}{20\ \text{ms}}
+    = 1000\ \text{V}/\text{s}$. A ese ritmo llegaría en $τ$; por eso la tangente del principio corta el
+    valor final en $t = τ$ ([[ecuacion-diferencial|ecuación diferencial]]).
+  en: $\dfrac{20\ \text{V}}{5\ \text{k}\Omega \cdot 4\ \mu \text{F}} = \dfrac{20\ \text{V}}{20\ \text{ms}}
+    = 1000\ \text{V}/\text{s}$. At that rate it would arrive in $τ$; that is why the tangent at the start
+    meets the final value at $t = τ$ ([[ecuacion-diferencial|differential equation]]).

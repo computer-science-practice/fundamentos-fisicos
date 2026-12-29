@@ -1,0 +1,96 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-rl
+- tres-valores
+enunciado:
+  es: La bobina no lleva corriente y se cierra $S$. ¿Qué tensión hay en $R_2$ **justo** al cerrar, qué
+    corriente acaba pasando por la bobina y con qué constante de tiempo?
+  en: The coil carries no current and $S$ is closed. What is the voltage across $R_2$ **just** as it closes,
+    what current ends up going through the coil, and with what time constant?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+      cerrado: false
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+      valor: 8 Ω
+    - tipo: bobina
+      de:
+      - 6
+      - 0
+      a:
+      - 6
+      - 2
+      nombre: L
+      valor: 600 mH
+    cables:
+    - - - 4
+        - 0
+      - - 6
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+casillas:
+- nombre:
+    es: $V_2$ al cerrar
+    en: $V_2$ on closing
+  respuesta: 8 V
+- nombre:
+    es: $I$ al final
+    en: $I$ at the end
+  respuesta: 3 A
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 225 ms
+  tolerancia: 0.02
+pistas:
+- es: 'Al cerrar, la bobina es un hueco: quedan $R_1$ y $R_2$ en serie. Al final, un cable.'
+  en: 'On closing, the coil is a gap: $R_1$ and $R_2$ are left in series. At the end, a wire.'
+- es: '$τ = \dfrac{L}{R}$, con la $R$ que ve la bobina: las dos en paralelo.'
+  en: '$τ = \dfrac{L}{R}$, with the $R$ seen by the coil: the two in parallel.'
+explicacion:
+  es: 'Al cerrar, $V_2 = 12\ \text{V} \cdot \dfrac{8\ \Omega }{4\ \Omega  + 8\ \Omega } = 8\ \text{V}$.
+    Al final la bobina cortocircuita a $R_2$: $I = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$. La
+    bobina ve $2{,}667\ \Omega $, y $τ = \dfrac{600\ \text{mH}}{2{,}667\ \Omega } = 225\ \text{ms}$ ([[circuito-rl|circuito
+    RL]]).'
+  en: 'On closing, $V_2 = 12\ \text{V} \cdot \dfrac{8\ \Omega }{4\ \Omega  + 8\ \Omega } = 8\ \text{V}$.
+    At the end the coil short-circuits $R_2$: $I = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$. The
+    coil sees $2{,}667\ \Omega $, and $τ = \dfrac{600\ \text{mH}}{2{,}667\ \Omega } = 225\ \text{ms}$
+    ([[circuito-rl|RL circuit]]).'

@@ -35,7 +35,7 @@ A full explanation of each topic in the subject.
 
 ## Circuits that change over time
 
-14. Charging and discharging: RC and RL
+14. [Charging and discharging: RC and RL](tema-14/)
 15. Oscillations: LC and RLC
 16. Alternating current and impedance
 17. Power, resonance and filters

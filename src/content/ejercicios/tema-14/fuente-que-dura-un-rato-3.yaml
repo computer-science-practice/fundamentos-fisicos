@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- tres-valores
+enunciado:
+  es: Un condensador vacío, con $R = 5\ \text{k}\Omega $ y $C = 2\ \mu \text{F}$, se conecta a $100\ \text{V}$
+    durante $10\ \text{ms}$. Después la fuente pasa a $0\ \text{V}$, sin quitar la resistencia. ¿Qué tensión
+    tiene al cortar, y cuál $20\ \text{ms}$ **después** de cortar?
+  en: An empty capacitor, with $R = 5\ \text{k}\Omega $ and $C = 2\ \mu \text{F}$, is connected to $100\
+    \text{V}$ for $10\ \text{ms}$. Then the source goes to $0\ \text{V}$, without removing the resistor.
+    What voltage does it have at the cut, and what $20\ \text{ms}$ **after** the cut?
+casillas:
+- nombre:
+    es: al cortar
+    en: at the cut
+  respuesta: 63,2 V
+  tolerancia: 0.02
+- nombre:
+    es: después
+    en: after
+  respuesta: 8,55 V
+  tolerancia: 0.02
+pistas:
+- es: 'Son dos tramos: el final del primero es el principio del segundo.'
+  en: 'There are two stretches: the end of the first is the start of the second.'
+- es: En el segundo, el valor final es cero.
+  en: In the second, the final value is zero.
+explicacion:
+  es: $τ = 10\ \text{ms}$. Al cortar, $100\ \text{V} \cdot (1 - e^{-1}) = 63{,}2\ \text{V}$. Después,
+    $63{,}2\ \text{V} \cdot e^{-2} = 8{,}55\ \text{V}$ ([[tres-valores|método de los tres valores]]).
+  en: $τ = 10\ \text{ms}$. At the cut, $100\ \text{V} \cdot (1 - e^{-1}) = 63{,}2\ \text{V}$. After, $63{,}2\
+    \text{V} \cdot e^{-2} = 8{,}55\ \text{V}$ ([[tres-valores|three-value method]]).

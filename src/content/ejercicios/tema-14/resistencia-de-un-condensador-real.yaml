@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- constante-de-tiempo
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador de $10\ \mu \text{F}$ se deja suelto a $100\ \text{V}$. Al cabo de $1000\ \text{s}$
+    marca $36{,}8\ \text{V}$, porque su aislante deja pasar algo. ¿Qué resistencia tiene ese aislante?
+  en: A $10\ \mu \text{F}$ capacitor is left disconnected at $100\ \text{V}$. After $1000\ \text{s}$ it
+    reads $36{,}8\ \text{V}$, because its insulator lets a little through. What resistance does that insulator
+    have?
+respuesta: 100 MΩ
+tolerancia: 0.02
+pistas:
+- es: '$36{,}8 \%$: ¿te suena?'
+  en: '$36{,}8 \%$: does it ring a bell?'
+- es: $τ = 1000\ \text{s}$, y $R = \dfrac{τ}{C}$.
+  en: $τ = 1000\ \text{s}$, and $R = \dfrac{τ}{C}$.
+explicacion:
+  es: '$e^{-1} = 0{,}368$: ha pasado justo $τ$. $R = \dfrac{1000\ \text{s}}{10\ \mu \text{F}} = 100\ \text{M}\Omega
+    $ ([[constante-de-tiempo|constante de tiempo]]).'
+  en: '$e^{-1} = 0{,}368$: exactly $τ$ has passed. $R = \dfrac{1000\ \text{s}}{10\ \mu \text{F}} = 100\
+    \text{M}\Omega $ ([[constante-de-tiempo|time constant]]).'

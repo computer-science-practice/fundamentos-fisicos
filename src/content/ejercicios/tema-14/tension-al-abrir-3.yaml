@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-rl
+- tres-valores
+enunciado:
+  es: Una bobina de $1\ \text{H}$ y $10\ \Omega $ lleva mucho rato a $5\ \text{V}$, con una resistencia
+    de $200\ \Omega $ en paralelo con ella. Se desconecta la fuente de golpe. ¿Qué tensión aparece en
+    la resistencia de $200\ \Omega $ en ese instante, y con qué constante de tiempo se apaga la corriente?
+  en: A coil of $1\ \text{H}$ and $10\ \Omega $ has been at $5\ \text{V}$ for a long time, with a $200\
+    \Omega $ resistor in parallel with it. The source is suddenly disconnected. What voltage appears across
+    the $200\ \Omega $ resistor at that instant, and with what time constant does the current die away?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 100 V
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 4,76 ms
+  tolerancia: 0.02
+pistas:
+- es: 'La corriente de la bobina no salta: ¿por dónde tiene que seguir ahora?'
+  en: 'The current in the coil does not jump: which way must it go now?'
+- es: Pasa entera por la resistencia de $200\ \Omega $; en el nuevo lazo están las dos en serie.
+  en: It all goes through the $200\ \Omega $ resistor; in the new loop the two are in series.
+explicacion:
+  es: 'Antes de cortar llevaba $\dfrac{5\ \text{V}}{10\ \Omega } = 500\ \text{mA}$, y sigue: $500\ \text{mA}
+    \cdot 200\ \Omega  = 100\ \text{V}$, mucho más que la fuente. $τ = \dfrac{1\ \text{H}}{10\ \Omega  +
+    200\ \Omega } = 4{,}76\ \text{ms}$ ([[circuito-rl|circuito RL]]).'
+  en: 'Before the cut it carried $\dfrac{5\ \text{V}}{10\ \Omega } = 500\ \text{mA}$, and keeps going:
+    $500\ \text{mA} \cdot 200\ \Omega  = 100\ \text{V}$, far more than the source. $τ = \dfrac{1\ \text{H}}{10\
+    \Omega  + 200\ \Omega } = 4{,}76\ \text{ms}$ ([[circuito-rl|RL circuit]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: En un circuito RC se dobla la resistencia. El condensador…
+  en: In an RC circuit the resistance is doubled. The capacitor…
+opciones:
+- texto:
+    es: se carga al doble de tensión
+    en: charges to twice the voltage
+  porque:
+    es: El final es la tensión de la fuente.
+    en: The end value is the voltage of the source.
+- texto:
+    es: tarda la mitad en cargarse
+    en: takes half as long to charge
+  porque:
+    es: Con más resistencia llega menos corriente.
+    en: With more resistance less current arrives.
+- texto:
+    es: se carga a la mitad de tensión
+    en: charges to half the voltage
+  porque:
+    es: Al final no hay corriente, ni caída.
+    en: At the end there is no current, and no drop.
+- texto:
+    es: tarda el doble en cargarse
+    en: takes twice as long to charge
+  correcta: true
+  porque:
+    es: $τ = R\,C$ se dobla.
+    en: $τ = R\,C$ doubles.
+pistas:
+- es: ¿Qué cambia, el valor final o el ritmo?
+  en: What changes, the final value or the pace?
+explicacion:
+  es: El valor final es el mismo; se llega más despacio ([[constante-de-tiempo|constante de tiempo]]).
+  en: The final value is the same; it is reached more slowly ([[constante-de-tiempo|time constant]]).

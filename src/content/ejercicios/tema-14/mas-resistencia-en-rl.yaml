@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-rl
+enunciado:
+  es: ¿Verdadero o falso? En un circuito RL, al aumentar la resistencia la corriente llega antes a su
+    valor final.
+  en: True or false? In an RL circuit, when the resistance is increased the current reaches its final
+    value sooner.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $τ = \dfrac{L}{R}$.
+  en: $τ = \dfrac{L}{R}$.
+explicacion:
+  es: Con más $R$, $τ$ es menor. Eso sí, el valor final, $\dfrac{V}{R}$, también es menor ([[circuito-rl|circuito
+    RL]]).
+  en: With more $R$, $τ$ is smaller. Then again, the final value, $\dfrac{V}{R}$, is smaller too ([[circuito-rl|RL
+    circuit]]).

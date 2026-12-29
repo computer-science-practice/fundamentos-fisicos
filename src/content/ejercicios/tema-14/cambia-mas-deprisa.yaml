@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-diferencial
+- carga-de-un-condensador
+enunciado:
+  es: ¿En qué momento sube **más deprisa** la tensión de un condensador que se carga?
+  en: At what moment does the voltage of a charging capacitor rise **fastest**?
+opciones:
+- texto:
+    es: Siempre sube igual
+    en: It always rises the same
+  porque:
+    es: Sería una recta.
+    en: It would be a straight line.
+- texto:
+    es: En $t = τ$
+    en: At $t = τ$
+  porque:
+    es: Ahí ya solo falta el $37 \%$.
+    en: Only $37 \%$ is left there.
+- texto:
+    es: Al principio
+    en: At the start
+  correcta: true
+  porque:
+    es: Es cuando más falta.
+    en: That is when most is left.
+- texto:
+    es: Al final
+    en: At the end
+  porque:
+    es: Ya casi no falta nada.
+    en: Hardly anything is left.
+pistas:
+- es: Lo que cambia es proporcional a lo que falta.
+  en: The change is proportional to what is left.
+explicacion:
+  es: La velocidad es $\dfrac{V - V_C}{τ}$, y es máxima con $V_C = 0$ ([[ecuacion-diferencial|ecuación
+    diferencial]]).
+  en: The rate is $\dfrac{V - V_C}{τ}$, largest when $V_C = 0$ ([[ecuacion-diferencial|differential equation]]).

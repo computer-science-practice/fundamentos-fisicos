@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- constante-de-tiempo
+- carga-de-un-condensador
+enunciado:
+  es: Una señal cuadrada pasa de $0$ a $5\ \text{V}$ y vuelve cada $1\ \text{ms}$. Atraviesa un circuito
+    RC con $τ = 10\ \text{ms}$. ¿Qué se ve en el condensador al cabo de un rato?
+  en: A square signal goes from $0$ to $5\ \text{V}$ and back every $1\ \text{ms}$. It goes through an
+    RC circuit with $τ = 10\ \text{ms}$. What is seen on the capacitor after a while?
+opciones:
+- texto:
+    es: Una tensión casi constante, de unos $2{,}5\ \text{V}$
+    en: An almost constant voltage, of about $2{,}5\ \text{V}$
+  correcta: true
+  porque:
+    es: No le da tiempo a seguir los cambios.
+    en: It has no time to follow the changes.
+- texto:
+    es: Cero, porque un condensador corta la corriente
+    en: Zero, because a capacitor blocks the current
+  porque:
+    es: Solo cuando está ya cargado.
+    en: Only when it is already charged.
+- texto:
+    es: La misma señal cuadrada, igual de alta
+    en: The same square signal, just as tall
+  porque:
+    es: Necesitaría varias $τ$ en cada tramo.
+    en: It would need several $τ$ on each stretch.
+- texto:
+    es: Una tensión de $5\ \text{V}$, la más alta que recibe
+    en: A voltage of $5\ \text{V}$, the highest it gets
+  porque:
+    es: Pasa la mitad del tiempo a $0\ \text{V}$.
+    en: It spends half the time at $0\ \text{V}$.
+pistas:
+- es: Compara lo que dura cada tramo con $τ$.
+  en: Compare how long each stretch lasts with $τ$.
+- es: Sube y baja un poco, alrededor de la media.
+  en: It rises and falls a little, around the average.
+explicacion:
+  es: 'En $1\ \text{ms}$ recorre menos del $10 \%$ de lo que falta, así que se queda cerca de la media:
+    $2{,}5\ \text{V}$. Es la idea de un filtro (tema 17) ([[constante-de-tiempo|constante de tiempo]]).'
+  en: 'In $1\ \text{ms}$ it covers less than $10 \%$ of what is left, so it stays near the average: $2{,}5\
+    \text{V}$. This is the idea of a filter (topic 17) ([[constante-de-tiempo|time constant]]).'

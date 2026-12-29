@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: ¿Verdadero o falso? Con una resistencia muy pequeña, al cargar un condensador vacío desde una fuente
+    casi no se pierde energía.
+  en: True or false? With a very small resistor, charging an empty capacitor from a source wastes almost
+    no energy.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Aparece $R$ en $\dfrac{1}{2}\,C\,V^2$?
+  en: Does $R$ appear in $\dfrac{1}{2}\,C\,V^2$?
+explicacion:
+  es: Se pierde siempre la mitad. Con poca resistencia pasa más corriente durante menos tiempo ([[energia-al-cargar|energía
+    al cargar]]).
+  en: Half is always lost. With little resistance more current flows for less time ([[energia-al-cargar|energy
+    when charging]]).

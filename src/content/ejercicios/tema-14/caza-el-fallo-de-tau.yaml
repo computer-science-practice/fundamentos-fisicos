@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- circuito-rl
+enunciado:
+  es: 'Alguien escribe: "(1) $L = 2\ \text{H}$ y $R = 10\ \Omega $. (2) $τ = R\,L = 20\ \text{s}$. (3)
+    En $5\,τ$ la corriente es la final. (4) La corriente final es $\dfrac{V}{R}$". ¿Dónde está el fallo?'
+  en: 'Someone writes: "(1) $L = 2\ \text{H}$ and $R = 10\ \Omega $. (2) $τ = R\,L = 20\ \text{s}$. (3)
+    At $5\,τ$ the current is the final one. (4) The final current is $\dfrac{V}{R}$". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (4): la corriente final es cero'
+    en: 'In (4): the final current is zero'
+  porque:
+    es: Eso, con un condensador.
+    en: That is with a capacitor.
+- texto:
+    es: 'En (3): hay que esperar $τ$ y no $5\,τ$'
+    en: 'In (3): you wait $τ$ and not $5\,τ$'
+  porque:
+    es: En $τ$ solo va por el $63 \%$.
+    en: At $τ$ it is only at $63 \%$.
+- texto:
+    es: 'En (2): $τ = \dfrac{L}{R} = 0{,}2\ \text{s}$'
+    en: 'In (2): $τ = \dfrac{L}{R} = 0{,}2\ \text{s}$'
+  correcta: true
+  porque:
+    es: $R\,L$ ni siquiera son segundos.
+    en: $R\,L$ is not even in seconds.
+- texto:
+    es: No hay ningún fallo en los cuatro pasos
+    en: There is no mistake in the four steps
+  porque:
+    es: Comprueba las unidades.
+    en: Check the units.
+pistas:
+- es: Comprueba las unidades de cada constante de tiempo.
+  en: Check the units of each time constant.
+- es: $1\ \text{H} = 1\ \Omega \cdot \text{s}$.
+  en: $1\ \text{H} = 1\ \Omega \cdot \text{s}$.
+explicacion:
+  es: '$\dfrac{H}{Ω} = s$, pero $Ω \cdot H$ no: $τ = \dfrac{2\ \text{H}}{10\ \Omega } = 0{,}2\ \text{s}$
+    ([[circuito-rl|circuito RL]]).'
+  en: '$\dfrac{H}{Ω} = s$, but $Ω \cdot H$ is not: $τ = \dfrac{2\ \text{H}}{10\ \Omega } = 0{,}2\ \text{s}$
+    ([[circuito-rl|RL circuit]]).'

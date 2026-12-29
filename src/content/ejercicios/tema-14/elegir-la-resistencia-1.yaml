@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Quieres que un condensador de $10\ \mu \text{F}$ tarde $500\ \text{ms}$ en recorrer el $63{,}2 \%$
+    de su carga. ¿Qué resistencia hay que poner?
+  en: You want a capacitor of $10\ \mu \text{F}$ to take $500\ \text{ms}$ to cover $63{,}2 \%$ of its
+    charge. What resistor is needed?
+respuesta: 50 kΩ
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas constantes de tiempo son?
+  en: How many time constants is that?
+- es: Despeja $R$ en $τ = R\,C$.
+  en: Solve $τ = R\,C$ for $R$.
+explicacion:
+  es: Se recorre en $τ$, así que $τ = 500\ \text{ms}$ y $R = \dfrac{500\ \text{ms}}{10\ \mu \text{F}}
+    = 50\ \text{k}\Omega $ ([[constante-de-tiempo|constante de tiempo]]).
+  en: It is covered in $τ$, so $τ = 500\ \text{ms}$ and $R = \dfrac{500\ \text{ms}}{10\ \mu \text{F}}
+    = 50\ \text{k}\Omega $ ([[constante-de-tiempo|time constant]]).

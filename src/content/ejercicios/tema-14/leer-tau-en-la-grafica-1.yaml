@@ -1,0 +1,55 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Esta es la tensión de un condensador en serie con $10000\ \Omega $. Lee en la gráfica la constante
+    de tiempo y halla la capacidad.
+  en: This is the voltage of a capacitor in series with $10000\ \Omega $. Read the time constant from
+    the graph and find the capacitance.
+figura:
+  grafica:
+    descripcion: La tensión sube de 0 hacia 10 voltios y pasa por 6,32 voltios a los 2 milisegundos.|The
+      voltage rises from 0 towards 10 volts and goes through 6.32 volts at 2 milliseconds.
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 11
+    paso:
+    - 1
+    - 2
+    ejes:
+    - t (ms)
+    - V (V)
+    curvas:
+    - f: 10*(1-e^(-x/2))
+      desde: 0
+      hasta: 10
+    puntos:
+    - en:
+      - 2
+      - 6.321
+      etiqueta: 6,32
+      lado: 'no'
+casillas:
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 2 ms
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 200 nF
+  tolerancia: 0.02
+pistas:
+- es: En $τ$ se ha recorrido el $63 \%$. ¿Qué tensión es?
+  en: At $τ$ it has covered $63 \%$. What voltage is that?
+- es: $C = \dfrac{τ}{R}$.
+  en: $C = \dfrac{τ}{R}$.
+explicacion:
+  es: El $63 \%$ de $10\ \text{V}$ son $6{,}32\ \text{V}$, y se llega en $2\ \text{ms}$. $C = \dfrac{2\
+    \text{ms}}{10000\ \Omega } = 200\ \text{nF}$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $63 \%$ of $10\ \text{V}$ is $6{,}32\ \text{V}$, reached at $2\ \text{ms}$. $C = \dfrac{2\ \text{ms}}{10000\
+    \Omega } = 200\ \text{nF}$ ([[constante-de-tiempo|time constant]]).

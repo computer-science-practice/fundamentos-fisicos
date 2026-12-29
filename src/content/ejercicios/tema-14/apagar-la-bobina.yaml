@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- circuito-rl
+enunciado:
+  es: Una bobina de $0{,}4\ \text{H}$ lleva $3\ \text{A}$. Se quita la fuente y queda cerrada por $20\
+    \Omega $. ¿Qué corriente pasa $40\ \text{ms}$ después?
+  en: A coil of $0{,}4\ \text{H}$ carries $3\ \text{A}$. The source is removed and it is left closed through
+    $20\ \Omega $. What current flows $40\ \text{ms}$ later?
+respuesta: 406 mA
+tolerancia: 0.02
+pistas:
+- es: $τ = \dfrac{L}{R}$, y el valor final es cero.
+  en: $τ = \dfrac{L}{R}$, and the final value is zero.
+- es: $I = I_0\,e^{-t/τ}$.
+  en: $I = I_0\,e^{-t/τ}$.
+explicacion:
+  es: $τ = \dfrac{0{,}4\ \text{H}}{20\ \Omega } = 20\ \text{ms}$, e $I = 3\ \text{A} \cdot e^{-2} = 406\
+    \text{mA}$ ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{0{,}4\ \text{H}}{20\ \Omega } = 20\ \text{ms}$, and $I = 3\ \text{A} \cdot e^{-2} =
+    406\ \text{mA}$ ([[circuito-rl|RL circuit]]).

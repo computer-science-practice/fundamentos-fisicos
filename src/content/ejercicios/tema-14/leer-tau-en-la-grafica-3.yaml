@@ -1,0 +1,55 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Esta es la tensión de un condensador en serie con $6000\ \Omega $. Lee en la gráfica la constante
+    de tiempo y halla la capacidad.
+  en: This is the voltage of a capacitor in series with $6000\ \Omega $. Read the time constant from the
+    graph and find the capacitance.
+figura:
+  grafica:
+    descripcion: La tensión sube de 0 hacia 6 voltios y pasa por 3,79 voltios a los 3 milisegundos.|The
+      voltage rises from 0 towards 6 volts and goes through 3.79 volts at 3 milliseconds.
+    x:
+    - 0
+    - 15
+    y:
+    - 0
+    - 7
+    paso:
+    - 3
+    - 2
+    ejes:
+    - t (ms)
+    - V (V)
+    curvas:
+    - f: 6*(1-e^(-x/3))
+      desde: 0
+      hasta: 15
+    puntos:
+    - en:
+      - 3
+      - 3.793
+      etiqueta: 3,79
+      lado: 'no'
+casillas:
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 3 ms
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 500 nF
+  tolerancia: 0.02
+pistas:
+- es: En $τ$ se ha recorrido el $63 \%$. ¿Qué tensión es?
+  en: At $τ$ it has covered $63 \%$. What voltage is that?
+- es: $C = \dfrac{τ}{R}$.
+  en: $C = \dfrac{τ}{R}$.
+explicacion:
+  es: El $63 \%$ de $6\ \text{V}$ son $3{,}79\ \text{V}$, y se llega en $3\ \text{ms}$. $C = \dfrac{3\
+    \text{ms}}{6000\ \Omega } = 500\ \text{nF}$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $63 \%$ of $6\ \text{V}$ is $3{,}79\ \text{V}$, reached at $3\ \text{ms}$. $C = \dfrac{3\ \text{ms}}{6000\
+    \Omega } = 500\ \text{nF}$ ([[constante-de-tiempo|time constant]]).

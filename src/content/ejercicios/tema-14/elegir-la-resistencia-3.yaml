@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Quieres que un condensador de $100\ \text{nF}$ tarde $1\ \text{ms}$ en recorrer el $99{,}3 \%$ de
+    su carga. ¿Qué resistencia hay que poner?
+  en: You want a capacitor of $100\ \text{nF}$ to take $1\ \text{ms}$ to cover $99{,}3 \%$ of its charge.
+    What resistor is needed?
+respuesta: 2 kΩ
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas constantes de tiempo son?
+  en: How many time constants is that?
+- es: Despeja $R$ en $τ = R\,C$.
+  en: Solve $τ = R\,C$ for $R$.
+explicacion:
+  es: Se recorre en $5\,τ$, así que $τ = 200\ \mu \text{s}$ y $R = \dfrac{200\ \mu \text{s}}{100\ \text{nF}}
+    = 2\ \text{k}\Omega $ ([[constante-de-tiempo|constante de tiempo]]).
+  en: It is covered in $5\,τ$, so $τ = 200\ \mu \text{s}$ and $R = \dfrac{200\ \mu \text{s}}{100\ \text{nF}}
+    = 2\ \text{k}\Omega $ ([[constante-de-tiempo|time constant]]).

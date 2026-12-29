@@ -1,0 +1,76 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- carga-de-un-condensador
+enunciado:
+  es: El condensador está vacío y en $t = 0$ se cierra $S$. ¿Qué tensión tiene y qué corriente pasa a
+    los $300\ \text{ms}$?
+  en: The capacitor is empty and at $t = 0$ $S$ is closed. What voltage does it have and what current
+    flows at $300\ \text{ms}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 48 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 200 Ω
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 2 mF
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: 25,3 V
+  tolerancia: 0.02
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 113 mA
+  tolerancia: 0.02
+pistas:
+- es: Primero, $τ = R\,C$.
+  en: First, $τ = R\,C$.
+- es: 'La corriente sale de lo que queda en la resistencia: $I = \dfrac{V - V_C}{R}$.'
+  en: 'The current comes from what is left across the resistor: $I = \dfrac{V - V_C}{R}$.'
+explicacion:
+  es: $τ = 200\ \Omega \cdot 2\ \text{mF} = 400\ \text{ms}$, y $\dfrac{t}{τ} = 0{,}75$. $V_C = 48\ \text{V}
+    \cdot (1 - e^{-0{,}75}) = 25{,}3\ \text{V}$ e $I = \dfrac{48\ \text{V}}{200\ \Omega } \cdot e^{-0{,}75}
+    = 113\ \text{mA}$ ([[carga-de-un-condensador|carga de un condensador]]).
+  en: $τ = 200\ \Omega \cdot 2\ \text{mF} = 400\ \text{ms}$, and $\dfrac{t}{τ} = 0{,}75$. $V_C = 48\ \text{V}
+    \cdot (1 - e^{-0{,}75}) = 25{,}3\ \text{V}$ and $I = \dfrac{48\ \text{V}}{200\ \Omega } \cdot e^{-0{,}75}
+    = 113\ \text{mA}$ ([[carga-de-un-condensador|charging a capacitor]]).

@@ -1,0 +1,75 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-rl
+enunciado:
+  es: En $t = 0$ se cierra $S$. ¿Qué corriente pasa y qué tensión hay en la bobina a los $500\ \mu \text{s}$?
+  en: At $t = 0$ $S$ is closed. What current flows and what is the voltage across the coil at $500\ \mu
+    \text{s}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 100 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 20 mH
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 45,9 mA
+  tolerancia: 0.02
+- nombre:
+    es: $V_L$
+    en: $V_L$
+  respuesta: 0,41 V
+  tolerancia: 0.02
+pistas:
+- es: $τ = \dfrac{L}{R}$, y el valor final es $\dfrac{V}{R}$.
+  en: $τ = \dfrac{L}{R}$, and the final value is $\dfrac{V}{R}$.
+- es: La bobina se queda con lo que no cae en la resistencia.
+  en: The coil gets what does not drop across the resistor.
+explicacion:
+  es: $τ = \dfrac{20\ \text{mH}}{100\ \Omega } = 200\ \mu \text{s}$. $I = \dfrac{5\ \text{V}}{100\ \Omega
+    } \cdot (1 - e^{-2{,}5}) = 45{,}9\ \text{mA}$ y $V_L = 5\ \text{V} \cdot e^{-2{,}5} = 0{,}41\ \text{V}$
+    ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{20\ \text{mH}}{100\ \Omega } = 200\ \mu \text{s}$. $I = \dfrac{5\ \text{V}}{100\ \Omega
+    } \cdot (1 - e^{-2{,}5}) = 45{,}9\ \text{mA}$ and $V_L = 5\ \text{V} \cdot e^{-2{,}5} = 0{,}41\ \text{V}$
+    ([[circuito-rl|RL circuit]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Quieres que un condensador de $47\ \mu \text{F}$ tarde $2\ \text{s}$ en recorrer el $95 \%$ de su
+    carga. ¿Qué resistencia hay que poner?
+  en: You want a capacitor of $47\ \mu \text{F}$ to take $2\ \text{s}$ to cover $95 \%$ of its charge.
+    What resistor is needed?
+respuesta: 14,2 kΩ
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas constantes de tiempo son?
+  en: How many time constants is that?
+- es: Despeja $R$ en $τ = R\,C$.
+  en: Solve $τ = R\,C$ for $R$.
+explicacion:
+  es: Se recorre en $3\,τ$, así que $τ = 667\ \text{ms}$ y $R = \dfrac{667\ \text{ms}}{47\ \mu \text{F}}
+    = 14{,}2\ \text{k}\Omega $ ([[constante-de-tiempo|constante de tiempo]]).
+  en: It is covered in $3\,τ$, so $τ = 667\ \text{ms}$ and $R = \dfrac{667\ \text{ms}}{47\ \mu \text{F}}
+    = 14{,}2\ \text{k}\Omega $ ([[constante-de-tiempo|time constant]]).

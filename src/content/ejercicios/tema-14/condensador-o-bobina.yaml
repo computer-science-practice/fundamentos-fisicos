@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-rl
+- carga-de-un-condensador
+enunciado:
+  es: Al conectar una pila, la corriente de un circuito empieza en cero y sube poco a poco hasta un valor
+    fijo. ¿Qué hay en serie con la resistencia?
+  en: When a battery is connected, the current in a circuit starts at zero and rises little by little
+    to a steady value. What is in series with the resistor?
+opciones:
+- texto:
+    es: Un condensador
+    en: A capacitor
+  porque:
+    es: Con él, la corriente empieza al máximo y baja.
+    en: With it, the current starts at its largest and falls.
+- texto:
+    es: Un interruptor abierto
+    en: An open switch
+  porque:
+    es: No pasaría nada de corriente.
+    en: No current would flow.
+- texto:
+    es: Otra resistencia
+    en: Another resistor
+  porque:
+    es: La corriente sería fija desde el principio.
+    en: The current would be steady from the start.
+- texto:
+    es: Una bobina
+    en: A coil
+  correcta: true
+  porque:
+    es: Su corriente no puede saltar.
+    en: Its current cannot jump.
+pistas:
+- es: ¿Qué pieza se opone a que cambie la corriente?
+  en: Which component opposes a change in the current?
+explicacion:
+  es: 'Es un [[circuito-rl|circuito RL]]: la bobina empieza como un hueco y acaba como un cable.'
+  en: 'It is an [[circuito-rl|RL circuit]]: the coil starts as a gap and ends as a wire.'

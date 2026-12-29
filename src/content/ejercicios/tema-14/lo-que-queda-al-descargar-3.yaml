@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador a $6\ \text{V}$ se descarga por una resistencia con $τ = 5\ \text{ms}$. ¿Qué tensión
+    le queda a los $2\ \text{ms}$?
+  en: A capacitor at $6\ \text{V}$ discharges through a resistor with $τ = 5\ \text{ms}$. What voltage
+    is left after $2\ \text{ms}$?
+respuesta: 4,02 V
+etiqueta:
+  es: $V_C =$
+  en: $V_C =$
+tolerancia: 0.02
+pistas:
+- es: $V_C = V_0\,e^{-t/τ}$.
+  en: $V_C = V_0\,e^{-t/τ}$.
+explicacion:
+  es: $V_C = 6\ \text{V} \cdot e^{-0{,}4} = 4{,}02\ \text{V}$ ([[descarga-de-un-condensador|descarga de
+    un condensador]]).
+  en: $V_C = 6\ \text{V} \cdot e^{-0{,}4} = 4{,}02\ \text{V}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).

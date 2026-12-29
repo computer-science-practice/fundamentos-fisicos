@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: Una salida de un chip carga y descarga $10\ \text{pF}$ a $3\ \text{V}$ un millón de veces por segundo.
+    ¿Qué potencia se va en calor?
+  en: An output of a chip charges and discharges $10\ \text{pF}$ at $3\ \text{V}$ a million times a second.
+    What power is lost as heat?
+respuesta: 90 µW
+pistas:
+- es: Cargar pierde $\dfrac{1}{2}\,C\,V^2$. ¿Y descargar?
+  en: Charging loses $\dfrac{1}{2}\,C\,V^2$. And discharging?
+- es: Energía por ciclo, por los ciclos de cada segundo.
+  en: Energy per cycle, times the cycles in each second.
+explicacion:
+  es: Cada ciclo pierde $C\,V^2 = 10\ \text{pF} \cdot (3\ \text{V})^2 = 90\ \text{pJ}$. Con $1\ \text{MHz}$,
+    $90\ \text{pJ} \cdot 1\ \text{MHz} = 90\ \mu \text{W}$ ([[energia-al-cargar|energía al cargar]]).
+  en: Each cycle loses $C\,V^2 = 10\ \text{pF} \cdot (3\ \text{V})^2 = 90\ \text{pJ}$. At $1\ \text{MHz}$,
+    $90\ \text{pJ} \cdot 1\ \text{MHz} = 90\ \mu \text{W}$ ([[energia-al-cargar|energy when charging]]).

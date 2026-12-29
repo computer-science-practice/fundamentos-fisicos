@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tiempo-hasta-un-valor
+enunciado:
+  es: Un condensador vacío se carga desde $12\ \text{V}$ con $τ = 1\ \text{ms}$. ¿Cuánto tarda en llegar
+    a $9\ \text{V}$?
+  en: An empty capacitor is charged from $12\ \text{V}$ with $τ = 1\ \text{ms}$. How long does it take
+    to reach $9\ \text{V}$?
+respuesta: 1,39 ms
+tolerancia: 0.02
+pistas:
+- es: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+  en: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+- es: Al principio faltaban $12\ \text{V}$. ¿Cuántos faltan al llegar a $9\ \text{V}$?
+  en: At the start $12\ \text{V}$ were left. How many are left on reaching $9\ \text{V}$?
+explicacion:
+  es: 'Faltan todavía $3\ \text{V}$: $t = 1\ \text{ms} \cdot \ln \dfrac{12}{3} = 1\ \text{ms} \cdot 1{,}39
+    = 1{,}39\ \text{ms}$ ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).'
+  en: '$3\ \text{V}$ are still left: $t = 1\ \text{ms} \cdot \ln \dfrac{12}{3} = 1\ \text{ms} \cdot 1{,}39
+    = 1{,}39\ \text{ms}$ ([[tiempo-hasta-un-valor|time to reach a value]]).'

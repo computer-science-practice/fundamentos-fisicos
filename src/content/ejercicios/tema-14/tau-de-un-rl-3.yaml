@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+- circuito-rl
+enunciado:
+  es: Una bobina de $10\ \mu \text{H}$ está en serie con $2\ \text{k}\Omega $. ¿Cuál es la constante de
+    tiempo?
+  en: A coil of $10\ \mu \text{H}$ is in series with $2\ \text{k}\Omega $. What is the time constant?
+respuesta: 5 ns
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: Con una bobina, $τ = \dfrac{L}{R}$.
+  en: With a coil, $τ = \dfrac{L}{R}$.
+explicacion:
+  es: $τ = \dfrac{10\ \mu \text{H}}{2\ \text{k}\Omega } = 5\ \text{ns}$ ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{10\ \mu \text{H}}{2\ \text{k}\Omega } = 5\ \text{ns}$ ([[circuito-rl|RL circuit]]).

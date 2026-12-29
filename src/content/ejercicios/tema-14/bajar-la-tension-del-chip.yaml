@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: Un procesador pasa de $1{,}2\ \text{V}$ a $0{,}9\ \text{V}$, y sus bits siguen cambiando las mismas
+    veces por segundo. ¿En cuánto se queda la potencia que gasta en cargar y descargar?
+  en: A processor goes from $1{,}2\ \text{V}$ to $0{,}9\ \text{V}$, and its bits keep changing the same
+    number of times per second. What is left of the power it uses to charge and discharge?
+opciones:
+- texto:
+    es: En un $25 \%$ de la que gastaba
+    en: About $25 \%$ of what it was
+  porque:
+    es: Eso es lo que baja la tensión.
+    en: That is how much the voltage falls.
+- texto:
+    es: En la misma, porque no cambia el ritmo
+    en: The same, as the pace does not change
+  porque:
+    es: Cada carga cuesta menos.
+    en: Each charge costs less.
+- texto:
+    es: En un $56 \%$ de la que gastaba
+    en: About $56 \%$ of what it was
+  correcta: true
+  porque:
+    es: $0{,}75^2 = 0{,}5625$.
+    en: $0{,}75^2 = 0{,}5625$.
+- texto:
+    es: En un $75 \%$ de la que gastaba
+    en: About $75 \%$ of what it was
+  porque:
+    es: Va con el cuadrado de la tensión.
+    en: It goes with the square of the voltage.
+pistas:
+- es: Cada cambio cuesta $C\,V^2$.
+  en: Each change costs $C\,V^2$.
+- es: ¿Cuánto vale $\left(\dfrac{0{,}9}{1{,}2}\right)^2$?
+  en: What is $\left(\dfrac{0{,}9}{1{,}2}\right)^2$?
+explicacion:
+  es: $\left(\dfrac{0{,}9}{1{,}2}\right)^2 = 0{,}5625$. Por eso los procesadores bajan la tensión para
+    ahorrar batería ([[energia-al-cargar|energía al cargar]]).
+  en: $\left(\dfrac{0{,}9}{1{,}2}\right)^2 = 0{,}5625$. That is why processors lower their voltage to
+    save battery ([[energia-al-cargar|energy when charging]]).

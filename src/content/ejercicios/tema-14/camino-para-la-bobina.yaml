@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- circuito-rl
+enunciado:
+  es: Junto a la bobina de un relé se pone siempre una pieza que le deja un camino a la corriente cuando
+    se apaga. ¿Para qué?
+  en: Next to the coil of a relay there is always a component that leaves a path for the current when
+    it is switched off. What for?
+opciones:
+- texto:
+    es: Para que la bobina se caliente menos encendida
+    en: So that the coil heats up less when on
+  porque:
+    es: Encendida, por esa pieza no pasa corriente.
+    en: When it is on, no current goes through that component.
+- texto:
+    es: Para que la corriente baje poco a poco, sin chispa
+    en: So that the current falls little by little, with no spark
+  correcta: true
+  porque:
+    es: Sin camino, la tensión se dispara.
+    en: With no path, the voltage shoots up.
+- texto:
+    es: Para guardar la energía en un condensador
+    en: To store the energy in a capacitor
+  porque:
+    es: La energía se pierde en calor.
+    en: The energy is lost as heat.
+- texto:
+    es: Para que el relé se encienda más deprisa
+    en: So that the relay switches on faster
+  porque:
+    es: Solo actúa al apagarlo.
+    en: It only acts when switching off.
+pistas:
+- es: La corriente de la bobina no puede saltar a cero.
+  en: The current in the coil cannot jump to zero.
+- es: $V_L = L\,\dfrac{dI}{dt}$, con un cambio muy rápido.
+  en: $V_L = L\,\dfrac{dI}{dt}$, with a very fast change.
+explicacion:
+  es: Con un camino, la corriente se apaga con $τ = \dfrac{L}{R}$; sin él, la tensión sube a cientos de
+    voltios y puede romper el transistor que la maneja ([[circuito-rl|circuito RL]]).
+  en: With a path, the current dies away with $τ = \dfrac{L}{R}$; without it, the voltage rises to hundreds
+    of volts and can break the transistor that drives it ([[circuito-rl|RL circuit]]).

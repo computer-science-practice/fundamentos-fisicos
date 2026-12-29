@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tiempo-hasta-un-valor
+enunciado:
+  es: Un condensador vacío se carga desde $3{,}3\ \text{V}$ con $τ = 4\ \text{ns}$. ¿Cuánto tarda en llegar
+    a $0{,}8\ \text{V}$?
+  en: An empty capacitor is charged from $3{,}3\ \text{V}$ with $τ = 4\ \text{ns}$. How long does it take
+    to reach $0{,}8\ \text{V}$?
+respuesta: 1,11 ns
+tolerancia: 0.02
+pistas:
+- es: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+  en: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+- es: Al principio faltaban $3{,}3\ \text{V}$. ¿Cuántos faltan al llegar a $0{,}8\ \text{V}$?
+  en: At the start $3{,}3\ \text{V}$ were left. How many are left on reaching $0{,}8\ \text{V}$?
+explicacion:
+  es: 'Faltan todavía $2{,}5\ \text{V}$: $t = 4\ \text{ns} \cdot \ln \dfrac{3{,}3}{2{,}5} = 4\ \text{ns}
+    \cdot 0{,}278 = 1{,}11\ \text{ns}$ ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).'
+  en: '$2{,}5\ \text{V}$ are still left: $t = 4\ \text{ns} \cdot \ln \dfrac{3{,}3}{2{,}5} = 4\ \text{ns}
+    \cdot 0{,}278 = 1{,}11\ \text{ns}$ ([[tiempo-hasta-un-valor|time to reach a value]]).'

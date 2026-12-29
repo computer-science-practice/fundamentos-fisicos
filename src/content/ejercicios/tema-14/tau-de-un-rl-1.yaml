@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+- circuito-rl
+enunciado:
+  es: Una bobina de $500\ \text{mH}$ está en serie con $100\ \Omega $. ¿Cuál es la constante de tiempo?
+  en: A coil of $500\ \text{mH}$ is in series with $100\ \Omega $. What is the time constant?
+respuesta: 5 ms
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: Con una bobina, $τ = \dfrac{L}{R}$.
+  en: With a coil, $τ = \dfrac{L}{R}$.
+explicacion:
+  es: $τ = \dfrac{500\ \text{mH}}{100\ \Omega } = 5\ \text{ms}$ ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{500\ \text{mH}}{100\ \Omega } = 5\ \text{ms}$ ([[circuito-rl|RL circuit]]).

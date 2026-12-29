@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- circuito-rl
+enunciado:
+  es: Una bobina ideal en serie con $4\ \Omega $ lleva mucho rato conectada a $10\ \text{V}$. ¿Qué corriente
+    pasa?
+  en: An ideal coil in series with $4\ \Omega $ has been connected to $10\ \text{V}$ for a long time.
+    What current flows?
+respuesta: 2,5 A
+pistas:
+- es: Al final, la bobina es un cable.
+  en: At the end, the coil is a wire.
+explicacion:
+  es: $I = \dfrac{10\ \text{V}}{4\ \Omega } = 2{,}5\ \text{A}$ ([[circuito-rl|circuito RL]]).
+  en: $I = \dfrac{10\ \text{V}}{4\ \Omega } = 2{,}5\ \text{A}$ ([[circuito-rl|RL circuit]]).

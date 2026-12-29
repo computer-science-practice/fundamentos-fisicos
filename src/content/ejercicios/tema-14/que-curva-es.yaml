@@ -1,0 +1,81 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-rl
+enunciado:
+  es: Se conecta un circuito RL a una pila. ¿Qué curva es la de la **tensión de la bobina**?
+  en: An RL circuit is connected to a battery. Which curve is the **voltage of the coil**?
+figura:
+  grafica:
+    descripcion: 'Dos curvas: A sube desde cero hacia un valor final y B baja desde ese valor hacia cero.|Two
+      curves: A rises from zero towards a final value and B falls from that value towards zero.'
+    x:
+    - 0
+    - 5
+    y:
+    - 0
+    - 11
+    paso:
+    - 1
+    - 2
+    numeros: false
+    ejes:
+    - t
+    - ''
+    curvas:
+    - f: 10*(1-e^(-x))
+      desde: 0
+      hasta: 5
+      color: 1
+    - f: 10*e^(-x)
+      desde: 0
+      hasta: 5
+      color: 2
+      discontinua: true
+    puntos:
+    - en:
+      - 3
+      - 9.502
+      etiqueta: A
+      lado: s
+      color: 1
+    - en:
+      - 3
+      - 0.498
+      etiqueta: B
+      lado: n
+      color: 2
+opciones:
+- texto:
+    es: 'Las dos: primero la A y después la B'
+    en: 'Both: first A and then B'
+  porque:
+    es: Solo baja, desde el principio.
+    en: It only falls, from the start.
+- texto:
+    es: 'Ninguna: la tensión de la bobina es constante'
+    en: 'Neither: the voltage of the coil is constant'
+  porque:
+    es: Depende de lo que cambia la corriente.
+    en: It depends on how the current changes.
+- texto:
+    es: 'La A: la tensión sube a la vez que la corriente'
+    en: 'A: the voltage rises along with the current'
+  porque:
+    es: Esa es la de la corriente.
+    en: That is the one of the current.
+- texto:
+    es: 'La B: empieza con toda la tensión y acaba en cero'
+    en: 'B: it starts with all the voltage and ends at zero'
+  correcta: true
+  porque:
+    es: Al final la bobina es un cable.
+    en: At the end the coil is a wire.
+pistas:
+- es: ¿Cuánto cae en la resistencia cuando $I = 0$?
+  en: How much drops across the resistor when $I = 0$?
+- es: $V_L = V - R\,I$.
+  en: $V_L = V - R\,I$.
+explicacion:
+  es: Al principio $I = 0$ y $V_L = V$; según sube $I$, baja $V_L$ ([[circuito-rl|circuito RL]]).
+  en: At the start $I = 0$ and $V_L = V$; as $I$ rises, $V_L$ falls ([[circuito-rl|RL circuit]]).

@@ -1,0 +1,96 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-rl
+- tres-valores
+enunciado:
+  es: La bobina no lleva corriente y se cierra $S$. ¿Qué tensión hay en $R_2$ **justo** al cerrar, qué
+    corriente acaba pasando por la bobina y con qué constante de tiempo?
+  en: The coil carries no current and $S$ is closed. What is the voltage across $R_2$ **just** as it closes,
+    what current ends up going through the coil, and with what time constant?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 30 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+      cerrado: false
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_1
+      valor: 10 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+      valor: 50 Ω
+    - tipo: bobina
+      de:
+      - 6
+      - 0
+      a:
+      - 6
+      - 2
+      nombre: L
+      valor: 100 mH
+    cables:
+    - - - 4
+        - 0
+      - - 6
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+casillas:
+- nombre:
+    es: $V_2$ al cerrar
+    en: $V_2$ on closing
+  respuesta: 25 V
+- nombre:
+    es: $I$ al final
+    en: $I$ at the end
+  respuesta: 3 A
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 12 ms
+  tolerancia: 0.02
+pistas:
+- es: 'Al cerrar, la bobina es un hueco: quedan $R_1$ y $R_2$ en serie. Al final, un cable.'
+  en: 'On closing, the coil is a gap: $R_1$ and $R_2$ are left in series. At the end, a wire.'
+- es: '$τ = \dfrac{L}{R}$, con la $R$ que ve la bobina: las dos en paralelo.'
+  en: '$τ = \dfrac{L}{R}$, with the $R$ seen by the coil: the two in parallel.'
+explicacion:
+  es: 'Al cerrar, $V_2 = 30\ \text{V} \cdot \dfrac{50\ \Omega }{10\ \Omega  + 50\ \Omega } = 25\ \text{V}$.
+    Al final la bobina cortocircuita a $R_2$: $I = \dfrac{30\ \text{V}}{10\ \Omega } = 3\ \text{A}$. La
+    bobina ve $8{,}333\ \Omega $, y $τ = \dfrac{100\ \text{mH}}{8{,}333\ \Omega } = 12\ \text{ms}$ ([[circuito-rl|circuito
+    RL]]).'
+  en: 'On closing, $V_2 = 30\ \text{V} \cdot \dfrac{50\ \Omega }{10\ \Omega  + 50\ \Omega } = 25\ \text{V}$.
+    At the end the coil short-circuits $R_2$: $I = \dfrac{30\ \text{V}}{10\ \Omega } = 3\ \text{A}$. The
+    coil sees $8{,}333\ \Omega $, and $τ = \dfrac{100\ \text{mH}}{8{,}333\ \Omega } = 12\ \text{ms}$ ([[circuito-rl|RL
+    circuit]]).'

@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: ¿Cuánta energía da una fuente de $10\ \text{V}$ para cargar del todo un condensador vacío de $100\
+    \mu \text{F}$ a través de una resistencia?
+  en: How much energy does a $10\ \text{V}$ source give to charge an empty $100\ \mu \text{F}$ capacitor
+    completely through a resistor?
+respuesta: 10 mJ
+pistas:
+- es: La carga $C\,V$ cruza toda la fuente.
+  en: The charge $C\,V$ goes through the whole source.
+explicacion:
+  es: '$C\,V^2 = 100\ \mu \text{F} \cdot (10\ \text{V})^2 = 10\ \text{mJ}$: la mitad se guarda y la otra
+    mitad se pierde ([[energia-al-cargar|energía al cargar]]).'
+  en: '$C\,V^2 = 100\ \mu \text{F} \cdot (10\ \text{V})^2 = 10\ \text{mJ}$: half is stored and the other
+    half is lost ([[energia-al-cargar|energy when charging]]).'

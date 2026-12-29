@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- constante-de-tiempo
+- condensadores-en-paralelo
+enunciado:
+  es: Un condensador se carga con $τ = 6\ \text{ms}$. Se le pone **otro igual en paralelo**. ¿Cuál es
+    la nueva constante de tiempo?
+  en: A capacitor charges with $τ = 6\ \text{ms}$. **Another identical one is added in parallel**. What
+    is the new time constant?
+respuesta: 12 ms
+pistas:
+- es: ¿Qué capacidad tienen los dos juntos?
+  en: What capacitance do the two have together?
+- es: $τ = R\,C$, con la $C$ total.
+  en: $τ = R\,C$, with the total $C$.
+explicacion:
+  es: 'En paralelo las capacidades se suman: el doble de $C$ y el doble de $τ$ ([[constante-de-tiempo|constante
+    de tiempo]]).'
+  en: 'In parallel capacitances add up: twice the $C$ and twice the $τ$ ([[constante-de-tiempo|time constant]]).'

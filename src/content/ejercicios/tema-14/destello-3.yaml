@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- descarga-de-un-condensador
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador de $1\ \text{mF}$ a $50\ \text{V}$ se descarga por una lámpara de $10\ \Omega $.
+    ¿Cuánta energía ha dado en $t = 3τ$, y qué potencia máxima llega a tener la lámpara?
+  en: A capacitor of $1\ \text{mF}$ at $50\ \text{V}$ discharges through a lamp of $10\ \Omega $. How
+    much energy has it given by $t = 3τ$, and what is the largest power in the lamp?
+casillas:
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 1,25 J
+  tolerancia: 0.02
+- nombre:
+    es: potencia máxima
+    en: largest power
+  respuesta: 250 W
+pistas:
+- es: La energía que queda es $\dfrac{1}{2}\,C\,V_C^2$, con la tensión de ese momento.
+  en: The energy left is $\dfrac{1}{2}\,C\,V_C^2$, with the voltage at that moment.
+- es: La potencia es máxima al principio, con toda la tensión.
+  en: The power is largest at the start, with all the voltage.
+explicacion:
+  es: 'Guardaba $\dfrac{1}{2} \cdot 1\ \text{mF} \cdot (50\ \text{V})^2 = 1{,}25\ \text{J}$ y le queda
+    una fracción $(e^{-3})^2 = e^{-6}$: ha dado $1{,}25\ \text{J} \cdot (1 - e^{-6}) = 1{,}25\ \text{J}$.
+    La potencia empieza en $\dfrac{(50\ \text{V})^2}{10\ \Omega } = 250\ \text{W}$ ([[descarga-de-un-condensador|descarga
+    de un condensador]]).'
+  en: 'It stored $\dfrac{1}{2} \cdot 1\ \text{mF} \cdot (50\ \text{V})^2 = 1{,}25\ \text{J}$ and a fraction
+    $(e^{-3})^2 = e^{-6}$ is left: it has given $1{,}25\ \text{J} \cdot (1 - e^{-6}) = 1{,}25\ \text{J}$.
+    The power starts at $\dfrac{(50\ \text{V})^2}{10\ \Omega } = 250\ \text{W}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).'

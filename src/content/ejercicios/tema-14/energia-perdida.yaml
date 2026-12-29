@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-al-cargar
+enunciado:
+  es: Se carga un condensador vacío de $50\ \mu \text{F}$ hasta $40\ \text{V}$ desde una fuente. ¿Cuánta
+    energía se pierde en la resistencia?
+  en: An empty $50\ \mu \text{F}$ capacitor is charged up to $40\ \text{V}$ from a source. How much energy
+    is lost in the resistor?
+respuesta: 40 mJ
+pistas:
+- es: La misma que se guarda.
+  en: The same as the amount stored.
+- es: $\dfrac{1}{2}\,C\,V^2$.
+  en: $\dfrac{1}{2}\,C\,V^2$.
+explicacion:
+  es: $\dfrac{1}{2} \cdot 50\ \mu \text{F} \cdot (40\ \text{V})^2 = 40\ \text{mJ}$, valga lo que valga
+    la resistencia ([[energia-al-cargar|energía al cargar]]).
+  en: $\dfrac{1}{2} \cdot 50\ \mu \text{F} \cdot (40\ \text{V})^2 = 40\ \text{mJ}$, whatever the resistance
+    ([[energia-al-cargar|energy when charging]]).

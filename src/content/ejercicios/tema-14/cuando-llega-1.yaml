@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tiempo-hasta-un-valor
+enunciado:
+  es: Un condensador vacío se carga desde $5\ \text{V}$ con $τ = 20\ \text{ms}$. ¿Cuánto tarda en llegar
+    a $2{,}5\ \text{V}$?
+  en: An empty capacitor is charged from $5\ \text{V}$ with $τ = 20\ \text{ms}$. How long does it take
+    to reach $2{,}5\ \text{V}$?
+respuesta: 13,9 ms
+tolerancia: 0.02
+pistas:
+- es: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+  en: $t = τ \ln \dfrac{x_f - x_0}{x_f - x}$.
+- es: Al principio faltaban $5\ \text{V}$. ¿Cuántos faltan al llegar a $2{,}5\ \text{V}$?
+  en: At the start $5\ \text{V}$ were left. How many are left on reaching $2{,}5\ \text{V}$?
+explicacion:
+  es: 'Faltan todavía $2{,}5\ \text{V}$: $t = 20\ \text{ms} \cdot \ln \dfrac{5}{2{,}5} = 20\ \text{ms}
+    \cdot 0{,}693 = 13{,}9\ \text{ms}$ ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).'
+  en: '$2{,}5\ \text{V}$ are still left: $t = 20\ \text{ms} \cdot \ln \dfrac{5}{2{,}5} = 20\ \text{ms}
+    \cdot 0{,}693 = 13{,}9\ \text{ms}$ ([[tiempo-hasta-un-valor|time to reach a value]]).'

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tiempo-hasta-un-valor
+- constante-de-tiempo
+enunciado:
+  es: Un cable de un chip tiene $2\ \text{k}\Omega $ y $50\ \text{fF}$. Un bit se da por bueno al llegar
+    a la mitad de la tensión. ¿Cuánto tarda?
+  en: A wire in a chip has $2\ \text{k}\Omega $ and $50\ \text{fF}$. A bit is accepted when it reaches
+    half of the voltage. How long does it take?
+respuesta: 69,3 ps
+tolerancia: 0.02
+pistas:
+- es: $τ = R\,C$.
+  en: $τ = R\,C$.
+- es: 'Hasta la mitad: $τ \ln 2$.'
+  en: 'Up to half: $τ \ln 2$.'
+explicacion:
+  es: $τ = 2\ \text{k}\Omega \cdot 50\ \text{fF} = 100\ \text{ps}$, y $100\ \text{ps} \cdot \ln 2 = 69{,}3\
+    \text{ps}$ ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).
+  en: $τ = 2\ \text{k}\Omega \cdot 50\ \text{fF} = 100\ \text{ps}$, and $100\ \text{ps} \cdot \ln 2 =
+    69{,}3\ \text{ps}$ ([[tiempo-hasta-un-valor|time to reach a value]]).

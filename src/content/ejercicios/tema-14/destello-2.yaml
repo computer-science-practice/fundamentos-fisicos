@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- descarga-de-un-condensador
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador de $100\ \mu \text{F}$ a $200\ \text{V}$ se descarga por una lámpara de $2\ \Omega
+    $. ¿Cuánta energía ha dado en $t = τ$, y qué potencia máxima llega a tener la lámpara?
+  en: A capacitor of $100\ \mu \text{F}$ at $200\ \text{V}$ discharges through a lamp of $2\ \Omega $.
+    How much energy has it given by $t = τ$, and what is the largest power in the lamp?
+casillas:
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 1,73 J
+  tolerancia: 0.02
+- nombre:
+    es: potencia máxima
+    en: largest power
+  respuesta: 20 kW
+pistas:
+- es: La energía que queda es $\dfrac{1}{2}\,C\,V_C^2$, con la tensión de ese momento.
+  en: The energy left is $\dfrac{1}{2}\,C\,V_C^2$, with the voltage at that moment.
+- es: La potencia es máxima al principio, con toda la tensión.
+  en: The power is largest at the start, with all the voltage.
+explicacion:
+  es: 'Guardaba $\dfrac{1}{2} \cdot 100\ \mu \text{F} \cdot (200\ \text{V})^2 = 2\ \text{J}$ y le queda
+    una fracción $(e^{-1})^2 = e^{-2}$: ha dado $2\ \text{J} \cdot (1 - e^{-2}) = 1{,}73\ \text{J}$. La
+    potencia empieza en $\dfrac{(200\ \text{V})^2}{2\ \Omega } = 20\ \text{kW}$ ([[descarga-de-un-condensador|descarga
+    de un condensador]]).'
+  en: 'It stored $\dfrac{1}{2} \cdot 100\ \mu \text{F} \cdot (200\ \text{V})^2 = 2\ \text{J}$ and a fraction
+    $(e^{-1})^2 = e^{-2}$ is left: it has given $2\ \text{J} \cdot (1 - e^{-2}) = 1{,}73\ \text{J}$. The
+    power starts at $\dfrac{(200\ \text{V})^2}{2\ \Omega } = 20\ \text{kW}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).'

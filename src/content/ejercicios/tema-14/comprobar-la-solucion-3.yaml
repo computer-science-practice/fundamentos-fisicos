@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-diferencial
+enunciado:
+  es: Una tensión cumple $\dfrac{dx}{dt} = \dfrac{5 - x}{τ}$, con $τ = \frac{1}{10}$ s, y en $t = 0$ vale
+    $8$. Escribe $x(t)$, en voltios, con $t$ en segundos.
+  en: A voltage satisfies $\dfrac{dx}{dt} = \dfrac{5 - x}{τ}$, with $τ = \frac{1}{10}$ s, and at $t =
+    0$ it is $8$. Write $x(t)$, in volts, with $t$ in seconds.
+respuesta:
+  valor: 5 + (3)*e^(-(10)*t)
+variables:
+- t
+pistas:
+- es: La solución es $x_f + (x_0 - x_f)\,e^{-t/τ}$.
+  en: The solution is $x_f + (x_0 - x_f)\,e^{-t/τ}$.
+- es: El valor final es el que hace cero la derivada.
+  en: The final value is the one that makes the derivative zero.
+explicacion:
+  es: '$x_f = 5$, $x_0 = 8$ y $\dfrac{1}{τ} = 10$: $x(t) = 5 + 3 e^{- 10 t}$ ([[ecuacion-diferencial|ecuación
+    diferencial]]).'
+  en: '$x_f = 5$, $x_0 = 8$ and $\dfrac{1}{τ} = 10$: $x(t) = 5 + 3 e^{- 10 t}$ ([[ecuacion-diferencial|differential
+    equation]]).'

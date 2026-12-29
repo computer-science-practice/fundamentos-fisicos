@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tres-valores
+enunciado:
+  es: '**Justo** al conectar una pila, con todo descargado, ¿cómo se portan un condensador y una bobina?'
+  en: '**Just** when a battery is connected, with nothing stored, how do a capacitor and a coil behave?'
+opciones:
+- texto:
+    es: El condensador como un cable y la bobina como un hueco
+    en: The capacitor like a wire and the coil like a gap
+  correcta: true
+  porque:
+    es: $V_C = 0$ e $I_L = 0$.
+    en: $V_C = 0$ and $I_L = 0$.
+- texto:
+    es: Los dos como un cable
+    en: Both like a wire
+  porque:
+    es: La corriente de la bobina no puede saltar.
+    en: The current in the coil cannot jump.
+- texto:
+    es: Los dos como un hueco
+    en: Both like a gap
+  porque:
+    es: El condensador deja pasar corriente al cargarse.
+    en: The capacitor lets current through as it charges.
+- texto:
+    es: El condensador como un hueco y la bobina como un cable
+    en: The capacitor like a gap and the coil like a wire
+  porque:
+    es: Eso, después de mucho rato.
+    en: That is after a long time.
+pistas:
+- es: ¿Qué vale cero en cada uno?
+  en: What is zero in each one?
+- es: Tensión cero, un cable; corriente cero, un hueco.
+  en: Zero voltage, a wire; zero current, a gap.
+explicacion:
+  es: Después cambian los papeles ([[tres-valores|método de los tres valores]]).
+  en: Later they swap roles ([[tres-valores|three-value method]]).

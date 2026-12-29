@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- constante-de-tiempo
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador de $50\ \mu \text{F}$ se carga del todo a $12\ \text{V}$ a través de $500\ \Omega
+    $. Después se pasa el conmutador y se descarga por $4\ \text{k}\Omega $. ¿Cuáles son las dos constantes
+    de tiempo, y qué corriente pasa a los $100\ \text{ms}$ de empezar la descarga?
+  en: A capacitor of $50\ \mu \text{F}$ is fully charged to $12\ \text{V}$ through $500\ \Omega $. Then
+    the switch is flipped and it discharges through $4\ \text{k}\Omega $. What are the two time constants,
+    and what current flows $100\ \text{ms}$ after the discharge starts?
+casillas:
+- nombre:
+    es: de carga
+    en: charging
+  respuesta: 25 ms
+- nombre:
+    es: de descarga
+    en: discharging
+  respuesta: 200 ms
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 1,82 mA
+  tolerancia: 0.02
+pistas:
+- es: Cada tramo tiene su propia resistencia.
+  en: Each stretch has its own resistor.
+- es: Al empezar la descarga, $I = \dfrac{12\ \text{V}}{4\ \text{k}\Omega }$; después baja con $e^{-t/τ}$.
+  en: When the discharge starts, $I = \dfrac{12\ \text{V}}{4\ \text{k}\Omega }$; then it falls as $e^{-t/τ}$.
+explicacion:
+  es: $500\ \Omega \cdot 50\ \mu \text{F} = 25\ \text{ms}$ y $4\ \text{k}\Omega \cdot 50\ \mu \text{F}
+    = 200\ \text{ms}$. $I = \dfrac{12\ \text{V}}{4\ \text{k}\Omega } \cdot e^{-0{,}5} = 1{,}82\ \text{mA}$
+    ([[descarga-de-un-condensador|descarga de un condensador]]).
+  en: $500\ \Omega \cdot 50\ \mu \text{F} = 25\ \text{ms}$ and $4\ \text{k}\Omega \cdot 50\ \mu \text{F}
+    = 200\ \text{ms}$. $I = \dfrac{12\ \text{V}}{4\ \text{k}\Omega } \cdot e^{-0{,}5} = 1{,}82\ \text{mA}$
+    ([[descarga-de-un-condensador|discharging a capacitor]]).

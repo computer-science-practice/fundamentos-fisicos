@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- constante-de-tiempo
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador de $200\ \mu \text{F}$ se carga del todo a $100\ \text{V}$ a través de $10\ \text{k}\Omega
+    $. Después se pasa el conmutador y se descarga por $50\ \Omega $. ¿Cuáles son las dos constantes de
+    tiempo, y qué corriente pasa a los $5\ \text{ms}$ de empezar la descarga?
+  en: A capacitor of $200\ \mu \text{F}$ is fully charged to $100\ \text{V}$ through $10\ \text{k}\Omega
+    $. Then the switch is flipped and it discharges through $50\ \Omega $. What are the two time constants,
+    and what current flows $5\ \text{ms}$ after the discharge starts?
+casillas:
+- nombre:
+    es: de carga
+    en: charging
+  respuesta: 2 s
+- nombre:
+    es: de descarga
+    en: discharging
+  respuesta: 10 ms
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 1,21 A
+  tolerancia: 0.02
+pistas:
+- es: Cada tramo tiene su propia resistencia.
+  en: Each stretch has its own resistor.
+- es: Al empezar la descarga, $I = \dfrac{100\ \text{V}}{50\ \Omega }$; después baja con $e^{-t/τ}$.
+  en: When the discharge starts, $I = \dfrac{100\ \text{V}}{50\ \Omega }$; then it falls as $e^{-t/τ}$.
+explicacion:
+  es: $10\ \text{k}\Omega \cdot 200\ \mu \text{F} = 2\ \text{s}$ y $50\ \Omega \cdot 200\ \mu \text{F}
+    = 10\ \text{ms}$. $I = \dfrac{100\ \text{V}}{50\ \Omega } \cdot e^{-0{,}5} = 1{,}21\ \text{A}$ ([[descarga-de-un-condensador|descarga
+    de un condensador]]).
+  en: $10\ \text{k}\Omega \cdot 200\ \mu \text{F} = 2\ \text{s}$ and $50\ \Omega \cdot 200\ \mu \text{F}
+    = 10\ \text{ms}$. $I = \dfrac{100\ \text{V}}{50\ \Omega } \cdot e^{-0{,}5} = 1{,}21\ \text{A}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).

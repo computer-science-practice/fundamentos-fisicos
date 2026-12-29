@@ -34,3 +34,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 11. [El campo que crea una corriente: ley de Ampère](tema-11/) · [examen](tema-11/examen/)
 12. [Inducción: ley de Faraday-Lenz](tema-12/) · [examen](tema-12/examen/)
 13. [Bobinas, transformadores y materiales magnéticos](tema-13/) · [examen](tema-13/examen/)
+
+## Circuitos que cambian con el tiempo
+
+14. [Carga y descarga: RC y RL](tema-14/) · [examen](tema-14/examen/)

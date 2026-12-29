@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Un condensador de $30\ \text{mF}$ se carga a través de $50\ \Omega $. ¿Cuál es la constante de tiempo?
+  en: A capacitor of $30\ \text{mF}$ is charged through $50\ \Omega $. What is the time constant?
+respuesta: 1,5 s
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: $τ = R\,C$.
+  en: $τ = R\,C$.
+explicacion:
+  es: $τ = 50\ \Omega \cdot 30\ \text{mF} = 1{,}5\ \text{s}$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $τ = 50\ \Omega \cdot 30\ \text{mF} = 1{,}5\ \text{s}$ ([[constante-de-tiempo|time constant]]).

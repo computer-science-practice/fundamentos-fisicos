@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- descarga-de-un-condensador
+enunciado:
+  es: Un condensador a $400\ \text{V}$ se descarga por una resistencia con $τ = 2\ \text{s}$. ¿Qué tensión
+    le queda a los $3\ \text{s}$?
+  en: A capacitor at $400\ \text{V}$ discharges through a resistor with $τ = 2\ \text{s}$. What voltage
+    is left after $3\ \text{s}$?
+respuesta: 89,3 V
+etiqueta:
+  es: $V_C =$
+  en: $V_C =$
+tolerancia: 0.02
+pistas:
+- es: $V_C = V_0\,e^{-t/τ}$.
+  en: $V_C = V_0\,e^{-t/τ}$.
+explicacion:
+  es: $V_C = 400\ \text{V} \cdot e^{-1{,}5} = 89{,}3\ \text{V}$ ([[descarga-de-un-condensador|descarga
+    de un condensador]]).
+  en: $V_C = 400\ \text{V} \cdot e^{-1{,}5} = 89{,}3\ \text{V}$ ([[descarga-de-un-condensador|discharging
+    a capacitor]]).

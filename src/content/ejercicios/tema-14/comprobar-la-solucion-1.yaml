@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-diferencial
+enunciado:
+  es: Una tensión cumple $\dfrac{dx}{dt} = \dfrac{8 - x}{τ}$, con $τ = \frac{1}{2}$ s, y en $t = 0$ vale
+    $0$. Escribe $x(t)$, en voltios, con $t$ en segundos.
+  en: A voltage satisfies $\dfrac{dx}{dt} = \dfrac{8 - x}{τ}$, with $τ = \frac{1}{2}$ s, and at $t = 0$
+    it is $0$. Write $x(t)$, in volts, with $t$ in seconds.
+respuesta:
+  valor: 8 + (-8)*e^(-(2)*t)
+variables:
+- t
+pistas:
+- es: La solución es $x_f + (x_0 - x_f)\,e^{-t/τ}$.
+  en: The solution is $x_f + (x_0 - x_f)\,e^{-t/τ}$.
+- es: El valor final es el que hace cero la derivada.
+  en: The final value is the one that makes the derivative zero.
+explicacion:
+  es: '$x_f = 8$, $x_0 = 0$ y $\dfrac{1}{τ} = 2$: $x(t) = 8 - 8 e^{- 2 t}$ ([[ecuacion-diferencial|ecuación
+    diferencial]]).'
+  en: '$x_f = 8$, $x_0 = 0$ and $\dfrac{1}{τ} = 2$: $x(t) = 8 - 8 e^{- 2 t}$ ([[ecuacion-diferencial|differential
+    equation]]).'

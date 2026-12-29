@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- descarga-de-un-condensador
+enunciado:
+  es: Al desenchufar un cargador, su lucecita tarda un par de segundos en apagarse, poco a poco. ¿Por
+    qué?
+  en: When a charger is unplugged, its little light takes a couple of seconds to go out, little by little.
+    Why?
+opciones:
+- texto:
+    es: La electricidad tarda en salir del cable
+    en: Electricity takes time to leave the wire
+  porque:
+    es: El efecto del enchufe se corta al instante.
+    en: The effect of the socket is cut at once.
+- texto:
+    es: El transformador gira unos segundos más
+    en: The transformer keeps turning a few seconds
+  porque:
+    es: Un transformador no gira.
+    en: A transformer does not turn.
+- texto:
+    es: La luz guarda energía en su cristal
+    en: The light stores energy in its glass
+  porque:
+    es: No guarda energía para tanto tiempo.
+    en: It does not store energy for that long.
+- texto:
+    es: Un condensador le sigue dando corriente
+    en: A capacitor keeps supplying it with current
+  correcta: true
+  porque:
+    es: Se descarga por la luz.
+    en: It discharges through the light.
+pistas:
+- es: ¿Qué pieza guarda energía?
+  en: Which component stores energy?
+- es: Una bajada poco a poco es una exponencial.
+  en: A gradual fall is an exponential.
+explicacion:
+  es: El condensador del cargador se vacía con una $τ$ de ese orden ([[descarga-de-un-condensador|descarga
+    de un condensador]]).
+  en: The capacitor in the charger empties with a $τ$ of that order ([[descarga-de-un-condensador|discharging
+    a capacitor]]).

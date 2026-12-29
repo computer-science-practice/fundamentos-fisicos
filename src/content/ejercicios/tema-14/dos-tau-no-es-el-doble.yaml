@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: En $τ$ un condensador se carga al $63 \%$. ¿Por qué no está al $126 \%$ en $2\,τ$?
+  en: In $τ$ a capacitor charges to $63 \%$. Why is it not at $126 \%$ in $2\,τ$?
+opciones:
+- texto:
+    es: En cada $τ$ recorre el $63 \%$ de lo que falta
+    en: In each $τ$ it covers $63 \%$ of what is left
+  correcta: true
+  porque:
+    es: Del $37 \%$ que falta, otro $63 \%$.
+    en: Of the $37 \%$ left, another $63 \%$.
+- texto:
+    es: La resistencia crece con el calor
+    en: The resistance grows with heat
+  porque:
+    es: Aquí la resistencia no cambia.
+    en: The resistance does not change here.
+- texto:
+    es: La fuente se gasta al cargarlo
+    en: The source runs down as it charges
+  porque:
+    es: La fuente da siempre lo mismo.
+    en: The source always gives the same.
+- texto:
+    es: Una parte de la carga se escapa
+    en: Part of the charge escapes
+  porque:
+    es: Se queda toda en las placas.
+    en: It all stays on the plates.
+pistas:
+- es: ¿Cuánto falta en $t = τ$?
+  en: How much is left at $t = τ$?
+- es: La corriente baja según se carga.
+  en: The current falls as it charges.
+explicacion:
+  es: $63{,}2 \% + 0{,}632 \cdot 36{,}8 \% = 86{,}5 \%$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $63{,}2 \% + 0{,}632 \cdot 36{,}8 \% = 86{,}5 \%$ ([[constante-de-tiempo|time constant]]).

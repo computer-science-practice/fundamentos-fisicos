@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Un condensador de $2\ \text{nF}$ se carga a través de $1\ \text{M}\Omega $. ¿Cuál es la constante
+    de tiempo?
+  en: A capacitor of $2\ \text{nF}$ is charged through $1\ \text{M}\Omega $. What is the time constant?
+respuesta: 2 ms
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: $τ = R\,C$.
+  en: $τ = R\,C$.
+explicacion:
+  es: $τ = 1\ \text{M}\Omega \cdot 2\ \text{nF} = 2\ \text{ms}$ ([[constante-de-tiempo|constante de tiempo]]).
+  en: $τ = 1\ \text{M}\Omega \cdot 2\ \text{nF} = 2\ \text{ms}$ ([[constante-de-tiempo|time constant]]).

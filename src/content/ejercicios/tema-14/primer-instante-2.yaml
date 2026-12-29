@@ -1,0 +1,63 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tres-valores
+enunciado:
+  es: Por la bobina no pasa nada. **Justo** al cerrar $S$, ¿qué corriente circula?
+  en: Nothing flows through the coil. **Just** as $S$ is closed, what current flows?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 24 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 8 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 100 mH
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+respuesta: 0 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La corriente de una bobina no da saltos.
+  en: The current in a coil does not jump.
+explicacion:
+  es: 'Era $0$ y no puede saltar: en ese instante sigue siendo $0\ \text{A}$, como si hubiera un hueco
+    ([[tres-valores|método de los tres valores]]).'
+  en: 'It was $0$ and cannot jump: at that instant it is still $0\ \text{A}$, as if there were a gap ([[tres-valores|three-value
+    method]]).'

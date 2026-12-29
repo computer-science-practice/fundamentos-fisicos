@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- tiempo-hasta-un-valor
+enunciado:
+  es: Un condensador se carga desde $12\ \text{V}$ con $τ = 30\ \text{ms}$. ¿Cuánto tarda en pasar de
+    $4\ \text{V}$ a $8\ \text{V}$?
+  en: A capacitor is charged from $12\ \text{V}$ with $τ = 30\ \text{ms}$. How long does it take to go
+    from $4\ \text{V}$ to $8\ \text{V}$?
+respuesta: 20,8 ms
+tolerancia: 0.02
+pistas:
+- es: 'Empieza a contar en $4\ \text{V}$: ese es $x_0$.'
+  en: 'Start counting at $4\ \text{V}$: that is $x_0$.'
+- es: El valor final sigue siendo $12\ \text{V}$, aunque no se espere a llegar.
+  en: The final value is still $12\ \text{V}$, even if you do not wait for it.
+explicacion:
+  es: $t = 30\ \text{ms} \cdot \ln \dfrac{12 - 4}{12 - 8} = 30\ \text{ms} \cdot 0{,}693 = 20{,}8\ \text{ms}$
+    ([[tiempo-hasta-un-valor|tiempo hasta un valor]]).
+  en: $t = 30\ \text{ms} \cdot \ln \dfrac{12 - 4}{12 - 8} = 30\ \text{ms} \cdot 0{,}693 = 20{,}8\ \text{ms}$
+    ([[tiempo-hasta-un-valor|time to reach a value]]).

@@ -1,0 +1,56 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Esta es la tensión de un condensador en serie con $8000\ \Omega $. Lee en la gráfica la constante
+    de tiempo y halla la capacidad.
+  en: This is the voltage of a capacitor in series with $8000\ \Omega $. Read the time constant from the
+    graph and find the capacitance.
+figura:
+  grafica:
+    descripcion: La tensión baja desde 8 voltios hacia cero y pasa por 2,94 voltios a los 1 milisegundos.|The
+      voltage falls from 8 volts towards zero and goes through 2.94 volts at 1 milliseconds.
+    x:
+    - 0
+    - 5
+    y:
+    - 0
+    - 9
+    paso:
+    - 1
+    - 2
+    ejes:
+    - t (ms)
+    - V (V)
+    curvas:
+    - f: 8*e^(-x/1)
+      desde: 0
+      hasta: 5
+    puntos:
+    - en:
+      - 1
+      - 2.943
+      etiqueta: 2,94
+      lado: ne
+casillas:
+- nombre:
+    es: $τ$
+    en: $τ$
+  respuesta: 1 ms
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 125 nF
+  tolerancia: 0.02
+pistas:
+- es: En $τ$ se ha recorrido el $63 \%$. ¿Qué tensión es?
+  en: At $τ$ it has covered $63 \%$. What voltage is that?
+- es: $C = \dfrac{τ}{R}$.
+  en: $C = \dfrac{τ}{R}$.
+explicacion:
+  es: Al recorrer el $63 \%$ queda el $37 \%$ de $8\ \text{V}$, $2{,}94\ \text{V}$, y se llega en $1\
+    \text{ms}$. $C = \dfrac{1\ \text{ms}}{8000\ \Omega } = 125\ \text{nF}$ ([[constante-de-tiempo|constante
+    de tiempo]]).
+  en: Having covered $63 \%$, $37 \%$ of $8\ \text{V}$ is left, $2{,}94\ \text{V}$, reached at $1\ \text{ms}$.
+    $C = \dfrac{1\ \text{ms}}{8000\ \Omega } = 125\ \text{nF}$ ([[constante-de-tiempo|time constant]]).

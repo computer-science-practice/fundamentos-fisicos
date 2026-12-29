@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tres-valores
+enunciado:
+  es: Un condensador que estaba a $-4\ \text{V}$ se conecta en $t = 0$ a una fuente de $6\ \text{V}$,
+    con $τ = 50\ \text{ms}$. ¿Qué tensión tiene a los $50\ \text{ms}$?
+  en: A capacitor that was at $-4\ \text{V}$ is connected at $t = 0$ to a $6\ \text{V}$ source, with $τ
+    = 50\ \text{ms}$. What voltage does it have at $50\ \text{ms}$?
+respuesta: 2,32 V
+etiqueta:
+  es: $V_C =$
+  en: $V_C =$
+tolerancia: 0.02
+pistas:
+- es: 'Principio, final y ritmo: ya los tienes los tres.'
+  en: 'Start, end and pace: you already have all three.'
+- es: $V_C = x_f + (x_0 - x_f)\,e^{-t/τ}$.
+  en: $V_C = x_f + (x_0 - x_f)\,e^{-t/τ}$.
+explicacion:
+  es: $V_C = 6\ \text{V} + (-10\ \text{V}) \cdot e^{-1} = 2{,}32\ \text{V}$ ([[tres-valores|método de
+    los tres valores]]).
+  en: $V_C = 6\ \text{V} + (-10\ \text{V}) \cdot e^{-1} = 2{,}32\ \text{V}$ ([[tres-valores|three-value
+    method]]).

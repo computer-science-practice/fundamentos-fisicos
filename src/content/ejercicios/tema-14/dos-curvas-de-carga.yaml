@@ -1,0 +1,82 @@
+tipo: test
+dificultad: media
+conceptos:
+- constante-de-tiempo
+enunciado:
+  es: Dos condensadores se cargan desde la misma fuente. ¿Cuál tiene **mayor** constante de tiempo?
+  en: Two capacitors are charged from the same source. Which has the **larger** time constant?
+figura:
+  grafica:
+    descripcion: 'Dos curvas de carga hasta 10 voltios: A llega casi del todo en 2 segundos y B, en 8.|Two
+      charging curves up to 10 volts: A almost gets there in 2 seconds and B in 8.'
+    x:
+    - 0
+    - 8
+    y:
+    - 0
+    - 11
+    paso:
+    - 1
+    - 2
+    ejes:
+    - t (s)
+    - V (V)
+    curvas:
+    - f: 10*(1-e^(-2*x))
+      desde: 0
+      hasta: 8
+      color: 1
+    - f: 10*(1-e^(-x/2))
+      desde: 0
+      hasta: 8
+      color: 2
+      discontinua: true
+    puntos:
+    - en:
+      - 1
+      - 8.647
+      etiqueta: A
+      lado: 'no'
+      color: 1
+    - en:
+      - 2
+      - 6.321
+      etiqueta: B
+      lado: se
+      color: 2
+opciones:
+- texto:
+    es: No se sabe sin la resistencia
+    en: Unknown without the resistance
+  porque:
+    es: La gráfica da $τ$ directamente.
+    en: The graph gives $τ$ directly.
+- texto:
+    es: 'El B: pasa por $6{,}3\ \text{V}$ más tarde'
+    en: 'B: it goes through $6{,}3\ \text{V}$ later'
+  correcta: true
+  porque:
+    es: Lo hace a los $2\ \text{s}$.
+    en: It does so at $2\ \text{s}$.
+- texto:
+    es: 'Tienen la misma: llegan a $10\ \text{V}$'
+    en: 'The same: both reach $10\ \text{V}$'
+  porque:
+    es: El final no depende de $τ$.
+    en: The end does not depend on $τ$.
+- texto:
+    es: 'El A: sube más deprisa al principio'
+    en: 'A: it rises faster at first'
+  porque:
+    es: Más deprisa es una $τ$ menor.
+    en: Faster means a smaller $τ$.
+pistas:
+- es: Busca dónde se ha recorrido el $63 \%$.
+  en: Find where $63 \%$ has been covered.
+- es: $10\ \text{V} \cdot 0{,}632 = 6{,}32\ \text{V}$.
+  en: $10\ \text{V} \cdot 0{,}632 = 6{,}32\ \text{V}$.
+explicacion:
+  es: El B llega a $6{,}3\ \text{V}$ en $2\ \text{s}$, y el A, en $0{,}5\ \text{s}$ ([[constante-de-tiempo|constante
+    de tiempo]]).
+  en: B reaches $6{,}3\ \text{V}$ in $2\ \text{s}$, and A in $0{,}5\ \text{s}$ ([[constante-de-tiempo|time
+    constant]]).

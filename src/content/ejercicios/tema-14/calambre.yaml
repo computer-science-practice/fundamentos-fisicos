@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- descarga-de-un-condensador
+enunciado:
+  es: ¿Por qué puede ser peligroso abrir una fuente de alimentación que se acaba de desenchufar?
+  en: Why can it be dangerous to open a power supply that has just been unplugged?
+opciones:
+- texto:
+    es: Su transformador sigue conectado
+    en: Its transformer is still connected
+  porque:
+    es: Está desenchufado.
+    en: It is unplugged.
+- texto:
+    es: Sus condensadores siguen cargados
+    en: Its capacitors are still charged
+  correcta: true
+  porque:
+    es: Tardan en descargarse.
+    en: They take time to discharge.
+- texto:
+    es: Sus resistencias guardan tensión
+    en: Its resistors store voltage
+  porque:
+    es: Una resistencia no guarda energía.
+    en: A resistor stores no energy.
+- texto:
+    es: Sus cables siguen llevando corriente
+    en: Its wires still carry current
+  porque:
+    es: Sin circuito cerrado no hay corriente.
+    en: With no closed circuit there is no current.
+pistas:
+- es: ¿Qué pieza guarda carga?
+  en: Which component stores charge?
+explicacion:
+  es: Si la resistencia por la que se descargan es grande, $τ$ también, y conservan la tensión un buen
+    rato ([[descarga-de-un-condensador|descarga de un condensador]]).
+  en: If the resistance they discharge through is large, so is $τ$, and they keep the voltage for a good
+    while ([[descarga-de-un-condensador|discharging a capacitor]]).

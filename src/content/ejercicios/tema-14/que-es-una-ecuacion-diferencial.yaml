@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-diferencial
+enunciado:
+  es: ¿Qué se busca al resolver una ecuación diferencial?
+  en: What do you look for when solving a differential equation?
+opciones:
+- texto:
+    es: Un número
+    en: A number
+  porque:
+    es: Eso, en una ecuación corriente.
+    en: That is for an ordinary equation.
+- texto:
+    es: Una derivada
+    en: A derivative
+  porque:
+    es: La derivada ya aparece en la ecuación.
+    en: The derivative already appears in the equation.
+- texto:
+    es: Una función
+    en: A function
+  correcta: true
+  porque:
+    es: La incógnita es toda la función.
+    en: The unknown is the whole function.
+- texto:
+    es: Un instante
+    en: An instant
+  porque:
+    es: Se busca lo que pasa en todos.
+    en: You look for what happens at all of them.
+pistas:
+- es: En ella aparece algo como $\dfrac{dV_C}{dt}$.
+  en: Something like $\dfrac{dV_C}{dt}$ appears in it.
+explicacion:
+  es: 'Se busca $V_C(t)$: cómo cambia la tensión con el tiempo ([[ecuacion-diferencial|ecuación diferencial]]).'
+  en: 'You look for $V_C(t)$: how the voltage changes with time ([[ecuacion-diferencial|differential equation]]).'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- constante-de-tiempo
+- tiempo-hasta-un-valor
+enunciado:
+  es: Al pulsar un botón, el contacto rebota unos milisegundos y el chip cree que se ha pulsado varias
+    veces. ¿Cómo ayuda un circuito RC con $τ = 20\ \text{ms}$?
+  en: When a button is pressed, the contact bounces for a few milliseconds and the chip thinks it was
+    pressed several times. How does an RC circuit with $τ = 20\ \text{ms}$ help?
+opciones:
+- texto:
+    es: El condensador sujeta el contacto mecánico
+    en: The capacitor holds the mechanical contact
+  porque:
+    es: No ejerce ninguna fuerza sobre él.
+    en: It exerts no force on it.
+- texto:
+    es: La tensión no puede seguir cambios tan rápidos
+    en: The voltage cannot follow such fast changes
+  correcta: true
+  porque:
+    es: Los rebotes duran menos que $τ$.
+    en: The bounces last less than $τ$.
+- texto:
+    es: Multiplica la tensión y así se nota mejor
+    en: It multiplies the voltage so it is easier to notice
+  porque:
+    es: No sube la tensión.
+    en: It does not raise the voltage.
+- texto:
+    es: La resistencia apaga el chip mientras tanto
+    en: The resistor turns the chip off meanwhile
+  porque:
+    es: El chip sigue encendido.
+    en: The chip stays on.
+pistas:
+- es: Compara lo que dura un rebote con $τ$.
+  en: Compare how long a bounce lasts with $τ$.
+- es: La tensión de un condensador no da saltos.
+  en: The voltage of a capacitor does not jump.
+explicacion:
+  es: En unos pocos milisegundos la tensión apenas se mueve, y el chip ve un solo cambio, suave ([[constante-de-tiempo|constante
+    de tiempo]]).
+  en: In a few milliseconds the voltage hardly moves, and the chip sees a single, smooth change ([[constante-de-tiempo|time
+    constant]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tres-valores
+enunciado:
+  es: ¿Qué se conserva **justo** al abrir o cerrar un interruptor?
+  en: What stays the same **just** when a switch is opened or closed?
+opciones:
+- texto:
+    es: La corriente de una resistencia
+    en: The current in a resistor
+  porque:
+    es: Sigue a la tensión, que puede saltar.
+    en: It follows the voltage, which can jump.
+- texto:
+    es: La corriente de un condensador
+    en: The current in a capacitor
+  porque:
+    es: Sí puede saltar.
+    en: It can jump.
+- texto:
+    es: La tensión de una bobina
+    en: The voltage of a coil
+  porque:
+    es: Sí puede saltar.
+    en: It can jump.
+- texto:
+    es: La tensión de un condensador
+    en: The voltage of a capacitor
+  correcta: true
+  porque:
+    es: No puede dar saltos.
+    en: It cannot jump.
+pistas:
+- es: ¿Cuál de ellas guarda energía?
+  en: Which of them stores energy?
+explicacion:
+  es: La energía no puede saltar, y en el condensador depende de su tensión ([[tres-valores|método de
+    los tres valores]]).
+  en: Energy cannot jump, and in the capacitor it depends on its voltage ([[tres-valores|three-value method]]).

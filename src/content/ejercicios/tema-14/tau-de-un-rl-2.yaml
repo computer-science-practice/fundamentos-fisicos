@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- constante-de-tiempo
+- circuito-rl
+enunciado:
+  es: Una bobina de $2\ \text{mH}$ está en serie con $8\ \Omega $. ¿Cuál es la constante de tiempo?
+  en: A coil of $2\ \text{mH}$ is in series with $8\ \Omega $. What is the time constant?
+respuesta: 250 µs
+etiqueta:
+  es: $τ =$
+  en: $τ =$
+pistas:
+- es: Con una bobina, $τ = \dfrac{L}{R}$.
+  en: With a coil, $τ = \dfrac{L}{R}$.
+explicacion:
+  es: $τ = \dfrac{2\ \text{mH}}{8\ \Omega } = 250\ \mu \text{s}$ ([[circuito-rl|circuito RL]]).
+  en: $τ = \dfrac{2\ \text{mH}}{8\ \Omega } = 250\ \mu \text{s}$ ([[circuito-rl|RL circuit]]).

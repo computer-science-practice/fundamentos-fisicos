@@ -1,0 +1,76 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- tres-valores
+- equivalente-de-thevenin
+enunciado:
+  es: El condensador está vacío y la fuente se conecta en $t = 0$. ¿Qué tensión tiene a los $200\ \text{ms}$?
+  en: The capacitor is empty and the source is connected at $t = 0$. What voltage does it have at $200\
+    \text{ms}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 3 kΩ
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 100 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos: []
+respuesta: 4,87 V
+etiqueta:
+  es: $V_C =$
+  en: $V_C =$
+tolerancia: 0.02
+pistas:
+- es: El final, con el condensador como un hueco.
+  en: The end, with the capacitor as a gap.
+- es: El ritmo, con $R_1$ y $R_2$ en paralelo.
+  en: The pace, with $R_1$ and $R_2$ in parallel.
+explicacion:
+  es: 'Final: $10\ \text{V} \cdot \dfrac{R_2}{R_1 + R_2} = 6\ \text{V}$. Ritmo: $τ = 1{,}2\ \text{k}\Omega
+    \cdot 100\ \mu \text{F} = 120\ \text{ms}$. $V_C = 6\ \text{V} \cdot (1 - e^{-1{,}67}) = 4{,}87\ \text{V}$
+    ([[tres-valores|método de los tres valores]]).'
+  en: 'End: $10\ \text{V} \cdot \dfrac{R_2}{R_1 + R_2} = 6\ \text{V}$. Pace: $τ = 1{,}2\ \text{k}\Omega
+    \cdot 100\ \mu \text{F} = 120\ \text{ms}$. $V_C = 6\ \text{V} \cdot (1 - e^{-1{,}67}) = 4{,}87\ \text{V}$
+    ([[tres-valores|three-value method]]).'

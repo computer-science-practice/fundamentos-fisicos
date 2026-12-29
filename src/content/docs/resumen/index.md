@@ -35,7 +35,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Circuitos que cambian con el tiempo
 
-14. Carga y descarga: RC y RL
+14. [Carga y descarga: RC y RL](tema-14/)
 15. Oscilaciones: LC y RLC
 16. Corriente alterna e impedancia
 17. Potencia, resonancia y filtros
