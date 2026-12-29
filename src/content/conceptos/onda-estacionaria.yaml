@@ -1,0 +1,8 @@
+nombre: { es: "Onda estacionaria", en: "Standing wave" }
+tipo: definicion
+definicion:
+  es: "Una onda atrapada entre dos extremos. Solo caben las que encajan en un número entero de medias longitudes de onda."
+  en: "A wave trapped between two ends. Only those that fit a whole number of half wavelengths are possible."
+formula: "$L = m\\,\\dfrac{λ}{2}$"
+alias: { es: ["nodo"], en: ["node"] }
+relacionados: [interferencia-de-ondas, longitud-de-onda]

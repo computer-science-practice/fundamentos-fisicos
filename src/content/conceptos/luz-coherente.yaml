@@ -1,0 +1,6 @@
+nombre: { es: "Coherencia", en: "Coherence" }
+tipo: definicion
+definicion:
+  es: "Dos ondas son coherentes si su desfase no cambia con el tiempo. Hace falta para ver interferencias."
+  en: "Two waves are coherent if their phase shift does not change with time. It is needed to see interference."
+relacionados: [interferencia-de-ondas, doble-rendija]

@@ -1,0 +1,7 @@
+nombre: { es: "Diferencia de camino", en: "Path difference" }
+tipo: regla
+definicion:
+  es: "Cuánto más recorre una onda que otra. Con un número entero de longitudes de onda hay un máximo; con media de más, un mínimo."
+  en: "How much further one wave travels than another. With a whole number of wavelengths there is a maximum; with an extra half, a minimum."
+formula: "$Δr = m\\,λ \\qquad Δr = \\left(m + \\dfrac{1}{2}\\right) λ$"
+relacionados: [interferencia-de-ondas, longitud-de-onda, doble-rendija]

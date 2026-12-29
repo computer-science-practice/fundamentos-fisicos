@@ -1,0 +1,11 @@
+nombre: { es: "Poder de resolución", en: "Resolving power" }
+tipo: regla
+definicion:
+  es: "El menor ángulo entre dos puntos que se pueden distinguir a través de un agujero de diámetro D."
+  en: "The smallest angle between two points that can be told apart through a hole of diameter D."
+formula: "$θ = 1{,}22\\,\\dfrac{λ}{D}$"
+alias: { es: ["criterio de Rayleigh"], en: ["Rayleigh criterion"] }
+relacionados: [difraccion, longitud-de-onda]
+errores:
+  - es: "Dar el ángulo en grados: la fórmula lo da en radianes."
+    en: "Giving the angle in degrees: the formula gives it in radians."

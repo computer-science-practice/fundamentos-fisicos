@@ -1,0 +1,8 @@
+nombre: { es: "Doble rendija", en: "Double slit" }
+tipo: metodo
+definicion:
+  es: "Dos rendijas dan franjas claras repartidas por igual en una pantalla lejana."
+  en: "Two slits give evenly spaced bright fringes on a distant screen."
+formula: "$d \\operatorname{sen} θ = m\\,λ \\qquad y_m = \\dfrac{m\\,λ\\,L}{d}$"
+alias: { es: ["experimento de Young", "interfranja"], en: ["Young's experiment", "fringe spacing"] }
+relacionados: [diferencia-de-camino, red-de-difraccion, difraccion]

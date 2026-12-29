@@ -1,0 +1,7 @@
+nombre: { es: "Red de difracción", en: "Diffraction grating" }
+tipo: definicion
+definicion:
+  es: "Miles de rendijas iguales que mandan cada color en una dirección muy precisa."
+  en: "Thousands of equal slits that send each colour in a very precise direction."
+formula: "$d \\operatorname{sen} θ = m\\,λ \\qquad d = \\dfrac{1}{N}$"
+relacionados: [doble-rendija, dispersion-de-la-luz]

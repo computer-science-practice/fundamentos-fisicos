@@ -1,0 +1,10 @@
+nombre: { es: "Interferencia", en: "Interference" }
+tipo: definicion
+definicion:
+  es: "Lo que resulta al coincidir dos ondas de la misma frecuencia: en unos puntos se refuerzan y en otros se anulan."
+  en: "What results when two waves of the same frequency meet: at some points they reinforce and at others they cancel."
+alias: { es: ["interferencia constructiva", "interferencia destructiva"], en: ["constructive interference", "destructive interference"] }
+relacionados: [onda, fasor, diferencia-de-camino, luz-coherente]
+errores:
+  - es: "Sumar las intensidades en lugar de los campos."
+    en: "Adding the intensities instead of the fields."

@@ -1,0 +1,185 @@
+---
+title: 'Topic 20. Interference and diffraction'
+description: 'Adding waves, path difference, coherence, the double slit, thin films, diffraction, gratings, resolution and standing waves.'
+sidebar:
+  label: '20. Interference and diffraction'
+  order: 20
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The phone's camera has dots a thousandth of a millimetre across. Why not make them a hundred times smaller and read a number plate from another town? The limit is not in the factory but in light itself: on going through a hole, it spreads out.
+
+In topic 19 light was a ray. Here the whole wave is needed.
+
+## Adding waves
+
+<Explica concepto="interferencia-de-ondas">
+
+When two waves meet at a point, their fields **add up**: it is the principle of superposition. If they have the same frequency, the result depends on their phase shift.
+
+- **Constructive interference:** they arrive in phase, crest with crest. The amplitude is the sum.
+- **Destructive interference:** they arrive at $180^\circ $, crest with trough. The amplitude is the difference; if they are equal, zero.
+
+In between, they add up like phasors.
+
+**Example.** Two equal waves of amplitude $E$. In phase they give $2 E$ and, as intensity goes with the square, **four** times that of just one. At $180^\circ $ they give nothing. No energy is lost: what is missing in some places is in others.
+
+</Explica>
+
+<Explica concepto="diferencia-de-camino">
+
+If two waves leave at once and in phase, what shifts them is that one covers a **longer path**. The path difference $Δr$ is compared with the wavelength:
+
+| Interference | Path difference |
+|---|---|
+| constructive | $Δr = m\,λ$: zero, one, two wavelengths… |
+| destructive | $Δr = \left(m + \dfrac{1}{2}\right) λ$: a half, one and a half… |
+
+with $m$ a whole number. The phase shift is $φ = 360^\circ \cdot \dfrac{Δr}{λ}$.
+
+**Example.** A wifi signal, of $12{,}5\ \text{cm}$, arrives directly and also after bouncing off a wall, with $31{,}25\ \text{cm}$ more to cover. That is $\dfrac{31{,}25\ \text{cm}}{12{,}5\ \text{cm}} = 2{,}5$ wavelengths: they arrive out of step and almost cancel out. Move the phone a few centimetres and the signal is back.
+
+</Explica>
+
+<Explica concepto="luz-coherente">
+
+Two waves are **coherent** if their phase shift does not change with time. Only then is interference seen.
+
+A bulb emits loose bits of wave, each with its own phase. Two bulbs change their phase shift thousands of millions of times a second, and the eye only sees the average: the intensities just add up. To see interference, **the same** light is split in two, or a laser is used (topic 21).
+
+**Example.** Two equal bulbs give twice the intensity all over the room. Two equal coherent waves give four times the intensity at some points and zero at others. On average, also twice.
+
+</Explica>
+
+## Two slits
+
+<Explica concepto="doble-rendija">
+
+Light goes through two very thin slits a distance $d$ apart and reaches a screen at a much larger distance $L$. In the direction $θ$, one covers $d \operatorname{sen} θ$ more than the other. There are **bright fringes** where
+
+$$
+d \operatorname{sen} θ = m\,λ
+$$
+
+<Diagrama nombre="tema-20/rendijas" />
+
+With small angles, $\operatorname{sen} θ \approx \operatorname{tg} θ = \dfrac{y}{L}$, and the bright fringes are at
+
+$$
+y_m = \frac{m\,λ\,L}{d}
+$$
+
+They are evenly spaced. The distance between two in a row, $\dfrac{λ\,L}{d}$, is the **fringe spacing**.
+
+**Example.** A laser of $633\ \text{nm}$, $d = 0{,}25\ \text{mm}$ and $L = 2\ \text{m}$: the fringe spacing is $\dfrac{633\ \text{nm} \cdot 2\ \text{m}}{0{,}25\ \text{mm}} = 5{,}06\ \text{mm}$. Measuring that with a ruler gives a wavelength of half a micrometre.
+
+</Explica>
+
+Thomas Young did the experiment around 1801 and convinced almost everyone that light is a wave. With white light, each colour has its own fringe spacing and the fringes have coloured edges.
+
+## Thin films
+
+<Explica concepto="lamina-delgada">
+
+In a very thin film, light bouncing off the top face meets the light bouncing off the bottom one. The second covers $2\,e$ more, with $e$ the thickness, and does so inside, where the wavelength is $\dfrac{λ}{n}$.
+
+Besides, on bouncing off a medium of **higher** index, the wave is turned upside down: it is as if it covered half a wavelength more. Off one of lower index, it is not.
+
+An **anti-reflective coating** has an index between that of air and that of glass. Both reflections are turned upside down, and for them to cancel out the path is enough:
+
+$$
+2\,e = \frac{λ}{2\,n} \qquad e = \frac{λ}{4\,n}
+$$
+
+**Example.** For green light of $550 nm$ and a coating with $n = 1,38$, $e = \dfrac{550 nm}{4 · 1,38} = 99,6 nm$. Green is not reflected; red and violet are, slightly. That is why the lenses of a camera have purple reflections.
+
+</Explica>
+
+The same thing paints a soap bubble or an oil stain with colours: at each spot, depending on the thickness, one colour is boosted. In the bubble only the first reflection is turned upside down, because behind the water there is air.
+
+## Light spreads out
+
+<Explica concepto="difraccion">
+
+**Diffraction** is a wave spreading out on going through a gap or past the edge of an obstacle. Through a slit of width $a$, light gathers in a central band. The first dark point is at an angle
+
+$$
+\operatorname{sen} θ = \frac{λ}{a}
+$$
+
+The **narrower** the slit, the more the light **spreads**. If $a$ is much larger than $λ$, it goes unnoticed: those are the rays of topic 19.
+
+<Diagrama nombre="tema-20/una" />
+
+**Example.** Light of $633\ \text{nm}$ through a $4\ \mu \text{m}$ slit: $\operatorname{sen} θ = \dfrac{633\ \text{nm}}{4\ \mu \text{m}} = 0{,}158$ and $θ = 9{,}11^\circ $. The sound of a voice, of $1\ \text{m}$, spreads fully on going through a door: that is why you can hear someone talking in the corridor without seeing them.
+
+</Explica>
+
+The reason is the same sum as before. Each point of the slit emits, and at that angle each piece of the top half is cancelled by one of the bottom half, which is half a wavelength behind.
+
+<Explica concepto="red-de-difraccion">
+
+A **diffraction grating** is thousands of equal slits, or grooves, a distance $d$ apart. The maxima are in the same places as with two, $d \operatorname{sen} θ = m\,λ$, but they are **extremely thin** and very bright: with thousands of waves, if the condition is missed slightly, there is always another one that cancels.
+
+With $N$ lines per unit of length, $d = \dfrac{1}{N}$.
+
+**Example.** A grating of $600$ lines per millimetre has $d = \dfrac{1\ \text{mm}}{600} = 1{,}67\ \mu \text{m}$. With a green laser of $532\ \text{nm}$, the first maximum satisfies $\operatorname{sen} θ = \dfrac{532\ \text{nm}}{1{,}667\ \mu \text{m}} = 0{,}319$: $18{,}6^\circ $. Red comes out at a larger angle. This is how the colours that travel together along a fibre are separated.
+
+</Explica>
+
+The grooves of an optical disc form a grating, and that is why colours are seen in it. A **hologram** is a much more complicated grating: it stores the interference between the light of an object and that of a laser, and lighting it rebuilds the image in depth.
+
+<Explica concepto="poder-de-resolucion">
+
+A round hole of diameter $D$, such as a lens, turns each point into a small blot. Two points can be told apart if they are separated by at least an angle
+
+$$
+θ = 1{,}22\,\frac{λ}{D}
+$$
+
+in radians. With a larger hole or a light of shorter wavelength, more can be told apart.
+
+**Example.** By day the pupil is about $3 mm$ across. With light of $550 nm$, $θ = 1,22 · \dfrac{550 nm}{3 mm} = 2,24·10⁻⁴ rad$. At $30 cm$ that is $0,3 m · 2,24·10⁻⁴ rad = 67 µm$: that is why the dots of a phone screen, which are of that size, cannot be seen.
+
+</Explica>
+
+It is the same limit as in chip making. To draw smaller transistors better lenses are not enough: light of a shorter wavelength is needed, and today's machines use an ultraviolet of $13,5 nm$.
+
+## Trapped waves
+
+<Explica concepto="onda-estacionaria">
+
+A wave going back and forth between two fixed ends adds up with itself. Only those that **fit** survive: a whole number of half wavelengths.
+
+$$
+L = m\,\frac{λ}{2} \qquad m = 1, 2, 3…
+$$
+
+The result is a **standing wave**: it does not move along. It has points that never move, the **nodes**, $\dfrac{λ}{2}$ apart, and, halfway between them, the points that oscillate most.
+
+**Example.** A $65\ \text{cm}$ guitar string has $λ = 2 \cdot 65\ \text{cm} = 1{,}3\ \text{m}$ as its longest wave. The same happens in a microwave oven: there are nodes every $6\ \text{cm}$, food is not heated there, and that is why the plate turns.
+
+</Explica>
+
+This idea comes back in the next two topics: a laser is light that fits between two mirrors, and an electron in an atom is a wave that can only fit in certain ways.
+
+## The phone: the limit of the camera
+
+The camera lens lets light in through a $3{,}3\ \text{mm}$ hole and focuses it $6\ \text{mm}$ away, on the sensor.
+
+1. Each point of the scene spreads by an angle of $1{,}22 \cdot \dfrac{550\ \text{nm}}{3{,}3\ \text{mm}} = 2{,}03 \cdot 10^{-4}\ \text{rad}$.
+2. On the sensor that is a blot of $6\ \text{mm} \cdot 2{,}03 \cdot 10^{-4}\ \text{rad} = 1{,}22\ \mu \text{m}$.
+3. The dots of the sensor are about the same size, $1\ \mu \text{m}$. With dots ten times smaller, each blot would cover many of them: a larger file, and the same blurred photo.
+
+At $100\ \text{m}$, that camera can tell apart details of $100\ \text{m} \cdot 2{,}03 \cdot 10^{-4}\ \text{rad} = 2{,}03\ \text{cm}$. To read the number plate from further away a larger hole is needed. That is why telescopes are so wide.
+
+(Many phones advertise dots smaller than that blot. They join them in groups of four or more, mostly to collect more light.)
+
+## Practice
+
+- What happens where two equal waves arrive half a wavelength apart?
+- If the two slits are brought closer, do the fringes get closer or further apart?
+- Why can someone round a corner be heard and not seen?
+- With which light does a microscope show more detail, red or blue?

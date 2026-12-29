@@ -1,0 +1,10 @@
+nombre: { es: "Difracción", en: "Diffraction" }
+tipo: definicion
+definicion:
+  es: "Una onda se abre al pasar por un hueco. Cuanto más estrecho, más se abre."
+  en: "A wave spreads out on going through a gap. The narrower, the more it spreads."
+formula: "$\\operatorname{sen} θ = \\dfrac{λ}{a}$"
+relacionados: [rayo-de-luz, poder-de-resolucion, red-de-difraccion]
+errores:
+  - es: "Creer que un hueco más estrecho da una mancha más estrecha."
+    en: "Believing that a narrower gap gives a narrower blot."

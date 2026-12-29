@@ -1,0 +1,11 @@
+nombre: { es: "Lámina delgada", en: "Thin film" }
+tipo: definicion
+definicion:
+  es: "Una capa tan fina que la luz que rebota en sus dos caras interfiere. Con un cuarto de longitud de onda se quitan los reflejos."
+  en: "A layer so thin that light bouncing off its two faces interferes. With a quarter of a wavelength reflections are removed."
+formula: "$e = \\dfrac{λ}{4\\,n}$"
+alias: { es: ["capa antirreflejos"], en: ["anti-reflective coating"] }
+relacionados: [interferencia-de-ondas, luz-reflejada, indice-de-refraccion]
+errores:
+  - es: "Olvidar que una reflexión en un medio de índice mayor añade media longitud de onda."
+    en: "Forgetting that a reflection off a medium of higher index adds half a wavelength."
