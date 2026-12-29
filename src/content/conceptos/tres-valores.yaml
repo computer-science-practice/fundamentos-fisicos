@@ -1,0 +1,8 @@
+nombre: { es: "Método de los tres valores", en: "Three-value method" }
+tipo: metodo
+definicion:
+  es: "Con el valor inicial, el final y la constante de tiempo se escribe la solución sin resolver la ecuación."
+  en: "With the initial value, the final one and the time constant, the solution is written without solving the equation."
+formula: "$x(t) = x_f + (x_0 - x_f)\\,e^{-t/τ}$"
+alias: { es: ["valor inicial", "valor final", "régimen permanente"], en: ["initial value", "final value", "steady state"] }
+relacionados: [ecuacion-diferencial, constante-de-tiempo, cortocircuito-y-circuito-abierto]

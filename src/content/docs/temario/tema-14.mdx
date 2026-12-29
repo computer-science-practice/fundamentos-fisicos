@@ -1,0 +1,186 @@
+---
+title: 'Tema 14. Carga y descarga: RC y RL'
+description: 'Circuitos RC y RL: la ecuación diferencial desde cero, la constante de tiempo, la carga y la descarga de un condensador, la corriente de una bobina, los valores inicial y final, y la energía que se pierde al cargar.'
+sidebar:
+  label: '14. Carga y descarga: RC y RL'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El flash de una cámara lanza un destello de miles de vatios. La batería del móvil no puede dar ni veinte. ¿De dónde sale esa potencia, y por qué hay que esperar un momento entre foto y foto?
+
+Hasta ahora los circuitos llevaban "mucho rato" conectados. Aquí se mira qué pasa **mientras** cambian.
+
+## Una ecuación para algo que cambia
+
+<Diagrama nombre="tema-14/rc" />
+
+Se cierra el interruptor con el condensador vacío. La [[ley-de-mallas|ley de mallas]] dice $V = R\,I + V_C$. La corriente es la carga que llega al condensador, $Q = C\,V_C$, por segundo: $I = C\,\dfrac{dV_C}{dt}$. Juntando las dos:
+
+$$
+R\,C\,\frac{dV_C}{dt} = V - V_C
+$$
+
+<Explica concepto="ecuacion-diferencial">
+
+Una **ecuación diferencial** es una ecuación cuya incógnita es una **función**, y en la que sale su derivada. Resolverla es encontrar la función entera, no un número.
+
+Todas las de este tema dicen lo mismo: **la velocidad a la que algo cambia es proporcional a lo que le falta** para llegar a su valor final,
+
+$$
+\frac{dx}{dt} = \frac{x_f - x}{τ}
+$$
+
+Al principio falta mucho y se cambia deprisa; cerca del final, despacio. La función que cumple esto es la **exponencial**, porque su derivada es ella misma por un número:
+
+$$
+x(t) = x_f + (x_0 - x_f)\,e^{-t/τ}
+$$
+
+$x_0$ es el valor del principio y $x_f$, el del final.
+
+**Comprobación.** Derivando, $\dfrac{dx}{dt} = -\dfrac{1}{τ}\,(x_0 - x_f)\,e^{-t/τ}$. Y $x_f - x = -(x_0 - x_f)\,e^{-t/τ}$, que entre $τ$ da lo mismo. Además, en $t = 0$ sale $x = x_0$.
+
+</Explica>
+
+## La constante de tiempo
+
+<Explica concepto="constante-de-tiempo">
+
+$τ$ es la **constante de tiempo**: marca lo lento que es el circuito. En uno con condensador, $τ = R\,C$. En ese tiempo se recorre el $63 \%$ de lo que faltaba, porque $1 - e^{-1} = 0{,}632$.
+
+| Tiempo | $τ$ | $2\,τ$ | $3\,τ$ | $4\,τ$ | $5\,τ$ |
+|---|---|---|---|---|---|
+| Recorrido | $63{,}2 \%$ | $86{,}5 \%$ | $95{,}0 \%$ | $98{,}2 \%$ | $99{,}3 \%$ |
+
+Nunca llega del todo, pero a partir de $5\,τ$ se da por terminado.
+
+**Ejemplo.** $R = 10\ \text{k}\Omega $ y $C = 47\ \mu \text{F}$: $τ = 10\ \text{k}\Omega \cdot 47\ \mu \text{F} = 0{,}47\ \text{s}$, y en $5 \cdot 0{,}47\ \text{s} = 2{,}35\ \text{s}$ está cargado.
+
+Si hay varias resistencias, la que cuenta es la que se ve **desde el condensador** con las fuentes apagadas: la del [[equivalente-de-thevenin|equivalente de Thévenin]].
+
+</Explica>
+
+## Cargar y descargar un condensador
+
+<Explica concepto="carga-de-un-condensador">
+
+Un condensador vacío se conecta a una fuente $V$ a través de $R$:
+
+$$
+V_C = V\,(1 - e^{-t/τ}) \qquad I = \frac{V}{R}\,e^{-t/τ} \qquad τ = R\,C
+$$
+
+La tensión sube y la corriente baja. Al conectar, el condensador es como un **cable** ($V_C = 0$); al final, como un **hueco** ($I = 0$).
+
+**Ejemplo.** $V = 9\ \text{V}$, $R = 2\ \text{k}\Omega $ y $C = 100\ \mu \text{F}$. $τ = 2\ \text{k}\Omega \cdot 100\ \mu \text{F} = 0{,}2\ \text{s}$, y a los $0{,}3\ \text{s}$ hay $V_C = 9\ \text{V} \cdot (1 - e^{-1{,}5}) = 6{,}99\ \text{V}$.
+
+</Explica>
+
+<Explica concepto="descarga-de-un-condensador">
+
+Un condensador cargado a $V_0$ se une a una resistencia, sin fuente. El valor final es cero:
+
+$$
+V_C = V_0\,e^{-t/τ}
+$$
+
+<Grafica
+	descripcion="Carga y descarga de un condensador de 10 voltios según el tiempo en constantes de tiempo. En una constante, la carga llega a 6,3 voltios y la descarga baja a 3,7"
+	x={[0, 5]} y={[0, 11]} paso={[1, 2]} alto={240}
+	ejes={['t / τ', 'V']}
+	curvas={[
+		{ f: '10*(1-e^(-x))', desde: 0, hasta: 5 },
+		{ f: '10*e^(-x)', desde: 0, hasta: 5 },
+	]}
+	puntos={[{ x: 1, y: 6.32, etiqueta: '6,3', lado: 'no' }, { x: 1, y: 3.68, etiqueta: '3,7', lado: 'so' }]}
+/>
+
+**Ejemplo.** Un condensador de $1000\ \mu \text{F}$ a $50\ \text{V}$ se descarga por $200\ \Omega $: $τ = 200\ \Omega \cdot 1000\ \mu \text{F} = 0{,}2\ \text{s}$. Al cabo de $1\ \text{s}$ le quedan $50\ \text{V} \cdot e^{-5} = 0{,}337\ \text{V}$.
+
+</Explica>
+
+Por eso un aparato desenchufado puede dar calambre: sus condensadores tardan en vaciarse.
+
+La tensión de un condensador **no puede dar saltos**, igual que la corriente de una bobina: para cargarlo de golpe haría falta una corriente infinita.
+
+## La bobina
+
+<Explica concepto="circuito-rl">
+
+Con una bobina en lugar del condensador, la que cambia poco a poco es la **corriente**. De $V = R\,I + L\,\dfrac{dI}{dt}$ sale la misma ecuación, con otra constante de tiempo:
+
+$$
+I = \frac{V}{R}\,(1 - e^{-t/τ}) \qquad τ = \frac{L}{R}
+$$
+
+Al conectar, la bobina es un **hueco** ($I = 0$); al final, un **cable**: justo al revés que el condensador. Y más resistencia la hace más **rápida**, no más lenta.
+
+Si después se quita la fuente y se deja un camino por $R$, la corriente se apaga: $I = I_0\,e^{-t/τ}$.
+
+**Ejemplo.** $V = 12\ \text{V}$, $R = 6\ \Omega $ y $L = 30\ \text{mH}$: $τ = \dfrac{30\ \text{mH}}{6\ \Omega } = 5\ \text{ms}$. A los $5\ \text{ms}$, $I = \dfrac{12\ \text{V}}{6\ \Omega } \cdot 0{,}632 = 1{,}26\ \text{A}$.
+
+</Explica>
+
+## Resolver cualquiera
+
+<Explica concepto="tres-valores">
+
+Con **un** condensador o **una** bobina no hace falta resolver la ecuación cada vez. Bastan tres datos:
+
+1. **Principio.** $x_0$: la tensión del condensador o la corriente de la bobina justo antes de cambiar. No saltan.
+2. **Final.** $x_f$: con el condensador como un hueco o la bobina como un cable.
+3. **Ritmo.** $τ = R\,C$ o $\dfrac{L}{R}$, con la $R$ que se ve desde la pieza.
+
+$$
+x(t) = x_f + (x_0 - x_f)\,e^{-t/τ}
+$$
+
+**Ejemplo.** Un condensador de $1\ \mu \text{F}$ que estaba a $2\ \text{V}$ se conecta a $10\ \text{V}$ a través de $5\ \text{k}\Omega $. $τ = 5\ \text{k}\Omega \cdot 1\ \mu \text{F} = 5\ \text{ms}$, y $V_C = 10 - 8\,e^{-t/τ}$, en voltios. A los $5\ \text{ms}$, $10\ \text{V} - 8\ \text{V} \cdot e^{-1} = 7{,}06\ \text{V}$.
+
+</Explica>
+
+<Explica concepto="tiempo-hasta-un-valor">
+
+Para saber **cuándo** se llega a un valor $x$, se despeja con un logaritmo:
+
+$$
+t = τ \ln \frac{x_f - x_0}{x_f - x}
+$$
+
+Dentro está lo que faltaba al principio entre lo que falta todavía.
+
+**Ejemplo.** El condensador de antes llega a $6\ \text{V}$ en $5\ \text{ms} \cdot \ln \dfrac{10 - 2}{10 - 6} = 5\ \text{ms} \cdot 0{,}693 = 3{,}47\ \text{ms}$.
+
+</Explica>
+
+## Lo que cuesta cargarlo
+
+<Explica concepto="energia-al-cargar">
+
+Para cargar un condensador vacío hasta $V$, la fuente mueve una carga $Q = C\,V$ y da $Q\,V = C\,V^2$. En el condensador solo queda $\dfrac{1}{2}\,C\,V^2$: la **otra mitad** se pierde en la resistencia, sea grande o pequeña. Al descargarlo se pierde también la que guardaba.
+
+**Ejemplo.** Cargar $2\ \text{mF}$ a $5\ \text{V}$ cuesta $2\ \text{mF} \cdot (5\ \text{V})^2 = 50\ \text{mJ}$, y se guardan $25\ \text{mJ}$.
+
+</Explica>
+
+## El móvil: el flash y el procesador
+
+Nuestro móvil lleva un flash de los de destello, con un condensador de $50\ \mu \text{F}$. (Casi todos los reales usan un LED, que no lo necesita).
+
+- **Espera.** Un circuito sube la tensión de la batería a $300\ \text{V}$ y lo carga a través de $10\ \text{k}\Omega $: $τ = 10\ \text{k}\Omega \cdot 50\ \mu \text{F} = 0{,}5\ \text{s}$. En $1{,}5\ \text{s}$, $3\,τ$, está al $95 \%$.
+- **Destello.** Al disparar, el condensador se descarga por la lámpara, de unos $5\ \Omega $: $τ = 5\ \Omega \cdot 50\ \mu \text{F} = 0{,}25\ \text{ms}$. Guardaba $\dfrac{1}{2} \cdot 50\ \mu \text{F} \cdot (300\ \text{V})^2 = 2{,}25\ \text{J}$, y casi todos salen en $3\,τ = 0{,}75\ \text{ms}$. Son $\dfrac{2{,}25\ \text{J}}{0{,}75\ \text{ms}} = 3\ \text{kW}$.
+
+La batería da poca potencia durante mucho tiempo y el condensador la devuelve toda de golpe.
+
+El mismo efecto frena al **procesador**. Cada cable y cada transistor tienen algo de resistencia y de capacidad. Con $10\ \text{k}\Omega $ y $1\ \text{fF}$, $τ = 10\ \text{ps}$: antes de unas cuantas veces ese tiempo no se sabe si un bit es $0$ o $1$. Y cada vez que un bit sube y baja se pierden $C\,V^2$ en calor. Por eso, un chip más rápido se calienta más.
+
+## Para practicar
+
+- Con $R = 1\ \text{M}\Omega $ y $C = 1\ \mu \text{F}$, ¿cuánto tarda en cargarse casi del todo?
+- ¿Qué pasa con la constante de tiempo si doblas la resistencia en un circuito RC? ¿Y en uno RL?
+- Justo al conectar, ¿qué pieza se porta como un cable, el condensador o la bobina?
+- ¿Se pierde menos energía cargando el condensador con una resistencia más pequeña?

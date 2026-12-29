@@ -1,0 +1,10 @@
+nombre: { es: "Carga de un condensador", en: "Charging a capacitor" }
+tipo: ley
+definicion:
+  es: "Al conectarlo a una fuente a través de una resistencia, la tensión sube deprisa al principio y despacio al final."
+  en: "When it is connected to a source through a resistor, the voltage rises fast at first and slowly at the end."
+formula: "$V_C = V\\,(1 - e^{-t/τ})$"
+relacionados: [constante-de-tiempo, descarga-de-un-condensador, capacidad]
+errores:
+  - es: "Creer que la corriente es constante: baja al mismo ritmo que lo que falta."
+    en: "Believing that the current is constant: it falls at the same pace as what is left."

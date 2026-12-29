@@ -1,0 +1,8 @@
+nombre: { es: "Ecuación diferencial", en: "Differential equation" }
+tipo: definicion
+definicion:
+  es: "Una ecuación cuya incógnita es una función y en la que aparece su derivada."
+  en: "An equation whose unknown is a function and in which its derivative appears."
+formula: "$\\dfrac{dx}{dt} = \\dfrac{x_f - x}{τ}$"
+alias: { es: ["exponencial", "circuito transitorio"], en: ["exponential", "transient circuit"] }
+relacionados: [constante-de-tiempo, tres-valores, carga-de-un-condensador]

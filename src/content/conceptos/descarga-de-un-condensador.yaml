@@ -1,0 +1,7 @@
+nombre: { es: "Descarga de un condensador", en: "Discharging a capacitor" }
+tipo: ley
+definicion:
+  es: "Unido a una resistencia sin fuente, la tensión del condensador baja hacia cero."
+  en: "Joined to a resistor with no source, the voltage of the capacitor falls towards zero."
+formula: "$V_C = V_0\\,e^{-t/τ}$"
+relacionados: [carga-de-un-condensador, constante-de-tiempo, energia-de-un-condensador]

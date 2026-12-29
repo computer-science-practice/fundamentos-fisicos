@@ -1,0 +1,11 @@
+nombre: { es: "Constante de tiempo", en: "Time constant" }
+tipo: definicion
+definicion:
+  es: "El tiempo en el que un circuito recorre el 63 % de lo que le falta para llegar a su valor final."
+  en: "The time in which a circuit covers 63% of what is left to reach its final value."
+formula: "$τ = R\\,C \\qquad τ = \\dfrac{L}{R}$"
+alias: { es: ["circuito RC", "circuito de primer orden"], en: ["RC circuit", "first-order circuit"] }
+relacionados: [carga-de-un-condensador, circuito-rl, equivalente-de-thevenin]
+errores:
+  - es: "Usar una resistencia cualquiera: es la que se ve desde el condensador o la bobina."
+    en: "Using any resistor: it is the one seen from the capacitor or the coil."

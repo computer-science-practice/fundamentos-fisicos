@@ -1,0 +1,10 @@
+nombre: { es: "Energía al cargar un condensador", en: "Energy when charging a capacitor" }
+tipo: ley
+definicion:
+  es: "Al cargarlo desde una fuente, la mitad de la energía se queda en él y la otra mitad se pierde en la resistencia."
+  en: "When it is charged from a source, half of the energy stays in it and the other half is lost in the resistor."
+formula: "$C\\,V^2 = \\dfrac{1}{2}\\,C\\,V^2 + \\dfrac{1}{2}\\,C\\,V^2$"
+relacionados: [energia-de-un-condensador, efecto-joule, carga-de-un-condensador]
+errores:
+  - es: "Creer que con una resistencia pequeña se pierde menos."
+    en: "Believing that less is lost with a small resistor."

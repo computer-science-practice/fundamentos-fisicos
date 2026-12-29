@@ -1,0 +1,186 @@
+---
+title: 'Topic 14. Charging and discharging: RC and RL'
+description: 'RC and RL circuits: the differential equation from scratch, the time constant, the charge and discharge of a capacitor, the current in a coil, initial and final values, and the energy lost when charging.'
+sidebar:
+  label: '14. Charging and discharging: RC and RL'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A camera flash gives off a burst of thousands of watts. The phone's battery cannot even give twenty. Where does that power come from, and why do you have to wait a moment between photos?
+
+So far the circuits had been connected "for a long time". Here we look at what happens **while** they change.
+
+## An equation for something that changes
+
+<Diagrama nombre="tema-14/rc" />
+
+The switch is closed with the capacitor empty. The [[ley-de-mallas|loop rule]] says $V = R\,I + V_C$. The current is the charge reaching the capacitor, $Q = C\,V_C$, per second: $I = C\,\dfrac{dV_C}{dt}$. Putting both together:
+
+$$
+R\,C\,\frac{dV_C}{dt} = V - V_C
+$$
+
+<Explica concepto="ecuacion-diferencial">
+
+A **differential equation** is an equation whose unknown is a **function**, and in which its derivative appears. Solving it means finding the whole function, not a number.
+
+All the ones in this topic say the same: **the rate at which something changes is proportional to what is left** to reach its final value,
+
+$$
+\frac{dx}{dt} = \frac{x_f - x}{τ}
+$$
+
+At first a lot is left and it changes fast; near the end, slowly. The function that does this is the **exponential**, because its derivative is itself times a number:
+
+$$
+x(t) = x_f + (x_0 - x_f)\,e^{-t/τ}
+$$
+
+$x_0$ is the value at the start and $x_f$, the one at the end.
+
+**Check.** Differentiating, $\dfrac{dx}{dt} = -\dfrac{1}{τ}\,(x_0 - x_f)\,e^{-t/τ}$. And $x_f - x = -(x_0 - x_f)\,e^{-t/τ}$, which over $τ$ gives the same. Besides, at $t = 0$ it gives $x = x_0$.
+
+</Explica>
+
+## The time constant
+
+<Explica concepto="constante-de-tiempo">
+
+$τ$ is the **time constant**: it says how slow the circuit is. In one with a capacitor, $τ = R\,C$. In that time it covers $63 \%$ of what was left, because $1 - e^{-1} = 0,632$.
+
+| Time | $τ$ | $2\,τ$ | $3\,τ$ | $4\,τ$ | $5\,τ$ |
+|---|---|---|---|---|---|
+| Covered | $63,2 \%$ | $86,5 \%$ | $95,0 \%$ | $98,2 \%$ | $99,3 \%$ |
+
+It never quite arrives, but from $5\,τ$ on it is taken as finished.
+
+**Example.** $R = 10 kΩ$ and $C = 47 µF$: $τ = 10 kΩ · 47 µF = 0,47 s$, and in $5 · 0,47 s = 2,35 s$ it is charged.
+
+If there are several resistors, the one that counts is the one seen **from the capacitor** with the sources off: that of the [[equivalente-de-thevenin|Thévenin equivalent]].
+
+</Explica>
+
+## Charging and discharging a capacitor
+
+<Explica concepto="carga-de-un-condensador">
+
+An empty capacitor is connected to a source $V$ through $R$:
+
+$$
+V_C = V\,(1 - e^{-t/τ}) \qquad I = \frac{V}{R}\,e^{-t/τ} \qquad τ = R\,C
+$$
+
+The voltage rises and the current falls. When connected, the capacitor is like a **wire** ($V_C = 0$); at the end, like a **gap** ($I = 0$).
+
+**Example.** $V = 9\ \text{V}$, $R = 2\ \text{k}\Omega $ and $C = 100\ \mu \text{F}$. $τ = 2\ \text{k}\Omega \cdot 100\ \mu \text{F} = 0{,}2\ \text{s}$, and at $0{,}3\ \text{s}$ there are $V_C = 9\ \text{V} \cdot (1 - e^{-1{,}5}) = 6{,}99\ \text{V}$.
+
+</Explica>
+
+<Explica concepto="descarga-de-un-condensador">
+
+A capacitor charged to $V_0$ is joined to a resistor, with no source. The final value is zero:
+
+$$
+V_C = V_0\,e^{-t/τ}
+$$
+
+<Grafica
+	descripcion="Charge and discharge of a capacitor at 10 volts, with time in time constants. After one constant, the charge reaches 6.3 volts and the discharge falls to 3.7"
+	x={[0, 5]} y={[0, 11]} paso={[1, 2]} alto={240}
+	ejes={['t / τ', 'V']}
+	curvas={[
+		{ f: '10*(1-e^(-x))', desde: 0, hasta: 5 },
+		{ f: '10*e^(-x)', desde: 0, hasta: 5 },
+	]}
+	puntos={[{ x: 1, y: 6.32, etiqueta: '6,3', lado: 'no' }, { x: 1, y: 3.68, etiqueta: '3,7', lado: 'so' }]}
+/>
+
+**Example.** A capacitor of $1000 µF$ at $50 V$ discharges through $200 Ω$: $τ = 200 Ω · 1000 µF = 0,2 s$. After $1 s$ it has $50 V · e^{-5} = 0,337 V$ left.
+
+</Explica>
+
+That is why an unplugged device can give you a shock: its capacitors take time to empty.
+
+The voltage of a capacitor **cannot jump**, just like the current in a coil: charging it suddenly would need an infinite current.
+
+## The coil
+
+<Explica concepto="circuito-rl">
+
+With a coil instead of the capacitor, what changes little by little is the **current**. From $V = R\,I + L\,\dfrac{dI}{dt}$ comes the same equation, with another time constant:
+
+$$
+I = \frac{V}{R}\,(1 - e^{-t/τ}) \qquad τ = \frac{L}{R}
+$$
+
+When connected, the coil is a **gap** ($I = 0$); at the end, a **wire**: just the opposite of the capacitor. And more resistance makes it **faster**, not slower.
+
+If the source is then removed and a path through $R$ is left, the current dies away: $I = I_0\,e^{-t/τ}$.
+
+**Example.** $V = 12\ \text{V}$, $R = 6\ \Omega $ and $L = 30\ \text{mH}$: $τ = \dfrac{30\ \text{mH}}{6\ \Omega } = 5\ \text{ms}$. At $5\ \text{ms}$, $I = \dfrac{12\ \text{V}}{6\ \Omega } \cdot 0{,}632 = 1{,}26\ \text{A}$.
+
+</Explica>
+
+## Solving any of them
+
+<Explica concepto="tres-valores">
+
+With **one** capacitor or **one** coil there is no need to solve the equation each time. Three pieces of data are enough:
+
+1. **Start.** $x_0$: the voltage of the capacitor or the current in the coil just before the change. They do not jump.
+2. **End.** $x_f$: with the capacitor as a gap or the coil as a wire.
+3. **Pace.** $τ = R\,C$ or $\dfrac{L}{R}$, with the $R$ seen from the component.
+
+$$
+x(t) = x_f + (x_0 - x_f)\,e^{-t/τ}
+$$
+
+**Example.** A capacitor of $1 µF$ that was at $2 V$ is connected to $10 V$ through $5 kΩ$. $τ = 5 kΩ · 1 µF = 5 ms$, and $V_C = 10 - 8\,e^{-t/τ}$, in volts. At $5 ms$, $10 V - 8 V · e^{-1} = 7,06 V$.
+
+</Explica>
+
+<Explica concepto="tiempo-hasta-un-valor">
+
+To find **when** a value $x$ is reached, solve with a logarithm:
+
+$$
+t = τ \ln \frac{x_f - x_0}{x_f - x}
+$$
+
+Inside is what was left at the start over what is still left.
+
+**Example.** The capacitor above reaches $6\ \text{V}$ in $5\ \text{ms} \cdot \ln \dfrac{10 - 2}{10 - 6} = 5\ \text{ms} \cdot 0{,}693 = 3{,}47\ \text{ms}$.
+
+</Explica>
+
+## What charging costs
+
+<Explica concepto="energia-al-cargar">
+
+To charge an empty capacitor up to $V$, the source moves a charge $Q = C\,V$ and gives $Q\,V = C\,V^2$. Only $\dfrac{1}{2}\,C\,V^2$ stays in the capacitor: the **other half** is lost in the resistor, large or small. On discharging, what it stored is lost too.
+
+**Example.** Charging $2\ \text{mF}$ to $5\ \text{V}$ costs $2\ \text{mF} \cdot (5\ \text{V})^2 = 50\ \text{mJ}$, and $25\ \text{mJ}$ are stored.
+
+</Explica>
+
+## The phone: the flash and the processor
+
+Our phone has a flash of the burst kind, with a capacitor of $50\ \mu \text{F}$. (Almost all real ones use an LED, which does not need it.)
+
+- **Waiting.** A circuit raises the battery voltage to $300\ \text{V}$ and charges it through $10\ \text{k}\Omega $: $τ = 10\ \text{k}\Omega \cdot 50\ \mu \text{F} = 0{,}5\ \text{s}$. In $1{,}5\ \text{s}$, $3\,τ$, it is at $95 \%$.
+- **Burst.** On shooting, the capacitor discharges through the lamp, of about $5\ \Omega $: $τ = 5\ \Omega \cdot 50\ \mu \text{F} = 0{,}25\ \text{ms}$. It stored $\dfrac{1}{2} \cdot 50\ \mu \text{F} \cdot (300\ \text{V})^2 = 2{,}25\ \text{J}$, and almost all of them come out in $3\,τ = 0{,}75\ \text{ms}$. That is $\dfrac{2{,}25\ \text{J}}{0{,}75\ \text{ms}} = 3\ \text{kW}$.
+
+The battery gives little power for a long time and the capacitor returns it all at once.
+
+The same effect holds back the **processor**. Each wire and each transistor has some resistance and some capacitance. With $10\ \text{k}\Omega $ and $1\ \text{fF}$, $τ = 10\ \text{ps}$: until a few times that long has passed, it is not known whether a bit is $0$ or $1$. And each time a bit goes up and down, $C\,V^2$ are lost as heat. That is why a faster chip gets hotter.
+
+## Practice
+
+- With $R = 1\ \text{M}\Omega $ and $C = 1\ \mu \text{F}$, how long does it take to charge almost completely?
+- What happens to the time constant if you double the resistance in an RC circuit? And in an RL one?
+- Just when connected, which component behaves like a wire, the capacitor or the coil?
+- Is less energy lost if the capacitor is charged through a smaller resistor?

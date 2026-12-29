@@ -1,0 +1,7 @@
+nombre: { es: "Tiempo hasta un valor", en: "Time to reach a value" }
+tipo: ley
+definicion:
+  es: "Cuánto tarda el circuito en llegar a un valor dado: la constante de tiempo por un logaritmo."
+  en: "How long the circuit takes to reach a given value: the time constant times a logarithm."
+formula: "$t = τ \\ln \\dfrac{x_f - x_0}{x_f - x}$"
+relacionados: [tres-valores, constante-de-tiempo]

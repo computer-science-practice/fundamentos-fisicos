@@ -1,0 +1,10 @@
+nombre: { es: "Circuito RL", en: "RL circuit" }
+tipo: ley
+definicion:
+  es: "Con una bobina y una resistencia, lo que cambia poco a poco es la corriente."
+  en: "With a coil and a resistor, what changes little by little is the current."
+formula: "$I = \\dfrac{V}{R}\\,(1 - e^{-t/τ}) \\qquad τ = \\dfrac{L}{R}$"
+relacionados: [autoinduccion, constante-de-tiempo, tres-valores]
+errores:
+  - es: "Creer que más resistencia lo hace más lento: es al revés."
+    en: "Believing that more resistance makes it slower: it is the opposite."

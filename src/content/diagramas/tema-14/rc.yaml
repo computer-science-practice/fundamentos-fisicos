@@ -1,0 +1,41 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V
+- tipo: interruptor
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: S
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 4
+  - 0
+  nombre: R
+  corriente: I
+- tipo: condensador
+  de:
+  - 4
+  - 0
+  a:
+  - 4
+  - 2
+  nombre: C
+  tension: V_C
+cables:
+- - - 4
+    - 2
+  - - 0
+    - 2
