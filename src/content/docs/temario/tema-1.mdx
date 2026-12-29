@@ -1,0 +1,246 @@
+---
+title: 'Tema 1. Magnitudes, unidades y vectores'
+description: 'Unidades del Sistema Internacional, prefijos, notación científica, cambios de unidades, análisis dimensional, vectores, producto escalar y producto vectorial.'
+sidebar:
+  label: '1. Magnitudes, unidades y vectores'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+La batería de un móvil dice `4500 mAh`; su cargador, `20 W`; el wifi, `5 GHz`. ¿Cuánta carga cabe en esa batería? Sin saber leer las unidades, esos números no dicen nada. Este tema da las tres herramientas que se usan en todos los demás: **las unidades, los números muy grandes y muy pequeños, y los vectores**.
+
+## Magnitudes y unidades
+
+<Explica concepto="magnitud-fisica">
+
+Una **magnitud física** es algo que se puede medir: una longitud, un tiempo, una corriente. Medir es comparar con una **unidad**, así que el resultado siempre tiene dos partes: un **número** y una **unidad**. Decir "la pantalla mide 15" no significa nada; "la pantalla mide 15 cm", sí.
+
+En las fórmulas, las letras de las magnitudes van en cursiva ($m$ es una masa) y las de las unidades, rectas (`m` es el metro).
+
+</Explica>
+
+<Explica concepto="sistema-internacional">
+
+El **Sistema Internacional** (SI) elige siete unidades básicas. En esta asignatura se usan sobre todo cuatro:
+
+| Magnitud | Unidad | Símbolo |
+|---|---|---|
+| Longitud | metro | m |
+| Masa | kilogramo | kg |
+| Tiempo | segundo | s |
+| Corriente eléctrica | amperio | A |
+
+Las otras tres son el kelvin (K), de la temperatura; el mol, de la cantidad de sustancia, y la candela (cd), de la intensidad luminosa.
+
+Las demás unidades se forman multiplicando y dividiendo estas. Algunas tienen nombre propio:
+
+| Magnitud | Unidad | Equivale a |
+|---|---|---|
+| Fuerza | newton (N) | $1\ \text{N} = 1\ \text{kg}\cdot \text{m}/\text{s}^2$ |
+| Energía | julio (J) | $1\ \text{J} = 1\ \text{N}\cdot \text{m}$ |
+| Potencia | vatio (W) | $1\ \text{W} = 1\ \text{J}/\text{s}$ |
+| Carga eléctrica | culombio (C) | $1\ \text{C} = 1\ \text{A}\cdot \text{s}$ |
+| Frecuencia | hercio (Hz) | $1\ \text{Hz} = 1/s$ |
+
+La regla de oro: **antes de sustituir en una fórmula, pasa todos los datos al SI**. Así el resultado sale también en el SI.
+
+</Explica>
+
+## Números muy grandes y muy pequeños
+
+<Explica concepto="notacion-cientifica">
+
+Un electrón tiene una carga de `0,00000000000000000016 C`. Para no contar ceros se usa la **notación científica**: un número entre 1 y 10 multiplicado por una potencia de diez.
+
+$$
+1{,}6 \cdot 10^{-19}\ \text{C}
+$$
+
+Para operar, los números van por un lado y las potencias por otro: al multiplicar se suman los exponentes y al dividir se restan.
+
+$$
+(3 \cdot 10^{8}) \cdot (2 \cdot 10^{-5}) = 6 \cdot 10^{3} \qquad \frac{8 \cdot 10^{-6}}{4 \cdot 10^{-9}} = 2 \cdot 10^{3}
+$$
+
+Para sumar, los dos números tienen que llevar la misma potencia: $3 \cdot 10^{-3} + 5 \cdot 10^{-4} = 3 \cdot 10^{-3} + 0{,}5 \cdot 10^{-3} = 3{,}5 \cdot 10^{-3}$.
+
+</Explica>
+
+<Explica concepto="prefijos">
+
+Un **prefijo** delante de la unidad hace el papel de la potencia de diez:
+
+| Prefijo | Símbolo | Factor | | Prefijo | Símbolo | Factor |
+|---|---|---|---|---|---|---|
+| kilo | k | $10^3$ | | mili | m | $10^{-3}$ |
+| mega | M | $10^6$ | | micro | µ | $10^{-6}$ |
+| giga | G | $10^9$ | | nano | n | $10^{-9}$ |
+| tera | T | $10^{12}$ | | pico | p | $10^{-12}$ |
+
+También se usa el centi (c, $10^{-2}$), casi solo en `cm`. Las mayúsculas importan: `1 mW` es una milésima de vatio y `1 MW`, un millón de vatios.
+
+Para quitar un prefijo se cambia por su factor: $250\ \text{mA} = 250 \cdot 10^{-3}\ \text{A} = 0{,}25\ \text{A}$.
+
+</Explica>
+
+<Explica concepto="cambio-de-unidades">
+
+Para **cambiar de unidades** se multiplica por fracciones que valen 1, colocadas de modo que se vaya la unidad que sobra:
+
+$$
+90 \frac{\text{km}}{\text{h}} \cdot \frac{1000 \text{ m}}{1 \text{ km}} \cdot \frac{1 \text{ h}}{3600 \text{ s}} = 25 \frac{\text{m}}{\text{s}}
+$$
+
+**Cuidado con los cuadrados y los cubos:** el factor también se eleva. Como $1\ \text{cm} = 10^{-2}\ \text{m}$, resulta $1\ \text{cm}^2 = (10^{-2}\ \text{m})^2 = 10^{-4}\ \text{m}^2$, y $1\ \text{mm}^3 = (10^{-3}\ \text{m})^3 = 10^{-9}\ \text{m}^3$.
+
+**La batería del móvil.** El miliamperio hora es una unidad de carga: la que pasa en una hora con una corriente de un miliamperio. $4500\ \text{mAh} = 4{,}5\ \text{A} \cdot 3600\ \text{s} = 16200\ \text{C}$. Eso es lo que cabe en ella: unos dieciséis mil culombios.
+
+</Explica>
+
+<Explica concepto="cifras-significativas">
+
+Si mides con una regla de milímetros, no tiene sentido dar el resultado con seis decimales. Las **cifras significativas** son las que de verdad se conocen; los ceros de la izquierda no cuentan: `0,0320 m` tiene tres.
+
+En esta asignatura basta con **tres cifras significativas** en el resultado final. Los pasos intermedios se hacen con todas las que dé la calculadora: redondear a mitad de camino estropea el final. El signo $\approx$ avisa de que se ha redondeado: $\frac{1}{7} \approx 0{,}143$.
+
+</Explica>
+
+<Explica concepto="analisis-dimensional">
+
+Los dos lados de una fórmula tienen que tener **las mismas unidades**, y solo se pueden sumar cantidades de la misma clase. Comprobarlo se llama **análisis dimensional**, y caza muchos errores sin hacer una sola cuenta.
+
+**Ejemplo.** No recuerdas si la distancia que recorre algo que cae es $\frac{1}{2}gt$ o $\frac{1}{2}gt^2$. Como $g$ se mide en $\text{m/s}^2$:
+
+- $gt$ se mide en $\frac{\text{m}}{\text{s}^2} \cdot \text{s} = \frac{\text{m}}{\text{s}}$: es una velocidad.
+- $gt^2$ se mide en $\frac{\text{m}}{\text{s}^2} \cdot \text{s}^2 = \text{m}$: es una distancia.
+
+La buena es la segunda. El análisis dimensional no ve los números sin unidades, como ese $\frac{1}{2}$: puede decir que una fórmula está mal, pero no asegura que esté bien.
+
+</Explica>
+
+## Vectores
+
+<Explica concepto="vector">
+
+La masa de un móvil queda descrita con un número: es una magnitud **escalar**. Para una fuerza no basta: hay que decir también hacia dónde empuja. Es una magnitud **vectorial**, y se representa con un **vector**, una flecha con
+
+- un **módulo**, su longitud, que nunca es negativo,
+- una **dirección**, la de la recta en la que está,
+- y un **sentido**, hacia cuál de los dos lados apunta.
+
+Se escribe con una flecha, $\vec F$, y su módulo, $|\vec F|$ o simplemente $F$. En las figuras, la letra va sin flecha para que se lea mejor.
+
+</Explica>
+
+<Explica concepto="componentes-de-un-vector">
+
+Las **componentes** de un vector son lo que avanza en cada eje. Si forma un ángulo $θ$ con el eje $x$:
+
+$$
+F_x = F \cos θ \qquad F_y = F \operatorname{sen} θ
+$$
+
+Al revés, el módulo sale del teorema de Pitágoras y el ángulo, de la tangente:
+
+$$
+F = \sqrt{F_x^2 + F_y^2} \qquad \operatorname{tg} θ = \frac{F_y}{F_x}
+$$
+
+<Diagrama nombre="tema-1/componentes" />
+
+**Ejemplo.** Una fuerza de $10\ \text{N}$ a $30^\circ $ del eje $x$: $F_x = 10\ \text{N} \cdot \cos 30^\circ  \approx 8{,}66\ \text{N}$ y $F_y = 10\ \text{N} \cdot \operatorname{sen} 30^\circ  = 5\ \text{N}$.
+
+**Cuidado con el cuadrante.** La calculadora da para $\operatorname{arctg}$ un ángulo entre $-90^\circ $ y $90^\circ $. Si $F_x$ es negativa, hay que sumarle $180^\circ $: para $(-3; 3)$ da $-45^\circ $, y el ángulo de verdad es $135^\circ $.
+
+</Explica>
+
+<Explica concepto="vector-unitario">
+
+Un **vector unitario** mide 1 y sirve para señalar una dirección. Los de los ejes se llaman $\vec i$, $\vec j$ y $\vec k$ (ejes $x$, $y$ y $z$), y con ellos un vector se escribe como una suma:
+
+$$
+\vec F = 3\,\vec i - 2\,\vec j \quad \text{es lo mismo que} \quad \vec F = (3; -2)
+$$
+
+El unitario de cualquier vector se consigue dividiéndolo por su módulo: $\vec u = \dfrac{\vec F}{F}$. El de $(3; 4)$, que mide 5, es $(0{,}6; 0{,}8)$.
+
+En esta web, las componentes se separan con punto y coma, porque la coma es la de los decimales.
+
+</Explica>
+
+<Explica concepto="suma-de-vectores">
+
+Para **sumar vectores** se suman sus componentes; con flechas, se pone una a continuación de la otra. Para multiplicar por un número se multiplica cada componente: el vector se estira y, si el número es negativo, se da la vuelta.
+
+$$
+(4; 1) + (-1; 3) = (3; 4) \qquad -2 \cdot (3; -1) = (-6; 2)
+$$
+
+El módulo de la suma **no** es la suma de los módulos, salvo que los dos apunten hacia el mismo lado. Dos fuerzas perpendiculares de $3\ \text{N}$ y $4\ \text{N}$ suman $5\ \text{N}$, no $7\ \text{N}$.
+
+El vector que va **de un punto $A$ a un punto $B$** es "el final menos el principio": $\vec{AB} = B - A$.
+
+</Explica>
+
+<Explica concepto="producto-escalar">
+
+El **producto escalar** de dos vectores es un **número**. Se calcula de dos maneras, con $θ$ el ángulo que forman:
+
+$$
+\vec a \cdot \vec b = a\,b \cos θ = a_x b_x + a_y b_y + a_z b_z
+$$
+
+Mide cuánto va uno en la dirección del otro. Es máximo si apuntan hacia el mismo lado, **cero si son perpendiculares** y negativo si el ángulo pasa de $90^\circ $. Con las dos fórmulas juntas se saca el ángulo: $\cos θ = \dfrac{\vec a \cdot \vec b}{a\,b}$.
+
+**Ejemplo: el trabajo.** Cuando una fuerza constante $\vec F$ empuja algo mientras se desplaza $\vec d$, la energía que le da, su **trabajo**, es $W = \vec F \cdot \vec d$. Una fuerza de $20\ \text{N}$ a $60^\circ $ del movimiento, durante $3\ \text{m}$, hace un trabajo de $20\ \text{N} \cdot 3\ \text{m} \cdot \cos 60^\circ  = 30\ \text{J}$. Una fuerza perpendicular al movimiento no hace trabajo.
+
+</Explica>
+
+## El producto vectorial
+
+<Explica concepto="producto-vectorial">
+
+El **producto vectorial** $\vec a \times \vec b$ es otro **vector**, y hará falta en el magnetismo. Es
+
+- **perpendicular** a $\vec a$ y a $\vec b$ a la vez,
+- de módulo $|\vec a \times \vec b| = a\,b \operatorname{sen} θ$, que es el área del paralelogramo que forman,
+- y con el sentido de la **regla de la mano derecha**.
+
+Es cero si los dos son paralelos y máximo si son perpendiculares: justo al revés que el escalar. Con componentes:
+
+$$
+\vec a \times \vec b = (a_y b_z - a_z b_y;\ a_z b_x - a_x b_z;\ a_x b_y - a_y b_x)
+$$
+
+El orden importa: $\vec b \times \vec a = -\vec a \times \vec b$. Entre los unitarios, $\vec i \times \vec j = \vec k$, $\vec j \times \vec k = \vec i$ y $\vec k \times \vec i = \vec j$; en el orden contrario, con un menos.
+
+**Ejemplo.** $(1; 2; 0) \times (3; 1; 0)$. Las dos primeras componentes son cero y la tercera, $1 \cdot 1 - 2 \cdot 3 = -5$. El resultado es $(0; 0; -5)$: perpendicular al plano $xy$, como los dos vectores están en él.
+
+</Explica>
+
+<Explica concepto="regla-de-la-mano-derecha">
+
+La **regla de la mano derecha** da el sentido de $\vec a \times \vec b$: pon los dedos de la mano derecha en la dirección de $\vec a$ y ciérralos hacia $\vec b$ por el camino más corto. El pulgar señala el resultado.
+
+En un dibujo, los vectores perpendiculares al papel se marcan como una flecha vista de punta o de cola:
+
+- $\odot$: sale del papel, hacia ti (se ve la punta),
+- $\otimes$: entra en el papel (se ven las plumas).
+
+<Diagrama nombre="tema-1/mano-derecha" />
+
+</Explica>
+
+## El móvil: qué dice su cargador
+
+El cargador pone `20 W`. Un vatio es un julio por segundo, así que en una hora entrega como mucho $20\ \text{W} \cdot 3600\ \text{s} = 72000\ \text{J}$, es decir, $72\ \text{kJ}$. Y la batería, ya lo has visto, guarda $16200\ \text{C}$. En el tema 4 verás cómo se relacionan esos julios con esos culombios, y en el 6, cuánto tarda en cargarse.
+
+## Para practicar
+
+- Pasa al SI: $470\ \text{nF}$ (en faradios, F), $3{,}3\ \text{k}\Omega $ (en ohmios, Ω), $12\ \text{cm}^2$ y $5400\ \text{mAh}$.
+- ¿En qué unidades básicas del SI se mide la energía? Parte de $1\ \text{J} = 1\ \text{N}\cdot \text{m}$.
+- Una fuerza tiene componentes $(-6; 8)$, en newtons. ¿Cuánto mide y qué ángulo forma con el eje $x$?
+- ¿Qué ángulo forman los vectores $(1; 2; 2)$ y $(2; -2; 1)$?
+- Calcula $(2; 0; 1) \times (1; 3; 0)$ y comprueba, con el producto escalar, que es perpendicular a los dos.

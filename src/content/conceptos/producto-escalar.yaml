@@ -1,0 +1,11 @@
+nombre: { es: "Producto escalar", en: "Dot product" }
+tipo: definicion
+definicion:
+  es: "Número que mide cuánto va un vector en la dirección de otro. Es cero si son perpendiculares."
+  en: "A number that measures how much a vector goes in the direction of another. It is zero if they are perpendicular."
+formula: "$\\vec a \\cdot \\vec b = a\\,b \\cos θ = a_x b_x + a_y b_y + a_z b_z$"
+alias: { es: ["ángulo entre vectores", "trabajo de una fuerza", "producto interno"], en: ["angle between vectors", "work of a force", "scalar product", "inner product"] }
+relacionados: [producto-vectorial]
+errores:
+  - es: "Escribir el resultado como un vector: es un número."
+    en: "Writing the result as a vector: it is a number."

@@ -1,0 +1,59 @@
+tipo: campo
+descripcion: Un vector F que sale del origen y forma un ángulo θ con el eje x. Sus componentes Fx y Fy
+  son sus sombras sobre los ejes|A vector F from the origin at an angle θ to the x axis. Its components
+  Fx and Fy are its shadows on the axes
+x:
+- -0.6
+- 5
+y:
+- -0.6
+- 3.9
+ejes: {}
+vectores:
+- en:
+  - 0
+  - 0
+  v:
+  - 4
+  - 3
+  nombre: F
+  lado: n
+- en:
+  - 0
+  - 0
+  v:
+  - 4
+  - 0
+  nombre: F_x
+  color: b
+  lado: s
+- en:
+  - 0
+  - 0
+  v:
+  - 0
+  - 3
+  nombre: F_y
+  color: c
+  lado: o
+segmentos:
+- de:
+  - 4
+  - 0
+  a:
+  - 4
+  - 3
+- de:
+  - 0
+  - 3
+  a:
+  - 4
+  - 3
+angulos:
+- centro:
+  - 0
+  - 0
+  desde: 0
+  hasta: 36.87
+  radio: 1
+  nombre: θ

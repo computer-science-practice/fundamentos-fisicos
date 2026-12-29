@@ -1,0 +1,13 @@
+nombre: { es: "Suma de vectores", en: "Vector addition" }
+tipo: metodo
+definicion:
+  es: "Se suman componente a componente. El vector de un punto $A$ a otro $B$ es $B - A$."
+  en: "They are added component by component. The vector from a point $A$ to another $B$ is $B - A$."
+ejemplo:
+  es: "$(4; 1) + (-1; 3) = (3; 4)$"
+  en: "$(4; 1) + (-1; 3) = (3; 4)$"
+alias: { es: ["resultante", "fuerza total", "restar vectores"], en: ["resultant", "net force", "subtract vectors"] }
+relacionados: [componentes-de-un-vector]
+errores:
+  - es: "Sumar los módulos: solo vale si los dos apuntan hacia el mismo lado."
+    en: "Adding the magnitudes: that only works if both point the same way."

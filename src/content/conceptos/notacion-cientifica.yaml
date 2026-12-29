@@ -1,0 +1,10 @@
+nombre: { es: "Notación científica", en: "Scientific notation" }
+tipo: metodo
+definicion:
+  es: "Escribir un número como otro entre 1 y 10 multiplicado por una potencia de diez."
+  en: "Writing a number as another one between 1 and 10 multiplied by a power of ten."
+ejemplo:
+  es: "$0{,}00047 = 4{,}7 \\cdot 10^{-4}$"
+  en: "$0{,}00047 = 4{,}7 \\cdot 10^{-4}$"
+alias: { es: ["potencias de diez", "exponente"], en: ["powers of ten", "exponent"] }
+relacionados: [prefijos, cifras-significativas]

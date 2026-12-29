@@ -1,0 +1,10 @@
+nombre: { es: "Análisis dimensional", en: "Dimensional analysis" }
+tipo: metodo
+definicion:
+  es: "Comprobar que los dos lados de una fórmula tienen las mismas unidades. Si no las tienen, la fórmula está mal."
+  en: "Checking that both sides of a formula have the same units. If they do not, the formula is wrong."
+alias: { es: ["dimensiones", "comprobar unidades"], en: ["dimensions", "checking units"] }
+relacionados: [sistema-internacional]
+errores:
+  - es: "Creer que, si las unidades cuadran, la fórmula es correcta: no detecta un factor sin unidades."
+    en: "Believing that, if the units match, the formula is right: it cannot detect a factor without units."

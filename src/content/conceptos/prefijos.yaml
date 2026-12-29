@@ -1,0 +1,11 @@
+nombre: { es: "Prefijos de las unidades", en: "Unit prefixes" }
+tipo: definicion
+definicion:
+  es: "Letras que se ponen delante de una unidad y la multiplican por una potencia de diez: `kΩ`, `mA`, `µF`."
+  en: "Letters placed before a unit that multiply it by a power of ten: `kΩ`, `mA`, `µF`."
+formula: "$\\text{k} = 10^3 \\quad \\text{M} = 10^6 \\quad \\text{G} = 10^9 \\quad \\text{m} = 10^{-3} \\quad \\mu = 10^{-6} \\quad \\text{n} = 10^{-9} \\quad \\text{p} = 10^{-12}$"
+alias: { es: ["kilo", "mega", "giga", "mili", "micro", "nano", "pico"], en: ["kilo", "mega", "giga", "milli", "micro", "nano", "pico"] }
+relacionados: [notacion-cientifica, cambio-de-unidades]
+errores:
+  - es: "Confundir `m` (mili) con `M` (mega): hay un factor de mil millones entre los dos."
+    en: "Mixing up `m` (milli) and `M` (mega): there is a factor of a thousand million between them."

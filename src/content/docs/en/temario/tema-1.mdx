@@ -1,0 +1,246 @@
+---
+title: 'Topic 1. Quantities, units and vectors'
+description: 'SI units, prefixes, scientific notation, unit conversions, dimensional analysis, vectors, dot product and cross product.'
+sidebar:
+  label: '1. Quantities, units and vectors'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+A phone battery says `4500 mAh`; its charger, `20 W`; the wifi, `5 GHz`. How much charge fits in that battery? If you cannot read the units, those numbers say nothing. This topic gives you the three tools used in all the others: **units, very large and very small numbers, and vectors**.
+
+## Quantities and units
+
+<Explica concepto="magnitud-fisica">
+
+A **physical quantity** is something that can be measured: a length, a time, a current. Measuring means comparing with a **unit**, so the result always has two parts: a **number** and a **unit**. Saying "the screen measures 15" means nothing; "the screen measures 15 cm" does.
+
+In formulas, the letters for quantities are in italics ($m$ is a mass) and those for units are upright (`m` is the metre).
+
+</Explica>
+
+<Explica concepto="sistema-internacional">
+
+The **International System** (SI) chooses seven base units. In this subject we mostly use four:
+
+| Quantity | Unit | Symbol |
+|---|---|---|
+| Length | metre | m |
+| Mass | kilogram | kg |
+| Time | second | s |
+| Electric current | ampere | A |
+
+The other three are the kelvin (K), for temperature; the mole, for amount of substance, and the candela (cd), for luminous intensity.
+
+All other units are made by multiplying and dividing these. Some have a name of their own:
+
+| Quantity | Unit | Equals |
+|---|---|---|
+| Force | newton (N) | $1\ \text{N} = 1\ \text{kg}\cdot \text{m}/\text{s}^2$ |
+| Energy | joule (J) | $1\ \text{J} = 1\ \text{N}\cdot \text{m}$ |
+| Power | watt (W) | $1\ \text{W} = 1\ \text{J}/\text{s}$ |
+| Electric charge | coulomb (C) | $1\ \text{C} = 1\ \text{A}\cdot \text{s}$ |
+| Frequency | hertz (Hz) | $1\ \text{Hz} = 1/s$ |
+
+The golden rule: **before substituting into a formula, convert all the data to SI**. Then the result comes out in SI too.
+
+</Explica>
+
+## Very large and very small numbers
+
+<Explica concepto="notacion-cientifica">
+
+An electron has a charge of `0,00000000000000000016 C`. To avoid counting zeros we use **scientific notation**: a number between 1 and 10 multiplied by a power of ten.
+
+$$
+1{,}6 \cdot 10^{-19}\ \text{C}
+$$
+
+To operate, numbers go on one side and powers on the other: when multiplying, exponents are added; when dividing, they are subtracted.
+
+$$
+(3 \cdot 10^{8}) \cdot (2 \cdot 10^{-5}) = 6 \cdot 10^{3} \qquad \frac{8 \cdot 10^{-6}}{4 \cdot 10^{-9}} = 2 \cdot 10^{3}
+$$
+
+To add, both numbers need the same power: $3 \cdot 10^{-3} + 5 \cdot 10^{-4} = 3 \cdot 10^{-3} + 0{,}5 \cdot 10^{-3} = 3{,}5 \cdot 10^{-3}$.
+
+</Explica>
+
+<Explica concepto="prefijos">
+
+A **prefix** in front of the unit plays the role of the power of ten:
+
+| Prefix | Symbol | Factor | | Prefix | Symbol | Factor |
+|---|---|---|---|---|---|---|
+| kilo | k | $10^3$ | | milli | m | $10^{-3}$ |
+| mega | M | $10^6$ | | micro | µ | $10^{-6}$ |
+| giga | G | $10^9$ | | nano | n | $10^{-9}$ |
+| tera | T | $10^{12}$ | | pico | p | $10^{-12}$ |
+
+Centi (c, $10^{-2}$) is also used, almost only in `cm`. Capital letters matter: `1 mW` is a thousandth of a watt and `1 MW`, a million watts.
+
+To remove a prefix, replace it with its factor: $250\ \text{mA} = 250 \cdot 10^{-3}\ \text{A} = 0{,}25\ \text{A}$.
+
+</Explica>
+
+<Explica concepto="cambio-de-unidades">
+
+To **convert units** we multiply by fractions equal to 1, arranged so that the unwanted unit cancels:
+
+$$
+90 \frac{\text{km}}{\text{h}} \cdot \frac{1000 \text{ m}}{1 \text{ km}} \cdot \frac{1 \text{ h}}{3600 \text{ s}} = 25 \frac{\text{m}}{\text{s}}
+$$
+
+**Be careful with squares and cubes:** the factor is raised too. Since $1 cm = 10⁻² m$, we get $1 cm² = (10⁻² m)^2 = 10⁻⁴ m²$, and $1 mm³ = (10⁻³ m)^3 = 10⁻⁹ m³$.
+
+**The phone battery.** The milliampere hour is a unit of charge: what flows in one hour with a current of one milliampere. $4500 mAh = 4,5 A · 3600 s = 16200 C$. That is what fits in it: about sixteen thousand coulombs.
+
+</Explica>
+
+<Explica concepto="cifras-significativas">
+
+If you measure with a millimetre ruler, it makes no sense to give the result with six decimals. The **significant figures** are the ones we really know; zeros on the left do not count: `0{,}0320\ \text{m}` has three.
+
+In this subject **three significant figures** in the final result are enough. Intermediate steps are done with all the digits the calculator gives: rounding halfway spoils the end. The sign $\approx$ warns that we have rounded: $\frac{1}{7} \approx 0,143$.
+
+</Explica>
+
+<Explica concepto="analisis-dimensional">
+
+Both sides of a formula must have **the same units**, and only quantities of the same kind can be added. Checking this is called **dimensional analysis**, and it catches many mistakes without a single calculation.
+
+**Example.** You do not remember whether the distance travelled by a falling object is $\frac{1}{2}gt$ or $\frac{1}{2}gt^2$. Since $g$ is measured in $\text{m/s}^2$:
+
+- $gt$ is measured in $\frac{\text{m}}{\text{s}^2} · \text{s} = \frac{\text{m}}{\text{s}}$: it is a velocity.
+- $gt^2$ is measured in $\frac{\text{m}}{\text{s}^2} · \text{s}^2 = \text{m}$: it is a distance.
+
+The right one is the second. Dimensional analysis cannot see numbers without units, like that $\frac{1}{2}$: it can tell you that a formula is wrong, but it does not guarantee that it is right.
+
+</Explica>
+
+## Vectors
+
+<Explica concepto="vector">
+
+The mass of a phone is described by one number: it is a **scalar** quantity. For a force that is not enough: we must also say which way it pushes. It is a **vector** quantity, represented by a **vector**, an arrow with
+
+- a **magnitude**, its length, which is never negative,
+- a **direction**, that of the line it lies on,
+- and a **sense**, which of the two ways it points.
+
+It is written with an arrow, $\vec F$, and its magnitude, $|\vec F|$ or simply $F$. In the figures the letter has no arrow, to make it easier to read.
+
+</Explica>
+
+<Explica concepto="componentes-de-un-vector">
+
+The **components** of a vector are how far it goes along each axis. If it makes an angle $θ$ with the $x$ axis:
+
+$$
+F_x = F \cos θ \qquad F_y = F \operatorname{sen} θ
+$$
+
+The other way round, the magnitude comes from Pythagoras' theorem and the angle, from the tangent:
+
+$$
+F = \sqrt{F_x^2 + F_y^2} \qquad \operatorname{tg} θ = \frac{F_y}{F_x}
+$$
+
+<Diagrama nombre="tema-1/componentes" />
+
+**Example.** A force of $10 N$ at $30°$ to the $x$ axis: $F_x = 10 N · \cos 30° \approx 8,66 N$ and $F_y = 10 N · \operatorname{sen} 30° = 5 N$.
+
+**Be careful with the quadrant.** For $\operatorname{arctg}$ the calculator gives an angle between $−90°$ and $90°$. If $F_x$ is negative, add $180°$: for $(-3; 3)$ it gives $−45°$, and the real angle is $135°$.
+
+</Explica>
+
+<Explica concepto="vector-unitario">
+
+A **unit vector** has length 1 and is used to point in a direction. Those of the axes are called $\vec i$, $\vec j$ and $\vec k$ ($x$, $y$ and $z$ axes), and with them a vector is written as a sum:
+
+$$
+\vec F = 3\,\vec i - 2\,\vec j \quad \text{is the same as} \quad \vec F = (3; -2)
+$$
+
+The unit vector of any vector is found by dividing it by its magnitude: $\vec u = \dfrac{\vec F}{F}$. That of $(3; 4)$, whose length is 5, is $(0,6; 0,8)$.
+
+On this site, components are separated by semicolons, because the comma is the decimal mark.
+
+</Explica>
+
+<Explica concepto="suma-de-vectores">
+
+To **add vectors** we add their components; with arrows, we place one after the other. To multiply by a number we multiply each component: the vector stretches and, if the number is negative, it turns around.
+
+$$
+(4; 1) + (-1; 3) = (3; 4) \qquad -2 \cdot (3; -1) = (-6; 2)
+$$
+
+The magnitude of the sum is **not** the sum of the magnitudes, unless both point the same way. Two perpendicular forces of $3\ \text{N}$ and $4\ \text{N}$ add up to $5\ \text{N}$, not $7\ \text{N}$.
+
+The vector **from a point $A$ to a point $B$** is "the end minus the start": $\vec{AB} = B - A$.
+
+</Explica>
+
+<Explica concepto="producto-escalar">
+
+The **dot product** of two vectors is a **number**. It is calculated in two ways, with $θ$ the angle between them:
+
+$$
+\vec a \cdot \vec b = a\,b \cos θ = a_x b_x + a_y b_y + a_z b_z
+$$
+
+It measures how much one goes in the direction of the other. It is largest if they point the same way, **zero if they are perpendicular** and negative if the angle is over $90°$. The two formulas together give the angle: $\cos θ = \dfrac{\vec a \cdot \vec b}{a\,b}$.
+
+**Example: work.** When a constant force $\vec F$ pushes something while it moves by $\vec d$, the energy it gives, its **work**, is $W = \vec F \cdot \vec d$. A force of $20 N$ at $60°$ to the motion, over $3 m$, does a work of $20 N · 3 m · \cos 60° = 30 J$. A force perpendicular to the motion does no work.
+
+</Explica>
+
+## The cross product
+
+<Explica concepto="producto-vectorial">
+
+The **cross product** $\vec a \times \vec b$ is another **vector**, and we will need it for magnetism. It is
+
+- **perpendicular** to $\vec a$ and $\vec b$ at the same time,
+- of magnitude $|\vec a \times \vec b| = a\,b \operatorname{sen} θ$, which is the area of the parallelogram they form,
+- and with the sense given by the **right-hand rule**.
+
+It is zero if they are parallel and largest if they are perpendicular: just the opposite of the dot product. With components:
+
+$$
+\vec a \times \vec b = (a_y b_z - a_z b_y;\ a_z b_x - a_x b_z;\ a_x b_y - a_y b_x)
+$$
+
+Order matters: $\vec b \times \vec a = -\vec a \times \vec b$. Among the unit vectors, $\vec i \times \vec j = \vec k$, $\vec j \times \vec k = \vec i$ and $\vec k \times \vec i = \vec j$; in the opposite order, with a minus sign.
+
+**Example.** $(1; 2; 0) \times (3; 1; 0)$. The first two components are zero and the third, $1 \cdot 1 - 2 \cdot 3 = -5$. The result is $(0; 0; -5)$: perpendicular to the $xy$ plane, since both vectors lie in it.
+
+</Explica>
+
+<Explica concepto="regla-de-la-mano-derecha">
+
+The **right-hand rule** gives the sense of $\vec a \times \vec b$: point the fingers of your right hand along $\vec a$ and close them towards $\vec b$ by the shortest way. Your thumb points to the result.
+
+In a drawing, vectors perpendicular to the page are shown as an arrow seen from its tip or its tail:
+
+- $\odot$: it comes out of the page, towards you (you see the tip),
+- $\otimes$: it goes into the page (you see the feathers).
+
+<Diagrama nombre="tema-1/mano-derecha" />
+
+</Explica>
+
+## The phone: what its charger says
+
+The charger says `20 W`. A watt is a joule per second, so in one hour it delivers at most $20\ \text{W} \cdot 3600\ \text{s} = 72000\ \text{J}$, that is, $72\ \text{kJ}$. And the battery, as you have seen, holds $16200\ \text{C}$. In topic 4 you will see how those joules relate to those coulombs, and in topic 6, how long it takes to charge.
+
+## Practice
+
+- Convert to SI: $470\ \text{nF}$ (in farads, F), $3{,}3\ \text{k}\Omega $ (in ohms, Ω), $12\ \text{cm}^2$ and $5400\ \text{mAh}$.
+- In which SI base units is energy measured? Start from $1\ \text{J} = 1\ \text{N}\cdot \text{m}$.
+- A force has components $(-6; 8)$, in newtons. What is its magnitude and what angle does it make with the $x$ axis?
+- What is the angle between the vectors $(1; 2; 2)$ and $(2; -2; 1)$?
+- Find $(2; 0; 1) \times (1; 3; 0)$ and check, with the dot product, that it is perpendicular to both.

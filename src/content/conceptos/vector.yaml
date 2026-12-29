@@ -1,0 +1,7 @@
+nombre: { es: "Vector", en: "Vector" }
+tipo: definicion
+definicion:
+  es: "Magnitud que necesita un módulo, una dirección y un sentido, como una fuerza o una velocidad. Las que solo necesitan un número son escalares."
+  en: "A quantity that needs a magnitude, a direction and a sense, such as a force or a velocity. Those that only need a number are scalars."
+alias: { es: ["magnitud vectorial", "escalar", "módulo", "dirección", "sentido"], en: ["vector quantity", "scalar", "magnitude", "direction", "sense"] }
+relacionados: [componentes-de-un-vector, suma-de-vectores, { id: algebra/vector, nombre: { es: "Vector (Álgebra)", en: "Vector (Algebra)" } }]

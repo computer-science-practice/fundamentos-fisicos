@@ -1,0 +1,13 @@
+nombre: { es: "Cambio de unidades", en: "Unit conversion" }
+tipo: metodo
+definicion:
+  es: "Pasar una cantidad de una unidad a otra multiplicando por fracciones que valen 1."
+  en: "Turning a quantity from one unit into another by multiplying by fractions equal to 1."
+ejemplo:
+  es: "$90 \\text{ km/h} = 25 \\text{ m/s}$"
+  en: "$90 \\text{ km/h} = 25 \\text{ m/s}$"
+alias: { es: ["convertir unidades", "factor de conversión"], en: ["convert units", "conversion factor"] }
+relacionados: [sistema-internacional, prefijos]
+errores:
+  - es: "En un área o un volumen, no elevar el factor: $1\\ \\text{cm}^2$ son $10^{-4}\\ \\text{m}^2$, no $10^{-2}\\ \\text{m}^2$."
+    en: "In an area or a volume, not raising the factor: $1\\ \\text{cm}^2$ is $10^{-4}\\ \\text{m}^2$, not $10^{-2}\\ \\text{m}^2$."

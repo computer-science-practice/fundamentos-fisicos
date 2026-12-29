@@ -1,0 +1,10 @@
+nombre: { es: "Regla de la mano derecha", en: "Right-hand rule" }
+tipo: regla
+definicion:
+  es: "Con los dedos de la mano derecha en la dirección de $\\vec a$, cerrados hacia $\\vec b$, el pulgar señala $\\vec a \\times \\vec b$."
+  en: "With the fingers of the right hand along $\\vec a$, closed towards $\\vec b$, the thumb points to $\\vec a \\times \\vec b$."
+alias: { es: ["sentido del producto vectorial", "entra en el papel", "sale del papel"], en: ["sense of the cross product", "into the page", "out of the page"] }
+relacionados: [producto-vectorial]
+errores:
+  - es: "Usar la mano izquierda: sale justo el sentido contrario."
+    en: "Using the left hand: it gives exactly the opposite sense."

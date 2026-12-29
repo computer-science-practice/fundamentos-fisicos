@@ -1,0 +1,10 @@
+nombre: { es: "Cifras significativas", en: "Significant figures" }
+tipo: regla
+definicion:
+  es: "Las cifras de un número que de verdad se conocen; los ceros de la izquierda no cuentan. En los resultados bastan tres."
+  en: "The digits of a number that are really known; zeros on the left do not count. Three are enough in results."
+alias: { es: ["redondeo", "precisión"], en: ["rounding", "precision"] }
+relacionados: [notacion-cientifica]
+errores:
+  - es: "Redondear a mitad de la cuenta y arrastrar el error hasta el final."
+    en: "Rounding halfway through the calculation and carrying the error to the end."

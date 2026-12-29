@@ -1,0 +1,55 @@
+tipo: campo
+descripcion: 'A la izquierda, a apunta a la derecha y b hacia arriba: a × b sale del papel. A la derecha,
+  a apunta a la derecha y b hacia abajo: a × b entra en el papel|On the left, a points right and b points
+  up: a × b comes out of the page. On the right, a points right and b points down: a × b goes into the
+  page'
+x:
+- -0.8
+- 8.6
+y:
+- -2.5
+- 2.7
+hilos:
+- en:
+  - 0
+  - 0
+  sentido: sale
+  nombre: a × b
+  lado: so
+- en:
+  - 5.5
+  - 0
+  sentido: entra
+  nombre: a × b
+  lado: 'no'
+vectores:
+- en:
+  - 0.25
+  - 0
+  v:
+  - 1.9
+  - 0
+  nombre: a
+- en:
+  - 0
+  - 0.25
+  v:
+  - 0
+  - 1.7
+  nombre: b
+  color: b
+- en:
+  - 5.75
+  - 0
+  v:
+  - 1.9
+  - 0
+  nombre: a
+- en:
+  - 5.5
+  - -0.25
+  v:
+  - 0
+  - -1.7
+  nombre: b
+  color: b

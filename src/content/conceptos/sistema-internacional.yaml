@@ -1,0 +1,11 @@
+nombre: { es: "Sistema Internacional de unidades", en: "International System of Units" }
+tipo: definicion
+definicion:
+  es: "Conjunto de unidades que se usa en ciencia. Las básicas de esta asignatura son el metro, el kilogramo, el segundo y el amperio; las demás se forman con ellas."
+  en: "The set of units used in science. The base ones in this subject are the metre, the kilogram, the second and the ampere; the others are built from them."
+formula: "$1\\ \\text{N} = 1\\ \\text{kg}\\cdot \\text{m}/\\text{s}^2 \\qquad 1\\ \\text{J} = 1\\ \\text{N}\\cdot \\text{m} \\qquad 1\\ \\text{W} = 1\\ \\text{J}/\\text{s}$"
+alias: { es: ["SI", "unidades básicas", "unidades derivadas"], en: ["SI", "base units", "derived units"] }
+relacionados: [prefijos, cambio-de-unidades]
+errores:
+  - es: "Usar el gramo como unidad básica: la del SI es el kilogramo."
+    en: "Using the gram as the base unit: the SI one is the kilogram."

@@ -1,0 +1,11 @@
+nombre: { es: "Vector unitario", en: "Unit vector" }
+tipo: definicion
+definicion:
+  es: "Vector de módulo 1 que señala una dirección. Se consigue dividiendo un vector por su módulo."
+  en: "A vector of magnitude 1 that points in a direction. It is found by dividing a vector by its magnitude."
+formula: "$\\vec u = \\dfrac{\\vec F}{F}$"
+ejemplo:
+  es: "El de $(3; 4)$ es $(0{,}6; 0{,}8)$."
+  en: "That of $(3; 4)$ is $(0{,}6; 0{,}8)$."
+alias: { es: ["versor", "normalizar"], en: ["direction vector", "normalise"] }
+relacionados: [componentes-de-un-vector]

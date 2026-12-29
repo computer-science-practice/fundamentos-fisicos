@@ -1,0 +1,10 @@
+nombre: { es: "Magnitud física", en: "Physical quantity" }
+tipo: definicion
+definicion:
+  es: "Algo que se puede medir. Su valor es un número con una unidad: `15 cm`, `3 s`."
+  en: "Something that can be measured. Its value is a number with a unit: `15 cm`, `3 s`."
+alias: { es: ["magnitudes", "medida", "unidad"], en: ["quantities", "measurement", "unit"] }
+relacionados: [sistema-internacional, vector]
+errores:
+  - es: "Dar un resultado sin unidad: el número solo no dice nada."
+    en: "Giving a result without a unit: the number alone says nothing."

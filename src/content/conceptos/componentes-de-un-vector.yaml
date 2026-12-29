@@ -1,0 +1,11 @@
+nombre: { es: "Componentes de un vector", en: "Components of a vector" }
+tipo: metodo
+definicion:
+  es: "Lo que avanza un vector en cada eje, con $θ$ el ángulo que forma con el eje $x$."
+  en: "How far a vector goes along each axis, with $θ$ the angle it makes with the $x$ axis."
+formula: "$F_x = F \\cos θ \\qquad F_y = F \\operatorname{sen} θ \\qquad F = \\sqrt{F_x^2 + F_y^2}$"
+alias: { es: ["descomponer un vector", "proyección", "ángulo de un vector"], en: ["resolve a vector", "projection", "angle of a vector"] }
+relacionados: [vector, vector-unitario]
+errores:
+  - es: "Dar el ángulo que sale de la calculadora sin mirar el cuadrante: si $F_x < 0$, hay que sumar $180^\\circ $."
+    en: "Giving the calculator's angle without checking the quadrant: if $F_x < 0$, add $180^\\circ $."

@@ -1,0 +1,14 @@
+nombre: { es: "Producto vectorial", en: "Cross product" }
+tipo: definicion
+definicion:
+  es: "Vector perpendicular a otros dos, con el sentido de la regla de la mano derecha. Es cero si los dos son paralelos."
+  en: "A vector perpendicular to two others, with the sense of the right-hand rule. It is zero if both are parallel."
+formula: "$|\\vec a \\times \\vec b| = a\\,b \\operatorname{sen} θ$"
+ejemplo:
+  es: "$(1; 2; 0) \\times (3; 1; 0) = (0; 0; -5)$"
+  en: "$(1; 2; 0) \\times (3; 1; 0) = (0; 0; -5)$"
+alias: { es: ["producto cruz", "perpendicular a dos vectores", "área del paralelogramo"], en: ["vector product", "perpendicular to two vectors", "area of the parallelogram"] }
+relacionados: [regla-de-la-mano-derecha, producto-escalar]
+errores:
+  - es: "Cambiar el orden: $\\vec b \\times \\vec a$ es el opuesto de $\\vec a \\times \\vec b$."
+    en: "Changing the order: $\\vec b \\times \\vec a$ is the opposite of $\\vec a \\times \\vec b$."
