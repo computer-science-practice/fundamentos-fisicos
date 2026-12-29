@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resistencia-interna
+- efecto-joule
+enunciado:
+  es: Una pila con resistencia interna $r$ alimenta una resistencia $R = 9 r$. ¿Qué fracción de la potencia
+    que da la fuerza electromotriz llega a $R$?
+  en: A battery with internal resistance $r$ feeds a resistor $R = 9 r$. What fraction of the power given
+    by the electromotive force reaches $R$?
+respuesta:
+  valor: 9/10
+pistas:
+- es: 'Por las dos pasa la misma corriente: compara $I^2 R$ con $I^2 r$.'
+  en: 'The same current goes through both: compare $I^2 R$ with $I^2 r$.'
+- es: La potencia total es $I^2 (R + r)$.
+  en: The total power is $I^2 (R + r)$.
+explicacion:
+  es: $\dfrac{I^2 R}{I^2 (R + r)} = \dfrac{9 r}{10 r} = \dfrac{9}{10}$. El resto calienta la propia pila
+    ([[resistencia-interna|resistencia interna]]).
+  en: $\dfrac{I^2 R}{I^2 (R + r)} = \dfrac{9 r}{10 r} = \dfrac{9}{10}$. The rest heats the battery itself
+    ([[resistencia-interna|internal resistance]]).

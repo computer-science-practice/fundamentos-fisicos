@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resistividad
+enunciado:
+  es: Un hilo de cobre mide $25\ \text{m}$ y tiene $0{,}4\ \text{mm}$ de **diámetro**. ¿Qué resistencia
+    tiene? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A copper wire is $25\ \text{m}$ long and $0{,}4\ \text{mm}$ in **diameter**. What is its resistance?
+    ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 3,38 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: 'La sección es un círculo: hace falta el radio.'
+  en: 'The cross-section is a circle: the radius is needed.'
+- es: $S = π\,r^2$, con $r$ en metros.
+  en: $S = π\,r^2$, with $r$ in metres.
+explicacion:
+  es: 'El radio es la mitad del diámetro: $S = π\,(2 \cdot 10^{-4}\ \text{m})^2 = 1{,}257 \cdot 10^{-7}\
+    \text{m}^2$. $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{25\ \text{m}}{1{,}257 \cdot
+    10^{-7}\ \text{m}^2} = 3{,}38\ \Omega $ ([[resistividad|resistividad]]).'
+  en: 'The radius is half the diameter: $S = π\,(2 \cdot 10^{-4}\ \text{m})^2 = 1{,}257 \cdot 10^{-7}\
+    \text{m}^2$. $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{25\ \text{m}}{1{,}257 \cdot
+    10^{-7}\ \text{m}^2} = 3{,}38\ \Omega $ ([[resistividad|resistivity]]).'

@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- efecto-joule
+- potencia-electrica
+enunciado:
+  es: Un secador de $1840\ \text{W}$ funciona a $230\ \text{V}$. ¿Qué corriente pasa y qué resistencia
+    tiene?
+  en: A $1840\ \text{W}$ hairdryer works at $230\ \text{V}$. What current flows and what is its resistance?
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 8 A
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 28,75 Ω
+pistas:
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+- es: Con la corriente, la ley de Ohm da la resistencia.
+  en: With the current, Ohm's law gives the resistance.
+explicacion:
+  es: $I = \dfrac{1840\ \text{W}}{230\ \text{V}} = 8\ \text{A}$ y $R = \dfrac{230\ \text{V}}{8\ \text{A}}
+    = 28{,}75\ \Omega $ ([[potencia-electrica|potencia]]).
+  en: $I = \dfrac{1840\ \text{W}}{230\ \text{V}} = 8\ \text{A}$ and $R = \dfrac{230\ \text{V}}{8\ \text{A}}
+    = 28{,}75\ \Omega $ ([[potencia-electrica|power]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resistividad
+enunciado:
+  es: Dos cables, uno de cobre y otro de aluminio, tienen el mismo largo y la misma resistencia. Con $ρ_{Cu}
+    = 1{,}7$ y $ρ_{Al} = 2{,}8$ (en $10^{-8}\ \Omega \cdot \text{m}$), y densidades de $8900\ \text{kg}/\text{m}^3$
+    y $2700\ \text{kg}/\text{m}^3$, ¿cuál pesa menos?
+  en: Two wires, one of copper and one of aluminium, have the same length and the same resistance. With
+    $ρ_{Cu} = 1{,}7$ and $ρ_{Al} = 2{,}8$ (in $10^{-8}\ \Omega \cdot \text{m}$), and densities of $8900\
+    \text{kg}/\text{m}^3$ and $2700\ \text{kg}/\text{m}^3$, which weighs less?
+opciones:
+- texto:
+    es: El de cobre, porque es más fino
+    en: The copper one, because it is thinner
+  porque:
+    es: Es más fino, pero mucho más denso.
+    en: It is thinner, but much denser.
+- texto:
+    es: El de aluminio, la mitad
+    en: The aluminium one, half as much
+  correcta: true
+  porque:
+    es: Es 1,65 veces más grueso, pero 3,3 veces más ligero.
+    en: It is 1,65 times thicker, but 3,3 times lighter.
+- texto:
+    es: Pesan lo mismo
+    en: They weigh the same
+  porque:
+    es: $2{,}8 \cdot 2700$ es la mitad de $1{,}7 \cdot 8900$.
+    en: $2{,}8 \cdot 2700$ is half of $1{,}7 \cdot 8900$.
+- texto:
+    es: El de aluminio, un tercio
+    en: The aluminium one, a third
+  porque:
+    es: Falta contar que tiene que ser más grueso.
+    en: That leaves out that it has to be thicker.
+pistas:
+- es: 'Misma resistencia: $S$ va con $ρ$.'
+  en: 'Same resistance: $S$ goes with $ρ$.'
+- es: La masa va con densidad por sección, o sea, con densidad por $ρ$.
+  en: The mass goes with density times cross-section, that is, density times $ρ$.
+explicacion:
+  es: $\dfrac{m_{Al}}{m_{Cu}} = \dfrac{2{,}8 \cdot 2700}{1{,}7 \cdot 8900} = 0{,}5$. Por eso las líneas
+    de alta tensión son de aluminio ([[resistividad|resistividad]]).
+  en: $\dfrac{m_{Al}}{m_{Cu}} = \dfrac{2{,}8 \cdot 2700}{1{,}7 \cdot 8900} = 0{,}5$. That is why high-voltage
+    lines are made of aluminium ([[resistividad|resistivity]]).

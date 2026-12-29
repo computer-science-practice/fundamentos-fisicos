@@ -1,0 +1,53 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: El interruptor está abierto. ¿Qué marca el amperímetro?
+  en: The switch is open. What does the ammeter read?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 6 V
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 30 Ω
+    - tipo: amperimetro
+      de:
+      - 2
+      - 2
+      a:
+      - 0
+      - 2
+respuesta: 0 A
+pistas:
+- es: ¿Hay algún camino cerrado?
+  en: Is there a closed path?
+explicacion:
+  es: El camino está cortado, y en un [[cortocircuito-y-circuito-abierto|circuito abierto]] no pasa corriente,
+    tampoco por el trozo que no está cortado.
+  en: The path is cut, and in an [[cortocircuito-y-circuito-abierto|open circuit]] no current flows, not
+    even through the part that is not cut.

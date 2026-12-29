@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resistividad
+enunciado:
+  es: Una bobina de hilo de cobre tiene $50\ \Omega $ a 20 °C. ¿Qué resistencia tiene a 80 °C? ($α = 0{,}0039\
+    1/\text{K}$)
+  en: A coil of copper wire has $50\ \Omega $ at 20 °C. What is its resistance at 80 °C? ($α = 0{,}0039\
+    1/\text{K}$)
+respuesta: 61,7 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.005
+pistas:
+- es: $R = R_0\,(1 + α\,ΔT)$.
+  en: $R = R_0\,(1 + α\,ΔT)$.
+- es: $ΔT$ es lo que cambia la temperatura, y un cambio de 1 °C es igual que uno de $1\ \text{K}$.
+  en: $ΔT$ is how much the temperature changes, and a change of 1 °C is the same as one of $1\ \text{K}$.
+explicacion:
+  es: $R = 50\ \Omega \cdot (1 + 0{,}0039\ 1/\text{K} \cdot (60\ \text{K})) = 61{,}7\ \Omega $. En los
+    metales la [[resistividad|resistencia]] sube con la temperatura.
+  en: $R = 50\ \Omega \cdot (1 + 0{,}0039\ 1/\text{K} \cdot (60\ \text{K})) = 61{,}7\ \Omega $. In metals
+    [[resistividad|resistance]] rises with temperature.

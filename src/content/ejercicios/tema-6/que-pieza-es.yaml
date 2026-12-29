@@ -1,0 +1,72 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simbolos-de-un-circuito
+enunciado:
+  es: En este esquema, ¿qué pieza es X?
+  en: In this diagram, what part is X?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: bombilla
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: X
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+opciones:
+- texto:
+    es: Un condensador
+    en: A capacitor
+  porque:
+    es: Serían dos rayas iguales.
+    en: It would be two equal lines.
+- texto:
+    es: Una bombilla
+    en: A bulb
+  correcta: true
+  porque:
+    es: Un círculo con un aspa.
+    en: A circle with a cross.
+- texto:
+    es: Un amperímetro
+    en: An ammeter
+  porque:
+    es: Llevaría una A dentro del círculo.
+    en: It would have an A inside the circle.
+- texto:
+    es: Una resistencia
+    en: A resistor
+  porque:
+    es: Sería un rectángulo o un zigzag.
+    en: It would be a rectangle or a zigzag.
+pistas:
+- es: Compara con la tabla de símbolos.
+  en: Compare with the table of symbols.
+explicacion:
+  es: El aspa dentro de un círculo es una [[simbolos-de-un-circuito|bombilla]].
+  en: The cross inside a circle is a [[simbolos-de-un-circuito|bulb]].

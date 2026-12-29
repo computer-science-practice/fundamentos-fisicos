@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resistividad
+enunciado:
+  es: Se quiere cambiar un cable de cobre de $10\ \text{mm}^2$ por uno de aluminio igual de largo y con
+    la misma resistencia. ¿Qué sección necesita? ($ρ_{Cu} = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$,
+    $ρ_{Al} = 2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $10\ \text{mm}^2$ copper wire is to be replaced with an aluminium one of the same length and resistance.
+    What cross-section is needed? ($ρ_{Cu} = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$, $ρ_{Al} = 2{,}8
+    \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 16,5 mm²
+etiqueta:
+  es: $S =$
+  en: $S =$
+pistas:
+- es: $ρ/S$ tiene que ser igual en los dos.
+  en: $ρ/S$ must be equal in both.
+- es: 'El aluminio conduce peor: ¿necesita más sección o menos?'
+  en: 'Aluminium conducts worse: does it need more or less cross-section?'
+explicacion:
+  es: $\dfrac{ρ_{Cu}}{S_{Cu}} = \dfrac{ρ_{Al}}{S_{Al}}$, así que $S_{Al} = 10\ \text{mm}^2 \cdot \dfrac{2{,}8}{1{,}7}
+    = 16{,}5\ \text{mm}^2$ ([[resistividad|resistividad]]).
+  en: $\dfrac{ρ_{Cu}}{S_{Cu}} = \dfrac{ρ_{Al}}{S_{Al}}$, so $S_{Al} = 10\ \text{mm}^2 \cdot \dfrac{2{,}8}{1{,}7}
+    = 16{,}5\ \text{mm}^2$ ([[resistividad|resistivity]]).

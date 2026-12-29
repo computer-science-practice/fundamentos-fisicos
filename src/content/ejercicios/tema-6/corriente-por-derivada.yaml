@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- corriente-electrica
+enunciado:
+  es: La carga que ha pasado por un punto es $Q = 2t^2 + 3t$ (en culombios, con $t$ en segundos). ¿Qué
+    corriente hay en cada instante?
+  en: The charge that has gone past a point is $Q = 2t^2 + 3t$ (in coulombs, with $t$ in seconds). What
+    is the current at each instant?
+respuesta:
+  valor: 4t + 3
+variables:
+- t
+pistas:
+- es: La corriente dice cuánto cambia la carga por segundo.
+  en: The current tells how much the charge changes per second.
+- es: $I = \dfrac{dQ}{dt}$.
+  en: $I = \dfrac{dQ}{dt}$.
+explicacion:
+  es: $I = \dfrac{dQ}{dt} = 4t + 3$, en amperios ([[corriente-electrica|corriente]]).
+  en: $I = \dfrac{dQ}{dt} = 4t + 3$, in amperes ([[corriente-electrica|current]]).

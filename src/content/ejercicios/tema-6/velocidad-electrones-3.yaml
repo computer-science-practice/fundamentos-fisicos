@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- velocidad-de-deriva
+enunciado:
+  es: Por un cable de cobre de $0{,}01\ \text{mm}^2$ pasan $0{,}2\ \text{A}$. ¿A qué velocidad de deriva
+    van los electrones? ($n = 8{,}5 \cdot 10^{28}\ 1/\text{m}^3$, $e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: $0{,}2\ \text{A}$ flow along a $0{,}01\ \text{mm}^2$ copper wire. What is the drift velocity of
+    the electrons? ($n = 8{,}5 \cdot 10^{28}\ 1/\text{m}^3$, $e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+respuesta: 1,47 mm/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: '$I = n\,e\,v\,S$: despeja $v$.'
+  en: '$I = n\,e\,v\,S$: solve for $v$.'
+- es: Pasa la sección a metros cuadrados.
+  en: Convert the cross-section to square metres.
+explicacion:
+  es: $v = \dfrac{I}{n\,e\,S} = \dfrac{0{,}2\ \text{A}}{8{,}5 \cdot 10^{28}\ 1/\text{m}^3 \cdot 1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 10^{-8}\ \text{m}^2} = 1{,}47\ \text{mm}/\text{s}$ ([[velocidad-de-deriva|velocidad
+    de deriva]]).
+  en: $v = \dfrac{I}{n\,e\,S} = \dfrac{0{,}2\ \text{A}}{8{,}5 \cdot 10^{28}\ 1/\text{m}^3 \cdot 1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 10^{-8}\ \text{m}^2} = 1{,}47\ \text{mm}/\text{s}$ ([[velocidad-de-deriva|drift
+    velocity]]).

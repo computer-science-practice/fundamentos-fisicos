@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- resistividad
+enunciado:
+  es: Un cable se cambia por otro del mismo material, el doble de largo y con el doble de **sección**.
+    ¿Por cuánto se multiplica la resistencia?
+  en: A wire is replaced with another of the same material, twice as long and with twice the **cross-section**.
+    By how much is the resistance multiplied?
+respuesta:
+  valor: '1'
+pistas:
+- es: $R = ρ\,L/S$.
+  en: $R = ρ\,L/S$.
+explicacion:
+  es: 'Las dos cosas se compensan: $2/2 = 1$. La [[resistividad|resistencia]] no cambia.'
+  en: 'The two things cancel out: $2/2 = 1$. The [[resistividad|resistance]] does not change.'

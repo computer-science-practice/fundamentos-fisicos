@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+enunciado:
+  es: Una bombilla de $40\ \text{W}$ y otra de $100\ \text{W}$ son para el mismo enchufe de $230\ \text{V}$.
+    ¿Cuál tiene más resistencia encendida?
+  en: A $40\ \text{W}$ bulb and a $100\ \text{W}$ one are for the same $230\ \text{V}$ socket. Which has
+    more resistance when lit?
+opciones:
+- texto:
+    es: La de $40\ \text{W}$
+    en: The $40\ \text{W}$ one
+  correcta: true
+  porque:
+    es: Con la misma tensión, gasta menos la que más resiste.
+    en: At the same voltage, the one that resists more uses less.
+- texto:
+    es: Las dos la misma
+    en: Both the same
+  porque:
+    es: Con la misma tensión y resistencia gastarían igual.
+    en: With the same voltage and resistance they would use the same.
+- texto:
+    es: La de $100\ \text{W}$
+    en: The $100\ \text{W}$ one
+  porque:
+    es: Tiene menos resistencia, y por eso pasa más corriente.
+    en: It has less resistance, and so more current flows.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con $P = V^2/R$.
+    en: $P = V^2/R$ is enough.
+pistas:
+- es: '¿Qué es igual en las dos: la corriente o la tensión?'
+  en: 'What is equal in both: the current or the voltage?'
+- es: $R = V^2/P$.
+  en: $R = V^2/P$.
+explicacion:
+  es: 'Lo común es la tensión, así que $R = \dfrac{V^2}{P}$: $1322\ \Omega $ la de $40\ \text{W}$ y $529\
+    \Omega $ la de $100\ \text{W}$ ([[efecto-joule|efecto Joule]]).'
+  en: 'What they share is the voltage, so $R = \dfrac{V^2}{P}$: $1322\ \Omega $ for the $40\ \text{W}$
+    one and $529\ \Omega $ for the $100\ \text{W}$ one ([[efecto-joule|Joule heating]]).'

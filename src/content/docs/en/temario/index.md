@@ -21,7 +21,7 @@ A full explanation of each topic in the subject.
 
 ## Direct current circuits
 
-6. Current, resistance, Ohm's law and power
+6. [Current, resistance, Ohm's law and power](tema-6/)
 7. Kirchhoff's laws and combining resistors
 8. Meshes and nodes
 9. Superposition, Thévenin and Norton

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simbolos-de-un-circuito
+enunciado:
+  es: ¿Verdadero o falso? El rectángulo de los esquemas europeos y el zigzag de los americanos son la
+    misma pieza.
+  en: True or false? The rectangle in European diagrams and the zigzag in American ones are the same part.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué hace esa pieza?
+  en: What does that part do?
+explicacion:
+  es: Los dos son una [[simbolos-de-un-circuito|resistencia]].
+  en: Both are a [[simbolos-de-un-circuito|resistor]].

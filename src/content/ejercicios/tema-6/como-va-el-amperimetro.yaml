@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simbolos-de-un-circuito
+enunciado:
+  es: ¿Cómo se conecta un amperímetro para medir la corriente de una bombilla?
+  en: How is an ammeter connected to measure the current of a bulb?
+opciones:
+- texto:
+    es: Tocando los dos extremos de la bombilla
+    en: Touching both ends of the bulb
+  porque:
+    es: Así se pone un voltímetro.
+    en: That is how a voltmeter is connected.
+- texto:
+    es: Cerca del cable, sin tocarlo
+    en: Near the wire, without touching it
+  porque:
+    es: La corriente tiene que atravesarlo.
+    en: The current must go through it.
+- texto:
+    es: En medio del camino, para que lo atraviese
+    en: In the middle of the path, so that it goes through it
+  correcta: true
+  porque:
+    es: Tiene que pasar por él la misma corriente.
+    en: The same current must go through it.
+- texto:
+    es: Tocando los dos polos de la pila
+    en: Touching both terminals of the battery
+  porque:
+    es: Haría un cortocircuito.
+    en: It would make a short circuit.
+pistas:
+- es: 'Es como un contador de coches: tienen que pasar por él.'
+  en: 'It is like a car counter: they have to go past it.'
+explicacion:
+  es: 'El [[simbolos-de-un-circuito|amperímetro]] cuenta la carga que lo atraviesa: se corta el camino
+    y se pone en medio.'
+  en: 'The [[simbolos-de-un-circuito|ammeter]] counts the charge going through it: the path is cut and
+    it is placed in the middle.'

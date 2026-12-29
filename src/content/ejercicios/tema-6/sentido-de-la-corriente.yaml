@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corriente-electrica
+enunciado:
+  es: En un cable de cobre los electrones van hacia la izquierda. ¿Hacia dónde se dice que va la corriente?
+  en: In a copper wire the electrons go to the left. Which way is the current said to go?
+opciones:
+- texto:
+    es: Hacia la izquierda
+    en: To the left
+  porque:
+    es: Ese es el sentido de los electrones, que son negativos.
+    en: That is the way the electrons go, and they are negative.
+- texto:
+    es: No hay corriente
+    en: There is no current
+  porque:
+    es: Hay carga en movimiento.
+    en: There is charge in motion.
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  correcta: true
+  porque:
+    es: Se escribe como si se movieran cargas positivas.
+    en: It is written as if positive charges were moving.
+- texto:
+    es: Hacia los dos lados
+    en: Both ways
+  porque:
+    es: 'Va hacia uno solo: es corriente continua.'
+    en: 'It goes only one way: it is direct current.'
+pistas:
+- es: El sentido se puso pensando en cargas positivas.
+  en: The direction was chosen thinking of positive charges.
+explicacion:
+  es: 'Los electrones son negativos: la [[corriente-electrica|corriente]] se dibuja al revés de su movimiento.'
+  en: 'Electrons are negative: the [[corriente-electrica|current]] is drawn opposite to their motion.'

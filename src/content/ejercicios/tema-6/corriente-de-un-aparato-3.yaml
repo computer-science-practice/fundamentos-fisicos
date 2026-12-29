@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-electrica
+enunciado:
+  es: Un faro de coche de $54\ \text{W}$ funciona a $12\ \text{V}$. ¿Qué corriente le llega?
+  en: A car headlight of $54\ \text{W}$ works at $12\ \text{V}$. What current does it take?
+respuesta: 4,5 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: $I = \dfrac{P}{V} = \dfrac{54\ \text{W}}{12\ \text{V}} = 4{,}5\ \text{A}$ ([[potencia-electrica|potencia]]).
+  en: $I = \dfrac{P}{V} = \dfrac{54\ \text{W}}{12\ \text{V}} = 4{,}5\ \text{A}$ ([[potencia-electrica|power]]).

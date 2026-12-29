@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- potencia-electrica
+enunciado:
+  es: Un aparato de $3000\ \text{W}$ a $230\ \text{V}$ está a $40\ \text{m}$ de la fuente (hay que contar
+    la ida y la vuelta). ¿Qué sección mínima de cobre hace falta para que en los cables no se pierda más
+    del $3\ \%$ de la tensión? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $3000\ \text{W}$ device at $230\ \text{V}$ is $40\ \text{m}$ from the source (count the way there
+    and back). What minimum copper cross-section is needed so that no more than $3\ \%$ of the voltage
+    is lost in the wires? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 2,57 mm²
+etiqueta:
+  es: $S =$
+  en: $S =$
+pistas:
+- es: 'Calcula la corriente y los voltios que se pueden perder: dan la resistencia máxima.'
+  en: 'Work out the current and the volts that may be lost: they give the largest resistance.'
+- es: $S = ρ\,L/R$, con el camino entero de ida y vuelta.
+  en: $S = ρ\,L/R$, with the whole path there and back.
+explicacion:
+  es: La corriente es $\dfrac{3000\ \text{W}}{230\ \text{V}} = 13{,}04\ \text{A}$ y se pueden perder $0{,}03
+    \cdot 230\ \text{V} = 6{,}9\ \text{V}$, así que $R = \dfrac{6{,}9\ \text{V}}{13{,}04\ \text{A}} =
+    0{,}529\ \Omega $ como mucho. $S = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{80\ \text{m}}{0{,}529\
+    \Omega } = 2{,}57\ \text{mm}^2$ ([[resistividad|resistividad]]).
+  en: The current is $\dfrac{3000\ \text{W}}{230\ \text{V}} = 13{,}04\ \text{A}$ and $0{,}03 \cdot 230\
+    \text{V} = 6{,}9\ \text{V}$ may be lost, so $R = \dfrac{6{,}9\ \text{V}}{13{,}04\ \text{A}} = 0{,}529\
+    \Omega $ at most. $S = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{80\ \text{m}}{0{,}529\
+    \Omega } = 2{,}57\ \text{mm}^2$ ([[resistividad|resistivity]]).

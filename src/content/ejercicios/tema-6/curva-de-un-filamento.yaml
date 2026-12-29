@@ -1,0 +1,68 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-ohm
+- resistencia
+enunciado:
+  es: La gráfica es de una bombilla de filamento. ¿Qué pasa con su resistencia de $2\ \text{V}$ a $6\
+    \text{V}$?
+  en: The graph belongs to a filament bulb. What happens to its resistance from $2\ \text{V}$ to $6\ \text{V}$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Corriente según la tensión de una bombilla: 1 amperio con 2 voltios y 2 amperios con 6 voltios.
+        La curva se va tumbando'
+      en: 'Current against voltage of a bulb: 1 ampere at 2 volts and 2 amperes at 6 volts. The curve
+        flattens'
+    x:
+    - 0
+    - 7
+    y:
+    - 0
+    - 3
+    curvas:
+    - f: 4*x/(x + 6)
+      desde: 0
+      hasta: 6.5
+    ejes:
+    - V (V)
+    - I (A)
+    paso:
+    - 1
+    - 1
+opciones:
+- texto:
+    es: Baja de $3\ \Omega $ a $2\ \Omega $
+    en: It falls from $3\ \Omega $ to $2\ \Omega $
+  porque:
+    es: 'Está al revés: la curva se tumba.'
+    en: 'It is the other way round: the curve flattens.'
+- texto:
+    es: Sube de $0{,}33\ \Omega $ a $0{,}5\ \Omega $
+    en: It rises from $0{,}33\ \Omega $ to $0{,}5\ \Omega $
+  porque:
+    es: Hay que dividir voltios entre amperios.
+    en: Volts must be divided by amperes.
+- texto:
+    es: Sube de $2\ \Omega $ a $3\ \Omega $
+    en: It rises from $2\ \Omega $ to $3\ \Omega $
+  correcta: true
+  porque:
+    es: $2\ \text{V} / 1\ \text{A}$ y $6\ \text{V} / 2\ \text{A}$.
+    en: $2\ \text{V} / 1\ \text{A}$ and $6\ \text{V} / 2\ \text{A}$.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Entonces sería una recta desde el origen.
+    en: Then it would be a straight line from the origin.
+pistas:
+- es: Lee la corriente en los dos puntos.
+  en: Read the current at both points.
+- es: $R = V/I$ en cada punto.
+  en: $R = V/I$ at each point.
+explicacion:
+  es: '$\dfrac{2\ \text{V}}{1\ \text{A}} = 2\ \Omega $ y $\dfrac{6\ \text{V}}{2\ \text{A}} = 3\ \Omega
+    $: al calentarse, el metal resiste más. No cumple la [[ley-de-ohm|ley de Ohm]].'
+  en: '$\dfrac{2\ \text{V}}{1\ \text{A}} = 2\ \Omega $ and $\dfrac{6\ \text{V}}{2\ \text{A}} = 3\ \Omega
+    $: as it heats up, the metal resists more. It does not obey [[ley-de-ohm|Ohm''s law]].'

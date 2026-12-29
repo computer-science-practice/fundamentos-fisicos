@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- potencia-electrica
+enunciado:
+  es: Un aparato de $60\ \text{W}$ a $12\ \text{V}$ está a $5\ \text{m}$ de la fuente (hay que contar
+    la ida y la vuelta). ¿Qué sección mínima de cobre hace falta para que en los cables no se pierda más
+    del $4\ \%$ de la tensión? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $60\ \text{W}$ device at $12\ \text{V}$ is $5\ \text{m}$ from the source (count the way there
+    and back). What minimum copper cross-section is needed so that no more than $4\ \%$ of the voltage
+    is lost in the wires? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 1,77 mm²
+etiqueta:
+  es: $S =$
+  en: $S =$
+pistas:
+- es: 'Calcula la corriente y los voltios que se pueden perder: dan la resistencia máxima.'
+  en: 'Work out the current and the volts that may be lost: they give the largest resistance.'
+- es: $S = ρ\,L/R$, con el camino entero de ida y vuelta.
+  en: $S = ρ\,L/R$, with the whole path there and back.
+explicacion:
+  es: La corriente es $\dfrac{60\ \text{W}}{12\ \text{V}} = 5\ \text{A}$ y se pueden perder $0{,}04 \cdot
+    12\ \text{V} = 0{,}48\ \text{V}$, así que $R = \dfrac{0{,}48\ \text{V}}{5\ \text{A}} = 0{,}096\ \Omega
+    $ como mucho. $S = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{10\ \text{m}}{0{,}096\
+    \Omega } = 1{,}77\ \text{mm}^2$ ([[resistividad|resistividad]]).
+  en: The current is $\dfrac{60\ \text{W}}{12\ \text{V}} = 5\ \text{A}$ and $0{,}04 \cdot 12\ \text{V}
+    = 0{,}48\ \text{V}$ may be lost, so $R = \dfrac{0{,}48\ \text{V}}{5\ \text{A}} = 0{,}096\ \Omega $
+    at most. $S = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{10\ \text{m}}{0{,}096\ \Omega
+    } = 1{,}77\ \text{mm}^2$ ([[resistividad|resistivity]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- potencia-electrica
+enunciado:
+  es: Mientras un móvil se carga, ¿qué hace su batería?
+  en: While a phone is charging, what does its battery do?
+opciones:
+- texto:
+    es: 'Da potencia: la corriente sale por su polo $+$'
+    en: 'It supplies power: current leaves through its $+$ terminal'
+  porque:
+    es: Eso pasa cuando se usa.
+    en: That happens when it is in use.
+- texto:
+    es: Guarda electrones hasta llenarse
+    en: It stores electrons until it is full
+  porque:
+    es: 'Salen los mismos que entran: guarda energía química.'
+    en: 'As many leave as enter: it stores chemical energy.'
+- texto:
+    es: 'Recibe potencia: la corriente entra por su polo $+$'
+    en: 'It takes in power: current enters through its $+$ terminal'
+  correcta: true
+  porque:
+    es: Al dar energía, la corriente sale por ese polo.
+    en: When supplying energy, current leaves through that terminal.
+- texto:
+    es: 'Nada: no pasa corriente por ella'
+    en: 'Nothing: no current goes through it'
+  porque:
+    es: Sin corriente no se cargaría.
+    en: With no current it would not charge.
+pistas:
+- es: Compara el sentido de la corriente al cargarse y al usarse.
+  en: Compare the direction of the current when charging and when in use.
+- es: Una carga positiva que cae de $+$ a $-$ dentro de la batería, ¿le da o le quita energía?
+  en: 'A positive charge falling from $+$ to $-$ inside the battery: does it give or take energy?'
+explicacion:
+  es: 'Al cargarse, la corriente va al revés: entra por el $+$ y cae hasta el $-$ dejando $V\,I$ julios
+    por segundo ([[potencia-electrica|potencia]]).'
+  en: 'When charging, the current goes the other way: it enters through the $+$ and falls to the $-$,
+    leaving $V\,I$ joules per second ([[potencia-electrica|power]]).'

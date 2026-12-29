@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: ¿De qué es unidad el `kWh`?
+  en: What is the `kWh` a unit of?
+opciones:
+- texto:
+    es: De energía
+    en: Of energy
+  correcta: true
+  porque:
+    es: Es una potencia por un tiempo.
+    en: It is a power times a time.
+- texto:
+    es: De potencia
+    en: Of power
+  porque:
+    es: Esa es el `kW`.
+    en: That is the `kW`.
+- texto:
+    es: De potencia por hora
+    en: Of power per hour
+  porque:
+    es: Se multiplica por las horas, no se divide.
+    en: It is multiplied by the hours, not divided.
+- texto:
+    es: De corriente
+    en: Of current
+  porque:
+    es: Esa es el amperio.
+    en: That is the ampere.
+pistas:
+- es: Julios por segundo, por segundos.
+  en: Joules per second, times seconds.
+explicacion:
+  es: '$1\ \text{kWh} = 3{,}6 \cdot 10^6\ \text{J}$: es [[energia-electrica-consumida|energía]].'
+  en: '$1\ \text{kWh} = 3{,}6 \cdot 10^6\ \text{J}$: it is [[energia-electrica-consumida|energy]].'

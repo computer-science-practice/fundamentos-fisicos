@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistencia-interna
+enunciado:
+  es: Una pila con $ε = 1{,}5\ \text{V}$ y $r = 0{,}4\ \Omega $ no está conectada a nada más que a un
+    voltímetro perfecto. ¿Qué marca?
+  en: A battery with $ε = 1{,}5\ \text{V}$ and $r = 0{,}4\ \Omega $ is connected only to a perfect voltmeter.
+    What does it read?
+respuesta: 1,5 V
+pistas:
+- es: ¿Cuánta corriente pasa?
+  en: How much current flows?
+explicacion:
+  es: 'Con $I = 0$ no se pierde nada en $r$: $V = ε = 1{,}5\ \text{V}$ ([[resistencia-interna|resistencia
+    interna]]).'
+  en: 'With $I = 0$ nothing is lost in $r$: $V = ε = 1{,}5\ \text{V}$ ([[resistencia-interna|internal
+    resistance]]).'

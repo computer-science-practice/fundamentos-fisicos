@@ -44,7 +44,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Direct current circuits
 
-6. Current, resistance, Ohm's law and power
+6. [Current, resistance, Ohm's law and power](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. Kirchhoff's laws and combining resistors
 8. Meshes and nodes
 9. Superposition, Thévenin and Norton

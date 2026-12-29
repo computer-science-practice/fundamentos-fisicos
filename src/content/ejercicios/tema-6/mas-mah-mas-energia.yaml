@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: '¿Cuál guarda más energía: una batería de $5000\ \text{mAh}$ a $3{,}7\ \text{V}$ u otra de $2000\
+    \text{mAh}$ a $11{,}1\ \text{V}$?'
+  en: 'Which stores more energy: a $5000\ \text{mAh}$ battery at $3{,}7\ \text{V}$ or a $2000\ \text{mAh}$
+    one at $11{,}1\ \text{V}$?'
+opciones:
+- texto:
+    es: La de $5000\ \text{mAh}$
+    en: The $5000\ \text{mAh}$ one
+  porque:
+    es: Tiene más carga, pero cada culombio lleva menos energía.
+    en: It has more charge, but each coulomb carries less energy.
+- texto:
+    es: La de $2000\ \text{mAh}$
+    en: The $2000\ \text{mAh}$ one
+  correcta: true
+  porque:
+    es: $22{,}2\ \text{Wh}$ frente a $18{,}5\ \text{Wh}$.
+    en: $22{,}2\ \text{Wh}$ against $18{,}5\ \text{Wh}$.
+- texto:
+    es: Las dos igual
+    en: Both the same
+  porque:
+    es: Multiplica cada carga por su tensión.
+    en: Multiply each charge by its voltage.
+- texto:
+    es: No se puede saber sin la corriente
+    en: It cannot be known without the current
+  porque:
+    es: La energía es carga por tensión.
+    en: Energy is charge times voltage.
+pistas:
+- es: Los `mAh` son carga. ¿Qué falta para la energía?
+  en: '`mAh` are charge. What is missing for the energy?'
+- es: Compara $Q\,V$.
+  en: Compare $Q\,V$.
+explicacion:
+  es: $5\ \text{Ah} \cdot 3{,}7\ \text{V} = 18{,}5\ \text{Wh}$ y $2\ \text{Ah} \cdot 11{,}1\ \text{V}
+    = 22{,}2\ \text{Wh}$. Comparar `mAh` solo vale con la misma tensión ([[energia-electrica-consumida|energía]]).
+  en: $5\ \text{Ah} \cdot 3{,}7\ \text{V} = 18{,}5\ \text{Wh}$ and $2\ \text{Ah} \cdot 11{,}1\ \text{V}
+    = 22{,}2\ \text{Wh}$. Comparing `mAh` only works at the same voltage ([[energia-electrica-consumida|energy]]).

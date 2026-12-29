@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- velocidad-de-deriva
+- resistividad
+enunciado:
+  es: Un cable de cobre se estrecha hasta la mitad de sección. Al pasar del trozo ancho al estrecho, ¿qué
+    cambia?
+  en: A copper wire narrows to half its cross-section. On going from the wide stretch to the narrow one,
+    what changes?
+opciones:
+- texto:
+    es: La velocidad de deriva se reduce a la mitad
+    en: The drift velocity halves
+  porque:
+    es: Con menos sección, tienen que ir más deprisa.
+    en: With less cross-section, they have to go faster.
+- texto:
+    es: La corriente se reduce a la mitad
+    en: The current halves
+  porque:
+    es: 'La carga no se amontona: es la misma.'
+    en: 'Charge does not pile up: it is the same.'
+- texto:
+    es: Solo se duplica la velocidad; el campo no cambia
+    en: Only the velocity doubles; the field does not change
+  porque:
+    es: Para empujarlos más hace falta más campo.
+    en: Pushing them harder takes more field.
+- texto:
+    es: La velocidad de deriva y el campo se duplican
+    en: The drift velocity and the field double
+  correcta: true
+  porque:
+    es: $I = n e v S$ es igual en los dos.
+    en: $I = n e v S$ is equal in both.
+pistas:
+- es: ¿Puede ser distinta la corriente en los dos trozos?
+  en: Can the current be different in the two stretches?
+- es: Mira qué hace falta para que $n\,e\,v\,S$ no cambie.
+  en: See what it takes for $n\,e\,v\,S$ not to change.
+explicacion:
+  es: 'Con la misma $I$ y la mitad de $S$, $v$ se duplica. Cada metro tiene el doble de resistencia, así
+    que el doble de tensión: el doble de campo ([[velocidad-de-deriva|velocidad de deriva]]).'
+  en: 'With the same $I$ and half the $S$, $v$ doubles. Each metre has twice the resistance, so twice
+    the voltage: twice the field ([[velocidad-de-deriva|drift velocity]]).'

@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-electrica-consumida
+- potencia-electrica
+enunciado:
+  es: Un dron con una batería de $5000\ \text{mAh}$ y $11{,}1\ \text{V}$ gasta $180\ \text{W}$. ¿Cuántas
+    horas dura?
+  en: A drone with a battery of $5000\ \text{mAh}$ and $11{,}1\ \text{V}$ uses $180\ \text{W}$. How many
+    hours does it last?
+respuesta: 0,308 h
+etiqueta:
+  es: $t =$
+  en: $t =$
+pide: h
+pistas:
+- es: 'Los `mAh` son carga: por la tensión, dan la energía.'
+  en: '`mAh` are charge: times the voltage, they give the energy.'
+- es: $t = E/P$.
+  en: $t = E/P$.
+explicacion:
+  es: La batería guarda $5\ \text{Ah} \cdot 11{,}1\ \text{V} = 55{,}5\ \text{Wh}$. Dura $\dfrac{55{,}5\
+    \text{Wh}}{180\ \text{W}} = 0{,}308\ \text{h}$ ([[energia-electrica-consumida|energía]]).
+  en: The battery stores $5\ \text{Ah} \cdot 11{,}1\ \text{V} = 55{,}5\ \text{Wh}$. It lasts $\dfrac{55{,}5\
+    \text{Wh}}{180\ \text{W}} = 0{,}308\ \text{h}$ ([[energia-electrica-consumida|energy]]).

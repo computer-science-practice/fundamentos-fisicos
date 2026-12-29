@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simbolos-de-un-circuito
+enunciado:
+  es: ¿Por qué interesa que un voltímetro tenga una resistencia enorme?
+  en: Why should a voltmeter have a huge resistance?
+opciones:
+- texto:
+    es: Para que pase toda la corriente por él
+    en: So that all the current goes through it
+  porque:
+    es: Eso se quiere en un amperímetro.
+    en: That is wanted in an ammeter.
+- texto:
+    es: Para que casi no pase corriente por él
+    en: So that hardly any current goes through it
+  correcta: true
+  porque:
+    es: Así no cambia el circuito que mide.
+    en: That way it does not change the circuit it measures.
+- texto:
+    es: Para que marque más voltios
+    en: So that it reads more volts
+  porque:
+    es: Tiene que marcar los que hay.
+    en: It has to read the ones there are.
+- texto:
+    es: Para que no se caliente la pila
+    en: So that the battery does not heat up
+  porque:
+    es: Lo importante es no cambiar lo que se mide.
+    en: What matters is not changing what is measured.
+pistas:
+- es: Se conecta a dos puntos, y abre otro camino a la corriente.
+  en: It is connected to two points, and opens another path for the current.
+explicacion:
+  es: Con una resistencia enorme, por el [[simbolos-de-un-circuito|voltímetro]] pasa una corriente despreciable
+    y el circuito sigue igual.
+  en: With a huge resistance, a negligible current goes through the [[simbolos-de-un-circuito|voltmeter]]
+    and the circuit stays the same.

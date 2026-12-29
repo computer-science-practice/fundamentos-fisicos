@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- simbolos-de-un-circuito
+enunciado:
+  es: Por error se pone un voltímetro en medio del camino de una bombilla, como si fuera un amperímetro.
+    ¿Qué pasa?
+  en: By mistake a voltmeter is placed in the middle of a bulb's path, as if it were an ammeter. What
+    happens?
+opciones:
+- texto:
+    es: No se nota nada
+    en: Nothing is noticed
+  porque:
+    es: Eso pasa con un amperímetro, que apenas resiste.
+    en: That happens with an ammeter, which hardly resists.
+- texto:
+    es: La pila se cortocircuita
+    en: The battery is short-circuited
+  porque:
+    es: Es lo contrario de un corto.
+    en: It is the opposite of a short.
+- texto:
+    es: La bombilla se apaga
+    en: The bulb goes out
+  correcta: true
+  porque:
+    es: La enorme resistencia del voltímetro casi corta el paso.
+    en: The voltmeter's huge resistance almost cuts the path.
+- texto:
+    es: La bombilla se funde
+    en: The bulb burns out
+  porque:
+    es: Pasa mucha menos corriente, no más.
+    en: Much less current flows, not more.
+pistas:
+- es: ¿Cómo es la resistencia de un voltímetro?
+  en: What is the resistance of a voltmeter like?
+- es: Toda la corriente de la bombilla tendría que pasar por él.
+  en: All the bulb's current would have to go through it.
+explicacion:
+  es: 'El [[simbolos-de-un-circuito|voltímetro]] tiene una resistencia enorme: en medio del camino es
+    casi un circuito abierto.'
+  en: 'The [[simbolos-de-un-circuito|voltmeter]] has a huge resistance: in the middle of the path it is
+    almost an open circuit.'

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: alta
+conceptos:
+- velocidad-de-deriva
+enunciado:
+  es: ¿Verdadero o falso? Por un cable pasa la misma corriente que por otro del mismo metal con el doble
+    de **diámetro**. En el gordo, los electrones avanzan cuatro veces más despacio.
+  en: True or false? A wire carries the same current as another of the same metal with twice the **diameter**.
+    In the thick one, the electrons advance four times more slowly.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $I = n\,e\,v\,S$, con la misma $I$ en los dos.
+  en: $I = n\,e\,v\,S$, with the same $I$ in both.
+- es: ¿Cuántas veces mayor es la sección?
+  en: How many times larger is the cross-section?
+explicacion:
+  es: 'La sección va con el cuadrado del diámetro: es 4 veces mayor, y para que $n\,e\,v\,S$ no cambie,
+    $v$ es 4 veces menor ([[velocidad-de-deriva|velocidad de deriva]]).'
+  en: 'The cross-section goes with the square of the diameter: it is 4 times larger, and for $n\,e\,v\,S$
+    not to change, $v$ is 4 times smaller ([[velocidad-de-deriva|drift velocity]]).'

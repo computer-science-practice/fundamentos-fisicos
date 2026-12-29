@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: Se unen los dos polos de una batería con un cable gordo. ¿Qué pasa?
+  en: The two terminals of a battery are joined with a thick wire. What happens?
+opciones:
+- texto:
+    es: La batería se carga
+    en: The battery charges
+  porque:
+    es: Se descarga muy deprisa.
+    en: It discharges very quickly.
+- texto:
+    es: Pasa muchísima corriente y se calienta
+    en: A huge current flows and it heats up
+  correcta: true
+  porque:
+    es: Es un cortocircuito.
+    en: It is a short circuit.
+- texto:
+    es: Pasa muy poca corriente
+    en: Very little current flows
+  porque:
+    es: Con menos resistencia pasa más.
+    en: With less resistance, more flows.
+- texto:
+    es: No pasa corriente, porque no hay bombilla
+    en: No current flows, because there is no bulb
+  porque:
+    es: Hay un camino cerrado, y casi sin resistencia.
+    en: There is a closed path, with almost no resistance.
+pistas:
+- es: $I = V/R$, con una $R$ diminuta.
+  en: $I = V/R$, with a tiny $R$.
+explicacion:
+  es: 'Es un [[cortocircuito-y-circuito-abierto|cortocircuito]]: solo frena la corriente la pequeña resistencia
+    interna. Es peligroso.'
+  en: 'It is a [[cortocircuito-y-circuito-abierto|short circuit]]: only the small internal resistance
+    limits the current. It is dangerous.'

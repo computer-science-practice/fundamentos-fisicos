@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- ley-de-ohm
+enunciado:
+  es: Una fuente de $12\ \text{V}$ alimenta un aparato a $8\ \text{m}$ con dos hilos de cobre, uno de
+    ida y otro de vuelta, de $1{,}5\ \text{mm}^2$ cada uno. El aparato pide $10\ \text{A}$. ¿Qué tensión
+    le llega? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $12\ \text{V}$ source feeds a device $8\ \text{m}$ away through two copper wires, one there and
+    one back, of $1{,}5\ \text{mm}^2$ each. The device takes $10\ \text{A}$. What voltage reaches it?
+    ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 10,19 V
+etiqueta:
+  es: $V' =$
+  en: $V' =$
+tolerancia: 0.005
+pistas:
+- es: 'La corriente recorre el cable dos veces: ida y vuelta.'
+  en: 'The current goes along the wire twice: there and back.'
+- es: La tensión que se pierde es $I\,R$.
+  en: The voltage lost is $I\,R$.
+explicacion:
+  es: 'El camino es de $2 \cdot 8\ \text{m} = 16\ \text{m}$: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}
+    \cdot \dfrac{16\ \text{m}}{1{,}5 \cdot 10^{-6}\ \text{m}^2} = 0{,}1813\ \Omega $. Se pierden $10\
+    \text{A} \cdot 0{,}1813\ \Omega  = 1{,}813\ \text{V}$, y llegan $12\ \text{V} - 1{,}813\ \text{V}
+    = 10{,}19\ \text{V}$ ([[resistividad|resistividad]]).'
+  en: 'The path is $2 \cdot 8\ \text{m} = 16\ \text{m}$ long: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}
+    \cdot \dfrac{16\ \text{m}}{1{,}5 \cdot 10^{-6}\ \text{m}^2} = 0{,}1813\ \Omega $. $10\ \text{A} \cdot
+    0{,}1813\ \Omega  = 1{,}813\ \text{V}$ are lost, and $12\ \text{V} - 1{,}813\ \text{V} = 10{,}19\
+    \text{V}$ arrive ([[resistividad|resistivity]]).'

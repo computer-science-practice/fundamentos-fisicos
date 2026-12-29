@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-electrica-consumida
+- potencia-electrica
+enunciado:
+  es: Un cargador da $3\ \text{A}$ a $9\ \text{V}$, y el $80\ \%$ de esa energía llega a la batería, de
+    $5000\ \text{mAh}$ y $3{,}85\ \text{V}$. ¿Cuántos minutos tarda en subir del $0\ \%$ al $50\ \%$?
+  en: A charger gives $3\ \text{A}$ at $9\ \text{V}$, and $80\ \%$ of that energy reaches the battery,
+    of $5000\ \text{mAh}$ and $3{,}85\ \text{V}$. How many minutes does it take to go from $0\ \%$ to
+    $50\ \%$?
+respuesta: 26,7 min
+etiqueta:
+  es: $t =$
+  en: $t =$
+pide: min
+pistas:
+- es: Calcula la energía que tiene que entrar y la potencia que entra de verdad.
+  en: Work out the energy that has to go in and the power that really goes in.
+- es: Media batería, y el 80 % de $V\,I$.
+  en: Half a battery, and 80 % of $V\,I$.
+explicacion:
+  es: Media batería son $0{,}5 \cdot 5\ \text{Ah} \cdot 3{,}85\ \text{V} = 9{,}625\ \text{Wh}$. Entran
+    $0{,}8 \cdot 3\ \text{A} \cdot 9\ \text{V} = 21{,}6\ \text{W}$. Tarda $\dfrac{9{,}625\ \text{Wh}}{21{,}6\
+    \text{W}} = 0{,}4456\ \text{h}$, que son $26{,}7\ \text{min}$ ([[energia-electrica-consumida|energía]]).
+  en: Half a battery is $0{,}5 \cdot 5\ \text{Ah} \cdot 3{,}85\ \text{V} = 9{,}625\ \text{Wh}$. $0{,}8
+    \cdot 3\ \text{A} \cdot 9\ \text{V} = 21{,}6\ \text{W}$ go in. It takes $\dfrac{9{,}625\ \text{Wh}}{21{,}6\
+    \text{W}} = 0{,}4456\ \text{h}$, which is $26{,}7\ \text{min}$ ([[energia-electrica-consumida|energy]]).

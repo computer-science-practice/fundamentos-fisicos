@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corriente-electrica
+enunciado:
+  es: ¿Verdadero o falso? Al pasar por una bombilla, la corriente que sale es menor que la que entra.
+  en: True or false? When going through a bulb, the current coming out is smaller than the one going in.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dónde se quedaría la carga que falta?
+  en: Where would the missing charge stay?
+explicacion:
+  es: 'Sale la misma [[corriente-electrica|corriente]]: la carga no se pierde. Lo que deja en la bombilla
+    es energía.'
+  en: 'The same [[corriente-electrica|current]] comes out: charge is not lost. What it leaves in the bulb
+    is energy.'

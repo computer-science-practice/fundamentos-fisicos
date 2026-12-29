@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- corriente-electrica
+enunciado:
+  es: 'Una corriente se va apagando: $I = 0{,}002\,e^{-t/5}$, con $I$ en amperios y $t$ en segundos. ¿Cuánta
+    carga pasa en total desde $t = 0$ hasta que se apaga del todo?'
+  en: 'A current dies away: $I = 0{,}002\,e^{-t/5}$, with $I$ in amperes and $t$ in seconds. How much
+    charge flows in total from $t = 0$ until it has completely died away?'
+respuesta: 10 mC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: La carga es la integral de la corriente, hasta infinito.
+  en: The charge is the integral of the current, up to infinity.
+- es: $\int_0^{\infty} e^{-t/a}\,dt = a$.
+  en: $\int_0^{\infty} e^{-t/a}\,dt = a$.
+explicacion:
+  es: '$Q = \int_0^{\infty} 0{,}002\,e^{-t/5}\,dt = 0{,}002 \cdot 5 = 0{,}01$ culombios, que son $10\
+    \text{mC}$: como si la corriente del principio durara $5\ \text{s}$ ([[corriente-electrica|corriente]]).'
+  en: '$Q = \int_0^{\infty} 0{,}002\,e^{-t/5}\,dt = 0{,}002 \cdot 5 = 0{,}01$ coulombs, which is $10\
+    \text{mC}$: as if the initial current lasted $5\ \text{s}$ ([[corriente-electrica|current]]).'

@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- ley-de-ohm
+enunciado:
+  es: Una fuente de $5\ \text{V}$ alimenta un aparato a $2\ \text{m}$ con dos hilos de cobre, uno de ida
+    y otro de vuelta, de $0{,}1\ \text{mm}^2$ cada uno. El aparato pide $2\ \text{A}$. ¿Qué tensión le
+    llega? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $5\ \text{V}$ source feeds a device $2\ \text{m}$ away through two copper wires, one there and
+    one back, of $0{,}1\ \text{mm}^2$ each. The device takes $2\ \text{A}$. What voltage reaches it? ($ρ
+    = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 3,64 V
+etiqueta:
+  es: $V' =$
+  en: $V' =$
+tolerancia: 0.005
+pistas:
+- es: 'La corriente recorre el cable dos veces: ida y vuelta.'
+  en: 'The current goes along the wire twice: there and back.'
+- es: La tensión que se pierde es $I\,R$.
+  en: The voltage lost is $I\,R$.
+explicacion:
+  es: 'El camino es de $2 \cdot 2\ \text{m} = 4\ \text{m}$: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}
+    \cdot \dfrac{4\ \text{m}}{10^{-7}\ \text{m}^2} = 0{,}68\ \Omega $. Se pierden $2\ \text{A} \cdot 0{,}68\
+    \Omega  = 1{,}36\ \text{V}$, y llegan $5\ \text{V} - 1{,}36\ \text{V} = 3{,}64\ \text{V}$ ([[resistividad|resistividad]]).'
+  en: 'The path is $2 \cdot 2\ \text{m} = 4\ \text{m}$ long: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}
+    \cdot \dfrac{4\ \text{m}}{10^{-7}\ \text{m}^2} = 0{,}68\ \Omega $. $2\ \text{A} \cdot 0{,}68\ \Omega  =
+    1{,}36\ \text{V}$ are lost, and $5\ \text{V} - 1{,}36\ \text{V} = 3{,}64\ \text{V}$ arrive ([[resistividad|resistivity]]).'

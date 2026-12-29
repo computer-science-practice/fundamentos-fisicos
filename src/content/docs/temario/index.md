@@ -21,7 +21,7 @@ Explicación completa de cada tema de la asignatura.
 
 ## Circuitos de corriente continua
 
-6. Corriente, resistencia, ley de Ohm y potencia
+6. [Corriente, resistencia, ley de Ohm y potencia](tema-6/)
 7. Leyes de Kirchhoff y asociación de resistencias
 8. Mallas y nudos
 9. Superposición, Thévenin y Norton

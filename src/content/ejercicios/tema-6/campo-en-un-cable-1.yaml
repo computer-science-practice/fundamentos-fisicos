@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- campo-y-potencial
+enunciado:
+  es: Por un cable de cobre de $1\ \text{mm}^2$ pasan $10\ \text{A}$. ¿Qué campo eléctrico hay **dentro**
+    del cable? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: $10\ \text{A}$ flow along a $1\ \text{mm}^2$ copper wire. What is the electric field **inside**
+    the wire? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 0,17 V/m
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: 'Con corriente, el conductor no está en equilibrio: dentro sí hay campo.'
+  en: 'With a current, the conductor is not in equilibrium: there is a field inside.'
+- es: 'Calcula la tensión en un metro de cable: $E = V/L$.'
+  en: 'Work out the voltage along one metre of wire: $E = V/L$.'
+explicacion:
+  es: 'Un metro de cable tiene $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{1\ \text{m}}{10^{-6}\
+    \text{m}^2} = 0{,}017\ \Omega $ y una tensión de $10\ \text{A} \cdot 0{,}017\ \Omega  = 0{,}17\ \text{V}$.
+    El campo es $E = \dfrac{V}{L} = 0{,}17\ \text{V}/\text{m}$: pequeño, pero basta para mover los electrones
+    ([[campo-y-potencial|campo y potencial]]).'
+  en: 'One metre of wire has $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{1\ \text{m}}{10^{-6}\
+    \text{m}^2} = 0{,}017\ \Omega $ and a voltage of $10\ \text{A} \cdot 0{,}017\ \Omega  = 0{,}17\ \text{V}$.
+    The field is $E = \dfrac{V}{L} = 0{,}17\ \text{V}/\text{m}$: small, but enough to move the electrons
+    ([[campo-y-potencial|field and potential]]).'

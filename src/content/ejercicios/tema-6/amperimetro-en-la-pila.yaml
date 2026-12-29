@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- simbolos-de-un-circuito
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: ¿Por qué no hay que conectar un amperímetro directamente a los dos polos de una pila?
+  en: Why should an ammeter not be connected directly to both terminals of a battery?
+opciones:
+- texto:
+    es: Descarga la pila sin que pase corriente
+    en: It drains the battery without any current
+  porque:
+    es: Descargarla es que pase corriente.
+    en: Draining it means current flows.
+- texto:
+    es: Tiene demasiada resistencia y no marca nada
+    en: It has too much resistance and reads nothing
+  porque:
+    es: Eso describe a un voltímetro.
+    en: That describes a voltmeter.
+- texto:
+    es: 'Casi no tiene resistencia: hace un cortocircuito'
+    en: 'It has almost no resistance: it makes a short circuit'
+  correcta: true
+  porque:
+    es: Pasa muchísima corriente por él.
+    en: A huge current goes through it.
+- texto:
+    es: Marcaría voltios en vez de amperios
+    en: It would read volts instead of amperes
+  porque:
+    es: Marcaría amperios, demasiados.
+    en: It would read amperes, too many.
+pistas:
+- es: ¿Cómo es la resistencia de un amperímetro?
+  en: What is the resistance of an ammeter like?
+- es: $I = V/R$ con $R$ casi cero.
+  en: $I = V/R$ with $R$ almost zero.
+explicacion:
+  es: 'Un [[simbolos-de-un-circuito|amperímetro]] es casi un cable: entre los polos es un cortocircuito,
+    y puede quemarse.'
+  en: 'An [[simbolos-de-un-circuito|ammeter]] is almost a wire: across the terminals it is a short circuit,
+    and it can burn out.'

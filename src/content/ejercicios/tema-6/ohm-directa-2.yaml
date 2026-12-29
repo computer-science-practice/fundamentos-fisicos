@@ -1,0 +1,51 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-ohm
+enunciado:
+  es: ¿Qué corriente pasa por la resistencia?
+  en: What current goes through the resistor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 1 kΩ
+      corriente: I
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 2
+        - 2
+      - - 0
+        - 2
+respuesta: 5 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: '$V = I\,R$: despeja la corriente.'
+  en: '$V = I\,R$: solve for the current.'
+explicacion:
+  es: $I = \dfrac{V}{R} = \dfrac{5\ \text{V}}{1\ \text{k}\Omega } = 5\ \text{mA}$ ([[ley-de-ohm|ley de
+    Ohm]]).
+  en: $I = \dfrac{V}{R} = \dfrac{5\ \text{V}}{1\ \text{k}\Omega } = 5\ \text{mA}$ ([[ley-de-ohm|Ohm's
+    law]]).

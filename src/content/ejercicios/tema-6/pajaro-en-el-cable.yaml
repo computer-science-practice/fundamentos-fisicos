@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-ohm
+- diferencia-de-potencial
+enunciado:
+  es: ¿Por qué un pájaro posado con las dos patas en un cable de alta tensión no se electrocuta?
+  en: Why is a bird standing with both feet on a high-voltage wire not electrocuted?
+opciones:
+- texto:
+    es: Sus patas son aislantes perfectos
+    en: Its feet are perfect insulators
+  porque:
+    es: Resisten algo, pero no es eso lo que lo salva.
+    en: They resist a little, but that is not what saves it.
+- texto:
+    es: Es demasiado pequeño para la corriente
+    en: It is too small for the current
+  porque:
+    es: 'El tamaño no protege: tocando dos cables, sí le pasaría.'
+    en: 'Size does not protect: touching two wires would harm it.'
+- texto:
+    es: Entre sus dos patas casi no hay tensión
+    en: There is almost no voltage between its feet
+  correcta: true
+  porque:
+    es: Unos centímetros de cable tienen una resistencia diminuta.
+    en: A few centimetres of wire have a tiny resistance.
+- texto:
+    es: El cable está a cero voltios
+    en: The wire is at zero volts
+  porque:
+    es: Está a miles de voltios respecto al suelo.
+    en: It is at thousands of volts with respect to the ground.
+pistas:
+- es: Para que pase corriente hace falta una diferencia de potencial.
+  en: For current to flow, a potential difference is needed.
+- es: ¿Cuál hay entre dos puntos juntos del mismo cable?
+  en: What is it between two close points on the same wire?
+explicacion:
+  es: $I = V/R$, y la [[diferencia-de-potencial|diferencia de potencial]] entre las patas es casi cero.
+    Si tocara a la vez el cable y la torre, sería otra cosa.
+  en: $I = V/R$, and the [[diferencia-de-potencial|potential difference]] between its feet is almost zero.
+    If it touched the wire and the tower at the same time, it would be another matter.

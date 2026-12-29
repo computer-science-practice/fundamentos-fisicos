@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistividad
+enunciado:
+  es: Con cables iguales de estos materiales, ¿cuál tiene **menos** resistencia?
+  en: With equal wires of these materials, which has the **least** resistance?
+opciones:
+- texto:
+    es: El de nicromo
+    en: The nichrome one
+  porque:
+    es: Se usa en hornillos porque resiste mucho más.
+    en: It is used in heaters because it resists much more.
+- texto:
+    es: El de silicio puro
+    en: The pure silicon one
+  porque:
+    es: Su resistividad es miles de millones de veces mayor.
+    en: Its resistivity is thousands of millions of times higher.
+- texto:
+    es: El de aluminio
+    en: The aluminium one
+  porque:
+    es: Su resistividad es algo mayor que la del cobre.
+    en: Its resistivity is slightly higher than that of copper.
+- texto:
+    es: El de cobre
+    en: The copper one
+  correcta: true
+  porque:
+    es: Es el de menos resistividad de los cuatro.
+    en: It has the lowest resistivity of the four.
+pistas:
+- es: Busca la $ρ$ más pequeña.
+  en: Look for the smallest $ρ$.
+explicacion:
+  es: 'A igual forma manda la [[resistividad|resistividad]], y la del cobre es la menor: $1{,}7 \cdot
+    10^{-8}\ \Omega \cdot \text{m}$.'
+  en: 'With equal shapes the [[resistividad|resistivity]] decides, and that of copper is the lowest: $1{,}7
+    \cdot 10^{-8}\ \Omega \cdot \text{m}$.'

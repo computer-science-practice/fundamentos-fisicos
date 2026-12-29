@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-electrica-consumida
+- potencia-electrica
+enunciado:
+  es: Un reloj con una batería de $300\ \text{mAh}$ y $3{,}85\ \text{V}$ gasta $35\ \text{mW}$. ¿Cuántas
+    horas dura?
+  en: A watch with a battery of $300\ \text{mAh}$ and $3{,}85\ \text{V}$ uses $35\ \text{mW}$. How many
+    hours does it last?
+respuesta: 33 h
+etiqueta:
+  es: $t =$
+  en: $t =$
+pide: h
+pistas:
+- es: 'Los `mAh` son carga: por la tensión, dan la energía.'
+  en: '`mAh` are charge: times the voltage, they give the energy.'
+- es: $t = E/P$.
+  en: $t = E/P$.
+explicacion:
+  es: La batería guarda $0{,}3\ \text{Ah} \cdot 3{,}85\ \text{V} = 1{,}155\ \text{Wh}$. Dura $\dfrac{1{,}155\
+    \text{Wh}}{0{,}035\ \text{W}} = 33\ \text{h}$ ([[energia-electrica-consumida|energía]]).
+  en: The battery stores $0{,}3\ \text{Ah} \cdot 3{,}85\ \text{V} = 1{,}155\ \text{Wh}$. It lasts $\dfrac{1{,}155\
+    \text{Wh}}{0{,}035\ \text{W}} = 33\ \text{h}$ ([[energia-electrica-consumida|energy]]).

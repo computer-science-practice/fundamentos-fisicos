@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- corriente-electrica
+enunciado:
+  es: Por un cable pasan $0{,}12\ \text{C}$ en $60\ \text{s}$. ¿Qué corriente es?
+  en: $0{,}12\ \text{C}$ go through a wire in $60\ \text{s}$. What is the current?
+respuesta: 2 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Un amperio es un culombio por segundo.
+  en: One ampere is one coulomb per second.
+explicacion:
+  es: $I = \dfrac{ΔQ}{Δt} = \dfrac{0{,}12\ \text{C}}{60\ \text{s}} = 2\ \text{mA}$ ([[corriente-electrica|corriente]]).
+  en: $I = \dfrac{ΔQ}{Δt} = \dfrac{0{,}12\ \text{C}}{60\ \text{s}} = 2\ \text{mA}$ ([[corriente-electrica|current]]).

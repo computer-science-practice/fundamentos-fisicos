@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-electrica-consumida
+- potencia-electrica
+enunciado:
+  es: Una linterna con una batería de $2600\ \text{mAh}$ y $3{,}7\ \text{V}$ gasta $3\ \text{W}$. ¿Cuántas
+    horas dura?
+  en: A torch with a battery of $2600\ \text{mAh}$ and $3{,}7\ \text{V}$ uses $3\ \text{W}$. How many
+    hours does it last?
+respuesta: 3,21 h
+etiqueta:
+  es: $t =$
+  en: $t =$
+pide: h
+pistas:
+- es: 'Los `mAh` son carga: por la tensión, dan la energía.'
+  en: '`mAh` are charge: times the voltage, they give the energy.'
+- es: $t = E/P$.
+  en: $t = E/P$.
+explicacion:
+  es: La batería guarda $2{,}6\ \text{Ah} \cdot 3{,}7\ \text{V} = 9{,}62\ \text{Wh}$. Dura $\dfrac{9{,}62\
+    \text{Wh}}{3\ \text{W}} = 3{,}21\ \text{h}$ ([[energia-electrica-consumida|energía]]).
+  en: The battery stores $2{,}6\ \text{Ah} \cdot 3{,}7\ \text{V} = 9{,}62\ \text{Wh}$. It lasts $\dfrac{9{,}62\
+    \text{Wh}}{3\ \text{W}} = 3{,}21\ \text{h}$ ([[energia-electrica-consumida|energy]]).

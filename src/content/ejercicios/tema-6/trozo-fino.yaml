@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+- resistividad
+enunciado:
+  es: Un cable tiene un trozo más fino que el resto. Al pasar corriente, ¿dónde se calienta más cada centímetro?
+  en: A wire has one stretch thinner than the rest. When current flows, where does each centimetre heat
+    up more?
+opciones:
+- texto:
+    es: Igual en todo el cable
+    en: The same along the whole wire
+  porque:
+    es: La corriente es igual, pero la resistencia no.
+    en: The current is equal, but the resistance is not.
+- texto:
+    es: En el trozo gordo
+    en: In the thick stretch
+  porque:
+    es: Allí cada centímetro tiene menos resistencia.
+    en: There each centimetre has less resistance.
+- texto:
+    es: En el trozo fino
+    en: In the thin stretch
+  correcta: true
+  porque:
+    es: 'Por todo el cable pasa la misma corriente: manda $I^2 R$.'
+    en: 'The same current flows along the whole wire: $I^2 R$ decides.'
+- texto:
+    es: Solo cerca de la pila
+    en: Only near the battery
+  porque:
+    es: La corriente es la misma en todos los puntos.
+    en: The current is the same at every point.
+pistas:
+- es: '¿Qué es igual en los dos trozos: la corriente o la tensión?'
+  en: 'What is equal in both stretches: the current or the voltage?'
+- es: Con la misma corriente, $P = I^2 R$.
+  en: With the same current, $P = I^2 R$.
+explicacion:
+  es: 'La corriente es la misma, y cada centímetro del trozo fino resiste más: $P = I^2 R$ es mayor. Así
+    funciona un fusible ([[efecto-joule|efecto Joule]]).'
+  en: 'The current is the same, and each centimetre of the thin stretch resists more: $P = I^2 R$ is larger.
+    That is how a fuse works ([[efecto-joule|Joule heating]]).'

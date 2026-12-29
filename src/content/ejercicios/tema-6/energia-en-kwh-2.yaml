@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: Un portátil de $45\ \text{W}$ está encendido $8\ \text{h}$. ¿Cuánta energía gasta, en `kWh`?
+  en: A laptop of $45\ \text{W}$ is on for $8\ \text{h}$. How much energy does it use, in `kWh`?
+respuesta: 0,36 kWh
+pide: kWh
+pistas:
+- es: Pasa los vatios a kilovatios y multiplica por las horas.
+  en: Convert the watts to kilowatts and multiply by the hours.
+explicacion:
+  es: $E = P\,t = 0{,}045\ \text{kW} \cdot 8\ \text{h} = 0{,}36\ \text{kWh}$ ([[energia-electrica-consumida|energía]]).
+  en: $E = P\,t = 0{,}045\ \text{kW} \cdot 8\ \text{h} = 0{,}36\ \text{kWh}$ ([[energia-electrica-consumida|energy]]).

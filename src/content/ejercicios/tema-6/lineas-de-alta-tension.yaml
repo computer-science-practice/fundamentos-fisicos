@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+- potencia-electrica
+enunciado:
+  es: ¿Por qué la electricidad se lleva lejos a cientos de miles de voltios?
+  en: Why is electricity carried over long distances at hundreds of thousands of volts?
+opciones:
+- texto:
+    es: Con más voltios los electrones van más deprisa
+    en: With more volts the electrons go faster
+  porque:
+    es: Al bajar la corriente, van más despacio.
+    en: With less current, they go more slowly.
+- texto:
+    es: Con más voltios los cables tienen menos resistencia
+    en: With more volts the wires have less resistance
+  porque:
+    es: La resistencia depende del cable, no de la tensión.
+    en: Resistance depends on the wire, not on the voltage.
+- texto:
+    es: Con menos corriente se pierde menos calor en los cables
+    en: With less current, less heat is lost in the wires
+  correcta: true
+  porque:
+    es: Se pierde $I^2 R$, y $I = P/V$ baja al subir $V$.
+    en: $I^2 R$ is lost, and $I = P/V$ falls as $V$ rises.
+- texto:
+    es: Con más voltios se genera más energía
+    en: With more volts more energy is generated
+  porque:
+    es: La potencia que se envía es la misma.
+    en: The power sent is the same.
+pistas:
+- es: 'La potencia que se quiere enviar es la misma: $P = V\,I$.'
+  en: 'The power to be sent is the same: $P = V\,I$.'
+- es: ¿De qué depende lo que se pierde en el cable?
+  en: What does the loss in the wire depend on?
+explicacion:
+  es: Con la misma $P = V\,I$, más tensión es menos corriente, y en los cables se pierde $I^2 R$ ([[efecto-joule|efecto
+    Joule]]).
+  en: With the same $P = V\,I$, more voltage is less current, and $I^2 R$ is lost in the wires ([[efecto-joule|Joule
+    heating]]).

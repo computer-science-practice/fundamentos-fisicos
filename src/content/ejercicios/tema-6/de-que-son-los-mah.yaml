@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: Una batería dice `5000 mAh`. ¿Qué magnitud es?
+  en: A battery says `5000 mAh`. What quantity is that?
+opciones:
+- texto:
+    es: Energía
+    en: Energy
+  porque:
+    es: Para tenerla hay que multiplicar por la tensión.
+    en: To get it, multiply by the voltage.
+- texto:
+    es: Corriente
+    en: Current
+  porque:
+    es: Sería en miliamperios, sin la hora.
+    en: It would be in milliamperes, without the hour.
+- texto:
+    es: Carga eléctrica
+    en: Electric charge
+  correcta: true
+  porque:
+    es: Corriente por tiempo.
+    en: Current times time.
+- texto:
+    es: Potencia
+    en: Power
+  porque:
+    es: Sería en vatios.
+    en: It would be in watts.
+pistas:
+- es: $I = ΔQ/Δt$, así que $I\,Δt$ es…
+  en: $I = ΔQ/Δt$, so $I\,Δt$ is…
+explicacion:
+  es: 'Amperios por horas es [[corriente-electrica|carga]]: $5\ \text{Ah} = 18000\ \text{C}$.'
+  en: 'Amperes times hours is [[corriente-electrica|charge]]: $5\ \text{Ah} = 18000\ \text{C}$.'

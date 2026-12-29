@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resistividad
+enunciado:
+  es: Un alambre se estira hasta el doble de largo, sin perder material. ¿Por cuánto se multiplica su
+    resistencia?
+  en: A wire is stretched to twice its length, without losing material. By how much is its resistance
+    multiplied?
+respuesta:
+  valor: '4'
+pistas:
+- es: 'El volumen no cambia: ¿qué le pasa a la sección?'
+  en: 'The volume does not change: what happens to the cross-section?'
+- es: $R = ρ\,L/S$, con $L$ el doble y $S$ la mitad.
+  en: $R = ρ\,L/S$, with twice the $L$ and half the $S$.
+explicacion:
+  es: 'Si es el doble de largo, es la mitad de grueso en sección: $\dfrac{2}{1/2} = 4$ ([[resistividad|resistividad]]).'
+  en: 'If it is twice as long, it has half the cross-section: $\dfrac{2}{1/2} = 4$ ([[resistividad|resistivity]]).'

@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistencia
+enunciado:
+  es: Una pieza conectada a $24\ \text{V}$ deja pasar $8\ \text{mA}$. ¿Qué resistencia tiene?
+  en: A part connected to $24\ \text{V}$ lets $8\ \text{mA}$ through. What is its resistance?
+respuesta: 3 kΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: 'Voltios por cada amperio: pasa los miliamperios a amperios.'
+  en: 'Volts per ampere: convert the milliamperes to amperes.'
+explicacion:
+  es: $R = \dfrac{V}{I} = \dfrac{24\ \text{V}}{0{,}008\ \text{A}} = 3000\ \Omega $ ([[resistencia|resistencia]]).
+  en: $R = \dfrac{V}{I} = \dfrac{24\ \text{V}}{0{,}008\ \text{A}} = 3000\ \Omega $ ([[resistencia|resistance]]).

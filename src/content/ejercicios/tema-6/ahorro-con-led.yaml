@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: Una bombilla de $60\ \text{W}$ se cambia por un LED de $8\ \text{W}$ que da la misma luz. Está encendida
+    $5\ \text{h}$ al día. ¿Cuántos `kWh` se ahorran en un año de 365 días?
+  en: A $60\ \text{W}$ bulb is replaced with an $8\ \text{W}$ LED giving the same light. It is on for
+    $5\ \text{h}$ a day. How many `kWh` are saved in a 365-day year?
+respuesta: 94,9 kWh
+pide: kWh
+pistas:
+- es: Compara las dos potencias.
+  en: Compare the two powers.
+- es: Multiplica la diferencia por las horas de todo el año.
+  en: Multiply the difference by the hours in the whole year.
+explicacion:
+  es: 'Se ahorran $60\ \text{W} - 8\ \text{W} = 52\ \text{W}$ durante $5 \cdot 365 = 1825$ horas: $0{,}052\
+    \text{kW} \cdot 1825\ \text{h} = 94{,}9\ \text{kWh}$ ([[energia-electrica-consumida|energía]]).'
+  en: '$60\ \text{W} - 8\ \text{W} = 52\ \text{W}$ are saved for $5 \cdot 365 = 1825$ hours: $0{,}052\
+    \text{kW} \cdot 1825\ \text{h} = 94{,}9\ \text{kWh}$ ([[energia-electrica-consumida|energy]]).'

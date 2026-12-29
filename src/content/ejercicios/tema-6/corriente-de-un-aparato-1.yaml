@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-electrica
+enunciado:
+  es: Una plancha de $2300\ \text{W}$ funciona a $230\ \text{V}$. ¿Qué corriente le llega?
+  en: An iron of $2300\ \text{W}$ works at $230\ \text{V}$. What current does it take?
+respuesta: 10 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: $I = \dfrac{P}{V} = \dfrac{2300\ \text{W}}{230\ \text{V}} = 10\ \text{A}$ ([[potencia-electrica|potencia]]).
+  en: $I = \dfrac{P}{V} = \dfrac{2300\ \text{W}}{230\ \text{V}} = 10\ \text{A}$ ([[potencia-electrica|power]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistividad
+enunciado:
+  es: ¿Qué resistencia tienen $50\ \text{m}$ de cable de cobre de $2{,}5\ \text{mm}^2$ de sección? ($ρ
+    = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: What is the resistance of $50\ \text{m}$ of copper wire with a cross-section of $2{,}5\ \text{mm}^2$?
+    ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 0,34 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+  en: $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+explicacion:
+  es: $R = ρ\,\dfrac{L}{S} = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{50\ \text{m}}{2{,}5
+    \cdot 10^{-6}\ \text{m}^2} = 0{,}34\ \Omega $ ([[resistividad|resistividad]]).
+  en: $R = ρ\,\dfrac{L}{S} = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{50\ \text{m}}{2{,}5
+    \cdot 10^{-6}\ \text{m}^2} = 0{,}34\ \Omega $ ([[resistividad|resistivity]]).

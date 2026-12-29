@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- velocidad-de-deriva
+enunciado:
+  es: Los electrones de un cable avanzan menos de un milímetro por segundo. ¿Por qué se enciende la luz
+    al momento?
+  en: The electrons in a wire advance less than a millimetre per second. Why does the light come on at
+    once?
+opciones:
+- texto:
+    es: La bombilla guarda electrones de la vez anterior
+    en: The bulb stores electrons from last time
+  porque:
+    es: 'No es un almacén: hay electrones libres en todo el metal.'
+    en: 'It is not a store: there are free electrons all over the metal.'
+- texto:
+    es: La luz va por dentro del cable
+    en: Light travels inside the wire
+  porque:
+    es: La luz sale del filamento o del LED.
+    en: The light comes from the filament or the LED.
+- texto:
+    es: El campo empuja casi a la vez a los de todo el cable
+    en: The field pushes those of the whole wire almost at once
+  correcta: true
+  porque:
+    es: Los que ya están en la bombilla empiezan a moverse enseguida.
+    en: Those already in the bulb start moving straight away.
+- texto:
+    es: Los primeros electrones van mucho más deprisa
+    en: The first electrons go much faster
+  porque:
+    es: Todos avanzan igual de despacio.
+    en: They all advance equally slowly.
+pistas:
+- es: Piensa en una manguera que ya está llena de agua.
+  en: Think of a hose that is already full of water.
+explicacion:
+  es: 'El cable ya está lleno de electrones: basta con que llegue el campo, que corre casi como la luz
+    ([[velocidad-de-deriva|velocidad de deriva]]).'
+  en: 'The wire is already full of electrons: only the field has to arrive, and it travels almost as fast
+    as light ([[velocidad-de-deriva|drift velocity]]).'

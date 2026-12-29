@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: Un horno de $2000\ \text{W}$ está encendido $1{,}5\ \text{h}$. ¿Cuánta energía gasta, en `kWh`?
+  en: An oven of $2000\ \text{W}$ is on for $1{,}5\ \text{h}$. How much energy does it use, in `kWh`?
+respuesta: 3 kWh
+pide: kWh
+pistas:
+- es: Pasa los vatios a kilovatios y multiplica por las horas.
+  en: Convert the watts to kilowatts and multiply by the hours.
+explicacion:
+  es: $E = P\,t = 2\ \text{kW} \cdot 1{,}5\ \text{h} = 3\ \text{kWh}$ ([[energia-electrica-consumida|energía]]).
+  en: $E = P\,t = 2\ \text{kW} \cdot 1{,}5\ \text{h} = 3\ \text{kWh}$ ([[energia-electrica-consumida|energy]]).

@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+enunciado:
+  es: Un tubo de cobre mide $5\ \text{m}$, con $4\ \text{mm}$ de radio interior y $5\ \text{mm}$ de radio
+    exterior. La corriente va a lo largo. ¿Qué resistencia tiene? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot
+    \text{m}$)
+  en: A copper tube is $5\ \text{m}$ long, with an inner radius of $4\ \text{mm}$ and an outer radius
+    of $5\ \text{mm}$. The current goes along it. What is its resistance? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega
+    \cdot \text{m}$)
+respuesta: 3,01 mΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: 'Solo conduce el metal: la sección es un anillo.'
+  en: 'Only the metal conducts: the cross-section is a ring.'
+- es: Resta las áreas, no los radios.
+  en: Subtract the areas, not the radii.
+explicacion:
+  es: $S = π\,((0{,}005\ \text{m})^2 - (0{,}004\ \text{m})^2) = 2{,}827 \cdot 10^{-5}\ \text{m}^2$, y
+    $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{5\ \text{m}}{2{,}827 \cdot 10^{-5}\ \text{m}^2}
+    = 3{,}01\ \text{m}\Omega $ ([[resistividad|resistividad]]).
+  en: $S = π\,((0{,}005\ \text{m})^2 - (0{,}004\ \text{m})^2) = 2{,}827 \cdot 10^{-5}\ \text{m}^2$, and
+    $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{5\ \text{m}}{2{,}827 \cdot 10^{-5}\ \text{m}^2}
+    = 3{,}01\ \text{m}\Omega $ ([[resistividad|resistivity]]).

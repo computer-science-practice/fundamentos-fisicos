@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- ley-de-ohm
+enunciado:
+  es: Una fuente de $230\ \text{V}$ alimenta un aparato a $60\ \text{m}$ con dos hilos de cobre, uno de
+    ida y otro de vuelta, de $2{,}5\ \text{mm}^2$ cada uno. El aparato pide $16\ \text{A}$. ¿Qué tensión
+    le llega? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A $230\ \text{V}$ source feeds a device $60\ \text{m}$ away through two copper wires, one there
+    and one back, of $2{,}5\ \text{mm}^2$ each. The device takes $16\ \text{A}$. What voltage reaches
+    it? ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 216,9 V
+etiqueta:
+  es: $V' =$
+  en: $V' =$
+tolerancia: 0.005
+pistas:
+- es: 'La corriente recorre el cable dos veces: ida y vuelta.'
+  en: 'The current goes along the wire twice: there and back.'
+- es: La tensión que se pierde es $I\,R$.
+  en: The voltage lost is $I\,R$.
+explicacion:
+  es: 'El camino es de $2 \cdot 60\ \text{m} = 120\ \text{m}$: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot
+    \text{m} \cdot \dfrac{120\ \text{m}}{2{,}5 \cdot 10^{-6}\ \text{m}^2} = 0{,}816\ \Omega $. Se pierden
+    $16\ \text{A} \cdot 0{,}816\ \Omega  = 13{,}06\ \text{V}$, y llegan $230\ \text{V} - 13{,}06\ \text{V}
+    = 216{,}9\ \text{V}$ ([[resistividad|resistividad]]).'
+  en: 'The path is $2 \cdot 60\ \text{m} = 120\ \text{m}$ long: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot
+    \text{m} \cdot \dfrac{120\ \text{m}}{2{,}5 \cdot 10^{-6}\ \text{m}^2} = 0{,}816\ \Omega $. $16\ \text{A}
+    \cdot 0{,}816\ \Omega  = 13{,}06\ \text{V}$ are lost, and $230\ \text{V} - 13{,}06\ \text{V} = 216{,}9\
+    \text{V}$ arrive ([[resistividad|resistivity]]).'

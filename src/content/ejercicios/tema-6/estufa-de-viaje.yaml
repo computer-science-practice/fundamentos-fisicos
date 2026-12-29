@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-joule
+enunciado:
+  es: Una estufa de $1200\ \text{W}$ a $230\ \text{V}$ se enchufa en un país con $115\ \text{V}$. Si su
+    resistencia no cambia, ¿qué potencia da?
+  en: A $1200\ \text{W}$ heater for $230\ \text{V}$ is plugged in in a country with $115\ \text{V}$. If
+    its resistance does not change, what power does it give?
+respuesta: 300 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: 'La resistencia es la misma: usa $P = V^2/R$.'
+  en: 'The resistance is the same: use $P = V^2/R$.'
+- es: ¿Qué le pasa a $V^2$ si $V$ es la mitad?
+  en: What happens to $V^2$ if $V$ is halved?
+explicacion:
+  es: 'Con la mitad de tensión pasa la mitad de corriente, y la potencia es la cuarta parte: $1200\ \text{W}
+    / 4 = 300\ \text{W}$ ([[efecto-joule|efecto Joule]]).'
+  en: 'With half the voltage half the current flows, and the power is a quarter: $1200\ \text{W} / 4 =
+    300\ \text{W}$ ([[efecto-joule|Joule heating]]).'

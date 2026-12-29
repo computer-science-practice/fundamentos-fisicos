@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-electrica
+- carga-elemental
+enunciado:
+  es: ¿Cuántos electrones cruzan una sección de un cable en $60\ \text{s}$ si pasan $4\ \mu \text{A}$?
+    ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: How many electrons cross a section of a wire in $60\ \text{s}$ if $4\ \mu \text{A}$ flow? ($e =
+    1{,}6 \cdot 10^{-19}\ \text{C}$)
+respuesta: 1,5·10^15
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Calcula primero la carga.
+  en: Work out the charge first.
+- es: Divide entre la carga de un electrón.
+  en: Divide by the charge of one electron.
+explicacion:
+  es: Pasan $Q = I\,t = 4 \cdot 10^{-6}\ \text{A} \cdot 60\ \text{s} = 2{,}4 \cdot 10^{-4}\ \text{C}$,
+    que son $\dfrac{2{,}4 \cdot 10^{-4}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 1{,}5 \cdot 10^{15}$
+    electrones ([[corriente-electrica|corriente]]).
+  en: $Q = I\,t = 4 \cdot 10^{-6}\ \text{A} \cdot 60\ \text{s} = 2{,}4 \cdot 10^{-4}\ \text{C}$ flow,
+    which is $\dfrac{2{,}4 \cdot 10^{-4}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 1{,}5 \cdot 10^{15}$
+    electrons ([[corriente-electrica|current]]).

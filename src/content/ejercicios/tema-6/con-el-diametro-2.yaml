@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resistividad
+enunciado:
+  es: Un hilo de aluminio mide $100\ \text{m}$ y tiene $2\ \text{mm}$ de **diámetro**. ¿Qué resistencia
+    tiene? ($ρ = 2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+  en: A aluminium wire is $100\ \text{m}$ long and $2\ \text{mm}$ in **diameter**. What is its resistance?
+    ($ρ = 2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$)
+respuesta: 0,891 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: 'La sección es un círculo: hace falta el radio.'
+  en: 'The cross-section is a circle: the radius is needed.'
+- es: $S = π\,r^2$, con $r$ en metros.
+  en: $S = π\,r^2$, with $r$ in metres.
+explicacion:
+  es: 'El radio es la mitad del diámetro: $S = π\,(0{,}001\ \text{m})^2 = 3{,}142 \cdot 10^{-6}\ \text{m}^2$.
+    $R = 2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{100\ \text{m}}{3{,}142 \cdot 10^{-6}\
+    \text{m}^2} = 0{,}891\ \Omega $ ([[resistividad|resistividad]]).'
+  en: 'The radius is half the diameter: $S = π\,(0{,}001\ \text{m})^2 = 3{,}142 \cdot 10^{-6}\ \text{m}^2$.
+    $R = 2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{100\ \text{m}}{3{,}142 \cdot 10^{-6}\
+    \text{m}^2} = 0{,}891\ \Omega $ ([[resistividad|resistivity]]).'

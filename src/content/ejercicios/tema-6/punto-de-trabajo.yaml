@@ -1,0 +1,80 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resistencia-interna
+- ley-de-ohm
+enunciado:
+  es: Una pila con resistencia interna (la recta) alimenta una bombilla (la curva). ¿Qué tensión y qué
+    corriente tiene la bombilla?
+  en: A battery with internal resistance (the line) feeds a bulb (the curve). What voltage and current
+    does the bulb have?
+figura:
+  grafica:
+    descripcion:
+      es: Corriente según la tensión. La recta de la pila va de 4 amperios con 0 voltios a 0 amperios
+        con 12 voltios. La curva de la bombilla sale del origen, se va tumbando y corta a la recta en
+        6 voltios y 2 amperios
+      en: Current against voltage. The battery line goes from 4 amperes at 0 volts to 0 amperes at 12
+        volts. The bulb curve starts at the origin, flattens and crosses the line at 6 volts and 2 amperes
+    x:
+    - 0
+    - 13
+    y:
+    - 0
+    - 5
+    curvas:
+    - f: 4 - x/3
+      desde: 0
+      hasta: 12
+      etiqueta:
+        es: pila
+        en: battery
+    - f: 4*x/(x + 6)
+      desde: 0
+      hasta: 12
+      etiqueta:
+        es: bombilla
+        en: bulb
+      color: 1
+    ejes:
+    - V (V)
+    - I (A)
+    paso:
+    - 2
+    - 1
+opciones:
+- texto:
+    es: Tiene $6\ \text{V}$ y $2\ \text{A}$
+    en: It has $6\ \text{V}$ and $2\ \text{A}$
+  correcta: true
+  porque:
+    es: Es el único punto que cumple las dos a la vez.
+    en: It is the only point that satisfies both.
+- texto:
+    es: Tiene $12\ \text{V}$ y $4\ \text{A}$
+    en: It has $12\ \text{V}$ and $4\ \text{A}$
+  porque:
+    es: Son la fuerza electromotriz y la corriente de cortocircuito, que no se dan a la vez.
+    en: They are the electromotive force and the short-circuit current, which do not happen together.
+- texto:
+    es: Tiene $12\ \text{V}$ y $0\ \text{A}$
+    en: It has $12\ \text{V}$ and $0\ \text{A}$
+  porque:
+    es: Eso es la pila sin conectar.
+    en: That is the battery with nothing connected.
+- texto:
+    es: Tiene $0\ \text{V}$ y $4\ \text{A}$
+    en: It has $0\ \text{V}$ and $4\ \text{A}$
+  porque:
+    es: Eso es la pila en cortocircuito.
+    en: That is the short-circuited battery.
+pistas:
+- es: 'La recta es $V = ε - I\,r$: lo que la pila puede dar.'
+  en: 'The line is $V = ε - I\,r$: what the battery can give.'
+- es: La tensión y la corriente de las dos piezas son las mismas.
+  en: The voltage and current of both parts are the same.
+explicacion:
+  es: 'Están conectadas a los mismos dos puntos y por las dos pasa la misma corriente: es el punto donde
+    se cortan. No hace falta que la bombilla cumpla la [[ley-de-ohm|ley de Ohm]].'
+  en: 'They are connected to the same two points and the same current goes through both: it is the point
+    where they cross. The bulb need not obey [[ley-de-ohm|Ohm''s law]].'

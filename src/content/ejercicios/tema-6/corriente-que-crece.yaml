@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-electrica
+enunciado:
+  es: 'La corriente de un cable crece así: $I = 0{,}6\,t$, con $t$ en segundos e $I$ en amperios. ¿Cuánta
+    carga pasa entre $0\ \text{s}$ y $5\ \text{s}$?'
+  en: 'The current in a wire grows like this: $I = 0{,}6\,t$, with $t$ in seconds and $I$ in amperes.
+    How much charge flows between $0\ \text{s}$ and $5\ \text{s}$?'
+respuesta: 7,5 C
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: '$I = dQ/dt$: la carga es la integral de la corriente.'
+  en: '$I = dQ/dt$: the charge is the integral of the current.'
+- es: Es el área de un triángulo de base 5 y altura 3.
+  en: It is the area of a triangle with base 5 and height 3.
+explicacion:
+  es: '$Q = \int_0^5 0{,}6\,t\,dt = 0{,}3 \cdot 5^2 = 7{,}5$ culombios: el área bajo la recta ([[corriente-electrica|corriente]]).'
+  en: '$Q = \int_0^5 0{,}6\,t\,dt = 0{,}3 \cdot 5^2 = 7{,}5$ coulombs: the area under the line ([[corriente-electrica|current]]).'

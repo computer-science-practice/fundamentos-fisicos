@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-electrica-consumida
+enunciado:
+  es: Una bombilla LED de $9\ \text{W}$ está encendido $100\ \text{h}$. ¿Cuánta energía gasta, en `kWh`?
+  en: An LED bulb of $9\ \text{W}$ is on for $100\ \text{h}$. How much energy does it use, in `kWh`?
+respuesta: 0,9 kWh
+pide: kWh
+pistas:
+- es: Pasa los vatios a kilovatios y multiplica por las horas.
+  en: Convert the watts to kilowatts and multiply by the hours.
+explicacion:
+  es: $E = P\,t = 0{,}009\ \text{kW} \cdot 100\ \text{h} = 0{,}9\ \text{kWh}$ ([[energia-electrica-consumida|energía]]).
+  en: $E = P\,t = 0{,}009\ \text{kW} \cdot 100\ \text{h} = 0{,}9\ \text{kWh}$ ([[energia-electrica-consumida|energy]]).

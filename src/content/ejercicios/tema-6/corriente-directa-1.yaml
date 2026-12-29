@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- corriente-electrica
+enunciado:
+  es: Por un cable pasan $90\ \text{C}$ en $30\ \text{s}$. ¿Qué corriente es?
+  en: $90\ \text{C}$ go through a wire in $30\ \text{s}$. What is the current?
+respuesta: 3 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Un amperio es un culombio por segundo.
+  en: One ampere is one coulomb per second.
+explicacion:
+  es: $I = \dfrac{ΔQ}{Δt} = \dfrac{90\ \text{C}}{30\ \text{s}} = 3\ \text{A}$ ([[corriente-electrica|corriente]]).
+  en: $I = \dfrac{ΔQ}{Δt} = \dfrac{90\ \text{C}}{30\ \text{s}} = 3\ \text{A}$ ([[corriente-electrica|current]]).

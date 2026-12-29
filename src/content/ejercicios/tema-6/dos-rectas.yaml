@@ -1,0 +1,72 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-ohm
+- resistencia
+enunciado:
+  es: Estas rectas son de dos resistencias. ¿Cuál es mayor y cuánto vale?
+  en: These lines belong to two resistors. Which is larger and what is its value?
+figura:
+  grafica:
+    descripcion:
+      es: Corriente según la tensión. La recta A llega a 8 miliamperios con 4 voltios; la B, a 2 miliamperios
+        con 8 voltios
+      en: Current against voltage. Line A reaches 8 milliamperes at 4 volts; line B, 2 milliamperes at
+        8 volts
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 9
+    curvas:
+    - f: 2*x
+      desde: 0
+      hasta: 4
+      etiqueta: A
+    - f: x/4
+      desde: 0
+      hasta: 8
+      etiqueta: B
+    ejes:
+    - V (V)
+    - I (mA)
+    paso:
+    - 1
+    - 1
+opciones:
+- texto:
+    es: La B, de $4\ \text{k}\Omega $
+    en: B, of $4\ \text{k}\Omega $
+  correcta: true
+  porque:
+    es: $8\ \text{V} / 2\ \text{mA}$.
+    en: $8\ \text{V} / 2\ \text{mA}$.
+- texto:
+    es: La A, de $2\ \text{k}\Omega $
+    en: A, of $2\ \text{k}\Omega $
+  porque:
+    es: La A vale $4\ \text{V} / 8\ \text{mA} = 0{,}5\ \text{k}\Omega $.
+    en: A is $4\ \text{V} / 8\ \text{mA} = 0{,}5\ \text{k}\Omega $.
+- texto:
+    es: La A, de $0{,}5\ \text{k}\Omega $
+    en: A, of $0{,}5\ \text{k}\Omega $
+  porque:
+    es: Ese es su valor, pero la B es mayor.
+    en: That is its value, but B is larger.
+- texto:
+    es: La B, de $0{,}25\ \text{k}\Omega $
+    en: B, of $0{,}25\ \text{k}\Omega $
+  porque:
+    es: 'Eso son miliamperios por voltio: está al revés.'
+    en: 'That is milliamperes per volt: it is upside down.'
+pistas:
+- es: La resistencia es $V/I$.
+  en: Resistance is $V/I$.
+- es: La recta más tumbada deja pasar menos corriente.
+  en: The flatter line lets less current through.
+explicacion:
+  es: La B deja pasar menos corriente con la misma tensión. $R = \dfrac{8\ \text{V}}{2\ \text{mA}} = 4\
+    \text{k}\Omega $ ([[ley-de-ohm|ley de Ohm]]).
+  en: B lets less current through at the same voltage. $R = \dfrac{8\ \text{V}}{2\ \text{mA}} = 4\ \text{k}\Omega
+    $ ([[ley-de-ohm|Ohm's law]]).

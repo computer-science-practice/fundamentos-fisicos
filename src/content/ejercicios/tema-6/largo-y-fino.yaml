@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resistividad
+enunciado:
+  es: Un cable se cambia por otro del mismo material, el triple de largo y con la mitad de **diámetro**.
+    ¿Por cuánto se multiplica la resistencia?
+  en: A wire is replaced with another of the same material, three times as long and with half the **diameter**.
+    By how much is the resistance multiplied?
+respuesta:
+  valor: '12'
+pistas:
+- es: Con la mitad de diámetro, ¿qué fracción de la sección queda?
+  en: With half the diameter, what fraction of the cross-section is left?
+- es: La sección va con el cuadrado del diámetro.
+  en: The cross-section goes with the square of the diameter.
+explicacion:
+  es: 'La sección es $(1/2)^2 = 1/4$ de la de antes: $\dfrac{3}{1/4} = 12$ ([[resistividad|resistividad]]).'
+  en: 'The cross-section is $(1/2)^2 = 1/4$ of the previous one: $\dfrac{3}{1/4} = 12$ ([[resistividad|resistivity]]).'

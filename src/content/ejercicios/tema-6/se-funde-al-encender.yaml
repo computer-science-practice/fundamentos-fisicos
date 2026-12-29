@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistividad
+- efecto-joule
+enunciado:
+  es: Las bombillas de filamento se suelen fundir justo al encenderlas. ¿Por qué?
+  en: Filament bulbs usually burn out just when they are switched on. Why?
+opciones:
+- texto:
+    es: La tensión del enchufe sube al encender
+    en: The socket voltage rises on switching on
+  porque:
+    es: 'No sube: es la misma.'
+    en: 'It does not rise: it is the same.'
+- texto:
+    es: Fríos resisten menos, y pasa más corriente
+    en: When cold they resist less, and more current flows
+  correcta: true
+  porque:
+    es: La potencia de ese instante es mucho mayor.
+    en: The power at that instant is much larger.
+- texto:
+    es: Los electrones tardan en llegar
+    en: Electrons take time to arrive
+  porque:
+    es: El campo llega casi al instante.
+    en: The field arrives almost instantly.
+- texto:
+    es: Fríos resisten más, y pasa menos corriente
+    en: When cold they resist more, and less current flows
+  porque:
+    es: En los metales es al revés.
+    en: In metals it is the other way round.
+pistas:
+- es: ¿Cómo cambia la resistencia de un metal con la temperatura?
+  en: How does the resistance of a metal change with temperature?
+- es: Con la misma tensión, $P = V^2/R$.
+  en: With the same voltage, $P = V^2/R$.
+explicacion:
+  es: En frío la [[resistividad|resistencia]] del metal es unas diez veces menor, y $P = V^2/R$, otras
+    tantas mayor.
+  en: When cold, the [[resistividad|resistance]] of the metal is about ten times lower, and $P = V^2/R$,
+    as many times larger.

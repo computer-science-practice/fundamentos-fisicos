@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencia-interna
+enunciado:
+  es: Una pila vieja marca $1{,}48\ \text{V}$ con el voltímetro, pero el juguete no se mueve. ¿Por qué?
+  en: An old battery reads $1{,}48\ \text{V}$ on the voltmeter, but the toy does not move. Why?
+opciones:
+- texto:
+    es: Tiene los polos cambiados
+    en: Its terminals are swapped
+  porque:
+    es: El voltímetro marcaría negativo.
+    en: The voltmeter would read negative.
+- texto:
+    es: El voltímetro gasta la corriente
+    en: The voltmeter uses up the current
+  porque:
+    es: Por él casi no pasa corriente.
+    en: Hardly any current goes through it.
+- texto:
+    es: Le falta carga neta
+    en: It lacks net charge
+  porque:
+    es: Una pila es neutra siempre.
+    en: A battery is always neutral.
+- texto:
+    es: Su resistencia interna ha subido mucho
+    en: Its internal resistance has risen a lot
+  correcta: true
+  porque:
+    es: Al pedirle corriente, la tensión se hunde.
+    en: When current is asked of it, the voltage collapses.
+pistas:
+- es: Con el voltímetro solo, ¿cuánta corriente pasa?
+  en: With only the voltmeter, how much current flows?
+- es: $V = ε - I\,r$.
+  en: $V = ε - I\,r$.
+explicacion:
+  es: Sin corriente, $V = ε$, y parece nueva. Con el motor, $I\,r$ se come casi toda la tensión ([[resistencia-interna|resistencia
+    interna]]).
+  en: With no current, $V = ε$, and it looks new. With the motor, $I\,r$ takes almost all the voltage
+    ([[resistencia-interna|internal resistance]]).

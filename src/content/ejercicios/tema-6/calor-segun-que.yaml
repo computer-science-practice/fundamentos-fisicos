@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+enunciado:
+  es: Una resistencia conectada a una pila ideal se cambia por otra del doble. ¿Qué pasa con el calor
+    que da por segundo?
+  en: A resistor connected to an ideal battery is replaced with one of twice the value. What happens to
+    the heat it gives per second?
+opciones:
+- texto:
+    es: Se reduce a la cuarta parte
+    en: It falls to a quarter
+  porque:
+    es: La resistencia no va al cuadrado.
+    en: The resistance is not squared.
+- texto:
+    es: Se duplica
+    en: It doubles
+  porque:
+    es: Así sería con la misma corriente.
+    en: It would be so with the same current.
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: La corriente baja a la mitad, y con ella $V\,I$.
+    en: The current halves, and $V\,I$ with it.
+- texto:
+    es: Se reduce a la mitad
+    en: It is halved
+  correcta: true
+  porque:
+    es: 'La tensión no cambia: $P = V^2/R$.'
+    en: 'The voltage does not change: $P = V^2/R$.'
+pistas:
+- es: ¿Qué mantiene fijo una pila ideal?
+  en: What does an ideal battery keep fixed?
+- es: Usa la fórmula con $V$ y $R$.
+  en: Use the formula with $V$ and $R$.
+explicacion:
+  es: Con $V$ fija, $P = \dfrac{V^2}{R}$ es la mitad si $R$ es el doble ([[efecto-joule|efecto Joule]]).
+  en: With $V$ fixed, $P = \dfrac{V^2}{R}$ is half if $R$ is double ([[efecto-joule|Joule heating]]).

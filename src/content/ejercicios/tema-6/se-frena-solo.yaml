@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resistividad
+- efecto-joule
+enunciado:
+  es: Un hilo de metal se conecta a una tensión fija y se calienta. ¿Por qué su temperatura no sube sin
+    parar?
+  en: A metal wire is connected to a fixed voltage and heats up. Why does its temperature not rise for
+    ever?
+opciones:
+- texto:
+    es: La pila se gasta en unos segundos
+    en: The battery runs out in a few seconds
+  porque:
+    es: También pasa con un enchufe.
+    en: It also happens with a socket.
+- texto:
+    es: 'Al calentarse resiste menos: pasa más corriente'
+    en: 'As it heats up it resists less: more current flows'
+  porque:
+    es: Eso pasa en el silicio puro, y ahí sí se dispara.
+    en: That happens in pure silicon, and there it does run away.
+- texto:
+    es: 'Al calentarse resiste más: pasa menos corriente'
+    en: 'As it heats up it resists more: less current flows'
+  correcta: true
+  porque:
+    es: $P = V^2/R$ baja, hasta igualar el calor que se va al aire.
+    en: $P = V^2/R$ falls, until it matches the heat lost to the air.
+- texto:
+    es: Los electrones se acaban
+    en: The electrons run out
+  porque:
+    es: Por cada uno que sale entra otro.
+    en: One comes in for each that leaves.
+pistas:
+- es: ¿Cómo cambia la resistencia de un metal con la temperatura?
+  en: How does the resistance of a metal change with temperature?
+- es: Con la tensión fija, la potencia es $V^2/R$.
+  en: At fixed voltage, the power is $V^2/R$.
+explicacion:
+  es: La [[resistividad|resistencia]] sube con la temperatura y $P = V^2/R$ baja; además, cuanto más caliente
+    está, más calor pierde. Llega un punto en que se igualan.
+  en: '[[resistividad|Resistance]] rises with temperature and $P = V^2/R$ falls; besides, the hotter it
+    is, the more heat it loses. At some point they match.'

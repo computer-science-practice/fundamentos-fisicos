@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-joule
+enunciado:
+  es: Una resistencia de $4{,}7\ \text{k}\Omega $ aguanta como mucho $0{,}5\ \text{W}$. ¿A qué tensión
+    máxima se puede conectar?
+  en: A $4{,}7\ \text{k}\Omega $ resistor withstands at most $0{,}5\ \text{W}$. What is the highest voltage
+    it can be connected to?
+respuesta: 48,5 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: Elige la fórmula de la potencia que lleva la tensión y la resistencia.
+  en: Choose the power formula with voltage and resistance.
+- es: '$P = V^2/R$: despeja $V$ y no olvides la raíz.'
+  en: '$P = V^2/R$: solve for $V$ and do not forget the root.'
+explicacion:
+  es: $V = \sqrt{P\,R} = \sqrt{0{,}5\ \text{W} \cdot 4700\ \Omega } = 48{,}5\ \text{V}$ ([[efecto-joule|efecto
+    Joule]]).
+  en: $V = \sqrt{P\,R} = \sqrt{0{,}5\ \text{W} \cdot 4700\ \Omega } = 48{,}5\ \text{V}$ ([[efecto-joule|Joule
+    heating]]).

@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistividad
+- efecto-joule
+enunciado:
+  es: El filamento de una bombilla de $60\ \text{W}$ y $230\ \text{V}$ tiene $72\ \Omega $ a 20 °C. ¿Cuánto
+    sube su temperatura al encenderse? (Toma $α = 0{,}0045\ 1/\text{K}$ y que $R = R_0\,(1 + α\,ΔT)$ vale
+    también para un cambio tan grande).
+  en: The filament of a $60\ \text{W}$, $230\ \text{V}$ bulb has $72\ \Omega $ at 20 °C. By how much does
+    its temperature rise when lit? (Take $α = 0{,}0045\ 1/\text{K}$ and assume that $R = R_0\,(1 + α\,ΔT)$
+    also holds for such a large change.)
+respuesta: 2500 K
+etiqueta:
+  es: $ΔT =$
+  en: $ΔT =$
+tolerancia: 0.02
+pistas:
+- es: La potencia y la tensión dan la resistencia en caliente.
+  en: The power and the voltage give the hot resistance.
+- es: Despeja $ΔT$.
+  en: Solve for $ΔT$.
+explicacion:
+  es: 'Encendida, $R = \dfrac{V^2}{P} = \dfrac{(230\ \text{V})^2}{60\ \text{W}} = 881{,}7\ \Omega $. $ΔT
+    = \dfrac{R/R_0 - 1}{α} = \dfrac{881{,}7/72 - 1}{0{,}0045\ 1/\text{K}} = 2500\ \text{K}$: por eso brilla
+    ([[resistividad|resistividad]]).'
+  en: 'When lit, $R = \dfrac{V^2}{P} = \dfrac{(230\ \text{V})^2}{60\ \text{W}} = 881{,}7\ \Omega $. $ΔT
+    = \dfrac{R/R_0 - 1}{α} = \dfrac{881{,}7/72 - 1}{0{,}0045\ 1/\text{K}} = 2500\ \text{K}$: that is why
+    it glows ([[resistividad|resistivity]]).'

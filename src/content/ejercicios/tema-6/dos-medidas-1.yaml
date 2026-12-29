@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- resistencia-interna
+enunciado:
+  es: Una pila marca $1{,}4\ \text{V}$ en los bornes cuando da $0{,}2\ \text{A}$, y $1{,}1\ \text{V}$
+    cuando da $0{,}8\ \text{A}$. ¿Cuánto valen su resistencia interna y su fuerza electromotriz?
+  en: A battery reads $1{,}4\ \text{V}$ at its terminals when giving $0{,}2\ \text{A}$, and $1{,}1\ \text{V}$
+    when giving $0{,}8\ \text{A}$. What are its internal resistance and its electromotive force?
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 0,5 Ω
+- nombre:
+    es: $ε$
+    en: $ε$
+  respuesta: 1,5 V
+pistas:
+- es: Escribe $V = ε - I\,r$ para cada medida.
+  en: Write $V = ε - I\,r$ for each measurement.
+- es: 'Resta las dos ecuaciones: $ε$ desaparece.'
+  en: 'Subtract the two equations: $ε$ disappears.'
+explicacion:
+  es: 'Al restar, $V_1 - V_2 = (I_2 - I_1)\,r$: $r = \dfrac{1{,}4\ \text{V} - 1{,}1\ \text{V}}{0{,}8\
+    \text{A} - 0{,}2\ \text{A}} = 0{,}5\ \Omega $. Después, $ε = 1{,}4\ \text{V} + 0{,}2\ \text{A} \cdot
+    0{,}5\ \Omega  = 1{,}5\ \text{V}$ ([[resistencia-interna|resistencia interna]]).'
+  en: 'Subtracting, $V_1 - V_2 = (I_2 - I_1)\,r$: $r = \dfrac{1{,}4\ \text{V} - 1{,}1\ \text{V}}{0{,}8\
+    \text{A} - 0{,}2\ \text{A}} = 0{,}5\ \Omega $. Then $ε = 1{,}4\ \text{V} + 0{,}2\ \text{A} \cdot 0{,}5\
+    \Omega  = 1{,}5\ \text{V}$ ([[resistencia-interna|internal resistance]]).'

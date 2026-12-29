@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- efecto-joule
+- potencia-electrica
+enunciado:
+  es: Se envía la misma potencia por la misma línea, pero a una tensión 20 veces mayor. ¿Por cuánto se
+    **divide** el calor que se pierde en los cables?
+  en: The same power is sent along the same line, but at a voltage 20 times higher. By how much is the
+    heat lost in the wires **divided**?
+respuesta:
+  valor: '400'
+pistas:
+- es: '$I = P/V$: ¿qué le pasa a la corriente?'
+  en: '$I = P/V$: what happens to the current?'
+- es: Se pierde $I^2 R$.
+  en: $I^2 R$ is lost.
+explicacion:
+  es: La corriente es 20 veces menor, y $I^2 R$, $20^2 = 400$ veces menor ([[efecto-joule|efecto Joule]]).
+  en: The current is 20 times smaller, and $I^2 R$, $20^2 = 400$ times smaller ([[efecto-joule|Joule heating]]).

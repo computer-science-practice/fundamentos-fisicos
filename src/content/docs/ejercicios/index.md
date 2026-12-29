@@ -20,3 +20,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 3. [Flujo y ley de Gauss](tema-3/) · [examen](tema-3/examen/)
 4. [Energía y potencial eléctrico](tema-4/) · [examen](tema-4/examen/)
 5. [Conductores, dieléctricos y condensadores](tema-5/) · [examen](tema-5/examen/)
+
+## Circuitos de corriente continua
+
+6. [Corriente, resistencia, ley de Ohm y potencia](tema-6/) · [examen](tema-6/examen/)

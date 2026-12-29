@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-electrica
+enunciado:
+  es: Un ventilador USB de $2{,}5\ \text{W}$ funciona a $5\ \text{V}$. ¿Qué corriente le llega?
+  en: A USB fan of $2{,}5\ \text{W}$ works at $5\ \text{V}$. What current does it take?
+respuesta: 500 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: $I = \dfrac{P}{V} = \dfrac{2{,}5\ \text{W}}{5\ \text{V}} = 500\ \text{mA}$ ([[potencia-electrica|potencia]]).
+  en: $I = \dfrac{P}{V} = \dfrac{2{,}5\ \text{W}}{5\ \text{V}} = 500\ \text{mA}$ ([[potencia-electrica|power]]).

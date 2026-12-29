@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- cortocircuito-y-circuito-abierto
+- resistencia-interna
+- efecto-joule
+enunciado:
+  es: Se cortocircuita una batería de litio de $ε = 3{,}7\ \text{V}$ y $r = 0{,}05\ \Omega $. ¿Cuánto
+    calor por segundo se produce **dentro** de ella?
+  en: A lithium battery with $ε = 3{,}7\ \text{V}$ and $r = 0{,}05\ \Omega $ is short-circuited. How much
+    heat per second is produced **inside** it?
+respuesta: 274 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: Con un cable perfecto, solo queda la resistencia interna.
+  en: With a perfect wire, only the internal resistance is left.
+- es: Calcula la corriente y después $I^2 r$.
+  en: Work out the current and then $I^2 r$.
+explicacion:
+  es: '$I = \dfrac{3{,}7\ \text{V}}{0{,}05\ \Omega } = 74\ \text{A}$ y $P = I^2 r = (74\ \text{A})^2 \cdot
+    0{,}05\ \Omega  = 273{,}8\ \text{W}$, todos dentro de la batería: puede arder ([[cortocircuito-y-circuito-abierto|cortocircuito]]).'
+  en: '$I = \dfrac{3{,}7\ \text{V}}{0{,}05\ \Omega } = 74\ \text{A}$ and $P = I^2 r = (74\ \text{A})^2
+    \cdot 0{,}05\ \Omega  = 273{,}8\ \text{W}$, all of it inside the battery: it may catch fire ([[cortocircuito-y-circuito-abierto|short
+    circuit]]).'

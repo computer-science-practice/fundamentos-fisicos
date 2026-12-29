@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-electrica
+enunciado:
+  es: A una batería vacía de $4500\ \text{mAh}$ le llega una corriente constante de $1{,}5\ \text{A}$.
+    ¿Cuánto tarda en llenarse, sin contar pérdidas?
+  en: An empty $4500\ \text{mAh}$ battery receives a constant current of $1{,}5\ \text{A}$. How long does
+    it take to fill, ignoring losses?
+respuesta: 3 h
+pistas:
+- es: 'Los `mAh` son carga: corriente por tiempo.'
+  en: '`mAh` are charge: current times time.'
+- es: Pasa los `mAh` a `Ah`.
+  en: Convert `mAh` to `Ah`.
+explicacion:
+  es: $t = \dfrac{Q}{I} = \dfrac{4{,}5\ \text{Ah}}{1{,}5\ \text{A}} = 3\ \text{h}$ ([[corriente-electrica|corriente]]).
+  en: $t = \dfrac{Q}{I} = \dfrac{4{,}5\ \text{Ah}}{1{,}5\ \text{A}} = 3\ \text{h}$ ([[corriente-electrica|current]]).
