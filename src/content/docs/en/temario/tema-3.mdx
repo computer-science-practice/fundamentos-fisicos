@@ -1,0 +1,191 @@
+---
+title: 'Topic 3. Flux and Gauss''s law'
+description: 'Electric flux, Gauss''s law and the field of charged spheres, wires, planes and plates.'
+sidebar:
+  label: '3. Flux and Gauss''s law'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Under the glass of a touch screen there are two very thin sheets, facing each other, with opposite charges. What is the field between them? With the previous topic we would have to cut both sheets into pieces and add the fields of all of them. **Gauss's law** solves it in two lines.
+
+## Flux
+
+<Explica concepto="vector-superficie">
+
+To say how a flat surface is oriented we use a vector **perpendicular** to it, $\vec S$, whose magnitude is the **area**. On a closed surface, such as that of a box, it always points **outwards**.
+
+</Explica>
+
+<Explica concepto="flujo-electrico">
+
+**Flux** measures how many field lines go through a surface. Think of a fishing net in a river: more water goes through if the river is faster, if the net is larger and if it faces the flow.
+
+$$
+Φ = \vec E \cdot \vec S = E\,S \cos θ
+$$
+
+$θ$ is the angle between the field and the **surface vector**, not with the surface. It is measured in `N \cdot m²/C`.
+
+<Diagrama nombre="tema-3/flujo" />
+
+- Field perpendicular to the surface ($θ = 0°$): largest flux, $E\,S$.
+- Field parallel to the surface ($θ = 90°$): zero flux. The lines go past it.
+
+**Example.** $E = 200 N/C$, a surface of $0,05 m²$ and $θ = 60°$: $Φ = 200 N/C · 0,05 m² · \cos 60° = 5 N·m²/C$.
+
+If the field changes from one point to another, or the surface is curved, we cut it into pieces and add: $Φ = \displaystyle\int \vec E \cdot d\vec S$.
+
+</Explica>
+
+<Explica concepto="flujo-en-una-superficie-cerrada">
+
+On a **closed surface** (one that separates an inside from an outside, like a balloon), the sign of the flux tells which way the lines go:
+
+- **Positive**: more leave than enter.
+- **Negative**: more enter than leave.
+- **Zero**: as many enter as leave.
+
+</Explica>
+
+## Gauss's law
+
+<Explica concepto="ley-de-gauss">
+
+Lines leave positive charges and arrive at negative ones. If more leave a closed surface than enter it, there must be positive charge inside. **Gauss's law** says so with numbers:
+
+$$
+Φ = \oint \vec E \cdot d\vec S = \frac{Q_{\text{inside}}}{ε_0}
+$$
+
+The circle on the integral means that the surface is closed. $Q_{\text{inside}}$ is the sum, **with their signs**, of the charges inside.
+
+<Diagrama nombre="tema-3/gauss" />
+
+- **The charge outside gives no flux**: its lines enter on one side and leave on another. That does not mean it creates no field on the surface: it does.
+- **The shape and size of the surface do not matter**, nor does where the charge is inside.
+
+**Example.** Inside a box there are $+12 nC$ and $−3,15 nC$. The flux leaving it is $\dfrac{12·10⁻⁹ - 3,15·10⁻⁹}{8,85·10⁻¹²} = 1000$ `N \cdot m²/C`.
+
+</Explica>
+
+Coulomb's law follows from this. Imagine a sphere of radius $r$ around a charge $Q$. The field is the same all over it and goes straight through it, so the flux is $E · 4 \pi r^2$. Setting it equal to $Q/ε_0$ gives $E = \dfrac{Q}{4 \pi ε_0 r^2}$, which is what we already knew.
+
+## Finding fields with Gauss
+
+<Explica concepto="superficie-gaussiana">
+
+You have just seen the method. It works when there is **symmetry**:
+
+1. See which way the field points and which distance it depends on.
+2. Choose an imaginary closed surface, the **Gaussian surface**, where the field goes straight through it with the same value everywhere, or is parallel to it.
+3. The flux becomes $E$ times an area. Set it equal to $Q_{\text{inside}}/ε_0$ and solve for $E$.
+
+Gauss's law is always true, but without symmetry $E$ cannot be solved for: we have to go back to the integral.
+
+</Explica>
+
+<Explica concepto="campo-de-una-esfera">
+
+When charge is spread equally in all directions, the Gaussian surface is a **sphere** with the same centre, of area $4 \pi r^2$.
+
+**Outside the sphere** ($r > R$), all the charge is inside the Gaussian surface:
+
+$$
+E = K\,\frac{Q}{r^2}
+$$
+
+It is as if all the charge were at the centre.
+
+**Inside**, it depends on how it is spread:
+
+- **Hollow**, with charge only on the surface: there is no charge inside the Gaussian surface, so $E = 0$.
+- **Solid**, with charge spread through the whole volume: inside, only the fraction $r^3/R^3$ of the charge counts, and we get $E = K\,\dfrac{Q\,r}{R^3}$. It grows from the centre to the surface.
+
+<Grafica
+	descripcion="The field of a charged sphere against the distance to the centre, in radii. Inside, it grows in a straight line if solid and is zero if hollow. The maximum is at the surface, and outside it falls with the square of the distance."
+	x={[0, 4]} y={[0, 1.2]} paso={[1, 0.5]}
+	ejes={['r/R', 'E']}
+	curvas={[
+		{ f: 'x', desde: 0, hasta: 1, etiqueta: 'solid' },
+		{ f: '0', desde: 0, hasta: 1, etiqueta: 'hollow', color: 1 },
+		{ f: '1/x^2', desde: 1, hasta: 4, etiqueta: 'both, outside', color: 2 },
+	]}
+/>
+
+**Example.** A sphere of $R = 10\ \text{cm}$ with $20\ \text{nC}$. At $30\ \text{cm}$ from the centre, $E = 9 \cdot 10^9 \cdot \dfrac{2 \cdot 10^{-8}}{0{,}3^2} = 2000$ `N/C`. At $5\ \text{cm}$ from the centre: if hollow, zero; if solid, $9 \cdot 10^9 \cdot \dfrac{2 \cdot 10^{-8} \cdot 0{,}05}{0{,}1^3} = 9000$ `N/C`.
+
+</Explica>
+
+<Explica concepto="campo-de-un-hilo">
+
+For a straight, very long wire with density $λ$, the field leaves at right angles to the wire. The Gaussian surface is a **cylinder** of radius $r$ and length $L$ around it:
+
+- No flux goes through the two ends: the field is parallel to them.
+- Through the wall, $E \cdot 2 \pi r L$.
+- Inside there is a charge $λ L$.
+
+$$
+E \cdot 2 \pi r L = \frac{λ L}{ε_0} \quad \Longrightarrow \quad E = \frac{λ}{2 \pi ε_0\,r} = \frac{2\ \text{K} λ}{r}
+$$
+
+<Diagrama nombre="tema-3/hilo" />
+
+It falls with distance, but **not with its square**.
+
+**Example.** With $λ = 5 nC/m$, at $3 cm$: $E = \dfrac{2 · 9·10^9 · 5·10⁻⁹}{0,03} = 3000$ `N/C`.
+
+</Explica>
+
+<Explica concepto="campo-de-un-plano">
+
+For a very large flat sheet with density $σ$, the field leaves at right angles on both sides. The Gaussian surface is a box that goes through it, with two ends of area $S$. There is only flux through the ends, $2 E S$, and inside there is a charge $σ S$:
+
+$$
+2 E S = \frac{σ S}{ε_0} \quad \Longrightarrow \quad E = \frac{σ}{2 ε_0}
+$$
+
+The distance does not appear: the field is **uniform**, the same near as far (as long as the sheet looks huge from that point).
+
+**Example.** With $σ = 1\ \mu \text{C}/\text{m}^2$: $E = \dfrac{10^{-6}\ \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 56500\ \text{N}/\text{C}$.
+
+</Explica>
+
+<Explica concepto="campo-entre-placas">
+
+Two large sheets with densities $+σ$ and $-σ$, facing each other:
+
+- **Between them** both fields point the same way and add up: $E = \dfrac{σ}{2 ε_0} + \dfrac{σ}{2 ε_0} = \dfrac{σ}{ε_0}$.
+- **Outside** they point opposite ways and cancel: $E = 0$.
+
+<Diagrama nombre="tema-3/dos-placas" />
+
+It is the uniform field of topic 2, now with its value.
+
+</Explica>
+
+| Charge spread over | Gaussian surface | Field | With distance |
+|---|---|---|---|
+| A point or a sphere (outside) | sphere | $\dfrac{K Q}{r^2}$ | falls with $r^2$ |
+| A long wire | cylinder | $\dfrac{2\ \text{K} λ}{r}$ | falls with $r$ |
+| A large plane | box | $\dfrac{σ}{2 ε_0}$ | does not change |
+
+## The phone: the field inside the screen
+
+Each point of the touch grid is like a tiny pair of plates. If they measure $1\ \text{mm}^2$ and have a charge of $1\ \text{pC}$ each, $σ = \dfrac{10^{-12}\ \text{C}}{10^{-6}\ \text{m}^2} = 10^{-6}\ \text{C}/\text{m}^2$, and between them (if there were only air)
+
+$$
+E = \frac{σ}{ε_0} = \frac{10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 1{,}13 \cdot 10^5\ \text{N}/\text{C}
+$$
+
+A hundred thousand newtons per coulomb with a charge of a millionth of a millionth of a coulomb: the charges are very close together. In topic 5 you will see what changes when you bring your finger near.
+
+## Practice
+
+- What flux goes through a window of $1,5 m²$ if a field of $100 N/C$ makes an angle of $30°$ with the **glass**? Be careful with the angle.
+- A charge of $5 nC$ is at the centre of a cube. What is the total flux leaving it? And through each face?
+- At what distance from a wire with $λ = 2 nC/m$ is the field $600 N/C$?
+- Two sheets both have the same density, $+σ$. What is the field between them? And outside?

@@ -1,0 +1,69 @@
+tipo: campo
+descripcion: Un hilo largo con carga positiva, dentro de un cilindro imaginario de radio r y largo L.
+  El campo sale perpendicular al hilo|A long wire with positive charge, inside an imaginary cylinder of
+  radius r and length L. The field leaves at right angles to the wire
+x:
+- -4.3
+- 4.3
+y:
+- -2.4
+- 2.5
+placas:
+- de:
+  - -4
+  - 0
+  a:
+  - 4
+  - 0
+  signo: +
+superficies:
+- de:
+  - -2
+  - -1.1
+  a:
+  - 2
+  - 1.1
+vectores:
+- en:
+  - -1.2
+  - 1.1
+  v:
+  - 0
+  - 1
+  nombre: E
+- en:
+  - 1.2
+  - 1.1
+  v:
+  - 0
+  - 1
+  nombre: E
+- en:
+  - -1.2
+  - -1.1
+  v:
+  - 0
+  - -1
+- en:
+  - 1.2
+  - -1.1
+  v:
+  - 0
+  - -1
+cotas:
+- de:
+  - 2.4
+  - 0
+  a:
+  - 2.4
+  - 1.1
+  nombre: r
+  lado: e
+- de:
+  - -2
+  - -1.4
+  a:
+  - 2
+  - -1.4
+  nombre: L
+  lado: s

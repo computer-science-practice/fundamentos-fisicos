@@ -1,0 +1,11 @@
+nombre: { es: "Campo entre dos placas", en: "Field between two plates" }
+tipo: teorema
+definicion:
+  es: "Con densidades $+σ$ y $-σ$, los campos de las dos placas se suman entre ellas y se anulan fuera."
+  en: "With densities $+σ$ and $-σ$, the fields of both plates add up between them and cancel outside."
+formula: "$E = \\dfrac{σ}{ε_0}$"
+alias: { es: ["placas paralelas", "láminas opuestas"], en: ["parallel plates", "opposite sheets"] }
+relacionados: [campo-de-un-plano, campo-uniforme, principio-de-superposicion]
+errores:
+  - es: "Usar $σ/(2 ε_0)$, que es el de una sola."
+    en: "Using $σ/(2 ε_0)$, which is that of a single one."

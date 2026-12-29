@@ -1,0 +1,65 @@
+tipo: campo
+descripcion: 'A la izquierda, una superficie de canto con su vector S paralelo al campo: el flujo es máximo.
+  A la derecha, la superficie está girada y S forma un ángulo θ con el campo: la atraviesan menos líneas|On
+  the left, a surface seen edge-on with its vector S parallel to the field: the flux is largest. On the
+  right, the surface is turned and S makes an angle θ with the field: fewer lines go through it'
+x:
+- -3.4
+- 7.6
+y:
+- -1.9
+- 1.9
+uniforme:
+  angulo: 0
+  region:
+  - -3.3
+  - -1.7
+  - 7.4
+  - 1.7
+  separacion: 0.7
+  nombre: E
+  rotulo:
+  - -3
+  - 1.8
+segmentos:
+- de:
+  - -1
+  - -1.4
+  a:
+  - -1
+  - 1.4
+  clase: barra
+- de:
+  - 5.21
+  - -1.21
+  a:
+  - 3.79
+  - 1.21
+  clase: barra
+vectores:
+- en:
+  - -1
+  - 0
+  v:
+  - 1.6
+  - 0
+  nombre: S
+  color: c
+  lado: s
+- en:
+  - 4.5
+  - 0
+  v:
+  - 1.38
+  - 0.81
+  nombre: S
+  color: c
+  lado: n
+angulos:
+- centro:
+  - 4.5
+  - 0
+  desde: 0
+  hasta: 30.4
+  radio: 1.1
+  nombre: θ

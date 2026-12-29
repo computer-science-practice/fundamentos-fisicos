@@ -1,0 +1,11 @@
+nombre: { es: "Campo de una esfera cargada", en: "Field of a charged sphere" }
+tipo: teorema
+definicion:
+  es: "Por fuera, como si toda la carga estuviera en el centro. Por dentro, cero si es hueca, y proporcional a la distancia al centro si es maciza."
+  en: "Outside, as if all the charge were at the centre. Inside, zero if it is hollow, and proportional to the distance to the centre if it is solid."
+formula: "$r > R: \\; E = \\dfrac{K Q}{r^2} \\qquad \\text{maciza, } r < R: \\; E = \\dfrac{K Q\\,r}{R^3}$ || $r > R: \\; E = \\dfrac{K Q}{r^2} \\qquad \\text{solid, } r < R: \\; E = \\dfrac{K Q\\,r}{R^3}$"
+alias: { es: ["esfera hueca", "esfera maciza", "corteza esférica"], en: ["hollow sphere", "solid sphere", "spherical shell"] }
+relacionados: [ley-de-gauss, campo-de-una-carga-puntual]
+errores:
+  - es: "Medir $r$ desde la superficie: se mide desde el centro."
+    en: "Measuring $r$ from the surface: it is measured from the centre."

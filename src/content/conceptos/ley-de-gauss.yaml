@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Gauss", en: "Gauss's law" }
+tipo: teorema
+definicion:
+  es: "El flujo que sale de una superficie cerrada es la carga que hay dentro, con su signo, dividida entre $ε_0$. La carga de fuera no cuenta."
+  en: "The flux leaving a closed surface is the charge inside it, with its sign, divided by $ε_0$. The charge outside does not count."
+formula: "$\\oint \\vec E \\cdot d\\vec S = \\dfrac{Q_{\\text{dentro}}}{ε_0}$ || $\\oint \\vec E \\cdot d\\vec S = \\dfrac{Q_{\\text{inside}}}{ε_0}$"
+alias: { es: ["teorema de Gauss", "carga encerrada"], en: ["Gauss's theorem", "enclosed charge"] }
+relacionados: [flujo-electrico, superficie-gaussiana, ley-de-coulomb]
+errores:
+  - es: "Contar las cargas que están fuera de la superficie."
+    en: "Counting the charges that are outside the surface."

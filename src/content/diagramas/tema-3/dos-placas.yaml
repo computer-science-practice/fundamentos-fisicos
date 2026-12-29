@@ -1,0 +1,48 @@
+tipo: campo
+descripcion: Dos placas verticales, una positiva a la izquierda y otra negativa a la derecha. Entre ellas
+  hay un campo uniforme hacia la derecha; fuera, no hay campo|Two vertical plates, a positive one on the
+  left and a negative one on the right. Between them there is a uniform field to the right; outside, there
+  is none
+x:
+- -3.6
+- 3.6
+y:
+- -1.8
+- 1.8
+placas:
+- de:
+  - -1.4
+  - -1.5
+  a:
+  - -1.4
+  - 1.5
+  signo: +
+  fuera: -1
+  nombre: +σ
+  lado: n
+- de:
+  - 1.4
+  - -1.5
+  a:
+  - 1.4
+  - 1.5
+  signo: '-'
+  nombre: -σ
+  lado: n
+uniforme:
+  angulo: 0
+  region:
+  - -1.35
+  - -1.4
+  - 1.35
+  - 1.4
+  separacion: 0.7
+textos:
+- en:
+  - -2.7
+  - 0
+  texto: E = 0
+- en:
+  - 2.8
+  - 0
+  texto: E = 0

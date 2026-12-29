@@ -1,0 +1,13 @@
+nombre: { es: "Superficie gaussiana", en: "Gaussian surface" }
+tipo: metodo
+definicion:
+  es: "Superficie cerrada imaginaria que se elige para hallar el campo con la ley de Gauss: en ella el campo es perpendicular y constante, o paralelo."
+  en: "An imaginary closed surface chosen to find the field with Gauss's law: on it the field is perpendicular and constant, or parallel."
+ejemplo:
+  es: "Una esfera para una carga puntual, un cilindro para un hilo y una caja para un plano."
+  en: "A sphere for a point charge, a cylinder for a wire and a box for a plane."
+alias: { es: ["simetría", "calcular el campo con Gauss"], en: ["symmetry", "finding the field with Gauss"] }
+relacionados: [ley-de-gauss, campo-de-una-esfera, campo-de-un-hilo, campo-de-un-plano]
+errores:
+  - es: "Usarla sin simetría: la ley se cumple, pero no se puede despejar el campo."
+    en: "Using it without symmetry: the law holds, but the field cannot be solved for."

@@ -1,0 +1,7 @@
+nombre: { es: "Vector superficie", en: "Surface vector" }
+tipo: definicion
+definicion:
+  es: "Vector perpendicular a una superficie, con su área como módulo. En una superficie cerrada apunta hacia fuera."
+  en: "A vector perpendicular to a surface, with its area as magnitude. On a closed surface it points outwards."
+alias: { es: ["normal", "vector normal", "área"], en: ["normal", "normal vector", "area"] }
+relacionados: [flujo-electrico, vector-unitario]

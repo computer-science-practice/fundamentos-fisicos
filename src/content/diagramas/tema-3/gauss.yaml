@@ -1,0 +1,31 @@
+tipo: campo
+descripcion: Una carga q1 dentro de una superficie cerrada S y otra q2 fuera. Solo la de dentro da flujo|A
+  charge q1 inside a closed surface S and another, q2, outside. Only the one inside gives flux
+x:
+- -2.6
+- 4.6
+y:
+- -2
+- 2
+cargas:
+- en:
+  - 0
+  - 0
+  q: 1
+  nombre: q_1
+  lado: s
+- en:
+  - 3.6
+  - 0
+  q: 1
+  nombre: q_2
+  lado: s
+superficies:
+- centro:
+  - 0
+  - 0
+  radio: 1.5
+  nombre: S
+  rotulo:
+  - -1.4
+  - 1.3

@@ -1,0 +1,10 @@
+nombre: { es: "Flujo en una superficie cerrada", en: "Flux through a closed surface" }
+tipo: regla
+definicion:
+  es: "Es positivo si salen más líneas de las que entran, negativo si entran más y cero si entran tantas como salen."
+  en: "It is positive if more lines leave than enter, negative if more enter and zero if as many enter as leave."
+alias: { es: ["flujo saliente", "flujo entrante", "superficie cerrada"], en: ["outward flux", "inward flux", "closed surface"] }
+relacionados: [flujo-electrico, ley-de-gauss]
+errores:
+  - es: "Creer que, si el flujo es cero, no hay campo: puede entrar tanto como sale."
+    en: "Believing that zero flux means no field: as much may enter as leaves."

@@ -1,0 +1,11 @@
+nombre: { es: "Flujo eléctrico", en: "Electric flux" }
+tipo: definicion
+definicion:
+  es: "Mide cuántas líneas de campo atraviesan una superficie. $θ$ es el ángulo entre el campo y el vector perpendicular a la superficie. Se mide en `N·m²/C`."
+  en: "It measures how many field lines go through a surface. $θ$ is the angle between the field and the vector perpendicular to the surface. It is measured in `N·m²/C`."
+formula: "$Φ = \\vec E \\cdot \\vec S = E\\,S \\cos θ$"
+alias: { es: ["flujo del campo eléctrico", "phi"], en: ["flux of the electric field", "phi"] }
+relacionados: [vector-superficie, ley-de-gauss, lineas-de-campo]
+errores:
+  - es: "Usar el ángulo con la superficie: es el que forma con su perpendicular."
+    en: "Using the angle with the surface: it is the one with its perpendicular."

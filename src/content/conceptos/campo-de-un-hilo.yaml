@@ -1,0 +1,8 @@
+nombre: { es: "Campo de un hilo cargado", en: "Field of a charged wire" }
+tipo: teorema
+definicion:
+  es: "Sale perpendicular al hilo y baja con la distancia, no con su cuadrado. Vale para un hilo mucho más largo que $r$."
+  en: "It leaves at right angles to the wire and falls with distance, not with its square. It holds for a wire much longer than $r$."
+formula: "$E = \\dfrac{λ}{2 \\pi ε_0\\,r} = \\dfrac{2\\ \\text{K} λ}{r}$"
+alias: { es: ["hilo infinito", "línea de carga", "cilindro"], en: ["infinite wire", "line of charge", "cylinder"] }
+relacionados: [ley-de-gauss, densidad-de-carga, campo-de-un-plano]

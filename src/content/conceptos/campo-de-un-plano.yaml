@@ -1,0 +1,8 @@
+nombre: { es: "Campo de un plano cargado", en: "Field of a charged plane" }
+tipo: teorema
+definicion:
+  es: "Uniforme y perpendicular al plano, por los dos lados. No depende de la distancia mientras el plano sea mucho mayor que ella."
+  en: "Uniform and perpendicular to the plane, on both sides. It does not depend on the distance as long as the plane is much larger."
+formula: "$E = \\dfrac{σ}{2 ε_0}$"
+alias: { es: ["plano infinito", "lámina cargada"], en: ["infinite plane", "charged sheet"] }
+relacionados: [ley-de-gauss, campo-entre-placas, densidad-de-carga, campo-uniforme]

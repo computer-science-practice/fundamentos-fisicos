@@ -1,0 +1,191 @@
+---
+title: 'Tema 3. Flujo y ley de Gauss'
+description: 'Flujo del campo eléctrico, ley de Gauss y el campo de esferas, hilos, planos y placas cargadas.'
+sidebar:
+  label: '3. Flujo y ley de Gauss'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Bajo el cristal de una pantalla táctil hay dos láminas muy finas, una frente a otra, con cargas opuestas. ¿Qué campo hay entre ellas? Con lo del tema anterior habría que trocear las dos láminas y sumar los campos de todos los trocitos. La **ley de Gauss** lo resuelve en dos líneas.
+
+## El flujo
+
+<Explica concepto="vector-superficie">
+
+Para decir cómo está orientada una superficie plana se usa un vector **perpendicular** a ella, $\vec S$, cuyo módulo es el **área**. En una superficie cerrada, como la de una caja, apunta siempre **hacia fuera**.
+
+</Explica>
+
+<Explica concepto="flujo-electrico">
+
+El **flujo** mide cuántas líneas de campo atraviesan una superficie. Piensa en una red de pesca en un río: pasa más agua si el río va más deprisa, si la red es más grande y si está bien de frente.
+
+$$
+Φ = \vec E \cdot \vec S = E\,S \cos θ
+$$
+
+$θ$ es el ángulo entre el campo y el **vector superficie**, no con la superficie. Se mide en `N·m²/C`.
+
+<Diagrama nombre="tema-3/flujo" />
+
+- Campo perpendicular a la superficie ($θ = 0^\circ $): flujo máximo, $E\,S$.
+- Campo paralelo a la superficie ($θ = 90^\circ $): flujo cero. Las líneas pasan de largo.
+
+**Ejemplo.** $E = 200\ \text{N}/\text{C}$, una superficie de $0{,}05\ \text{m}^2$ y $θ = 60^\circ $: $Φ = 200\ \text{N}/\text{C} \cdot 0{,}05\ \text{m}^2 \cdot \cos 60^\circ  = 5\ \text{N}\cdot \text{m}^2/\text{C}$.
+
+Si el campo cambia de un punto a otro, o la superficie es curva, se trocea y se suma: $Φ = \displaystyle\int \vec E \cdot d\vec S$.
+
+</Explica>
+
+<Explica concepto="flujo-en-una-superficie-cerrada">
+
+En una **superficie cerrada** (una que separa un dentro de un fuera, como un globo), el signo del flujo dice hacia dónde van las líneas:
+
+- **Positivo**: salen más de las que entran.
+- **Negativo**: entran más de las que salen.
+- **Cero**: entran tantas como salen.
+
+</Explica>
+
+## La ley de Gauss
+
+<Explica concepto="ley-de-gauss">
+
+Las líneas salen de las cargas positivas y llegan a las negativas. Si de una superficie cerrada salen más de las que entran, es que dentro hay carga positiva. La **ley de Gauss** lo dice con números:
+
+$$
+Φ = \oint \vec E \cdot d\vec S = \frac{Q_{\text{dentro}}}{ε_0}
+$$
+
+El círculo de la integral indica que la superficie es cerrada. $Q_{\text{dentro}}$ es la suma, **con su signo**, de las cargas que hay dentro.
+
+<Diagrama nombre="tema-3/gauss" />
+
+- **La carga de fuera no da flujo**: sus líneas entran por un lado y salen por otro. Eso no quiere decir que no cree campo en la superficie: sí lo crea.
+- **La forma y el tamaño de la superficie dan igual**, y también dónde esté la carga dentro.
+
+**Ejemplo.** Dentro de una caja hay $+12\ \text{nC}$ y $-3{,}15\ \text{nC}$. El flujo que sale es $\dfrac{12 \cdot 10^{-9} - 3{,}15 \cdot 10^{-9}}{8{,}85 \cdot 10^{-12}} = 1000$ `N·m²/C`.
+
+</Explica>
+
+De aquí sale la ley de Coulomb. Alrededor de una carga $Q$ se imagina una esfera de radio $r$. El campo vale lo mismo en toda ella y la atraviesa de frente, así que el flujo es $E \cdot 4 \pi r^2$. Igualando a $Q/ε_0$ queda $E = \dfrac{Q}{4 \pi ε_0 r^2}$, que es lo que ya sabíamos.
+
+## Hallar campos con Gauss
+
+<Explica concepto="superficie-gaussiana">
+
+Acabas de ver el método. Sirve cuando hay **simetría**:
+
+1. Mira hacia dónde apunta el campo y de qué distancia depende.
+2. Elige una superficie cerrada imaginaria, la **superficie gaussiana**, en la que el campo la atraviese de frente y valga lo mismo en todas partes, o sea paralelo a ella.
+3. El flujo queda en $E$ por un área. Iguálalo a $Q_{\text{dentro}}/ε_0$ y despeja $E$.
+
+La ley de Gauss es cierta siempre, pero sin simetría no se puede despejar $E$: hay que volver a la integral.
+
+</Explica>
+
+<Explica concepto="campo-de-una-esfera">
+
+Con la carga repartida igual en todas las direcciones, la superficie gaussiana es una **esfera** con el mismo centro, de área $4 \pi r^2$.
+
+**Fuera de la esfera** ($r > R$), dentro de la gaussiana está toda la carga:
+
+$$
+E = K\,\frac{Q}{r^2}
+$$
+
+Es como si toda la carga estuviera en el centro.
+
+**Dentro** depende de cómo esté repartida:
+
+- **Hueca**, con la carga solo en la superficie: no hay carga dentro de la gaussiana, así que $E = 0$.
+- **Maciza**, con la carga repartida por todo el volumen: dentro solo cuenta la fracción $r^3/R^3$ de la carga, y queda $E = K\,\dfrac{Q\,r}{R^3}$. Crece desde el centro hasta la superficie.
+
+<Grafica
+	descripcion="El campo de una esfera cargada según la distancia al centro, en radios. Dentro, crece en línea recta si es maciza y vale cero si es hueca. En la superficie está el máximo, y fuera baja con el cuadrado de la distancia."
+	x={[0, 4]} y={[0, 1.2]} paso={[1, 0.5]}
+	ejes={['r/R', 'E']}
+	curvas={[
+		{ f: 'x', desde: 0, hasta: 1, etiqueta: 'maciza' },
+		{ f: '0', desde: 0, hasta: 1, etiqueta: 'hueca', color: 1 },
+		{ f: '1/x^2', desde: 1, hasta: 4, etiqueta: 'las dos, por fuera', color: 2 },
+	]}
+/>
+
+**Ejemplo.** Una esfera de $R = 10\ \text{cm}$ con $20\ \text{nC}$. A $30\ \text{cm}$ del centro, $E = 9 \cdot 10^9 \cdot \dfrac{2 \cdot 10^{-8}}{0{,}3^2} = 2000$ `N/C`. A $5\ \text{cm}$ del centro: si es hueca, cero; si es maciza, $9 \cdot 10^9 \cdot \dfrac{2 \cdot 10^{-8} \cdot 0{,}05}{0{,}1^3} = 9000$ `N/C`.
+
+</Explica>
+
+<Explica concepto="campo-de-un-hilo">
+
+En un hilo recto y muy largo, con densidad $λ$, el campo sale perpendicular al hilo. La gaussiana es un **cilindro** de radio $r$ y largo $L$ alrededor de él:
+
+- Por las dos tapas no pasa flujo: el campo es paralelo a ellas.
+- Por la pared, $E \cdot 2 \pi r L$.
+- Dentro hay una carga $λ L$.
+
+$$
+E \cdot 2 \pi r L = \frac{λ L}{ε_0} \quad \Longrightarrow \quad E = \frac{λ}{2 \pi ε_0\,r} = \frac{2\ \text{K} λ}{r}
+$$
+
+<Diagrama nombre="tema-3/hilo" />
+
+Baja con la distancia, pero **no con su cuadrado**.
+
+**Ejemplo.** Con $λ = 5\ \text{nC}/\text{m}$, a $3\ \text{cm}$: $E = \dfrac{2 \cdot 9 \cdot 10^9 \cdot 5 \cdot 10^{-9}}{0{,}03} = 3000$ `N/C`.
+
+</Explica>
+
+<Explica concepto="campo-de-un-plano">
+
+En una lámina plana muy grande, con densidad $σ$, el campo sale perpendicular a ella por los dos lados. La gaussiana es una caja que la atraviesa, con dos tapas de área $S$. Solo hay flujo por las tapas, $2 E S$, y dentro hay una carga $σ S$:
+
+$$
+2 E S = \frac{σ S}{ε_0} \quad \Longrightarrow \quad E = \frac{σ}{2 ε_0}
+$$
+
+La distancia no aparece: el campo es **uniforme**, igual de cerca que de lejos (mientras la lámina se vea enorme desde el punto).
+
+**Ejemplo.** Con $σ = 1\ \mu \text{C}/\text{m}^2$: $E = \dfrac{10^{-6}\ \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 56500\ \text{N}/\text{C}$.
+
+</Explica>
+
+<Explica concepto="campo-entre-placas">
+
+Dos láminas grandes con densidades $+σ$ y $-σ$, una frente a otra:
+
+- **Entre ellas** los dos campos van hacia el mismo lado y se suman: $E = \dfrac{σ}{2 ε_0} + \dfrac{σ}{2 ε_0} = \dfrac{σ}{ε_0}$.
+- **Fuera** van en sentidos opuestos y se anulan: $E = 0$.
+
+<Diagrama nombre="tema-3/dos-placas" />
+
+Es el campo uniforme del tema 2, ahora con su valor.
+
+</Explica>
+
+| Carga repartida en | Superficie gaussiana | Campo | Con la distancia |
+|---|---|---|---|
+| Un punto o una esfera (por fuera) | esfera | $\dfrac{K Q}{r^2}$ | baja con $r^2$ |
+| Un hilo largo | cilindro | $\dfrac{2\ \text{K} λ}{r}$ | baja con $r$ |
+| Un plano grande | caja | $\dfrac{σ}{2 ε_0}$ | no cambia |
+
+## El móvil: el campo dentro de la pantalla
+
+Cada punto de la rejilla táctil es como un par de placas diminutas. Si tienen $1\ \text{mm}^2$ y una carga de $1\ \text{pC}$ cada una, $σ = \dfrac{10^{-12}\ \text{C}}{10^{-6}\ \text{m}^2} = 10^{-6}\ \text{C}/\text{m}^2$, y entre ellas (si solo hubiera aire)
+
+$$
+E = \frac{σ}{ε_0} = \frac{10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 1{,}13 \cdot 10^5\ \text{N}/\text{C}
+$$
+
+Cien mil newtons por culombio con una carga de una billonésima de culombio: las cargas están muy juntas. En el tema 5 verás qué cambia cuando acercas el dedo.
+
+## Para practicar
+
+- ¿Qué flujo atraviesa una ventana de $1{,}5\ \text{m}^2$ si un campo de $100\ \text{N}/\text{C}$ forma $30^\circ $ con el **cristal**? Cuidado con el ángulo.
+- Una carga de $5\ \text{nC}$ está en el centro de un cubo. ¿Qué flujo sale en total? ¿Y por cada cara?
+- ¿A qué distancia de un hilo con $λ = 2\ \text{nC}/\text{m}$ vale el campo $600\ \text{N}/\text{C}$?
+- Dos láminas tienen las dos la misma densidad, $+σ$. ¿Qué campo hay entre ellas? ¿Y fuera?
