@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- superficie-gaussiana
+enunciado:
+  es: ¿Qué superficie gaussiana conviene para un hilo recto y muy largo con carga?
+  en: Which Gaussian surface is best for a straight, very long charged wire?
+opciones:
+- texto:
+    es: Un cubo con el hilo en medio
+    en: A cube with the wire in the middle
+  porque:
+    es: En una cara, unos puntos están más cerca que otros.
+    en: On a face, some points are closer than others.
+- texto:
+    es: Una esfera con el centro en el hilo
+    en: A sphere centred on the wire
+  porque:
+    es: Sus puntos están a distintas distancias del hilo.
+    en: Its points are at different distances from the wire.
+- texto:
+    es: Una caja pegada al hilo, sin incluirlo
+    en: A box next to the wire, not including it
+  porque:
+    es: 'No encerraría carga: no diría nada del campo.'
+    en: 'It would enclose no charge: it would say nothing about the field.'
+- texto:
+    es: Un cilindro con el hilo de eje
+    en: A cylinder with the wire as its axis
+  correcta: true
+  porque:
+    es: El campo vale lo mismo en toda la pared.
+    en: The field is the same all over the wall.
+pistas:
+- es: Todos los puntos deben estar a la misma distancia del hilo.
+  en: All points must be at the same distance from the wire.
+explicacion:
+  es: En la pared del [[superficie-gaussiana|cilindro]] el campo es perpendicular y constante, y las tapas
+    no dan flujo.
+  en: On the wall of the [[superficie-gaussiana|cylinder]] the field is perpendicular and constant, and
+    the ends give no flux.

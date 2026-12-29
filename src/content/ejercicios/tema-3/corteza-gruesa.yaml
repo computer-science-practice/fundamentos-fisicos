@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+- ley-de-gauss
+enunciado:
+  es: Una bola hueca de pared gruesa va de $r = a$ a $r = b$, con la carga repartida por la pared. ¿Cómo
+    es el campo al ir desde el centro hacia fuera?
+  en: A hollow ball with a thick wall goes from $r = a$ to $r = b$, with charge spread through the wall.
+    What is the field like going from the centre outwards?
+opciones:
+- texto:
+    es: Cero hasta $a$, crece en la pared y baja desde $b$
+    en: Zero up to $a$, grows in the wall and falls from $b$
+  correcta: true
+  porque:
+    es: En la pared se va encerrando cada vez más carga.
+    en: Within the wall more and more charge is enclosed.
+- texto:
+    es: Crece hasta $a$, constante en la pared y baja desde $b$
+    en: Grows up to $a$, constant in the wall and falls from $b$
+  porque:
+    es: En el hueco no hay carga encerrada.
+    en: There is no enclosed charge in the hollow.
+- texto:
+    es: Cero hasta $b$, y desde ahí baja
+    en: Zero up to $b$, and falls from there
+  porque:
+    es: Dentro de la pared ya hay carga encerrada.
+    en: Inside the wall there is already enclosed charge.
+- texto:
+    es: Baja desde el centro hasta $b$ y después es cero
+    en: Falls from the centre to $b$ and is then zero
+  porque:
+    es: Fuera la carga encerrada es toda.
+    en: Outside, all the charge is enclosed.
+pistas:
+- es: 'Haz tres gaussianas: en el hueco, en la pared y fuera.'
+  en: 'Draw three Gaussian surfaces: in the hollow, in the wall and outside.'
+- es: ¿Cuánta carga encierra cada una?
+  en: How much charge does each enclose?
+explicacion:
+  es: En el hueco no se encierra nada; en la pared, cada vez más, y fuera, toda, así que baja como $K
+    Q/r^2$ ([[ley-de-gauss|ley de Gauss]]).
+  en: In the hollow nothing is enclosed; in the wall, more and more, and outside, all of it, so it falls
+    as $K Q/r^2$ ([[ley-de-gauss|Gauss's law]]).

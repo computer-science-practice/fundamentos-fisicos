@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-plano
+enunciado:
+  es: El campo de una lámina grande es $σ/(2ε_0)$ a cualquier distancia. ¿Cuándo deja de valer esa fórmula?
+  en: The field of a large sheet is $σ/(2ε_0)$ at any distance. When does that formula stop working?
+opciones:
+- texto:
+    es: Cuando el punto está demasiado cerca de la lámina
+    en: When the point is too close to the sheet
+  porque:
+    es: Cerca es donde mejor funciona.
+    en: Close up is where it works best.
+- texto:
+    es: Cuando la distancia ya no es pequeña comparada con la lámina
+    en: When the distance is no longer small compared with the sheet
+  correcta: true
+  porque:
+    es: Desde muy lejos, la lámina parece un punto.
+    en: From very far away, the sheet looks like a point.
+- texto:
+    es: Cuando la densidad de carga de la lámina es demasiado grande
+    en: When the charge density of the sheet is too large
+  porque:
+    es: La fórmula vale para cualquier densidad.
+    en: The formula works for any density.
+- texto:
+    es: Cuando la carga de la lámina es negativa
+    en: When the charge of the sheet is negative
+  porque:
+    es: Solo cambia el sentido.
+    en: Only the way it points changes.
+pistas:
+- es: La fórmula supone una lámina infinita.
+  en: The formula assumes an infinite sheet.
+- es: ¿Desde dónde parece infinita una lámina de verdad?
+  en: From where does a real sheet look infinite?
+explicacion:
+  es: Solo parece infinita si se mira desde muy cerca y lejos de los bordes ([[campo-de-un-plano|campo
+    de un plano]]).
+  en: It only looks infinite when seen from very close and far from its edges ([[campo-de-un-plano|field
+    of a plane]]).

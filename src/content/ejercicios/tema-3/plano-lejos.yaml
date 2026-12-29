@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-plano
+enunciado:
+  es: A $1\ \text{cm}$ de una lámina cargada enorme el campo vale $500\ \text{N}/\text{C}$. ¿Cuánto vale
+    a $2\ \text{cm}$?
+  en: At $1\ \text{cm}$ from a huge charged sheet the field is $500\ \text{N}/\text{C}$. What is it at
+    $2\ \text{cm}$?
+respuesta: 500 N/C
+pistas:
+- es: ¿Aparece la distancia en la fórmula del plano?
+  en: Does the distance appear in the formula for a plane?
+explicacion:
+  es: 'El mismo: el campo de un [[campo-de-un-plano|plano grande]] no depende de la distancia.'
+  en: 'The same: the field of a [[campo-de-un-plano|large plane]] does not depend on the distance.'

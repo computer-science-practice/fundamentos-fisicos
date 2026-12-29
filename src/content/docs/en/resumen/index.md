@@ -15,7 +15,7 @@ A condensed version of each topic, for revision.
 ## Electricity
 
 2. [Charge, force and electric field](tema-2/)
-3. Flux and Gauss's law
+3. [Flux and Gauss's law](tema-3/)
 4. Electric energy and potential
 5. Conductors, dielectrics and capacitors
 

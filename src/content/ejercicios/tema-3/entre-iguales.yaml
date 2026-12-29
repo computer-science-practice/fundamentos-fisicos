@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-entre-placas
+enunciado:
+  es: Dos láminas grandes y paralelas tienen la misma densidad, $+σ$. ¿Qué campo hay entre ellas?
+  en: Two large parallel sheets have the same density, $+σ$. What is the field between them?
+opciones:
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Cada una empuja en sentido contrario, con lo mismo.
+    en: Each pushes the opposite way, equally.
+- texto:
+    es: El valor $σ/ε_0$
+    en: The value $σ/ε_0$
+  porque:
+    es: Eso pasa con densidades opuestas.
+    en: That happens with opposite densities.
+- texto:
+    es: El valor $2 σ/ε_0$
+    en: The value $2 σ/ε_0$
+  porque:
+    es: Ni sumando los dos se llega a eso.
+    en: Not even adding both gives that.
+- texto:
+    es: El valor $σ/(2 ε_0)$
+    en: The value $σ/(2 ε_0)$
+  porque:
+    es: Ese es el de una sola.
+    en: That is the one of a single sheet.
+pistas:
+- es: Dibuja el campo de cada una en medio.
+  en: Draw the field of each one in the middle.
+- es: El campo se aleja de las láminas positivas.
+  en: The field points away from positive sheets.
+explicacion:
+  es: 'En medio, uno va hacia la derecha y otro hacia la izquierda, los dos de $σ/(2ε_0)$: se anulan.
+    Fuera es donde se suman ([[campo-entre-placas|campo entre placas]]).'
+  en: 'In the middle, one points right and the other left, both $σ/(2ε_0)$: they cancel. It is outside
+    that they add up ([[campo-entre-placas|field between plates]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-en-una-superficie-cerrada
+enunciado:
+  es: Dentro de una caja cerrada solo hay un electrón. ¿Cómo es el flujo?
+  en: Inside a closed box there is only one electron. What is the flux like?
+opciones:
+- texto:
+    es: Depende de la forma de la caja
+    en: It depends on the shape of the box
+  porque:
+    es: La forma no cambia el flujo.
+    en: The shape does not change the flux.
+- texto:
+    es: Cero
+    en: Zero
+  porque:
+    es: Sería cero si no hubiera carga, o se compensara.
+    en: It would be zero if there were no charge, or if it cancelled out.
+- texto:
+    es: Negativo
+    en: Negative
+  correcta: true
+  porque:
+    es: Las líneas entran para llegar a la carga negativa.
+    en: The lines come in to reach the negative charge.
+- texto:
+    es: Positivo
+    en: Positive
+  porque:
+    es: Las líneas saldrían de una carga positiva.
+    en: Lines would leave a positive charge.
+pistas:
+- es: ¿Las líneas salen de una carga negativa o llegan a ella?
+  en: Do lines leave a negative charge or arrive at it?
+explicacion:
+  es: Las líneas llegan a las cargas negativas, así que entran en la caja ([[flujo-en-una-superficie-cerrada|superficie
+    cerrada]]).
+  en: Lines arrive at negative charges, so they go into the box ([[flujo-en-una-superficie-cerrada|closed
+    surface]]).

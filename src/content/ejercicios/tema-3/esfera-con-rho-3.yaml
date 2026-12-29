@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+- densidad-de-carga
+enunciado:
+  es: Una esfera maciza de $10\ \text{cm}$ de radio tiene una densidad de carga $ρ = 8\ \mu \text{C}/\text{m}^3$.
+    ¿Qué campo hay a $3\ \text{cm}$ de su centro? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+  en: A solid sphere of radius $10\ \text{cm}$ has a charge density $ρ = 8\ \mu \text{C}/\text{m}^3$.
+    What is the field $3\ \text{cm}$ from its centre? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+respuesta: 9040 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+tolerancia: 0.015
+pistas:
+- es: Pon una gaussiana de radio $r$. ¿Cuánta carga encierra?
+  en: Place a Gaussian surface of radius $r$. How much charge does it enclose?
+- es: Encierra $ρ \cdot \frac{4}{3} \pi r^3$, y el flujo es $E \cdot 4 \pi r^2$.
+  en: It encloses $ρ \cdot \frac{4}{3} \pi r^3$, and the flux is $E \cdot 4 \pi r^2$.
+explicacion:
+  es: $E \cdot 4 \pi r^2 = \dfrac{ρ \cdot \frac{4}{3} \pi r^3}{ε_0}$, así que $E = \dfrac{ρ\,r}{3 ε_0}
+    = \dfrac{8 \cdot 10^{-6}\ \text{C}/\text{m}^3 \cdot 0{,}03\ \text{m}}{3 \cdot 8{,}85 \cdot 10^{-12}\
+    \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 9040\ \text{N}/\text{C}$. El radio de la esfera no
+    hace falta ([[ley-de-gauss|ley de Gauss]]).
+  en: $E \cdot 4 \pi r^2 = \dfrac{ρ \cdot \frac{4}{3} \pi r^3}{ε_0}$, so $E = \dfrac{ρ\,r}{3 ε_0} = \dfrac{8
+    \cdot 10^{-6}\ \text{C}/\text{m}^3 \cdot 0{,}03\ \text{m}}{3 \cdot 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} \approx 9040\ \text{N}/\text{C}$. The radius of the sphere is not needed ([[ley-de-gauss|Gauss's
+    law]]).

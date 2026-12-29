@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- flujo-en-una-superficie-cerrada
+enunciado:
+  es: ¿A cuál de estas superficies se le puede aplicar la ley de Gauss?
+  en: To which of these surfaces can Gauss's law be applied?
+opciones:
+- texto:
+    es: A la de una hoja de papel
+    en: That of a sheet of paper
+  porque:
+    es: No encierra nada.
+    en: It encloses nothing.
+- texto:
+    es: A la de un tubo sin tapones
+    en: That of a tube without plugs
+  porque:
+    es: Está abierto por los dos lados.
+    en: It is open at both ends.
+- texto:
+    es: A la de un vaso sin tapa
+    en: That of a glass without a lid
+  porque:
+    es: Está abierta por arriba.
+    en: It is open at the top.
+- texto:
+    es: A la de un globo hinchado y atado
+    en: That of a tied, inflated balloon
+  correcta: true
+  porque:
+    es: Separa un dentro de un fuera.
+    en: It separates an inside from an outside.
+pistas:
+- es: Hace falta poder decir qué carga está "dentro".
+  en: You need to be able to say which charge is "inside".
+- es: Busca la que no tiene ninguna abertura.
+  en: Look for the one with no opening.
+explicacion:
+  es: La ley habla de la carga encerrada, y solo una [[flujo-en-una-superficie-cerrada|superficie cerrada]]
+    encierra algo.
+  en: The law speaks of enclosed charge, and only a [[flujo-en-una-superficie-cerrada|closed surface]]
+    encloses something.

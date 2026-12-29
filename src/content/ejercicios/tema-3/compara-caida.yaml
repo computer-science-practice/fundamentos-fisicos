@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-un-hilo
+- campo-de-una-esfera
+enunciado:
+  es: Al duplicar la distancia a un hilo largo cargado, ¿qué le pasa al campo?
+  en: On doubling the distance to a long charged wire, what happens to the field?
+opciones:
+- texto:
+    es: No cambia
+    en: It does not change
+  porque:
+    es: Eso pasa con un plano.
+    en: That happens with a plane.
+- texto:
+    es: Se queda en la mitad
+    en: It is halved
+  correcta: true
+  porque:
+    es: Baja con $r$.
+    en: It falls with $r$.
+- texto:
+    es: Se queda en la cuarta parte
+    en: It becomes a quarter
+  porque:
+    es: Eso pasa con una carga puntual.
+    en: That happens with a point charge.
+- texto:
+    es: Se duplica
+    en: It doubles
+  porque:
+    es: Al alejarse, el campo baja.
+    en: Moving away, the field falls.
+pistas:
+- es: $E = 2\ \text{K} λ / r$.
+  en: $E = 2\ \text{K} λ / r$.
+explicacion:
+  es: En $E = 2\ \text{K} λ / r$ la distancia no está al cuadrado ([[campo-de-un-hilo|campo de un hilo]]).
+  en: In $E = 2\ \text{K} λ / r$ the distance is not squared ([[campo-de-un-hilo|field of a wire]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Una carga está en el centro de una esfera imaginaria. Se duplica el radio de la esfera. ¿Qué le
+    pasa al flujo?
+  en: A charge is at the centre of an imaginary sphere. The radius of the sphere is doubled. What happens
+    to the flux?
+opciones:
+- texto:
+    es: No cambia
+    en: It does not change
+  correcta: true
+  porque:
+    es: Dentro sigue la misma carga.
+    en: The same charge is still inside.
+- texto:
+    es: Se divide entre 4
+    en: It is divided by 4
+  porque:
+    es: El campo sí, pero el área se multiplica por 4.
+    en: The field is, but the area is multiplied by 4.
+- texto:
+    es: Se multiplica por 4
+    en: It is multiplied by 4
+  porque:
+    es: El área sí, pero el campo se divide entre 4.
+    en: The area is, but the field is divided by 4.
+- texto:
+    es: Se duplica
+    en: It doubles
+  porque:
+    es: El radio no aparece en la ley de Gauss.
+    en: The radius does not appear in Gauss's law.
+pistas:
+- es: ¿De qué depende el flujo en la ley de Gauss?
+  en: What does the flux depend on in Gauss's law?
+explicacion:
+  es: $Φ = Q_{\text{dentro}}/ε_0$, y la carga de dentro es la misma ([[ley-de-gauss|ley de Gauss]]).
+  en: $Φ = Q_{\text{inside}}/ε_0$, and the charge inside is the same ([[ley-de-gauss|Gauss's law]]).

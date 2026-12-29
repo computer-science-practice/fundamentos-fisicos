@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Dentro de una superficie cerrada hay cargas de $3\ \text{nC}$, $-5\ \text{nC}$ y $6\ \text{nC}$,
+    y fuera, muy cerca, otra de $4\ \text{nC}$. ¿Qué flujo sale de la superficie? ($ε_0 = 8{,}85 \cdot
+    10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: Inside a closed surface there are charges of $3\ \text{nC}$, $-5\ \text{nC}$ and $6\ \text{nC}$,
+    and outside, very close, another of $4\ \text{nC}$. What flux leaves the surface? ($ε_0 = 8{,}85 \cdot
+    10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 452 N·m²/C
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: ¿Qué cargas cuentan?
+  en: Which charges count?
+- es: Suma las de dentro con su signo y divide entre $ε_0$.
+  en: Add those inside with their signs and divide by $ε_0$.
+explicacion:
+  es: La de fuera no cuenta. Dentro hay $4\ \text{nC}$, así que $Φ = \dfrac{4 \cdot 10^{-9}\ \text{C}}{8{,}85
+    \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 452\ \text{N}\cdot \text{m}^2/\text{C}$
+    ([[ley-de-gauss|ley de Gauss]]).
+  en: The one outside does not count. Inside there are $4\ \text{nC}$, so $Φ = \dfrac{4 \cdot 10^{-9}\
+    \text{C}}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx 452\ \text{N}\cdot
+    \text{m}^2/\text{C}$ ([[ley-de-gauss|Gauss's law]]).

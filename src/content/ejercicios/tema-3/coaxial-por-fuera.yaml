@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-gauss
+- campo-de-un-hilo
+enunciado:
+  es: En un cable coaxial, el hilo tiene densidad $+λ$ y el tubo de alrededor, $-λ$. ¿Qué campo hay **fuera**
+    del cable?
+  en: In a coaxial cable, the wire has density $+λ$ and the tube around it, $-λ$. What is the field **outside**
+    the cable?
+opciones:
+- texto:
+    es: 'El del hilo: el tubo no cambia nada'
+    en: 'That of the wire: the tube changes nothing'
+  porque:
+    es: El tubo también queda encerrado.
+    en: The tube is enclosed too.
+- texto:
+    es: 'El del tubo: tapa el del hilo'
+    en: 'That of the tube: it hides that of the wire'
+  porque:
+    es: Los dos cuentan, y se compensan.
+    en: Both count, and they cancel.
+- texto:
+    es: El doble que el del hilo solo
+    en: Twice that of the wire alone
+  porque:
+    es: Las densidades tienen signos opuestos.
+    en: The densities have opposite signs.
+- texto:
+    es: 'Cero: no molesta a los cables vecinos'
+    en: 'Zero: it does not disturb nearby cables'
+  correcta: true
+  porque:
+    es: La carga encerrada es $λL - λL = 0$.
+    en: The enclosed charge is $λL - λL = 0$.
+pistas:
+- es: Dibuja un cilindro que rodee todo el cable.
+  en: Draw a cylinder around the whole cable.
+- es: Suma las dos cargas encerradas.
+  en: Add the two enclosed charges.
+explicacion:
+  es: La gaussiana de fuera encierra carga total cero, y por simetría el campo es cero ([[ley-de-gauss|ley
+    de Gauss]]).
+  en: The outer Gaussian surface encloses zero total charge, and by symmetry the field is zero ([[ley-de-gauss|Gauss's
+    law]]).

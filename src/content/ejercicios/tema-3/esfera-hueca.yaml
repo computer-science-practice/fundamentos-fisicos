@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: Una esfera hueca tiene toda su carga en la superficie. ¿Qué campo crea esa carga en el interior?
+  en: A hollow sphere has all its charge on the surface. What field does that charge create inside?
+opciones:
+- texto:
+    es: Cada vez mayor hacia el centro
+    en: Larger and larger towards the centre
+  porque:
+    es: Eso pasaría con una carga puntual en el centro.
+    en: That would happen with a point charge at the centre.
+- texto:
+    es: Cero en todos los puntos
+    en: Zero at every point
+  correcta: true
+  porque:
+    es: Una esfera gaussiana interior no encierra nada.
+    en: An inner Gaussian sphere encloses nothing.
+- texto:
+    es: Cero solo en el centro
+    en: Zero only at the centre
+  porque:
+    es: Es cero en cualquier punto de dentro.
+    en: It is zero at any point inside.
+- texto:
+    es: El mismo que en la superficie
+    en: The same as at the surface
+  porque:
+    es: Al entrar, el campo cae a cero de golpe.
+    en: On going in, the field drops to zero at once.
+pistas:
+- es: ¿Cuánta carga hay dentro de una esfera un poco más pequeña?
+  en: How much charge is inside a slightly smaller sphere?
+explicacion:
+  es: Dentro de cualquier esfera más pequeña no hay carga, y por simetría $E = 0$ ([[campo-de-una-esfera|campo
+    de una esfera]]).
+  en: Inside any smaller sphere there is no charge, and by symmetry $E = 0$ ([[campo-de-una-esfera|field
+    of a sphere]]).

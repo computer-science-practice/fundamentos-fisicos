@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- flujo-electrico
+enunciado:
+  es: ¿Por qué el flujo se mide en `N·m²/C`?
+  en: Why is flux measured in `N·m²/C`?
+opciones:
+- texto:
+    es: Porque es un campo por un área
+    en: Because it is a field times an area
+  correcta: true
+  porque:
+    es: '`N/C` por `m²`.'
+    en: '`N/C` times `m²`.'
+- texto:
+    es: Porque es una fuerza por un área
+    en: Because it is a force times an area
+  porque:
+    es: Faltaría dividir entre culombios.
+    en: You would still need to divide by coulombs.
+- texto:
+    es: Porque es un campo entre un área
+    en: Because it is a field divided by an area
+  porque:
+    es: Saldría `N/(C·m²)`.
+    en: That would give `N/(C·m²)`.
+- texto:
+    es: Porque es una carga por un área
+    en: Because it is a charge times an area
+  porque:
+    es: Saldría `C·m²`.
+    en: That would give `C·m²`.
+pistas:
+- es: Escribe las unidades de los dos factores.
+  en: Write the units of both factors.
+- es: El coseno no tiene unidades.
+  en: The cosine has no units.
+explicacion:
+  es: '$Φ = E\,S \cos θ$: `N/C` por `m²` ([[flujo-electrico|flujo]]).'
+  en: '$Φ = E\,S \cos θ$: `N/C` times `m²` ([[flujo-electrico|flux]]).'

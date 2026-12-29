@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Dentro de una superficie cerrada hay una carga de $4{,}425\ \text{nC}$. ¿Qué flujo sale de ella?
+    ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: Inside a closed surface there is a charge of $4{,}425\ \text{nC}$. What flux leaves it? ($ε_0 =
+    8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 500 N·m²/C
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: No hace falta saber qué forma tiene la superficie.
+  en: You do not need to know the shape of the surface.
+explicacion:
+  es: $Φ = \dfrac{Q}{ε_0} = \dfrac{4{,}425 \cdot 10^{-9}\ \text{C}}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 500\ \text{N}\cdot \text{m}^2/\text{C}$ ([[ley-de-gauss|ley de Gauss]]).
+  en: $Φ = \dfrac{Q}{ε_0} = \dfrac{4{,}425 \cdot 10^{-9}\ \text{C}}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 500\ \text{N}\cdot \text{m}^2/\text{C}$ ([[ley-de-gauss|Gauss's law]]).

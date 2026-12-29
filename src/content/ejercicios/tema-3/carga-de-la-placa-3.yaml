@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-entre-placas
+- densidad-de-carga
+enunciado:
+  es: Entre dos placas cuadradas de $5\ \text{cm}$ de lado, muy juntas y con cargas opuestas, hay un campo
+    de $10^{6}\ \text{N}/\text{C}$. ¿Qué carga tiene la positiva? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+  en: Between two square plates with sides of $5\ \text{cm}$, very close and with opposite charges, there
+    is a field of $10^{6}\ \text{N}/\text{C}$. What is the charge of the positive one? ($ε_0 = 8{,}85
+    \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 22,1 nC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: 'Halla primero la densidad: $σ = ε_0\,E$.'
+  en: 'First find the density: $σ = ε_0\,E$.'
+- es: Multiplica por el área de la placa.
+  en: Multiply by the area of the plate.
+explicacion:
+  es: '$σ = ε_0 E = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2) \cdot 10^{6}\ \text{N}/\text{C}
+    = 8{,}85 \cdot 10^{-6}\ \text{C}/\text{m}^2$, y la placa mide $0{,}0025\ \text{m}^2$: $Q = σ S \approx
+    22{,}1\ \text{nC}$ ([[campo-entre-placas|campo entre placas]]).'
+  en: '$σ = ε_0 E = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2) \cdot 10^{6}\ \text{N}/\text{C}
+    = 8{,}85 \cdot 10^{-6}\ \text{C}/\text{m}^2$, and the plate measures $0{,}0025\ \text{m}^2$: $Q =
+    σ S \approx 22{,}1\ \text{nC}$ ([[campo-entre-placas|field between plates]]).'

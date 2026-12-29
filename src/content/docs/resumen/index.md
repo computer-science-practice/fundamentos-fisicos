@@ -15,7 +15,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Electricidad
 
 2. [Carga, fuerza y campo eléctrico](tema-2/)
-3. Flujo y ley de Gauss
+3. [Flujo y ley de Gauss](tema-3/)
 4. Energía y potencial eléctrico
 5. Conductores, dieléctricos y condensadores
 

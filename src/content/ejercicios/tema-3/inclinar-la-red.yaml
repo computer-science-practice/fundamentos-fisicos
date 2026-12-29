@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-electrico
+enunciado:
+  es: Una superficie está de frente a un campo uniforme y se gira hasta que el flujo queda en la mitad.
+    ¿Cuánto se ha girado?
+  en: A surface faces a uniform field and is turned until the flux is halved. How much has it been turned?
+respuesta: 60°
+pistas:
+- es: Al principio $θ = 0^\circ $.
+  en: At the start $θ = 0^\circ $.
+- es: Busca el ángulo cuyo coseno vale $\frac{1}{2}$.
+  en: Find the angle whose cosine is $\frac{1}{2}$.
+explicacion:
+  es: $\cos θ = \frac{1}{2}$, así que $θ = 60^\circ $. A $45^\circ $ el flujo todavía es el $70{,}7$ por
+    ciento del máximo ([[flujo-electrico|flujo]]).
+  en: $\cos θ = \frac{1}{2}$, so $θ = 60^\circ $. At $45^\circ $ the flux is still $70{,}7$ per cent of
+    the maximum ([[flujo-electrico|flux]]).

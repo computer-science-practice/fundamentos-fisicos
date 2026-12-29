@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: Una esfera maciza de $10\ \text{cm}$ de radio tiene $6\ \text{nC}$ repartidos por todo su volumen.
+    ¿Qué campo hay a $2\ \text{cm}$ del centro? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A solid sphere of radius $10\ \text{cm}$ has $6\ \text{nC}$ spread through its volume. What is the
+    field $2\ \text{cm}$ from the centre? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 1080 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: 'El punto está dentro: no cuenta toda la carga.'
+  en: 'The point is inside: not all the charge counts.'
+- es: Solo cuenta la parte $r^3/R^3$ de la carga.
+  en: Only the part $r^3/R^3$ of the charge counts.
+explicacion:
+  es: $E = \dfrac{K Q\,r}{R^3} = \dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot 6 \cdot
+    10^{-9}\ \text{C} \cdot 0{,}02\ \text{m}}{(0{,}1\ \text{m})^3} = 1080\ \text{N}/\text{C}$ ([[campo-de-una-esfera|campo
+    de una esfera]]).
+  en: $E = \dfrac{K Q\,r}{R^3} = \dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot 6 \cdot
+    10^{-9}\ \text{C} \cdot 0{,}02\ \text{m}}{(0{,}1\ \text{m})^3} = 1080\ \text{N}/\text{C}$ ([[campo-de-una-esfera|field
+    of a sphere]]).

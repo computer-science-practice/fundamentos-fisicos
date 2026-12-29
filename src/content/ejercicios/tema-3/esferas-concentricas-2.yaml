@@ -1,0 +1,65 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+- ley-de-gauss
+enunciado:
+  es: Dos esferas huecas con el mismo centro tienen radios $5\ \text{cm}$ y $10\ \text{cm}$. La pequeña
+    tiene $5\ \text{nC}$ y la grande, $3\ \text{nC}$. ¿Cuánto vale el campo a $20\ \text{cm}$ del centro?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two hollow spheres with the same centre have radii $5\ \text{cm}$ and $10\ \text{cm}$. The small
+    one has $5\ \text{nC}$ and the large one, $3\ \text{nC}$. What is the magnitude of the field $20\
+    \text{cm}$ from the centre? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: 'Dos circunferencias con el mismo centro: una esfera pequeña dentro de otra grande|Two
+      circles with the same centre: a small sphere inside a large one'
+    x:
+    - -2.2
+    - 2.2
+    y:
+    - -2
+    - 2
+    circulos:
+    - centro:
+      - 0
+      - 0
+      radio: 0.8
+    - centro:
+      - 0
+      - 0
+      radio: 1.7
+    vectores:
+    - en:
+      - 0
+      - 0
+      v:
+      - 0.8
+      - 0
+      nombre: R_1
+      color: gris
+      lado: s
+    - en:
+      - 0
+      - 0
+      v:
+      - -1.2
+      - 1.2
+      nombre: R_2
+      color: gris
+      lado: 'no'
+respuesta: 1800 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Dibuja una esfera gaussiana que pase por el punto. ¿Qué cargas encierra?
+  en: Draw a Gaussian sphere through the point. Which charges does it enclose?
+- es: El punto está fuera de las dos.
+  en: The point is outside both.
+explicacion:
+  es: 'Está fuera de las dos: encierra $8\ \text{nC}$. $E = 9 \cdot 10^9 \cdot \dfrac{8 \cdot 10^{-9}}{0{,}2^2}
+    = 1800$ `N/C`, hacia fuera ([[campo-de-una-esfera|campo de una esfera]]).'
+  en: 'It is outside both: it encloses $8\ \text{nC}$. $E = 9 \cdot 10^9 \cdot \dfrac{8 \cdot 10^{-9}}{0{,}2^2}
+    = 1800$ `N/C`, pointing outwards ([[campo-de-una-esfera|field of a sphere]]).'

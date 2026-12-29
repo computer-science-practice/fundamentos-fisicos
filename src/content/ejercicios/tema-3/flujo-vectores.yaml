@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-electrico
+- producto-escalar
+enunciado:
+  es: Un campo $\vec E = (200; 0; 100) N/C$ atraviesa una superficie con $\vec S = (0{,}1; 0{,}3; 0{,}2)
+    m²$. ¿Cuánto vale el flujo?
+  en: A field $\vec E = (200; 0; 100) N/C$ goes through a surface with $\vec S = (0{,}1; 0{,}3; 0{,}2)
+    m²$. What is the flux?
+respuesta: 40 N·m²/C
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: El flujo es un producto escalar.
+  en: Flux is a dot product.
+- es: Multiplica componente a componente y suma.
+  en: Multiply component by component and add.
+explicacion:
+  es: $Φ = \vec E \cdot \vec S = 200 \cdot 0{,}1 + 0 \cdot 0{,}3 + 100 \cdot 0{,}2 = 40$, en `N·m²/C`
+    ([[producto-escalar|producto escalar]]).
+  en: $Φ = \vec E \cdot \vec S = 200 \cdot 0{,}1 + 0 \cdot 0{,}3 + 100 \cdot 0{,}2 = 40$, in `N·m²/C`
+    ([[producto-escalar|dot product]]).

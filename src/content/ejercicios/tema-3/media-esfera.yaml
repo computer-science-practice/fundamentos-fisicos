@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-electrico
+enunciado:
+  es: Una carga de $8{,}85\ \text{nC}$ está en el centro de una esfera. ¿Qué flujo atraviesa la mitad
+    de arriba? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: A charge of $8{,}85\ \text{nC}$ is at the centre of a sphere. What flux goes through the top half?
+    ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 500 N·m²/C
+pistas:
+- es: ¿Cuánto sale por la esfera entera?
+  en: How much leaves the whole sphere?
+- es: Por simetría, las dos mitades reciben lo mismo.
+  en: By symmetry, both halves get the same.
+explicacion:
+  es: En total sale $\dfrac{8{,}85 \cdot 10^{-9}\ \text{C}}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 1000\ \text{N}\cdot \text{m}^2/\text{C}$, y por la mitad de la esfera, la mitad ([[flujo-electrico|flujo]]).
+  en: In total $\dfrac{8{,}85 \cdot 10^{-9}\ \text{C}}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 1000\ \text{N}\cdot \text{m}^2/\text{C}$ leaves, and half of it through half of the
+    sphere ([[flujo-electrico|flux]]).

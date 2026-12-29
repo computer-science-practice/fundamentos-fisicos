@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- superficie-gaussiana
+- campo-de-un-hilo
+enunciado:
+  es: Alguien halla el campo de un hilo con $E \cdot \pi r^2\ \text{L} = λ L/ε_0$. ¿Qué ha hecho mal?
+  en: Someone finds the field of a wire using $E \cdot \pi r^2\ \text{L} = λ L/ε_0$. What is wrong?
+opciones:
+- texto:
+    es: 'Ha elegido mal la forma: tenía que ser una esfera'
+    en: 'They chose the wrong shape: it had to be a sphere'
+  porque:
+    es: El cilindro es la buena.
+    en: The cylinder is the right one.
+- texto:
+    es: Ha puesto el volumen del cilindro en vez del área de la pared
+    en: They used the volume of the cylinder instead of the area of its wall
+  correcta: true
+  porque:
+    es: 'El flujo es campo por área: $2 \pi r L$.'
+    en: 'Flux is field times area: $2 \pi r L$.'
+- texto:
+    es: Ha puesto mal la carga encerrada, que es $λ/L$
+    en: They got the enclosed charge wrong; it is $λ/L$
+  porque:
+    es: La carga es densidad por longitud, $λ L$.
+    en: Charge is density times length, $λ L$.
+- texto:
+    es: Ha olvidado sumar el flujo de las dos tapas
+    en: They forgot to add the flux through the two ends
+  porque:
+    es: Por las tapas no pasa flujo.
+    en: No flux goes through the ends.
+pistas:
+- es: Mira las unidades de $E \cdot \pi r^2\ \text{L}$.
+  en: Look at the units of $E \cdot \pi r^2\ \text{L}$.
+- es: ¿Un flujo es un campo por un área o por un volumen?
+  en: Is a flux a field times an area or times a volume?
+explicacion:
+  es: $\pi r^2\ \text{L}$ son metros cúbicos. El área de la pared es $2 \pi r L$, y así sale $E = λ/(2
+    \pi ε_0 r)$ ([[campo-de-un-hilo|campo de un hilo]]).
+  en: $\pi r^2\ \text{L}$ is in cubic metres. The area of the wall is $2 \pi r L$, which gives $E = λ/(2
+    \pi ε_0 r)$ ([[campo-de-un-hilo|field of a wire]]).

@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-hilo
+- ley-de-gauss
+enunciado:
+  es: Un cable coaxial tiene un hilo con densidad $+4\ \text{nC}/\text{m}$ y, alrededor, un tubo fino
+    de $5\ \text{mm}$ de radio con $-4\ \text{nC}/\text{m}$. ¿Qué campo hay a $2\ \text{mm}$ del eje?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A coaxial cable has a wire with density $+4\ \text{nC}/\text{m}$ and, around it, a thin tube of
+    radius $5\ \text{mm}$ with $-4\ \text{nC}/\text{m}$. What is the field $2\ \text{mm}$ from the axis?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 36000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: ¿Encierra el tubo una gaussiana de $2\ \text{mm}$ de radio?
+  en: Does a Gaussian surface of radius $2\ \text{mm}$ enclose the tube?
+- es: Entre el hilo y el tubo solo cuenta el hilo.
+  en: Between the wire and the tube only the wire counts.
+explicacion:
+  es: 'Un cilindro de $2\ \text{mm}$ solo encierra el hilo: $E = \dfrac{2 \cdot 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2 \cdot 4 \cdot 10^{-9}\ \text{C}/\text{m}}{2 \cdot 10^{-3}\ \text{m}} = 36000\
+    \text{N}/\text{C}$ ([[campo-de-un-hilo|campo de un hilo]]).'
+  en: 'A $2\ \text{mm}$ cylinder only encloses the wire: $E = \dfrac{2 \cdot 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2 \cdot 4 \cdot 10^{-9}\ \text{C}/\text{m}}{2 \cdot 10^{-3}\ \text{m}} = 36000\
+    \text{N}/\text{C}$ ([[campo-de-un-hilo|field of a wire]]).'

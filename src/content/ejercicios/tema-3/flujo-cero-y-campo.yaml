@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: El flujo total en una superficie cerrada es cero. ¿Qué se puede asegurar?
+  en: The total flux through a closed surface is zero. What is certain?
+opciones:
+- texto:
+    es: Que dentro no hay ninguna carga
+    en: That there is no charge inside
+  porque:
+    es: Puede haber cargas que se compensan.
+    en: There may be charges that cancel out.
+- texto:
+    es: Que la carga total de dentro es cero
+    en: That the total charge inside is zero
+  correcta: true
+  porque:
+    es: Es justo lo que dice la ley de Gauss.
+    en: That is precisely what Gauss's law says.
+- texto:
+    es: Que el campo es cero en la superficie
+    en: That the field is zero on the surface
+  porque:
+    es: Puede entrar tanto como sale.
+    en: As much may enter as leaves.
+- texto:
+    es: Que fuera no hay ninguna carga
+    en: That there is no charge outside
+  porque:
+    es: Las de fuera nunca cambian el flujo total.
+    en: Those outside never change the total flux.
+pistas:
+- es: El flujo solo informa de una cosa.
+  en: The flux only tells you one thing.
+- es: Piensa en un dipolo dentro de la superficie.
+  en: Think of a dipole inside the surface.
+explicacion:
+  es: Un [[dipolo-electrico|dipolo]] dentro da flujo cero y sin embargo crea campo. Lo único seguro es
+    que las cargas suman cero ([[ley-de-gauss|ley de Gauss]]).
+  en: A [[dipolo-electrico|dipole]] inside gives zero flux and yet creates a field. The only certain thing
+    is that the charges add up to zero ([[ley-de-gauss|Gauss's law]]).

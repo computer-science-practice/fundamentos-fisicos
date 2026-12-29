@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-entre-placas
+- campo-electrico
+enunciado:
+  es: Entre dos placas con $σ = ±8{,}85\ \mu \text{C}/\text{m}^2$ hay un electrón. ¿Qué fuerza nota? ($ε_0
+    = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$; $e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: Between two plates with $σ = ±8{,}85\ \mu \text{C}/\text{m}^2$ there is an electron. What force
+    does it feel? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$; $e = 1{,}6 \cdot
+    10^{-19}\ \text{C}$)
+respuesta: 1,6·10^-13 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Primero el campo entre las placas.
+  en: First the field between the plates.
+- es: $E = σ/ε_0$ y $F = e\,E$.
+  en: $E = σ/ε_0$ and $F = e\,E$.
+explicacion:
+  es: $E = \dfrac{8{,}85 \cdot 10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 10^6\ \text{N}/\text{C}$ y $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^6\ \text{N}/\text{C}
+    = 1{,}6 \cdot 10^{-13}\ \text{N}$, hacia la placa positiva ([[campo-entre-placas|campo entre placas]]).
+  en: $E = \dfrac{8{,}85 \cdot 10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 10^6\ \text{N}/\text{C}$ and $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^6\ \text{N}/\text{C}
+    = 1{,}6 \cdot 10^{-13}\ \text{N}$, towards the positive plate ([[campo-entre-placas|field between
+    plates]]).

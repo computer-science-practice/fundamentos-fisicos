@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-plano
+enunciado:
+  es: Una lámina muy grande tiene una densidad de carga $σ = 0{,}0885\ \mu \text{C}/\text{m}^2$. ¿Qué
+    campo hay cerca de ella? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: A very large sheet has a charge density $σ = 0{,}0885\ \mu \text{C}/\text{m}^2$. What is the field
+    near it? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 5000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: 'Es una sola lámina: el campo se reparte entre los dos lados.'
+  en: 'It is a single sheet: the field is shared between both sides.'
+explicacion:
+  es: $E = \dfrac{σ}{2 ε_0} = \dfrac{8{,}85 \cdot 10^{-8}\ \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\
+    \text{C}^2/(\text{N}\cdot \text{m}^2)} = 5000\ \text{N}/\text{C}$ ([[campo-de-un-plano|campo de un
+    plano]]).
+  en: $E = \dfrac{σ}{2 ε_0} = \dfrac{8{,}85 \cdot 10^{-8}\ \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\
+    \text{C}^2/(\text{N}\cdot \text{m}^2)} = 5000\ \text{N}/\text{C}$ ([[campo-de-un-plano|field of a
+    plane]]).

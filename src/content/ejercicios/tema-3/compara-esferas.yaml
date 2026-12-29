@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: Una esfera hueca y otra maciza tienen el mismo radio y la misma carga. ¿Dónde es distinto su campo?
+  en: A hollow sphere and a solid one have the same radius and the same charge. Where are their fields
+    different?
+opciones:
+- texto:
+    es: Solo dentro
+    en: Only inside
+  correcta: true
+  porque:
+    es: En la hueca es cero y en la maciza crece con $r$.
+    en: In the hollow one it is zero and in the solid one it grows with $r$.
+- texto:
+    es: En todas partes
+    en: Everywhere
+  porque:
+    es: Fuera no se distinguen.
+    en: Outside they cannot be told apart.
+- texto:
+    es: Solo fuera
+    en: Only outside
+  porque:
+    es: Fuera las dos son como una carga en el centro.
+    en: Outside, both are like a charge at the centre.
+- texto:
+    es: En ninguna
+    en: Nowhere
+  porque:
+    es: Dentro cambia cuánta carga queda encerrada.
+    en: Inside, the enclosed charge changes.
+pistas:
+- es: Compara la carga encerrada por una gaussiana de fuera y por una de dentro.
+  en: Compare the charge enclosed by an outer Gaussian surface and by an inner one.
+- es: Fuera, las dos encierran $Q$.
+  en: Outside, both enclose $Q$.
+explicacion:
+  es: Fuera, $K Q/r^2$ en las dos. Dentro, cero en la hueca y $K Q r/R^3$ en la maciza ([[campo-de-una-esfera|campo
+    de una esfera]]).
+  en: Outside, $K Q/r^2$ in both. Inside, zero in the hollow one and $K Q r/R^3$ in the solid one ([[campo-de-una-esfera|field
+    of a sphere]]).

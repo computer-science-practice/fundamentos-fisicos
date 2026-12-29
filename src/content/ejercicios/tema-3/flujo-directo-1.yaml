@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- flujo-electrico
+enunciado:
+  es: Un campo uniforme de $400\ \text{N}/\text{C}$ atraviesa una superficie plana de $0{,}02\ \text{m}^2$.
+    El campo y el vector superficie forman $0^\circ $. ¿Cuánto vale el flujo?
+  en: A uniform field of $400\ \text{N}/\text{C}$ goes through a flat surface of $0{,}02\ \text{m}^2$.
+    The field and the surface vector make an angle of $0^\circ $. What is the flux?
+respuesta: 8 N·m²/C
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: El ángulo ya es el que forma con el vector superficie.
+  en: The angle is already the one with the surface vector.
+explicacion:
+  es: $Φ = E\,S \cos θ = 400\ \text{N}/\text{C} \cdot 0{,}02\ \text{m}^2 \cdot \cos 0^\circ  \approx 8\
+    \text{N}\cdot \text{m}^2/\text{C}$ ([[flujo-electrico|flujo]]).
+  en: $Φ = E\,S \cos θ = 400\ \text{N}/\text{C} \cdot 0{,}02\ \text{m}^2 \cdot \cos 0^\circ  \approx 8\
+    \text{N}\cdot \text{m}^2/\text{C}$ ([[flujo-electrico|flux]]).

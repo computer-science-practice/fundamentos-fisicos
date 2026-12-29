@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-entre-placas
+enunciado:
+  es: Dos placas grandes tienen densidades $+σ$ y $-σ$. ¿Qué campo hay **fuera**, a los lados?
+  en: Two large plates have densities $+σ$ and $-σ$. What is the field **outside**, on either side?
+opciones:
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Los dos campos miden lo mismo y van en sentidos opuestos.
+    en: Both fields have the same size and point opposite ways.
+- texto:
+    es: El valor $2σ/ε_0$
+    en: The value $2σ/ε_0$
+  porque:
+    es: Fuera los campos se restan.
+    en: Outside, the fields subtract.
+- texto:
+    es: El valor $σ/ε_0$
+    en: The value $σ/ε_0$
+  porque:
+    es: Ese es el de dentro.
+    en: That is the one inside.
+- texto:
+    es: El valor $σ/(2ε_0)$
+    en: The value $σ/(2ε_0)$
+  porque:
+    es: Ese es el de una sola placa.
+    en: That is the one of a single plate.
+pistas:
+- es: Mira hacia dónde va el campo de cada placa en ese lado.
+  en: Check which way the field of each plate points on that side.
+explicacion:
+  es: 'Fuera, el campo de la positiva se aleja de ella y el de la negativa va hacia ella: son opuestos
+    y se anulan ([[campo-entre-placas|campo entre placas]]).'
+  en: 'Outside, the field of the positive one goes away from it and that of the negative one goes towards
+    it: they are opposite and cancel ([[campo-entre-placas|field between plates]]).'

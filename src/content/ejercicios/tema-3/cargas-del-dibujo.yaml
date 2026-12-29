@@ -1,0 +1,59 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: La carga total que encierra $S$ es la que decide el flujo. ¿Cuánto vale $Q_{\text{dentro}}$ si $q_1
+    = 5\ \text{nC}$, $q_2 = -2\ \text{nC}$ y $q_3 = 9\ \text{nC}$?
+  en: The total charge enclosed by $S$ decides the flux. What is $Q_{\text{inside}}$ if $q_1 = 5\ \text{nC}$,
+    $q_2 = -2\ \text{nC}$ and $q_3 = 9\ \text{nC}$?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una superficie cerrada S con las cargas q1 y q2 dentro. La carga q3 está fuera|A closed
+      surface S with the charges q1 and q2 inside. The charge q3 is outside
+    x:
+    - -2.6
+    - 4.4
+    y:
+    - -1.9
+    - 1.9
+    cargas:
+    - en:
+      - -0.7
+      - 0.3
+      q: 1
+      nombre: q_1
+      lado: s
+    - en:
+      - 0.7
+      - 0.3
+      q: -1
+      nombre: q_2
+      lado: s
+    - en:
+      - 3.4
+      - 0.3
+      q: 1
+      nombre: q_3
+      lado: s
+    superficies:
+    - centro:
+      - 0
+      - 0
+      radio: 1.6
+      nombre: S
+      rotulo:
+      - -1.6
+      - 1.4
+respuesta: 3 nC
+pistas:
+- es: Mira qué cargas quedan dentro de la línea discontinua.
+  en: See which charges are inside the dashed line.
+- es: Súmalas con su signo.
+  en: Add them with their signs.
+explicacion:
+  es: 'Dentro están $q_1$ y $q_2$: $5\ \text{nC} - 2\ \text{nC} = 3\ \text{nC}$. La $q_3$ no cuenta ([[ley-de-gauss|ley
+    de Gauss]]).'
+  en: '$q_1$ and $q_2$ are inside: $5\ \text{nC} - 2\ \text{nC} = 3\ \text{nC}$. $q_3$ does not count
+    ([[ley-de-gauss|Gauss''s law]]).'

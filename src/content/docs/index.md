@@ -38,7 +38,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Electricidad
 
 2. [Carga, fuerza y campo eléctrico](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
-3. Flujo y ley de Gauss
+3. [Flujo y ley de Gauss](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. Energía y potencial eléctrico
 5. Conductores, dieléctricos y condensadores
 

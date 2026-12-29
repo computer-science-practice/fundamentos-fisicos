@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-gauss
+- flujo-en-una-superficie-cerrada
+enunciado:
+  es: De una caja cerrada sale un flujo de $565\ \text{N}\cdot \text{m}^2/\text{C}$. ¿Qué carga total
+    hay dentro? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: A flux of $565\ \text{N}\cdot \text{m}^2/\text{C}$ leaves a closed box. What is the total charge
+    inside? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 5 nC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: Despeja la carga en la ley de Gauss.
+  en: Solve Gauss's law for the charge.
+- es: $Q = ε_0\,Φ$, con el signo del flujo.
+  en: $Q = ε_0\,Φ$, with the sign of the flux.
+explicacion:
+  es: $Q = ε_0\,Φ = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2) \cdot (565\ \text{N}\cdot
+    \text{m}^2/\text{C}) \approx 5\ \text{nC}$ ([[ley-de-gauss|ley de Gauss]]).
+  en: $Q = ε_0\,Φ = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2) \cdot (565\ \text{N}\cdot
+    \text{m}^2/\text{C}) \approx 5\ \text{nC}$ ([[ley-de-gauss|Gauss's law]]).

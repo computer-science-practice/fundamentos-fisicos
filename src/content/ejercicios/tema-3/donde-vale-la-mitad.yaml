@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: En una esfera maciza de radio $R = 10\ \text{cm}$ con carga repartida por igual, ¿a qué distancia
+    del centro, **dentro**, el campo es la mitad que en la superficie?
+  en: In a solid sphere of radius $R = 10\ \text{cm}$ with evenly spread charge, at what distance from
+    the centre, **inside**, is the field half that at the surface?
+respuesta: 5 cm
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Dentro, el campo es proporcional a $r$.
+  en: Inside, the field is proportional to $r$.
+- es: En la superficie vale $K Q/R^2$.
+  en: At the surface it is $K Q/R^2$.
+explicacion:
+  es: 'Dentro crece en proporción a $r$, así que es la mitad a la mitad del radio: $5\ \text{cm}$ ([[campo-de-una-esfera|campo
+    de una esfera]]).'
+  en: 'Inside it grows in proportion to $r$, so it is half at half the radius: $5\ \text{cm}$ ([[campo-de-una-esfera|field
+    of a sphere]]).'

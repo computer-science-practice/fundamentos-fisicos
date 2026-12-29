@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-plano
+- suma-de-vectores
+enunciado:
+  es: Una bolita de $1\ \text{g}$ con $20\ \text{nC}$ cuelga de un hilo junto a una lámina vertical muy
+    grande con carga positiva. El hilo se separa $30^\circ $ de la vertical. ¿Qué densidad de carga tiene
+    la lámina? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$; $g = 9{,}8\ \text{m}/\text{s}^2$)
+  en: A ball of $1\ \text{g}$ with $20\ \text{nC}$ hangs from a thread next to a very large vertical sheet
+    with positive charge. The thread makes $30^\circ $ with the vertical. What is the charge density of
+    the sheet? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$; $g = 9{,}8\ \text{m}/\text{s}^2$)
+respuesta: 5,01 µC/m²
+etiqueta:
+  es: $σ =$
+  en: $σ =$
+tolerancia: 0.015
+pistas:
+- es: 'El hilo se pone en la dirección de la suma del peso y la fuerza eléctrica: de ahí sale el campo.'
+  en: 'The thread lines up with the sum of the weight and the electric force: that gives the field.'
+- es: $q E = m g \operatorname{tg} θ$, y en una lámina $E = σ/(2ε_0)$.
+  en: $q E = m g \operatorname{tg} θ$, and for a sheet $E = σ/(2ε_0)$.
+explicacion:
+  es: $E = \dfrac{m g \operatorname{tg} θ}{q} = \dfrac{0{,}001\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2
+    \cdot \operatorname{tg} 30^\circ }{2 \cdot 10^{-8}\ \text{C}} \approx 2{,}83 \cdot 10^{5}\ \text{N}/\text{C}$,
+    y $σ = 2 ε_0 E \approx 5{,}01\ \mu \text{C}/\text{m}^2$ ([[campo-de-un-plano|campo de un plano]]).
+  en: $E = \dfrac{m g \operatorname{tg} θ}{q} = \dfrac{0{,}001\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2
+    \cdot \operatorname{tg} 30^\circ }{2 \cdot 10^{-8}\ \text{C}} \approx 2{,}83 \cdot 10^{5}\ \text{N}/\text{C}$,
+    and $σ = 2 ε_0 E \approx 5{,}01\ \mu \text{C}/\text{m}^2$ ([[campo-de-un-plano|field of a plane]]).

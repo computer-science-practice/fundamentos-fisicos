@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-entre-placas
+enunciado:
+  es: Dos placas grandes, una frente a otra, tienen densidades $+0{,}2655\ \mu \text{C}/\text{m}^2$ y
+    $-0{,}2655\ \mu \text{C}/\text{m}^2$. ¿Qué campo hay entre ellas? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+  en: Two large plates facing each other have densities $+0{,}2655\ \mu \text{C}/\text{m}^2$ and $-0{,}2655\
+    \mu \text{C}/\text{m}^2$. What is the field between them? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+respuesta: 30000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Los campos de las dos placas van hacia el mismo lado.
+  en: The fields of both plates point the same way.
+explicacion:
+  es: $E = \dfrac{σ}{ε_0} = \dfrac{2{,}655 \cdot 10^{-7}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\
+    \text{C}^2/(\text{N}\cdot \text{m}^2)} = 30000\ \text{N}/\text{C}$ ([[campo-entre-placas|campo entre
+    placas]]).
+  en: $E = \dfrac{σ}{ε_0} = \dfrac{2{,}655 \cdot 10^{-7}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\
+    \text{C}^2/(\text{N}\cdot \text{m}^2)} = 30000\ \text{N}/\text{C}$ ([[campo-entre-placas|field between
+    plates]]).

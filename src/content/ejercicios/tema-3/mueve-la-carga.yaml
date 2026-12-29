@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Una carga está en el centro de una esfera y se mueve hacia un lado, sin salir. ¿Qué cambia?
+  en: A charge at the centre of a sphere is moved to one side, without leaving. What changes?
+opciones:
+- texto:
+    es: 'Los dos: el campo y el flujo'
+    en: 'Both: the field and the flux'
+  porque:
+    es: El flujo depende solo de la carga de dentro.
+    en: The flux depends only on the charge inside.
+- texto:
+    es: El campo en cada punto de la esfera, pero no el flujo total
+    en: The field at each point of the sphere, but not the total flux
+  correcta: true
+  porque:
+    es: Cerca de la carga sube y lejos baja.
+    en: It rises near the charge and falls far from it.
+- texto:
+    es: Ninguno de los dos
+    en: Neither
+  porque:
+    es: El campo depende de la distancia a la carga.
+    en: The field depends on the distance to the charge.
+- texto:
+    es: El flujo total, pero no el campo en cada punto
+    en: The total flux, but not the field at each point
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+pistas:
+- es: ¿Sigue la misma carga dentro?
+  en: Is the same charge still inside?
+- es: ¿Siguen todos los puntos a la misma distancia de la carga?
+  en: Are all points still at the same distance from the charge?
+explicacion:
+  es: La carga de dentro es la misma, así que el flujo también. Pero ya no hay simetría, y de la ley no
+    se podría despejar el campo ([[ley-de-gauss|ley de Gauss]]).
+  en: The charge inside is the same, so the flux is too. But there is no symmetry any more, and the field
+    could not be found from the law ([[ley-de-gauss|Gauss's law]]).

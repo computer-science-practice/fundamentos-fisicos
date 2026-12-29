@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-hilo
+- principio-de-superposicion
+enunciado:
+  es: Dos hilos largos y paralelos, separados $20\ \text{cm}$, tienen densidades $+4\ \text{nC}/\text{m}$
+    y $-2\ \text{nC}/\text{m}$. ¿Cuánto vale el campo justo en medio? ($K = 9 \cdot 10^9\ \text{N}\cdot
+    \text{m}^2/\text{C}^2$)
+  en: Two long parallel wires, $20\ \text{cm}$ apart, have densities $+4\ \text{nC}/\text{m}$ and $-2\
+    \text{nC}/\text{m}$. What is the field exactly halfway? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 1080 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: El punto está a la mitad de la separación de cada hilo.
+  en: The point is half the separation away from each wire.
+- es: 'Uno empuja y el otro tira: los campos van hacia el mismo lado.'
+  en: 'One pushes and the other pulls: the fields point the same way.'
+explicacion:
+  es: 'A $10\ \text{cm}$ de cada uno, $E_1 = \dfrac{2 \cdot 9 \cdot 10^9 \cdot 4 \cdot 10^{-9}}{0{,}1}
+    = 720$ y $E_2 = \dfrac{2 \cdot 9 \cdot 10^9 \cdot 2 \cdot 10^{-9}}{0{,}1} = 360$, en `N/C`. Los dos
+    van hacia el hilo negativo: $1080\ \text{N}/\text{C}$ ([[campo-de-un-hilo|campo de un hilo]]).'
+  en: 'At $10\ \text{cm}$ from each, $E_1 = \dfrac{2 \cdot 9 \cdot 10^9 \cdot 4 \cdot 10^{-9}}{0{,}1}
+    = 720$ and $E_2 = \dfrac{2 \cdot 9 \cdot 10^9 \cdot 2 \cdot 10^{-9}}{0{,}1} = 360$, in `N/C`. Both
+    point to the negative wire: $1080\ \text{N}/\text{C}$ ([[campo-de-un-hilo|field of a wire]]).'

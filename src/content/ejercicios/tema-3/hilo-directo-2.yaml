@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-hilo
+enunciado:
+  es: Un hilo muy largo tiene una densidad de carga $λ = 6\ \text{nC}/\text{m}$. ¿Qué campo crea a $12\
+    \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A very long wire has a charge density $λ = 6\ \text{nC}/\text{m}$. What field does it create at
+    $12\ \text{cm}$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 900 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: En un hilo la distancia no va al cuadrado.
+  en: For a wire the distance is not squared.
+explicacion:
+  es: $E = \dfrac{2\ \text{K} λ}{r} = \dfrac{2 \cdot 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2
+    \cdot 6 \cdot 10^{-9}\ \text{C}/\text{m}}{0{,}12\ \text{m}} = 900\ \text{N}/\text{C}$ ([[campo-de-un-hilo|campo
+    de un hilo]]).
+  en: $E = \dfrac{2\ \text{K} λ}{r} = \dfrac{2 \cdot 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2
+    \cdot 6 \cdot 10^{-9}\ \text{C}/\text{m}}{0{,}12\ \text{m}} = 900\ \text{N}/\text{C}$ ([[campo-de-un-hilo|field
+    of a wire]]).

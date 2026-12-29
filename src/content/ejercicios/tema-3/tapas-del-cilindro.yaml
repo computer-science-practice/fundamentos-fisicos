@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-hilo
+- flujo-electrico
+enunciado:
+  es: En la gaussiana cilíndrica de un hilo cargado, ¿por qué no cuentan las tapas?
+  en: In the cylindrical Gaussian surface of a charged wire, why do the ends not count?
+opciones:
+- texto:
+    es: Porque su área es muy pequeña
+    en: Because their area is very small
+  porque:
+    es: Da igual el área si el ángulo es de $90^\circ $.
+    en: The area does not matter if the angle is $90^\circ $.
+- texto:
+    es: Porque en ellas no hay campo
+    en: Because there is no field on them
+  porque:
+    es: Sí lo hay, pero pasa de largo.
+    en: There is, but it goes past.
+- texto:
+    es: Porque el campo es paralelo a ellas
+    en: Because the field is parallel to them
+  correcta: true
+  porque:
+    es: Ninguna línea las atraviesa.
+    en: No line goes through them.
+- texto:
+    es: Porque lo que entra por una sale por la otra
+    en: Because what enters one leaves the other
+  porque:
+    es: No entra ni sale nada por ellas.
+    en: Nothing enters or leaves through them.
+pistas:
+- es: ¿Hacia dónde apunta el campo de un hilo?
+  en: Which way does the field of a wire point?
+- es: Mira el ángulo entre el campo y el vector de la tapa.
+  en: Look at the angle between the field and the vector of the end.
+explicacion:
+  es: 'El campo sale perpendicular al hilo, y el vector de cada tapa va a lo largo de él: forman $90^\circ
+    $ ([[campo-de-un-hilo|campo de un hilo]]).'
+  en: 'The field leaves at right angles to the wire, and the vector of each end goes along it: they make
+    $90^\circ $ ([[campo-de-un-hilo|field of a wire]]).'

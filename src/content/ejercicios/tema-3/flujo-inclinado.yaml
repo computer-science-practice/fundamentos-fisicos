@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- flujo-electrico
+- vector-superficie
+enunciado:
+  es: Un prisma en forma de cuña está en un campo uniforme horizontal. La cara vertical mide $A$ y la
+    inclinada, $2A$. ¿Cómo son los flujos en las dos?
+  en: A wedge-shaped prism is in a uniform horizontal field. The vertical face measures $A$ and the sloping
+    one, $2A$. How do their fluxes compare?
+opciones:
+- texto:
+    es: No se puede saber sin el ángulo
+    en: It cannot be known without the angle
+  porque:
+    es: Sale de que dentro no hay carga.
+    en: It follows from there being no charge inside.
+- texto:
+    es: Doble en la vertical
+    en: Twice in the vertical one
+  porque:
+    es: Está de frente, pero es más pequeña.
+    en: It faces the field, but it is smaller.
+- texto:
+    es: Doble en la inclinada
+    en: Twice in the sloping one
+  porque:
+    es: El coseno compensa el área de más.
+    en: The cosine makes up for the extra area.
+- texto:
+    es: Iguales en valor absoluto
+    en: Equal in absolute value
+  correcta: true
+  porque:
+    es: Las líneas que entran por una salen por la otra.
+    en: The lines entering one leave through the other.
+pistas:
+- es: Dentro del prisma no hay carga.
+  en: There is no charge inside the prism.
+- es: El flujo total es cero, y las demás caras son paralelas al campo.
+  en: The total flux is zero, and the other faces are parallel to the field.
+explicacion:
+  es: 'Lo que entra por una cara sale por la otra. De hecho, $\cos θ = \frac{A}{2A}$: la inclinada forma
+    $60^\circ $ ([[flujo-electrico|flujo]]).'
+  en: 'What enters one face leaves through the other. In fact, $\cos θ = \frac{A}{2A}$: the sloping one
+    makes $60^\circ $ ([[flujo-electrico|flux]]).'

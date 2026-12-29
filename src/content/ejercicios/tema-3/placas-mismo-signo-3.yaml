@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-entre-placas
+- principio-de-superposicion
+enunciado:
+  es: Dos láminas grandes y paralelas tienen densidades $+4\ \mu \text{C}/\text{m}^2$ y $+4\ \mu \text{C}/\text{m}^2$.
+    ¿Cuánto vale el campo **a los lados**, fuera de las dos? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+  en: Two large parallel sheets have densities $+4\ \mu \text{C}/\text{m}^2$ and $+4\ \mu \text{C}/\text{m}^2$.
+    What is the field **on either side**, outside both? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+respuesta: 4,52·10^5 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Dibuja el campo de cada lámina en ese lado.
+  en: Draw the field of each sheet on that side.
+- es: 'Las dos son positivas: fuera, los dos campos se alejan de ellas.'
+  en: 'Both are positive: outside, both fields point away from them.'
+explicacion:
+  es: 'Fuera van hacia el mismo lado y se suman: $E = \dfrac{σ_1 + σ_2}{2 ε_0} = \dfrac{8 \cdot 10^{-6}\
+    \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx
+    4{,}52 \cdot 10^{5}\ \text{N}/\text{C}$ ([[principio-de-superposicion|superposición]]). Entre las
+    láminas se restan.'
+  en: 'Outside they point the same way and add up: $E = \dfrac{σ_1 + σ_2}{2 ε_0} = \dfrac{8 \cdot 10^{-6}\
+    \text{C}/\text{m}^2}{2 \cdot 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)} \approx
+    4{,}52 \cdot 10^{5}\ \text{N}/\text{C}$ ([[principio-de-superposicion|superposition]]). Between the
+    sheets they subtract.'

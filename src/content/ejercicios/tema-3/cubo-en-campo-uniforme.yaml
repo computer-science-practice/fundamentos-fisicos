@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- flujo-en-una-superficie-cerrada
+- ley-de-gauss
+enunciado:
+  es: Un cubo vacío está dentro de un campo uniforme. ¿Cuánto vale el flujo total que sale de él?
+  en: An empty cube is inside a uniform field. What is the total flux leaving it?
+opciones:
+- texto:
+    es: El campo por el área de una cara
+    en: The field times the area of one face
+  porque:
+    es: Eso entra por una cara y sale por la de enfrente.
+    en: That enters through one face and leaves through the opposite one.
+- texto:
+    es: Cero, esté como esté colocado
+    en: Zero, however it is placed
+  correcta: true
+  porque:
+    es: No tiene carga dentro.
+    en: It has no charge inside.
+- texto:
+    es: El campo por el área de las seis caras
+    en: The field times the area of the six faces
+  porque:
+    es: Cada cara forma un ángulo distinto con el campo.
+    en: Each face makes a different angle with the field.
+- texto:
+    es: Cero solo si dos caras están de frente al campo
+    en: Zero only if two faces are square to the field
+  porque:
+    es: Girado, también entra tanto como sale.
+    en: When turned, as much still enters as leaves.
+pistas:
+- es: ¿Qué carga hay dentro?
+  en: What charge is inside?
+- es: Lo que entra por un lado sale por otro.
+  en: What enters on one side leaves on another.
+explicacion:
+  es: Sin carga dentro, la [[ley-de-gauss|ley de Gauss]] da flujo cero, aunque haya campo en todas las
+    caras.
+  en: With no charge inside, [[ley-de-gauss|Gauss's law]] gives zero flux, even though there is field
+    on every face.

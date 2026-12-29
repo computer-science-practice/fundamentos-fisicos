@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-en-una-superficie-cerrada
+enunciado:
+  es: En una superficie cerrada entran 5 líneas de campo y salen 12. ¿Qué hay dentro?
+  en: 5 field lines enter a closed surface and 12 leave it. What is inside?
+opciones:
+- texto:
+    es: Una carga total positiva
+    en: A positive total charge
+  correcta: true
+  porque:
+    es: Salen más de las que entran.
+    en: More leave than enter.
+- texto:
+    es: Una carga total negativa
+    en: A negative total charge
+  porque:
+    es: Entonces entrarían más de las que salen.
+    en: Then more would enter than leave.
+- texto:
+    es: Ninguna carga
+    en: No charge
+  porque:
+    es: Entonces saldrían tantas como entran.
+    en: Then as many would leave as enter.
+- texto:
+    es: Solo cargas positivas
+    en: Only positive charges
+  porque:
+    es: Puede haber también negativas, si suman menos.
+    en: There may also be negative ones, if they add up to less.
+pistas:
+- es: Compara las que entran con las que salen.
+  en: Compare those that enter with those that leave.
+explicacion:
+  es: El flujo total es positivo, así que la suma de las cargas de dentro también ([[flujo-en-una-superficie-cerrada|superficie
+    cerrada]]).
+  en: The total flux is positive, so the sum of the charges inside is too ([[flujo-en-una-superficie-cerrada|closed
+    surface]]).

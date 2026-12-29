@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-hilo
+- densidad-de-carga
+enunciado:
+  es: A $8\ \text{cm}$ de un hilo muy largo el campo vale $900\ \text{N}/\text{C}$. ¿Qué densidad de carga
+    tiene el hilo? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: At $8\ \text{cm}$ from a very long wire the field is $900\ \text{N}/\text{C}$. What is the charge
+    density of the wire? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 4 nC/m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+pistas:
+- es: Despeja $λ$ en la fórmula del hilo.
+  en: Solve the wire formula for $λ$.
+- es: $λ = \dfrac{E\,r}{2\ \text{K}}$.
+  en: $λ = \dfrac{E\,r}{2\ \text{K}}$.
+explicacion:
+  es: $λ = \dfrac{E\,r}{2\ \text{K}} = \dfrac{900\ \text{N}/\text{C} \cdot 0{,}08\ \text{m}}{2 \cdot 9
+    \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2} = 4\ \text{nC}/\text{m}$ ([[campo-de-un-hilo|campo
+    de un hilo]]).
+  en: $λ = \dfrac{E\,r}{2\ \text{K}} = \dfrac{900\ \text{N}/\text{C} \cdot 0{,}08\ \text{m}}{2 \cdot 9
+    \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2} = 4\ \text{nC}/\text{m}$ ([[campo-de-un-hilo|field
+    of a wire]]).

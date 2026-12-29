@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-electrico
+enunciado:
+  es: ¿Cómo hay que poner una hoja de papel en un campo uniforme para que el flujo sea cero?
+  en: How must a sheet of paper be placed in a uniform field for the flux to be zero?
+opciones:
+- texto:
+    es: De frente, perpendicular al campo
+    en: Face-on, perpendicular to the field
+  porque:
+    es: Así el flujo es máximo.
+    en: That gives the largest flux.
+- texto:
+    es: De canto, paralela al campo
+    en: Edge-on, parallel to the field
+  correcta: true
+  porque:
+    es: Las líneas pasan de largo sin atravesarla.
+    en: The lines go past without crossing it.
+- texto:
+    es: Inclinada $45^\circ $
+    en: Tilted $45^\circ $
+  porque:
+    es: Todavía la atraviesan algunas líneas.
+    en: Some lines still go through it.
+- texto:
+    es: 'Da igual: el flujo nunca es cero'
+    en: 'It does not matter: the flux is never zero'
+  porque:
+    es: Sí lo es si ninguna línea la atraviesa.
+    en: It is if no line goes through it.
+pistas:
+- es: ¿En qué postura no la atraviesa ninguna línea?
+  en: In which position does no line go through it?
+explicacion:
+  es: De canto, el campo forma $90^\circ $ con el vector superficie y $\cos 90^\circ  = 0$ ([[flujo-electrico|flujo]]).
+  en: Edge-on, the field makes $90^\circ $ with the surface vector and $\cos 90^\circ  = 0$ ([[flujo-electrico|flux]]).

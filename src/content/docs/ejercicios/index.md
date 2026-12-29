@@ -17,3 +17,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Electricidad
 
 2. [Carga, fuerza y campo eléctrico](tema-2/) · [examen](tema-2/examen/)
+3. [Flujo y ley de Gauss](tema-3/) · [examen](tema-3/examen/)

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+- ley-de-gauss
+enunciado:
+  es: Una carga puntual $+Q$ está en el centro de una esfera hueca con carga $-Q$. ¿Dónde hay campo?
+  en: A point charge $+Q$ is at the centre of a hollow sphere with charge $-Q$. Where is there a field?
+opciones:
+- texto:
+    es: Solo fuera de la esfera hueca
+    en: Only outside the hollow sphere
+  porque:
+    es: Fuera, la carga encerrada es $Q - Q = 0$.
+    en: Outside, the enclosed charge is $Q - Q = 0$.
+- texto:
+    es: Dentro y fuera
+    en: Inside and outside
+  porque:
+    es: Fuera se compensan del todo.
+    en: Outside they cancel completely.
+- texto:
+    es: En ninguna parte
+    en: Nowhere
+  porque:
+    es: Dentro solo se nota la carga del centro.
+    en: Inside, only the central charge is noticed.
+- texto:
+    es: Solo dentro de la esfera hueca
+    en: Only inside the hollow sphere
+  correcta: true
+  porque:
+    es: Dentro cuenta $+Q$; fuera, la suma, que es cero.
+    en: Inside, $+Q$ counts; outside, the sum, which is zero.
+pistas:
+- es: Haz una gaussiana dentro y otra fuera.
+  en: Draw one Gaussian surface inside and another outside.
+- es: ¿Qué carga encierra cada una?
+  en: What charge does each enclose?
+explicacion:
+  es: 'La de dentro encierra $+Q$ y la de fuera, cero. Así se tapan los campos: rodeando un cable con
+    una malla de carga opuesta ([[ley-de-gauss|ley de Gauss]]).'
+  en: 'The inner one encloses $+Q$ and the outer one, zero. This is how fields are blocked: by surrounding
+    a cable with a mesh of opposite charge ([[ley-de-gauss|Gauss''s law]]).'

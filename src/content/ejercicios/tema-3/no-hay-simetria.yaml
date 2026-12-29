@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- superficie-gaussiana
+enunciado:
+  es: ¿En cuál de estos casos **no** se puede despejar el campo con la ley de Gauss?
+  en: In which of these cases can the field **not** be found using Gauss's law?
+opciones:
+- texto:
+    es: Un hilo de $10\ \text{m}$, en un punto a $1\ \text{cm}$ de su mitad
+    en: A $10\ \text{m}$ wire, at a point $1\ \text{cm}$ from its middle
+  porque:
+    es: Desde ahí el hilo parece infinito.
+    en: From there the wire looks infinite.
+- texto:
+    es: Una varilla de $10\ \text{cm}$, en un punto a $8\ \text{cm}$
+    en: A $10\ \text{cm}$ rod, at a point $8\ \text{cm}$ away
+  correcta: true
+  porque:
+    es: 'Es corta: el campo cambia de un sitio a otro del cilindro.'
+    en: 'It is short: the field changes from place to place on the cylinder.'
+- texto:
+    es: Una esfera maciza, en un punto de su interior
+    en: A solid sphere, at a point inside it
+  porque:
+    es: Hay simetría en todas las direcciones.
+    en: There is symmetry in every direction.
+- texto:
+    es: Una lámina de $1\ \text{m}$ de lado, en un punto a $1\ \text{mm}$
+    en: A sheet with $1\ \text{m}$ sides, at a point $1\ \text{mm}$ away
+  porque:
+    es: Desde ahí la lámina parece infinita.
+    en: From there the sheet looks infinite.
+pistas:
+- es: Hace falta una superficie en la que el campo valga lo mismo en todos los puntos.
+  en: You need a surface where the field is the same at every point.
+- es: Compara el tamaño del cuerpo con la distancia.
+  en: Compare the size of the body with the distance.
+explicacion:
+  es: La varilla y la distancia son parecidas, así que el campo no es igual en toda la pared del cilindro.
+    Hay que integrar, como en el tema 2 ([[superficie-gaussiana|superficie gaussiana]]).
+  en: The rod and the distance are similar, so the field is not the same all over the wall of the cylinder.
+    We must integrate, as in topic 2 ([[superficie-gaussiana|Gaussian surface]]).

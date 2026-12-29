@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: En el centro de un cubo hay una carga de $0{,}9\ \text{nC}$. ¿Qué flujo atraviesa **una** de sus
+    caras? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+  en: At the centre of a cube there is a charge of $0{,}9\ \text{nC}$. What flux goes through **one**
+    of its faces? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$)
+respuesta: 16,9 N·m²/C
+etiqueta:
+  es: $Φ_1 =$
+  en: $Φ_1 =$
+pistas:
+- es: Halla primero el flujo total.
+  en: First find the total flux.
+- es: Desde el centro, las seis caras son iguales.
+  en: Seen from the centre, all six faces are the same.
+explicacion:
+  es: 'Salen $\dfrac{Q}{ε_0} \approx 102\ \text{N}\cdot \text{m}^2/\text{C}$ en total, y por simetría
+    la sexta parte por cada cara: $16{,}9\ \text{N}\cdot \text{m}^2/\text{C}$ ([[ley-de-gauss|ley de Gauss]]).'
+  en: 'In total $\dfrac{Q}{ε_0} \approx 102\ \text{N}\cdot \text{m}^2/\text{C}$ leaves, and by symmetry
+    a sixth through each face: $16{,}9\ \text{N}\cdot \text{m}^2/\text{C}$ ([[ley-de-gauss|Gauss''s law]]).'

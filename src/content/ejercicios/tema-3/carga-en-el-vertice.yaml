@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Una carga $Q$ está justo en un **vértice** de un cubo. ¿Qué flujo atraviesa el cubo?
+  en: A charge $Q$ is exactly at a **vertex** of a cube. What flux goes through the cube?
+opciones:
+- texto:
+    es: La cuarta parte de $Q/ε_0$
+    en: A quarter of $Q/ε_0$
+  porque:
+    es: Eso pasa si está en el centro de una arista.
+    en: That happens if it is in the middle of an edge.
+- texto:
+    es: La octava parte de $Q/ε_0$
+    en: An eighth of $Q/ε_0$
+  correcta: true
+  porque:
+    es: Con ocho cubos iguales se rodea la carga por completo.
+    en: Eight equal cubes surround the charge completely.
+- texto:
+    es: Todo, $Q/ε_0$
+    en: All of it, $Q/ε_0$
+  porque:
+    es: Solo si está dentro del todo.
+    en: Only if it is completely inside.
+- texto:
+    es: La mitad de $Q/ε_0$
+    en: Half of $Q/ε_0$
+  porque:
+    es: Eso pasa si está en el centro de una cara.
+    en: That happens if it is at the centre of a face.
+pistas:
+- es: Añade cubos iguales hasta que la carga quede dentro de uno grande.
+  en: Add equal cubes until the charge is inside a large one.
+- es: ¿Cuántos cubos se juntan en un vértice?
+  en: How many cubes meet at a vertex?
+explicacion:
+  es: Ocho cubos que comparten el vértice forman uno mayor con la carga en el centro. Por simetría, a
+    cada uno le toca la octava parte ([[ley-de-gauss|ley de Gauss]]).
+  en: Eight cubes sharing the vertex form a larger one with the charge at the centre. By symmetry, each
+    gets an eighth ([[ley-de-gauss|Gauss's law]]).

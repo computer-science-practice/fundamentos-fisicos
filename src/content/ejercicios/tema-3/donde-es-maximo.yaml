@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: En una esfera maciza con la carga repartida por igual, ¿dónde es mayor el campo?
+  en: In a solid sphere with evenly spread charge, where is the field largest?
+opciones:
+- texto:
+    es: En el centro
+    en: At the centre
+  porque:
+    es: En el centro es cero, por simetría.
+    en: At the centre it is zero, by symmetry.
+- texto:
+    es: Es igual en todo el interior
+    en: It is the same everywhere inside
+  porque:
+    es: Crece con la distancia al centro.
+    en: It grows with the distance to the centre.
+- texto:
+    es: Muy lejos de la esfera
+    en: Very far from the sphere
+  porque:
+    es: Lejos baja con $r^2$.
+    en: Far away it falls with $r^2$.
+- texto:
+    es: En la superficie
+    en: At the surface
+  correcta: true
+  porque:
+    es: Dentro crece hasta ahí y fuera baja desde ahí.
+    en: Inside it grows up to there and outside it falls from there.
+pistas:
+- es: ¿Cómo cambia con $r$ dentro, y cómo fuera?
+  en: How does it change with $r$ inside, and outside?
+- es: Dentro es proporcional a $r$; fuera, a $1/r^2$.
+  en: Inside it is proportional to $r$; outside, to $1/r^2$.
+explicacion:
+  es: Crece en línea recta hasta $r = R$ y a partir de ahí baja ([[campo-de-una-esfera|campo de una esfera]]).
+  en: It grows in a straight line up to $r = R$ and falls from there on ([[campo-de-una-esfera|field of
+    a sphere]]).

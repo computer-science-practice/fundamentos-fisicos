@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-entre-placas
+enunciado:
+  es: Dos placas grandes, una frente a otra, tienen densidades $+1{,}77\ \mu \text{C}/\text{m}^2$ y $-1{,}77\
+    \mu \text{C}/\text{m}^2$. ¿Qué campo hay entre ellas? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+  en: Two large plates facing each other have densities $+1{,}77\ \mu \text{C}/\text{m}^2$ and $-1{,}77\
+    \mu \text{C}/\text{m}^2$. What is the field between them? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)$)
+respuesta: 2·10^5 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Los campos de las dos placas van hacia el mismo lado.
+  en: The fields of both plates point the same way.
+explicacion:
+  es: $E = \dfrac{σ}{ε_0} = \dfrac{1{,}77 \cdot 10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 2 \cdot 10^{5}\ \text{N}/\text{C}$ ([[campo-entre-placas|campo entre placas]]).
+  en: $E = \dfrac{σ}{ε_0} = \dfrac{1{,}77 \cdot 10^{-6}\ \text{C}/\text{m}^2}{8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot
+    \text{m}^2)} = 2 \cdot 10^{5}\ \text{N}/\text{C}$ ([[campo-entre-placas|field between plates]]).

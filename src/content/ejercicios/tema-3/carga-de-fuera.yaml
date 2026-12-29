@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Una carga está fuera de una superficie cerrada en la que no hay ninguna otra. ¿Qué flujo sale en
+    total de la superficie?
+  en: A charge is outside a closed surface that contains no other charge. What is the total flux leaving
+    the surface?
+opciones:
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Toda línea que entra vuelve a salir.
+    en: Every line that enters leaves again.
+- texto:
+    es: El valor $Q/ε_0$
+    en: The value $Q/ε_0$
+  porque:
+    es: Eso sería con la carga dentro.
+    en: That would be with the charge inside.
+- texto:
+    es: Depende de lo cerca que esté
+    en: It depends on how close it is
+  porque:
+    es: Aunque esté muy cerca, sus líneas entran y salen.
+    en: Even if very close, its lines enter and leave.
+- texto:
+    es: La mitad de $Q/ε_0$
+    en: Half of $Q/ε_0$
+  porque:
+    es: 'Las líneas que llegan entran y salen: no queda nada.'
+    en: 'The lines that arrive enter and leave: nothing is left.'
+pistas:
+- es: Sigue una línea de esa carga que atraviese la superficie.
+  en: Follow one line of that charge that goes through the surface.
+explicacion:
+  es: Las líneas de fuera entran por un lado y salen por otro ([[ley-de-gauss|ley de Gauss]]).
+  en: Lines from outside enter on one side and leave on the other ([[ley-de-gauss|Gauss's law]]).

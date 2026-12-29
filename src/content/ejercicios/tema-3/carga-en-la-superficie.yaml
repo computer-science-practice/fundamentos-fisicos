@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- superficie-gaussiana
+- campo-de-una-esfera
+enunciado:
+  es: Para hallar el campo **fuera** de una esfera cargada de radio $R$, ¿qué radio tiene la gaussiana?
+  en: To find the field **outside** a charged sphere of radius $R$, what is the radius of the Gaussian
+    surface?
+opciones:
+- texto:
+    es: El radio $R$ de la esfera cargada
+    en: The radius $R$ of the charged sphere
+  porque:
+    es: Así saldría el campo en su superficie.
+    en: That would give the field at its surface.
+- texto:
+    es: La distancia $r$ del centro al punto que interesa
+    en: The distance $r$ from the centre to the point of interest
+  correcta: true
+  porque:
+    es: La superficie tiene que pasar por el punto.
+    en: The surface must go through the point.
+- texto:
+    es: Cualquiera mayor que $R$
+    en: Any radius larger than $R$
+  porque:
+    es: Daría el campo a esa otra distancia.
+    en: It would give the field at that other distance.
+- texto:
+    es: La distancia $r - R$ de la superficie al punto
+    en: The distance $r - R$ from the surface to the point
+  porque:
+    es: Se mide desde el centro.
+    en: It is measured from the centre.
+pistas:
+- es: ¿Por dónde tiene que pasar la superficie para que aparezca el campo buscado?
+  en: Where must the surface pass for the wanted field to appear?
+- es: El campo que sale en la cuenta es el que hay en la superficie.
+  en: The field that appears in the calculation is the one on the surface.
+explicacion:
+  es: 'Se elige una [[superficie-gaussiana|gaussiana]] que pase por el punto: una esfera de radio $r$
+    con el mismo centro.'
+  en: 'We choose a [[superficie-gaussiana|Gaussian surface]] that goes through the point: a sphere of
+    radius $r$ with the same centre.'

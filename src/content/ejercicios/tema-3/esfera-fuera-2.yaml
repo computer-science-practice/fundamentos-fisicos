@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-una-esfera
+enunciado:
+  es: Una esfera de $5\ \text{cm}$ de radio tiene $30\ \text{nC}$ repartidos por igual. ¿Qué campo hay
+    a $30\ \text{cm}$ de su centro? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A sphere of radius $5\ \text{cm}$ has $30\ \text{nC}$ spread evenly. What is the field $30\ \text{cm}$
+    from its centre? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 3000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: El punto está fuera de la esfera. ¿A qué se parece entonces?
+  en: The point is outside the sphere. What does it look like then?
+explicacion:
+  es: 'Por fuera es como si toda la carga estuviera en el centro: $E = \dfrac{K Q}{r^2} = \dfrac{9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot 3 \cdot 10^{-8}\ \text{C}}{(0{,}3\ \text{m})^2} =
+    3000\ \text{N}/\text{C}$ ([[campo-de-una-esfera|campo de una esfera]]).'
+  en: 'Outside, it is as if all the charge were at the centre: $E = \dfrac{K Q}{r^2} = \dfrac{9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot 3 \cdot 10^{-8}\ \text{C}}{(0{,}3\ \text{m})^2} =
+    3000\ \text{N}/\text{C}$ ([[campo-de-una-esfera|field of a sphere]]).'

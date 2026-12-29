@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-superficie
+enunciado:
+  es: El tablero de una mesa mide $2\ \text{m}^2$ y está horizontal. ¿Cómo es su vector superficie?
+  en: A table top measures $2\ \text{m}^2$ and is horizontal. What is its surface vector like?
+opciones:
+- texto:
+    es: Horizontal y de módulo $2\ \text{m}^2$
+    en: Horizontal, with magnitude $2\ \text{m}^2$
+  porque:
+    es: Horizontal es el tablero, no su perpendicular.
+    en: The top is horizontal, not its perpendicular.
+- texto:
+    es: Vertical y de módulo $2\ \text{m}^2$
+    en: Vertical, with magnitude $2\ \text{m}^2$
+  correcta: true
+  porque:
+    es: Es perpendicular a la superficie y mide su área.
+    en: It is perpendicular to the surface and its length is the area.
+- texto:
+    es: Vertical y de módulo 1
+    en: Vertical, with magnitude 1
+  porque:
+    es: Ese sería el vector unitario.
+    en: That would be the unit vector.
+- texto:
+    es: No tiene, porque es plana
+    en: It has none, because it is flat
+  porque:
+    es: Justo las planas tienen un único vector.
+    en: Flat ones are precisely those with a single vector.
+pistas:
+- es: ¿Qué relación tiene ese vector con la superficie?
+  en: How is that vector related to the surface?
+explicacion:
+  es: El [[vector-superficie|vector superficie]] es perpendicular a ella y su módulo es el área.
+  en: The [[vector-superficie|surface vector]] is perpendicular to it and its magnitude is the area.

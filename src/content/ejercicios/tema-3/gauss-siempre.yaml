@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- superficie-gaussiana
+- ley-de-gauss
+enunciado:
+  es: ¿Verdadero o falso? La ley de Gauss solo se cumple cuando la carga está repartida con simetría.
+  en: True or false? Gauss's law only holds when the charge is spread with symmetry.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Distingue entre que la ley se cumpla y que sirva para despejar el campo.
+  en: Tell apart the law being true and it being useful to find the field.
+explicacion:
+  es: Se cumple siempre. La simetría hace falta para despejar el campo ([[superficie-gaussiana|superficie
+    gaussiana]]).
+  en: It always holds. Symmetry is needed to solve for the field ([[superficie-gaussiana|Gaussian surface]]).

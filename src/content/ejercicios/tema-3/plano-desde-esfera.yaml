@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-una-esfera
+- campo-de-un-plano
+enunciado:
+  es: Justo fuera de una esfera **hueca** cargada, el campo es $K Q/R^2$. Con $σ = Q/(4 \pi R^2)$, ¿cuánto
+    vale?
+  en: Just outside a charged **hollow** sphere, the field is $K Q/R^2$. With $σ = Q/(4 \pi R^2)$, what
+    is it?
+opciones:
+- texto:
+    es: El valor $4 \pi σ/ε_0$
+    en: The value $4 \pi σ/ε_0$
+  porque:
+    es: El $4\pi$ ya está dentro de $σ$.
+    en: The $4\pi$ is already inside $σ$.
+- texto:
+    es: El valor $σ/ε_0$
+    en: The value $σ/ε_0$
+  correcta: true
+  porque:
+    es: $K = \frac{1}{4 \pi ε_0}$, y $\frac{Q}{4 \pi R^2}$ es $σ$.
+    en: $K = \frac{1}{4 \pi ε_0}$, and $\frac{Q}{4 \pi R^2}$ is $σ$.
+- texto:
+    es: El valor $σ/(2ε_0)$
+    en: The value $σ/(2ε_0)$
+  porque:
+    es: Ese es el de un plano, con campo a los dos lados.
+    en: That is the one of a plane, with field on both sides.
+- texto:
+    es: El valor $σ R/ε_0$
+    en: The value $σ R/ε_0$
+  porque:
+    es: Las unidades no son las de un campo.
+    en: Its units are not those of a field.
+pistas:
+- es: Sustituye $K$ por $\frac{1}{4 \pi ε_0}$.
+  en: Replace $K$ with $\frac{1}{4 \pi ε_0}$.
+- es: Busca $\frac{Q}{4 \pi R^2}$ dentro de la expresión.
+  en: Look for $\frac{Q}{4 \pi R^2}$ inside the expression.
+explicacion:
+  es: '$\dfrac{K Q}{R^2} = \dfrac{Q}{4 \pi ε_0 R^2} = \dfrac{σ}{ε_0}$. Es el doble que en un plano porque
+    todo el campo sale hacia un lado: dentro no hay ([[campo-de-una-esfera|campo de una esfera]]).'
+  en: '$\dfrac{K Q}{R^2} = \dfrac{Q}{4 \pi ε_0 R^2} = \dfrac{σ}{ε_0}$. It is twice that of a plane because
+    all the field comes out on one side: there is none inside ([[campo-de-una-esfera|field of a sphere]]).'

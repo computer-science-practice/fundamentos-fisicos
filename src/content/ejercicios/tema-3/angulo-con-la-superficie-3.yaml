@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-electrico
+- vector-superficie
+enunciado:
+  es: Un campo de $1200\ \text{N}/\text{C}$ forma $70^\circ $ **con el plano** de una superficie de $0{,}03\
+    \text{m}^2$. ¿Cuánto vale el flujo?
+  en: A field of $1200\ \text{N}/\text{C}$ makes $70^\circ $ **with the plane** of a surface of $0{,}03\
+    \text{m}^2$. What is the flux?
+respuesta: 33,8 N·m²/C
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: El ángulo de la fórmula es con el vector superficie.
+  en: The angle in the formula is with the surface vector.
+- es: 'El vector superficie es perpendicular al plano: resta de $90^\circ $.'
+  en: 'The surface vector is perpendicular to the plane: subtract from $90^\circ $.'
+explicacion:
+  es: Con el vector superficie forma $90^\circ  - 70^\circ  = 20^\circ $, así que $Φ = 1200\ \text{N}/\text{C}
+    \cdot 0{,}03\ \text{m}^2 \cdot \cos 20^\circ  \approx 33{,}8\ \text{N}\cdot \text{m}^2/\text{C}$ ([[flujo-electrico|flujo]]).
+  en: With the surface vector it makes $90^\circ  - 70^\circ  = 20^\circ $, so $Φ = 1200\ \text{N}/\text{C}
+    \cdot 0{,}03\ \text{m}^2 \cdot \cos 20^\circ  \approx 33{,}8\ \text{N}\cdot \text{m}^2/\text{C}$ ([[flujo-electrico|flux]]).

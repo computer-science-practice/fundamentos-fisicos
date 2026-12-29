@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-un-plano
+- principio-de-superposicion
+enunciado:
+  es: Tres láminas grandes y paralelas tienen densidades $+σ$, $+σ$ y $-2σ$, de izquierda a derecha. ¿Qué
+    campo hay entre la segunda y la tercera?
+  en: Three large parallel sheets have densities $+σ$, $+σ$ and $-2σ$, from left to right. What is the
+    field between the second and the third?
+opciones:
+- texto:
+    es: $4σ/ε_0$, hacia la derecha
+    en: $4σ/ε_0$, to the right
+  porque:
+    es: Cada lámina aporta $σ/(2ε_0)$, no $σ/ε_0$.
+    en: Each sheet contributes $σ/(2ε_0)$, not $σ/ε_0$.
+- texto:
+    es: $σ/ε_0$, hacia la derecha
+    en: $σ/ε_0$, to the right
+  porque:
+    es: Ese es el que hay entre la primera y la segunda.
+    en: That is the one between the first and the second.
+- texto:
+    es: Cero, porque las densidades suman cero
+    en: Zero, because the densities add up to zero
+  porque:
+    es: Eso pasa fuera de las tres.
+    en: That happens outside all three.
+- texto:
+    es: $2σ/ε_0$, hacia la derecha
+    en: $2σ/ε_0$, to the right
+  correcta: true
+  porque:
+    es: 'Las tres empujan hacia la derecha: $\frac{σ + σ + 2σ}{2ε_0}$.'
+    en: 'All three push right: $\frac{σ + σ + 2σ}{2ε_0}$.'
+pistas:
+- es: Cada lámina crea $\frac{|σ|}{2ε_0}$ por los dos lados.
+  en: Each sheet creates $\frac{|σ|}{2ε_0}$ on both sides.
+- es: Mira hacia dónde empuja cada una en esa zona.
+  en: Check which way each one pushes in that region.
+explicacion:
+  es: 'Las dos positivas quedan a la izquierda y empujan hacia la derecha; la negativa, a la derecha,
+    tira hacia ella: $\dfrac{σ + σ + 2σ}{2ε_0} = \dfrac{2σ}{ε_0}$ ([[principio-de-superposicion|superposición]]).'
+  en: 'Both positive ones are on the left and push right; the negative one, on the right, pulls towards
+    it: $\dfrac{σ + σ + 2σ}{2ε_0} = \dfrac{2σ}{ε_0}$ ([[principio-de-superposicion|superposition]]).'

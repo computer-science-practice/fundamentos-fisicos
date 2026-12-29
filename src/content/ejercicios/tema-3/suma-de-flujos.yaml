@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-gauss
+enunciado:
+  es: Una superficie $A$ encierra $q_1$ y $q_2$, y su flujo es $+300\ \text{N}\cdot \text{m}^2/\text{C}$.
+    Otra, $B$, encierra solo $q_1$ y su flujo es $+500\ \text{N}\cdot \text{m}^2/\text{C}$. ¿Qué flujo
+    daría una que encerrase solo $q_2$?
+  en: A surface $A$ encloses $q_1$ and $q_2$, and its flux is $+300\ \text{N}\cdot \text{m}^2/\text{C}$.
+    Another, $B$, encloses only $q_1$ and its flux is $+500\ \text{N}\cdot \text{m}^2/\text{C}$. What
+    flux would one enclosing only $q_2$ give?
+respuesta: -200 N·m²/C
+pistas:
+- es: El flujo es proporcional a la carga encerrada, así que se puede sumar.
+  en: The flux is proportional to the enclosed charge, so it can be added.
+- es: $Φ_A = Φ_1 + Φ_2$.
+  en: $Φ_A = Φ_1 + Φ_2$.
+explicacion:
+  es: '$Φ_2 = Φ_A - Φ_1 = 300\ \text{N}\cdot \text{m}^2/\text{C} - 500\ \text{N}\cdot \text{m}^2/\text{C}
+    = -200\ \text{N}\cdot \text{m}^2/\text{C}$: $q_2$ es negativa ([[ley-de-gauss|ley de Gauss]]).'
+  en: '$Φ_2 = Φ_A - Φ_1 = 300\ \text{N}\cdot \text{m}^2/\text{C} - 500\ \text{N}\cdot \text{m}^2/\text{C}
+    = -200\ \text{N}\cdot \text{m}^2/\text{C}$: $q_2$ is negative ([[ley-de-gauss|Gauss''s law]]).'
