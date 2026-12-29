@@ -1,0 +1,8 @@
+nombre: { es: "Semiconductor intrínseco", en: "Intrinsic semiconductor" }
+tipo: definicion
+definicion:
+  es: "Un semiconductor puro: tantos electrones libres como huecos."
+  en: "A pure semiconductor: as many free electrons as holes."
+formula: "$n = p = n_i$"
+alias: { es: ["semiconductor puro"], en: ["pure semiconductor"] }
+relacionados: [hueco, ley-de-accion-de-masas]

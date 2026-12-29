@@ -1,0 +1,7 @@
+nombre: { es: "Movilidad", en: "Mobility" }
+tipo: definicion
+definicion:
+  es: "Lo deprisa que deriva un portador por cada voltio por metro de campo."
+  en: "How fast a carrier drifts for each volt per metre of field."
+formula: "$v = μ\\,E$"
+relacionados: [velocidad-de-deriva, conductividad-de-un-semiconductor]

@@ -1,0 +1,12 @@
+tipo: bandas
+columnas:
+- nombre: tipo n|n-type
+  gap: 1.12
+  donador: true
+  fermi: 0.8
+  electrones: 5
+- nombre: tipo p|p-type
+  gap: 1.12
+  aceptor: true
+  fermi: 0.2
+  huecos: 5

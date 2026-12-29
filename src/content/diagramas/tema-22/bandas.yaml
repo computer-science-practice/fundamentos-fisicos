@@ -1,0 +1,7 @@
+tipo: bandas
+columnas:
+- nombre: metal
+- nombre: silicio|silicon
+  gap: 1.12
+- nombre: óxido de silicio|silicon oxide
+  gap: 9

@@ -1,0 +1,7 @@
+nombre: { es: "Generación y recombinación", en: "Generation and recombination" }
+tipo: definicion
+definicion:
+  es: "Un electrón pasa a la banda de conducción y deja un hueco, o cae en uno y desaparecen los dos."
+  en: "An electron goes to the conduction band and leaves a hole, or falls into one and both disappear."
+formula: "$h\\,f \\geq E_g$"
+relacionados: [hueco, foton, semiconductor-intrinseco]

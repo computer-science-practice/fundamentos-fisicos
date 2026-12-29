@@ -1,0 +1,7 @@
+nombre: { es: "Ley de acción de masas", en: "Law of mass action" }
+tipo: ley
+definicion:
+  es: "En equilibrio, el producto de electrones y huecos no depende del dopaje."
+  en: "In equilibrium, the product of electrons and holes does not depend on doping."
+formula: "$n\\,p = n_i^2$"
+relacionados: [semiconductor-intrinseco, semiconductor-tipo-n, semiconductor-tipo-p]

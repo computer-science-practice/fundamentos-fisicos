@@ -1,0 +1,7 @@
+nombre: { es: "Conductividad de un semiconductor", en: "Conductivity of a semiconductor" }
+tipo: regla
+definicion:
+  es: "Suma lo que conducen los electrones y los huecos. Es el inverso de la resistividad."
+  en: "It adds what electrons and holes conduct. It is the inverse of resistivity."
+formula: "$σ = \\dfrac{1}{ρ} = e\\,(n\\,μ_n + p\\,μ_p)$"
+relacionados: [movilidad, resistividad]

@@ -1,0 +1,220 @@
+---
+title: 'Topic 22. Semiconductors: bands and doping'
+description: 'Energy bands, silicon, holes, doping with donors and acceptors, the law of mass action, conductivity and the Fermi level.'
+sidebar:
+  label: '22. Semiconductors: bands and doping'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The phone's processor is a sliver of almost pure silicon. Copper conducts and glass insulates; silicon does neither well. Why are chips made of precisely that material?
+
+To answer, we must see what happens to energy levels when many atoms come together.
+
+## From levels to bands
+
+<Explica concepto="bandas-de-energia">
+
+A single atom has just a few levels. When billions of atoms come together in a solid, each level splits into billions of levels extremely close together: a **band**. Between bands there are energies that no electron can have.
+
+- **Valence band:** the last one that is full, or almost. These are the electrons of the bonds.
+- **Conduction band:** the next one. Its electrons move all over the solid.
+- **Band gap:** the distance between the two, $E_g$.
+
+<Diagrama nombre="tema-22/bandas" />
+
+**Example.** Taking an electron of silicon to the conduction band needs $1{,}12\ \text{eV}$; in silicon oxide, which is glass, about $9\ \text{eV}$.
+
+</Explica>
+
+A full band **does not conduct**. To move to one side, an electron has to take a little energy, and in a full band there is no free place to go to. That is why:
+
+| Material | Bands | Conducts |
+|---|---|---|
+| Metal | They overlap, or the last one is half full | A lot |
+| Semiconductor | Small gap, of one or two electronvolts | Little, and it can be changed |
+| Insulator | Large gap, of more than some four or five electronvolts | Hardly at all |
+
+The border between semiconductors and insulators is not exact.
+
+## Pure silicon
+
+Each silicon atom has four electrons for bonding, and shares them with four neighbours. At very low temperatures, all of them are in the bonds and the crystal insulates.
+
+<Explica concepto="hueco">
+
+Heat makes the crystal vibrate, and now and then an electron breaks loose from its bond: it goes to the conduction band. An empty place, a **hole**, is left in the bond.
+
+The hole moves too: an electron from the next bond jumps in to fill it and leaves the hole where it was. It is like the free space in a row of parked cars, which moves back when the cars move forward. It behaves like a **positive** charge, $+e$.
+
+So a semiconductor has two kinds of **carriers**: electrons and holes. In an electric field they go in opposite directions, but their currents **add up**.
+
+</Explica>
+
+<Explica concepto="generacion-y-recombinacion">
+
+- **Generation:** an electron goes from the valence band to the conduction band, and an electron and a hole appear **at once**. The energy comes from heat, or from a photon with $h\,f \geq E_g$.
+- **Recombination:** a conduction electron falls into a hole and both disappear. The energy leaves as heat or as light.
+
+**Example.** In silicon, the photon needs $1{,}12\ \text{eV}$: any light of less than $\dfrac{1240}{1{,}12} = 1107$ nanometres will do. All visible light works; the $1550\ \text{nm}$ light of fibres goes straight through.
+
+</Explica>
+
+<Explica concepto="semiconductor-intrinseco">
+
+A pure semiconductor is called **intrinsic**. As carriers are born in pairs, there are as many electrons, $n$, as holes, $p$:
+
+$$
+n = p = n_i
+$$
+
+In silicon, at room temperature, $n_i = 10¹⁶ 1/m³$. Data sheets give it per cubic centimetre: $10¹⁰$.
+
+**Example.** Silicon has $5·10²⁸$ atoms per cubic metre, so there is one free electron for every $\dfrac{5·10²⁸}{10¹⁶} = 5·10¹²$ atoms. In copper there is roughly one for every atom.
+
+</Explica>
+
+With some $10$ degrees more, $n_i$ doubles. Unlike a metal, a pure semiconductor conducts **better** when hot. That is the basis of the battery's thermistor in topic 7.
+
+## Doping
+
+The interesting part is that this tiny number of carriers can be changed at will, by adding a few atoms of another element. This is **doping**.
+
+<Explica concepto="semiconductor-tipo-n">
+
+Phosphorus and arsenic have **five** electrons for bonding. If one of their atoms takes the place of a silicon one, four go to the bonds and the fifth is left almost loose: at room temperature it is already free. They are **donors**.
+
+<Diagrama nombre="tema-22/donador" />
+
+With $N_D$ donors per cubic metre, many more than $n_i$:
+
+$$
+n \approx N_D
+$$
+
+The material is **n-type**. Electrons are the **majority** carriers and holes the **minority** ones.
+
+</Explica>
+
+<Explica concepto="semiconductor-tipo-p">
+
+Boron has **three** electrons for bonding. It is one short, and an electron from a neighbouring bond easily takes that place: a hole is left that moves through the crystal. It is an **acceptor**.
+
+<Diagrama nombre="tema-22/aceptor" />
+
+With $N_A$ acceptors per cubic metre, many more than $n_i$:
+
+$$
+p \approx N_A
+$$
+
+The material is **p-type**, and the majority carriers are holes.
+
+</Explica>
+
+A piece of n-type material **has no charge**: the extra electron came with an atom that also has an extra proton. When the electron leaves, the donor becomes a positive ion, **fixed** in the crystal. The same happens with p-type, with negative ions. In topic 23 those ions will be the main characters.
+
+<Explica concepto="ley-de-accion-de-masas">
+
+When electrons are added, more holes meet one and disappear. In equilibrium, the product does not change with doping:
+
+$$
+n\,p = n_i^2
+$$
+
+**Example.** Silicon with $N_D = 10^{21}\ 1/\text{m}^3$. Then $n = 10^{21}\ 1/\text{m}^3$ and
+
+$$
+p = \frac{(10^{16}\ 1/\text{m}^3)^2}{10^{21}\ 1/\text{m}^3} = 10^{11}\ 1/\text{m}^3
+$$
+
+There are ten billion electrons for each hole.
+
+</Explica>
+
+If there are donors **and** acceptors, they compensate, and the difference is what counts: with $N_D > N_A$, the material is n-type, with $n \approx N_D - N_A$.
+
+## How well it conducts
+
+<Explica concepto="movilidad">
+
+Drift velocity is proportional to the field:
+
+$$
+v = μ\,E
+$$
+
+$μ$ is the **mobility**. In silicon, at room temperature, it is $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$ for electrons and $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ for holes: they go almost three times slower.
+
+**Example.** With $E = 1000\ \text{V}/\text{m}$, an electron drifts at $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s}) \cdot 1000\ \text{V}/\text{m} = 135\ \text{m}/\text{s}$.
+
+</Explica>
+
+<Explica concepto="conductividad-de-un-semiconductor">
+
+**Conductivity** $σ$ is the inverse of resistivity. Both carriers add up:
+
+$$
+σ = \frac{1}{ρ} = e\,(n\,μ_n + p\,μ_p)
+$$
+
+With doping, minority carriers do not count: $σ \approx e\,N_D\,μ_n$ or $σ \approx e\,N_A\,μ_p$.
+
+**Example.** With $N_D = 10²¹ 1/m³$,
+
+$$
+ρ = \frac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{21}\ 1/\text{m}^3 \cdot 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})} = 0{,}0463\ \Omega \cdot \text{m}
+$$
+
+Pure silicon has $3415\ \Omega \cdot \text{m}$.
+
+</Explica>
+
+With **one** atom in every fifty million, resistivity has dropped some $74\,000$ times.
+
+## The Fermi level
+
+<Explica concepto="nivel-de-fermi">
+
+In a band, which levels are occupied? The probability that one of energy $E$ is occupied is
+
+$$
+f(E) = \frac{1}{e^{(E - E_F)/(k_B T)} + 1}
+$$
+
+$E_F$ is the **Fermi level**: the energy at which the probability is exactly $\frac{1}{2}$. At room temperature ($300 K$), $k_B\,T = 0,0259 eV$.
+
+- Far below $E_F$, everything is full. Far above, everything is empty.
+- In pure silicon it is almost at the centre of the gap.
+- With donors it goes **up** towards the conduction band; with acceptors it goes **down** towards the valence band.
+
+<Diagrama nombre="tema-22/fermi" />
+
+**Example.** A level that is $0,1 eV$ above $E_F$ has a probability of $\dfrac{1}{e^{3,86} + 1} = 0,0206$: about $2$%.
+
+</Explica>
+
+There are no electrons in the gap either, even if $E_F$ falls there: the function gives the probability that a level is occupied, and in the gap **there are no levels** (except those of the dopants).
+
+## The phone: why silicon
+
+Copper always conducts and glass never does. In silicon one decides **where** and **how much**:
+
+1. The sliver starts as silicon with a single impurity in every several billion atoms. Otherwise, carriers would be set not by the maker but by dirt.
+2. Phosphorus or boron atoms are fired only into the wanted areas, drawn with light.
+3. Where insulation is needed, it is heated with oxygen: silicon turns into its own glass, an excellent insulator. It is an advantage other semiconductors do not have.
+
+And most important: as carriers are few, a small electric field is enough to bring them to an area or drive them out. In copper, with so many, it would not be noticed. That is a switch with no moving parts, the transistor of topic 24.
+
+Heat, on the other hand, is its enemy. At some two hundred degrees, the carriers released by heat start to compete with those from doping, and the areas can no longer be told apart. The phone slows down long before that so as not to get there.
+
+(The figures are the usual ones, rounded. With heavy doping mobility drops, and a real chip must allow for it.)
+
+## Practice
+
+- Why does a full band not conduct?
+- What charge does a hole carry, and why does it move?
+- Is a piece of n-type silicon negative?
+- If the number of electrons is multiplied by ten, what happens to the holes?

@@ -1,0 +1,220 @@
+---
+title: 'Tema 22. Semiconductores: bandas y dopaje'
+description: 'Bandas de energía, silicio, huecos, dopaje con donadores y aceptores, ley de acción de masas, conductividad y nivel de Fermi.'
+sidebar:
+  label: '22. Semiconductores: bandas y dopaje'
+  order: 22
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El procesador del móvil es una lasca de silicio casi puro. El cobre conduce y el vidrio aísla; el silicio no hace bien ninguna de las dos cosas. ¿Por qué se fabrican los chips justo con ese material?
+
+Para contestar hay que ver qué les pasa a los niveles de energía cuando se juntan muchos átomos.
+
+## De los niveles a las bandas
+
+<Explica concepto="bandas-de-energia">
+
+Un átomo solo tiene unos cuantos niveles. Al juntar miles de millones de átomos en un sólido, cada nivel se reparte en miles de millones de niveles pegadísimos: una **banda**. Entre banda y banda quedan energías que ningún electrón puede tener.
+
+- **Banda de valencia:** la última que está llena, o casi. Son los electrones de los enlaces.
+- **Banda de conducción:** la siguiente. Sus electrones se mueven por todo el sólido.
+- **Banda prohibida** o *gap*: la distancia entre las dos, $E_g$.
+
+<Diagrama nombre="tema-22/bandas" />
+
+**Ejemplo.** Para pasar un electrón del silicio a la banda de conducción hacen falta $1{,}12\ \text{eV}$; en el óxido de silicio, que es vidrio, unos $9\ \text{eV}$.
+
+</Explica>
+
+Una banda llena **no conduce**. Para moverse hacia un lado, un electrón tiene que coger un poco de energía, y en una banda llena no hay ningún sitio libre al que pasar. Por eso:
+
+| Material | Bandas | Conduce |
+|---|---|---|
+| Metal | Se solapan, o la última está a medio llenar | Mucho |
+| Semiconductor | *Gap* pequeño, de uno o dos electronvoltios | Poco, y se puede cambiar |
+| Aislante | *Gap* grande, de más de unos cuatro o cinco electronvoltios | Casi nada |
+
+La frontera entre semiconductores y aislantes no es exacta.
+
+## El silicio puro
+
+Cada átomo de silicio tiene cuatro electrones para enlazarse, y los comparte con cuatro vecinos. A temperaturas muy bajas, todos están en los enlaces y el cristal aísla.
+
+<Explica concepto="hueco">
+
+El calor hace vibrar el cristal, y de vez en cuando un electrón se suelta de su enlace: pasa a la banda de conducción. En el enlace queda un sitio vacío, un **hueco**.
+
+El hueco también se mueve: un electrón del enlace de al lado salta a taparlo y deja el hueco en su sitio. Es como la plaza libre de una fila de coches aparcados, que avanza hacia atrás cuando los coches avanzan. Se comporta como una carga **positiva**, $+e$.
+
+En un semiconductor hay, pues, dos clases de **portadores**: electrones y huecos. Con un campo eléctrico van en sentidos contrarios, pero sus corrientes **se suman**.
+
+</Explica>
+
+<Explica concepto="generacion-y-recombinacion">
+
+- **Generación:** un electrón pasa de la banda de valencia a la de conducción, y aparecen **a la vez** un electrón y un hueco. La energía la pone el calor, o un fotón con $h\,f \geq E_g$.
+- **Recombinación:** un electrón de conducción cae en un hueco y desaparecen los dos. La energía sale como calor o como luz.
+
+**Ejemplo.** En el silicio, el fotón necesita $1{,}12\ \text{eV}$: vale cualquier luz de menos de $\dfrac{1240}{1{,}12} = 1107$ nanómetros. Toda la visible sirve; la de $1550\ \text{nm}$ de las fibras pasa de largo.
+
+</Explica>
+
+<Explica concepto="semiconductor-intrinseco">
+
+Un semiconductor puro se llama **intrínseco**. Como los portadores nacen por parejas, hay tantos electrones, $n$, como huecos, $p$:
+
+$$
+n = p = n_i
+$$
+
+En el silicio, a temperatura ambiente, $n_i = 10^{16}\ 1/\text{m}^3$. En los catálogos se da por centímetro cúbico: $10^{10}$.
+
+**Ejemplo.** El silicio tiene $5 \cdot 10^{28}$ átomos por metro cúbico, así que hay un electrón libre por cada $\dfrac{5 \cdot 10^{28}}{10^{16}} = 5 \cdot 10^{12}$ átomos. En el cobre hay más o menos uno por cada átomo.
+
+</Explica>
+
+Con unos $10$ grados más, $n_i$ se dobla. Al revés que un metal, un semiconductor puro conduce **mejor** en caliente. En eso se basa el termistor de la batería del tema 7.
+
+## Dopar
+
+Lo interesante es que esa cantidad ridícula de portadores se puede cambiar a voluntad, metiendo unos pocos átomos de otro elemento. Es el **dopaje**.
+
+<Explica concepto="semiconductor-tipo-n">
+
+El fósforo y el arsénico tienen **cinco** electrones para enlazarse. Si uno de sus átomos ocupa el sitio de uno de silicio, cuatro van a los enlaces y el quinto queda casi suelto: a temperatura ambiente ya es libre. Son **donadores**.
+
+<Diagrama nombre="tema-22/donador" />
+
+Con $N_D$ donadores por metro cúbico, muchos más que $n_i$:
+
+$$
+n \approx N_D
+$$
+
+El material es de **tipo n**. Los electrones son los portadores **mayoritarios** y los huecos, los **minoritarios**.
+
+</Explica>
+
+<Explica concepto="semiconductor-tipo-p">
+
+El boro tiene **tres** electrones para enlazarse. Le falta uno, y un electrón de un enlace vecino lo ocupa con facilidad: queda un hueco que se mueve por el cristal. Es un **aceptor**.
+
+<Diagrama nombre="tema-22/aceptor" />
+
+Con $N_A$ aceptores por metro cúbico, muchos más que $n_i$:
+
+$$
+p \approx N_A
+$$
+
+El material es de **tipo p**, y los mayoritarios son los huecos.
+
+</Explica>
+
+Un trozo de tipo n **no tiene carga**: el electrón de más venía con un átomo que tiene también un protón de más. Al irse el electrón, el donador queda como un ion positivo, **fijo** en el cristal. Con el tipo p pasa lo mismo, con iones negativos. En el tema 23 esos iones serán los protagonistas.
+
+<Explica concepto="ley-de-accion-de-masas">
+
+Al añadir electrones, más huecos se encuentran con uno y desaparecen. En equilibrio, el producto no cambia con el dopaje:
+
+$$
+n\,p = n_i^2
+$$
+
+**Ejemplo.** Silicio con $N_D = 10^{21}\ 1/\text{m}^3$. Entonces $n = 10^{21}\ 1/\text{m}^3$ y
+
+$$
+p = \frac{(10^{16}\ 1/\text{m}^3)^2}{10^{21}\ 1/\text{m}^3} = 10^{11}\ 1/\text{m}^3
+$$
+
+Hay diez mil millones de electrones por cada hueco.
+
+</Explica>
+
+Si hay donadores **y** aceptores, se compensan, y cuenta la diferencia: con $N_D > N_A$, el material es de tipo n, con $n \approx N_D - N_A$.
+
+## Cuánto conduce
+
+<Explica concepto="movilidad">
+
+La velocidad de deriva es proporcional al campo:
+
+$$
+v = μ\,E
+$$
+
+$μ$ es la **movilidad**. En el silicio, a temperatura ambiente, es de $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$ para los electrones y de $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ para los huecos: van casi tres veces más despacio.
+
+**Ejemplo.** Con $E = 1000\ \text{V}/\text{m}$, un electrón deriva a $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s}) \cdot 1000\ \text{V}/\text{m} = 135\ \text{m}/\text{s}$.
+
+</Explica>
+
+<Explica concepto="conductividad-de-un-semiconductor">
+
+La **conductividad** $σ$ es lo contrario de la resistividad. Suman los dos portadores:
+
+$$
+σ = \frac{1}{ρ} = e\,(n\,μ_n + p\,μ_p)
+$$
+
+Con dopaje, los minoritarios no cuentan: $σ \approx e\,N_D\,μ_n$ o $σ \approx e\,N_A\,μ_p$.
+
+**Ejemplo.** Con $N_D = 10^{21}\ 1/\text{m}^3$,
+
+$$
+ρ = \frac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{21}\ 1/\text{m}^3 \cdot 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})} = 0{,}0463\ \Omega \cdot \text{m}
+$$
+
+El silicio puro tiene $3415\ \Omega \cdot \text{m}$.
+
+</Explica>
+
+Con **un** átomo de cada cincuenta millones, la resistividad ha bajado unas $74\,000$ veces.
+
+## El nivel de Fermi
+
+<Explica concepto="nivel-de-fermi">
+
+En una banda, ¿qué niveles están ocupados? La probabilidad de que lo esté uno de energía $E$ es
+
+$$
+f(E) = \frac{1}{e^{(E - E_F)/(k_B T)} + 1}
+$$
+
+$E_F$ es el **nivel de Fermi**: la energía a la que la probabilidad es justo $\frac{1}{2}$. A temperatura ambiente ($300\ \text{K}$), $k_B\,T = 0{,}0259\ \text{eV}$.
+
+- Muy por debajo de $E_F$, todo lleno. Muy por encima, todo vacío.
+- En el silicio puro está casi en el centro del *gap*.
+- Con donadores **sube** hacia la banda de conducción; con aceptores **baja** hacia la de valencia.
+
+<Diagrama nombre="tema-22/fermi" />
+
+**Ejemplo.** Un nivel que está $0{,}1\ \text{eV}$ por encima de $E_F$ tiene una probabilidad de $\dfrac{1}{e^{3{,}86} + 1} = 0{,}0206$: un $2$ %.
+
+</Explica>
+
+Tampoco en el *gap* hay electrones, aunque $E_F$ caiga allí: la función da la probabilidad de que un nivel esté ocupado, y en el *gap* **no hay niveles** (salvo los de los dopantes).
+
+## El móvil: por qué silicio
+
+El cobre conduce siempre y el vidrio nunca. En el silicio se decide **dónde** y **cuánto**:
+
+1. La lasca parte de silicio con una sola impureza por cada miles de millones de átomos. Si no, los portadores no los pondría quien fabrica, sino la suciedad.
+2. Se disparan átomos de fósforo o de boro solo en las zonas que se quieren, dibujadas con luz.
+3. Donde toca aislar, se calienta con oxígeno: el silicio se convierte en su propio vidrio, un aislante excelente. Es una ventaja que otros semiconductores no tienen.
+
+Y lo más importante: como los portadores son pocos, un campo eléctrico pequeño basta para llevarlos o echarlos de una zona. En el cobre, con tantos, no se notaría. Eso es un interruptor sin piezas móviles, el transistor del tema 24.
+
+El calor, en cambio, es su enemigo. A unos doscientos grados, los portadores que suelta el calor empiezan a competir con los del dopaje, y las zonas dejan de distinguirse. El móvil se frena mucho antes para no llegar allí.
+
+(Las cifras son las habituales, redondeadas. Con mucho dopaje la movilidad baja, y en un chip real hay que contarlo).
+
+## Para practicar
+
+- ¿Por qué una banda llena no conduce?
+- ¿Qué carga lleva un hueco, y por qué se mueve?
+- ¿Es negativo un trozo de silicio de tipo n?
+- Si se multiplica por diez el número de electrones, ¿qué les pasa a los huecos?

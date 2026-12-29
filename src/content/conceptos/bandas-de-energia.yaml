@@ -1,0 +1,7 @@
+nombre: { es: "Bandas de energía", en: "Energy bands" }
+tipo: definicion
+definicion:
+  es: "Conjuntos de niveles muy juntos que se forman en un sólido. Entre la de valencia y la de conducción puede quedar una zona prohibida."
+  en: "Sets of very close levels that form in a solid. Between the valence and conduction bands there may be a forbidden zone."
+alias: { es: ["banda de valencia", "banda de conducción", "banda prohibida", "gap"], en: ["valence band", "conduction band", "band gap"] }
+relacionados: [niveles-de-energia, hueco, nivel-de-fermi]

@@ -1,0 +1,8 @@
+nombre: { es: "Nivel de Fermi", en: "Fermi level" }
+tipo: definicion
+definicion:
+  es: "La energía a la que la probabilidad de que un nivel esté ocupado es de un medio."
+  en: "The energy at which the probability of a level being occupied is one half."
+formula: "$f(E) = \\dfrac{1}{e^{(E - E_F)/(k_B T)} + 1}$"
+alias: { es: ["función de Fermi"], en: ["Fermi function"] }
+relacionados: [bandas-de-energia, semiconductor-tipo-n, semiconductor-tipo-p]

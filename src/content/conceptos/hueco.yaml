@@ -1,0 +1,10 @@
+nombre: { es: "Hueco", en: "Hole" }
+tipo: definicion
+definicion:
+  es: "El sitio que deja un electrón al soltarse de un enlace. Se mueve como una carga positiva."
+  en: "The place left by an electron on breaking loose from a bond. It moves like a positive charge."
+alias: { es: ["portador de carga"], en: ["charge carrier"] }
+relacionados: [bandas-de-energia, generacion-y-recombinacion, semiconductor-tipo-p]
+errores:
+  - es: "Restar la corriente de los huecos a la de los electrones."
+    en: "Subtracting the current of holes from that of electrons."
