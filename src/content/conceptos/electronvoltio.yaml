@@ -1,0 +1,11 @@
+nombre: { es: "Electronvoltio", en: "Electronvolt" }
+tipo: definicion
+definicion:
+  es: "Energía que gana un electrón al cruzar una diferencia de potencial de un voltio. Es una unidad de energía, no de tensión."
+  en: "The energy an electron gains when crossing a potential difference of one volt. It is a unit of energy, not of voltage."
+formula: "$1\\ \\text{eV} = 1{,}6 \\cdot 10^{-19}\\ \\text{J}$"
+alias: { es: ["eV", "energía de un electrón"], en: ["eV", "energy of an electron"] }
+relacionados: [conservacion-de-la-energia, carga-elemental]
+errores:
+  - es: "Confundir `eV` con voltios."
+    en: "Mixing up `eV` and volts."

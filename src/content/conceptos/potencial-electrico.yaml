@@ -1,0 +1,11 @@
+nombre: { es: "Potencial eléctrico", en: "Electric potential" }
+tipo: definicion
+definicion:
+  es: "Energía que corresponde a cada culombio en un punto. Es un número, sin dirección, y se mide en voltios."
+  en: "The energy per coulomb at a point. It is a number, with no direction, and is measured in volts."
+formula: "$V = \\dfrac{U}{q} \\qquad 1\\ \\text{V} = 1\\ \\text{J}/\\text{C}$"
+alias: { es: ["voltio", "V", "energía por carga"], en: ["volt", "V", "energy per charge"] }
+relacionados: [diferencia-de-potencial, potencial-de-una-carga-puntual, campo-y-potencial]
+errores:
+  - es: "Confundirlo con la energía: la energía depende de la carga que se ponga y el potencial, no."
+    en: "Mixing it up with energy: energy depends on the charge placed there and potential does not."

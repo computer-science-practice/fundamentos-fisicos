@@ -1,0 +1,11 @@
+nombre: { es: "Trabajo del campo eléctrico", en: "Work done by the electric field" }
+tipo: teorema
+definicion:
+  es: "El que hace el campo al mover una carga entre dos puntos. Solo depende del principio y del final, no del camino."
+  en: "The work the field does when moving a charge between two points. It only depends on the start and the end, not on the path."
+formula: "$W_{AB} = q\\,(V_A - V_B)$"
+alias: { es: ["campo conservativo", "trabajo eléctrico"], en: ["conservative field", "electric work"] }
+relacionados: [diferencia-de-potencial, energia-potencial-electrica, producto-escalar]
+errores:
+  - es: "Restar al revés: es el potencial del principio menos el del final."
+    en: "Subtracting the wrong way round: it is the potential at the start minus that at the end."

@@ -1,0 +1,11 @@
+nombre: { es: "Potencial de una carga puntual", en: "Potential of a point charge" }
+tipo: teorema
+definicion:
+  es: "El que crea una carga a una distancia $r$, con el signo de la carga. Con varias, se suman como números."
+  en: "The one created by a charge at a distance $r$, with the sign of the charge. With several, they are added as numbers."
+formula: "$V = K\\,\\dfrac{Q}{r} \\qquad V = V_1 + V_2 + \\dots$"
+alias: { es: ["potencial de varias cargas", "suma de potenciales"], en: ["potential of several charges", "adding potentials"] }
+relacionados: [potencial-electrico, campo-de-una-carga-puntual]
+errores:
+  - es: "Descomponerlo en $x$ e $y$: no es un vector."
+    en: "Resolving it into $x$ and $y$: it is not a vector."

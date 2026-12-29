@@ -1,0 +1,11 @@
+nombre: { es: "Energía de varias cargas", en: "Energy of several charges" }
+tipo: metodo
+definicion:
+  es: "La suma de las energías de todas las parejas, cada una contada una vez. Es el trabajo que cuesta juntarlas."
+  en: "The sum of the energies of all the pairs, each counted once. It is the work needed to bring them together."
+formula: "$U = K \\left( \\dfrac{q_1 q_2}{r_{12}} + \\dfrac{q_1 q_3}{r_{13}} + \\dfrac{q_2 q_3}{r_{23}} \\right)$"
+alias: { es: ["energía de un sistema de cargas", "juntar cargas"], en: ["energy of a system of charges", "assembling charges"] }
+relacionados: [energia-potencial-electrica]
+errores:
+  - es: "Contar dos veces la misma pareja."
+    en: "Counting the same pair twice."

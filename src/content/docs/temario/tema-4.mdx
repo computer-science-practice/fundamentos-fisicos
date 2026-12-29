@@ -1,0 +1,205 @@
+---
+title: 'Tema 4. Energía y potencial eléctrico'
+description: 'Energía potencial eléctrica, potencial, diferencia de potencial, trabajo, relación entre campo y potencial, superficies equipotenciales, electronvoltio y conservación de la energía.'
+sidebar:
+  label: '4. Energía y potencial eléctrico'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+En la batería del móvil pone `4500 mAh` y `3,85 V`. Lo primero es la carga: $16200\ \text{C}$. ¿Y lo segundo? Los voltios dicen cuánta **energía** da la batería a cada culombio. Con los dos números se sabe cuánta energía guarda. Este tema explica qué es un voltio.
+
+## Energía
+
+<Explica concepto="energia-potencial-electrica">
+
+Para juntar dos cargas positivas hay que empujar: gastas energía. Esa energía no se pierde, queda guardada en la pareja, como en un muelle encogido. Si las sueltas, se separan y la devuelven en forma de movimiento. Es la **energía potencial eléctrica**:
+
+$$
+U = K\,\frac{q_1\,q_2}{r}
+$$
+
+Se mide en julios. Aquí los **signos sí se ponen**, y la distancia **no va al cuadrado**.
+
+- Mismo signo: $U$ positiva. Crece al acercarlas.
+- Signos contrarios: $U$ negativa. Hay que dar energía para separarlas.
+- Muy lejos una de otra, $U = 0$.
+
+**Ejemplo.** Entre $2\ \mu \text{C}$ y $-3\ \mu \text{C}$ a $30\ \text{cm}$:
+
+$$
+U = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{2 \cdot 10^{-6}\ \text{C} \cdot (-3 \cdot 10^{-6}\ \text{C})}{0{,}3\ \text{m}} = -0{,}18\ \text{J}
+$$
+
+Para separarlas del todo hacen falta $0{,}18\ \text{J}$.
+
+</Explica>
+
+De dónde sale: es el trabajo que hace el campo al llevar $q_2$ desde la distancia $r$ hasta muy lejos, $\displaystyle\int_r^{\infty} K\,\frac{q_1 q_2}{x^2}\,dx = K\,\frac{q_1 q_2}{r}$.
+
+## El potencial
+
+<Explica concepto="potencial-electrico">
+
+El campo es la fuerza que toca a cada culombio. El **potencial** es la **energía** que toca a cada culombio:
+
+$$
+V = \frac{U}{q} \qquad U = q\,V
+$$
+
+Se mide en **voltios** (V): $1\ \text{V} = 1\ \text{J}/\text{C}$. Es un número, sin dirección, así que es mucho más fácil de sumar que el campo.
+
+Se parece a la altura de una montaña. Una carga **positiva** suelta cae hacia los potenciales **bajos**, como una piedra ladera abajo. Una **negativa** va al revés: hacia los **altos**.
+
+</Explica>
+
+<Explica concepto="potencial-de-una-carga-puntual">
+
+Una carga $Q$ crea a una distancia $r$ un potencial
+
+$$
+V = K\,\frac{Q}{r}
+$$
+
+con el signo de $Q$. Con varias cargas se suman los potenciales **como números**, sin componentes ni ángulos.
+
+**Ejemplo.** Las cargas del tema 2: $q_1 = 10\ \text{nC}$ y $q_2 = -7{,}5\ \text{nC}$, las dos a $30\ \text{cm}$ de $P$.
+
+$$
+V_P = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{10^{-8}\ \text{C}}{0{,}3\ \text{m}} - 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{7{,}5 \cdot 10^{-9}\ \text{C}}{0{,}3\ \text{m}} = 300\ \text{V} - 225\ \text{V} = 75\ \text{V}
+$$
+
+El potencial puede ser cero donde el campo no lo es: justo en medio de un dipolo, $V = 0$, pero los dos campos se suman.
+
+</Explica>
+
+<Explica concepto="diferencia-de-potencial">
+
+Lo que importa casi siempre es la **diferencia de potencial** entre dos puntos, que también se llama **tensión** o **voltaje**: $V_{AB} = V_A - V_B$.
+
+Decir que un punto está a $5\ \text{V}$ siempre es "respecto a otro" al que se le da el valor cero. En el papel se suele poner el cero muy lejos; en un circuito, en un punto que se elige y se llama **tierra** o masa.
+
+Una pila de $1{,}5\ \text{V}$ mantiene su polo positivo $1{,}5\ \text{V}$ por encima del negativo.
+
+</Explica>
+
+<Explica concepto="trabajo-del-campo">
+
+Cuando una carga $q$ va de $A$ a $B$, el campo hace un trabajo igual a la energía potencial que se pierde:
+
+$$
+W_{AB} = q\,(V_A - V_B)
+$$
+
+- **Da igual el camino**: solo cuentan el principio y el final. Por eso se dice que el campo eléctrico es **conservativo**.
+- Si vuelve al punto de partida, el trabajo total es cero.
+- Si sale negativo, el campo frena a la carga, y otro tiene que empujarla.
+
+**Ejemplo.** Una carga de $-2\ \mu \text{C}$ va de $10\ \text{V}$ a $40\ \text{V}$: $W = -2 \cdot 10^{-6}\ \text{C} \cdot (10\ \text{V} - 40\ \text{V}) = 6 \cdot 10^{-5}\ \text{J}$. Positivo: una carga negativa va sola hacia el potencial alto.
+
+</Explica>
+
+## Campo y potencial
+
+<Explica concepto="campo-y-potencial">
+
+El campo apunta hacia donde el potencial **baja** más deprisa. Cuanto más empinada la bajada, más intenso el campo.
+
+En un campo **uniforme**, entre dos puntos separados una distancia $d$ en la dirección del campo:
+
+$$
+V = E\,d
+$$
+
+Por eso el campo se mide también en **voltios por metro**: $1\ \text{V}/\text{m} = 1\ \text{N}/\text{C}$.
+
+**Ejemplo.** Entre dos placas a $3\ \text{mm}$ conectadas a una pila de $9\ \text{V}$: $E = \dfrac{9\ \text{V}}{3 \cdot 10^{-3}\ \text{m}} = 3000\ \text{V}/\text{m}$.
+
+Si el campo no es uniforme, es la **derivada** del potencial con un menos: $E_x = -\dfrac{dV}{dx}$. Para $V = 50 x^2$ (en voltios, con $x$ en metros), $E_x = -100 x$: a $x = 0{,}2\ \text{m}$, $-20\ \text{V}/\text{m}$, hacia la izquierda.
+
+</Explica>
+
+<Explica concepto="superficie-equipotencial">
+
+Una **superficie equipotencial** une los puntos que tienen el mismo potencial, como las curvas de nivel de un mapa.
+
+- Son **perpendiculares** a las líneas de campo.
+- Moverse por ella no cuesta trabajo.
+- Donde están más juntas, el campo es más intenso.
+
+<Diagrama nombre="tema-4/equipotenciales" />
+
+Alrededor de una carga puntual son esferas; entre dos placas, planos paralelos a ellas.
+
+</Explica>
+
+## Cargas que se aceleran
+
+<Explica concepto="conservacion-de-la-energia">
+
+Un cuerpo de masa $m$ que se mueve a una velocidad $v$ tiene una **energía cinética** $E_c = \frac{1}{2}\ \text{m} v^2$. Si solo actúa el campo eléctrico, la suma no cambia:
+
+$$
+\frac{1}{2}\ \text{m} v_A^2 + q\,V_A = \frac{1}{2}\ \text{m} v_B^2 + q\,V_B
+$$
+
+Lo que se pierde de energía potencial se gana de velocidad. Si parte parada y cruza una diferencia de potencial $V$:
+
+$$
+|q|\,V = \frac{1}{2}\ \text{m} v^2 \quad \Longrightarrow \quad v = \sqrt{\frac{2\,|q|\,V}{m}}
+$$
+
+**Ejemplo.** Un electrón que cruza $100\ \text{V}$ gana $1{,}6 \cdot 10^{-19}\ \text{C} \cdot 100\ \text{V} = 1{,}6 \cdot 10^{-17}\ \text{J}$, y llega con
+
+$$
+v = \sqrt{\frac{2 \cdot 1{,}6 \cdot 10^{-17}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} \approx 5{,}93 \cdot 10^6\ \text{m}/\text{s}
+$$
+
+No hace falta saber la distancia ni cómo es el campo por el camino. Por eso con la energía se acaba antes que con las fuerzas del tema 2.
+
+</Explica>
+
+<Explica concepto="electronvoltio">
+
+El julio es enorme para un electrón. Se usa el **electronvoltio** (eV): la energía que gana un electrón al cruzar $1\ \text{V}$.
+
+$$
+1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}
+$$
+
+El electrón del ejemplo ganó $100\ \text{eV}$, sin hacer cuentas. Lo usarás mucho con la luz y los semiconductores.
+
+</Explica>
+
+<Explica concepto="energia-de-varias-cargas">
+
+Para juntar varias cargas se suma la energía de **cada pareja**, contada una sola vez. Con tres:
+
+$$
+U = K \left( \frac{q_1 q_2}{r_{12}} + \frac{q_1 q_3}{r_{13}} + \frac{q_2 q_3}{r_{23}} \right)
+$$
+
+**Ejemplo.** Tres cargas de $1\ \mu \text{C}$ en los vértices de un triángulo de $10\ \text{cm}$ de lado: son tres parejas iguales, $U = 3 \cdot 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(10^{-6}\ \text{C})^2}{0{,}1\ \text{m}} = 0{,}27\ \text{J}$.
+
+</Explica>
+
+## El móvil: cuánta energía cabe en la batería
+
+La batería mueve $16200\ \text{C}$, y a cada uno le da $3{,}85\ \text{J}$:
+
+$$
+U = q\,V = 16200\ \text{C} \cdot 3{,}85\ \text{V} \approx 6{,}24 \cdot 10^4\ \text{J}
+$$
+
+Unos $62\ \text{kJ}$. En las etiquetas se escribe en **vatios hora**: $\dfrac{62370\ \text{J}}{3600\ \text{s}} \approx 17{,}3\ \text{W}$ durante una hora, `17,3 Wh`. Es también la razón de no fiarse solo de los `mAh`: con más voltios, la misma carga lleva más energía.
+
+(La tensión de una batería de verdad baja un poco al gastarse; $3{,}85\ \text{V}$ es un valor medio.)
+
+## Para practicar
+
+- ¿Qué potencial crea una carga de $-4\ \text{nC}$ a $20\ \text{cm}$?
+- Una carga de $5\ \mu \text{C}$ va de $12\ \text{V}$ a $0\ \text{V}$. ¿Qué trabajo hace el campo?
+- ¿A qué velocidad llega un protón que parte parado y cruza $500\ \text{V}$? ($m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+- En la figura del dipolo, ¿cuánto vale el potencial en la línea vertical del centro? ¿Cuánto cuesta mover una carga por ella?

@@ -1,0 +1,11 @@
+nombre: { es: "Conservación de la energía", en: "Conservation of energy" }
+tipo: teorema
+definicion:
+  es: "Si solo actúa el campo eléctrico, la suma de la energía cinética y la potencial no cambia."
+  en: "If only the electric field acts, the sum of kinetic and potential energy does not change."
+formula: "$\\frac{1}{2}\\ \\text{m} v_A^2 + q V_A = \\frac{1}{2}\\ \\text{m} v_B^2 + q V_B \\qquad v = \\sqrt{\\dfrac{2 |q| V}{m}}$"
+alias: { es: ["energía cinética", "acelerar un electrón", "velocidad final"], en: ["kinetic energy", "accelerating an electron", "final speed"] }
+relacionados: [diferencia-de-potencial, electronvoltio, carga-en-un-campo-uniforme]
+errores:
+  - es: "Usar la fórmula de $v$ cuando la carga no parte parada."
+    en: "Using the formula for $v$ when the charge does not start at rest."

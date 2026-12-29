@@ -1,0 +1,11 @@
+nombre: { es: "Relación entre campo y potencial", en: "Relation between field and potential" }
+tipo: teorema
+definicion:
+  es: "El campo apunta hacia donde baja el potencial, y es mayor cuanto más deprisa baja."
+  en: "The field points to where the potential falls, and is larger the faster it falls."
+formula: "$V = E\\,d \\;\\text{(uniforme)} \\qquad E_x = -\\dfrac{dV}{dx}$ || $V = E\\,d \\;\\text{(uniform)} \\qquad E_x = -\\dfrac{dV}{dx}$"
+alias: { es: ["voltios por metro", "gradiente"], en: ["volts per metre", "gradient"] }
+relacionados: [campo-uniforme, potencial-electrico, superficie-equipotencial, { id: calculo/derivada, nombre: { es: "Derivada", en: "Derivative" } }]
+errores:
+  - es: "Usar $V = E\\,d$ cerca de una carga puntual, donde el campo no es uniforme."
+    en: "Using $V = E\\,d$ near a point charge, where the field is not uniform."

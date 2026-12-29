@@ -1,0 +1,205 @@
+---
+title: 'Topic 4. Electric energy and potential'
+description: 'Electric potential energy, potential, potential difference, work, the relation between field and potential, equipotential surfaces, the electronvolt and conservation of energy.'
+sidebar:
+  label: '4. Electric energy and potential'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The phone battery says `4500 mAh` and `3,85 V`. The first is the charge: $16200\ \text{C}$. And the second? Volts tell how much **energy** the battery gives to each coulomb. With both numbers we know how much energy it stores. This topic explains what a volt is.
+
+## Energy
+
+<Explica concepto="energia-potencial-electrica">
+
+To bring two positive charges together you have to push: you spend energy. That energy is not lost, it is stored in the pair, as in a squeezed spring. If you let go, they move apart and give it back as motion. It is **electric potential energy**:
+
+$$
+U = K\,\frac{q_1\,q_2}{r}
+$$
+
+It is measured in joules. Here the **signs do go in**, and the distance is **not squared**.
+
+- Same sign: $U$ is positive. It grows as they get closer.
+- Opposite signs: $U$ is negative. Energy must be given to separate them.
+- Very far from each other, $U = 0$.
+
+**Example.** Between $2 µC$ and $−3 µC$ at $30 cm$:
+
+$$
+U = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{2 \cdot 10^{-6}\ \text{C} \cdot (-3 \cdot 10^{-6}\ \text{C})}{0{,}3\ \text{m}} = -0{,}18\ \text{J}
+$$
+
+It takes $0{,}18\ \text{J}$ to separate them completely.
+
+</Explica>
+
+Where it comes from: it is the work done by the field in taking $q_2$ from the distance $r$ to very far away, $\displaystyle\int_r^{\infty} K\,\frac{q_1 q_2}{x^2}\,dx = K\,\frac{q_1 q_2}{r}$.
+
+## Potential
+
+<Explica concepto="potencial-electrico">
+
+The field is the force per coulomb. The **potential** is the **energy** per coulomb:
+
+$$
+V = \frac{U}{q} \qquad U = q\,V
+$$
+
+It is measured in **volts** (V): $1 V = 1 J/C$. It is a number, with no direction, so it is much easier to add than the field.
+
+It is like height on a mountain. A **positive** charge left alone falls towards **low** potentials, like a stone down a slope. A **negative** one goes the other way: towards **high** ones.
+
+</Explica>
+
+<Explica concepto="potencial-de-una-carga-puntual">
+
+A charge $Q$ creates at a distance $r$ a potential
+
+$$
+V = K\,\frac{Q}{r}
+$$
+
+with the sign of $Q$. With several charges, the potentials are added **as numbers**, with no components or angles.
+
+**Example.** The charges from topic 2: $q_1 = 10\ \text{nC}$ and $q_2 = -7{,}5\ \text{nC}$, both $30\ \text{cm}$ from $P$.
+
+$$
+V_P = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{10^{-8}\ \text{C}}{0{,}3\ \text{m}} - 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{7{,}5 \cdot 10^{-9}\ \text{C}}{0{,}3\ \text{m}} = 300\ \text{V} - 225\ \text{V} = 75\ \text{V}
+$$
+
+The potential can be zero where the field is not: exactly halfway in a dipole, $V = 0$, but the two fields add up.
+
+</Explica>
+
+<Explica concepto="diferencia-de-potencial">
+
+What nearly always matters is the **potential difference** between two points, also called **voltage**: $V_{AB} = V_A - V_B$.
+
+Saying that a point is at $5 V$ always means "compared with another one" that is given the value zero. On paper the zero is usually placed very far away; in a circuit, at a chosen point called **ground**.
+
+A $1,5 V$ cell keeps its positive terminal $1,5 V$ above the negative one.
+
+</Explica>
+
+<Explica concepto="trabajo-del-campo">
+
+When a charge $q$ goes from $A$ to $B$, the field does a work equal to the potential energy lost:
+
+$$
+W_{AB} = q\,(V_A - V_B)
+$$
+
+- **The path does not matter**: only the start and the end count. That is why the electric field is said to be **conservative**.
+- If it returns to the starting point, the total work is zero.
+- If it is negative, the field slows the charge down, and something else has to push it.
+
+**Example.** A charge of $-2\ \mu \text{C}$ goes from $10\ \text{V}$ to $40\ \text{V}$: $W = -2 \cdot 10^{-6}\ \text{C} \cdot (10\ \text{V} - 40\ \text{V}) = 6 \cdot 10^{-5}\ \text{J}$. Positive: a negative charge goes by itself towards the high potential.
+
+</Explica>
+
+## Field and potential
+
+<Explica concepto="campo-y-potencial">
+
+The field points to where the potential **falls** fastest. The steeper the slope, the stronger the field.
+
+In a **uniform** field, between two points a distance $d$ apart along the field:
+
+$$
+V = E\,d
+$$
+
+That is why the field is also measured in **volts per metre**: $1 V/m = 1 N/C$.
+
+**Example.** Between two plates $3 mm$ apart connected to a $9 V$ battery: $E = \dfrac{9 V}{3·10⁻³ m} = 3000 V/m$.
+
+If the field is not uniform, it is the **derivative** of the potential with a minus sign: $E_x = -\dfrac{dV}{dx}$. For $V = 50 x^2$ (in volts, with $x$ in metres), $E_x = −100 x$: at $x = 0,2 m$, $−20 V/m$, to the left.
+
+</Explica>
+
+<Explica concepto="superficie-equipotencial">
+
+An **equipotential surface** joins the points with the same potential, like the contour lines on a map.
+
+- They are **perpendicular** to the field lines.
+- Moving along one takes no work.
+- Where they are closer together, the field is stronger.
+
+<Diagrama nombre="tema-4/equipotenciales" />
+
+Around a point charge they are spheres; between two plates, planes parallel to them.
+
+</Explica>
+
+## Charges speeding up
+
+<Explica concepto="conservacion-de-la-energia">
+
+A body of mass $m$ moving at a speed $v$ has a **kinetic energy** $E_c = \frac{1}{2} m v^2$. If only the electric field acts, the sum does not change:
+
+$$
+\frac{1}{2}\ \text{m} v_A^2 + q\,V_A = \frac{1}{2}\ \text{m} v_B^2 + q\,V_B
+$$
+
+What is lost in potential energy is gained in speed. If it starts at rest and crosses a potential difference $V$:
+
+$$
+|q|\,V = \frac{1}{2}\ \text{m} v^2 \quad \Longrightarrow \quad v = \sqrt{\frac{2\,|q|\,V}{m}}
+$$
+
+**Example.** An electron crossing $100 V$ gains $1,6·10⁻¹⁹ C · 100 V = 1,6·10⁻¹⁷ J$, and arrives with
+
+$$
+v = \sqrt{\frac{2 \cdot 1{,}6 \cdot 10^{-17}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} \approx 5{,}93 \cdot 10^6\ \text{m}/\text{s}
+$$
+
+There is no need to know the distance or what the field is like along the way. That is why energy is quicker than the forces of topic 2.
+
+</Explica>
+
+<Explica concepto="electronvoltio">
+
+The joule is huge for an electron. We use the **electronvolt** (eV): the energy an electron gains when crossing $1\ \text{V}$.
+
+$$
+1\ \text{eV} = 1{,}6 \cdot 10^{-19}\ \text{J}
+$$
+
+The electron in the example gained $100 eV$, with no calculation. You will use it a lot with light and semiconductors.
+
+</Explica>
+
+<Explica concepto="energia-de-varias-cargas">
+
+To bring several charges together, add the energy of **each pair**, counted only once. With three:
+
+$$
+U = K \left( \frac{q_1 q_2}{r_{12}} + \frac{q_1 q_3}{r_{13}} + \frac{q_2 q_3}{r_{23}} \right)
+$$
+
+**Example.** Three charges of $1\ \mu \text{C}$ at the vertices of a triangle with $10\ \text{cm}$ sides: they are three equal pairs, $U = 3 \cdot 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{(10^{-6}\ \text{C})^2}{0{,}1\ \text{m}} = 0{,}27\ \text{J}$.
+
+</Explica>
+
+## The phone: how much energy fits in the battery
+
+The battery moves $16200\ \text{C}$ and gives each one $3{,}85\ \text{J}$:
+
+$$
+U = q\,V = 16200\ \text{C} \cdot 3{,}85\ \text{V} \approx 6{,}24 \cdot 10^4\ \text{J}
+$$
+
+About $62 kJ$. On labels it is written in **watt hours**: $\dfrac{62370 J}{3600 s} \approx 17,3 W$ for one hour, `17{,}3\ \text{Wh}`. It is also the reason not to trust `mAh` alone: with more volts, the same charge carries more energy.
+
+(The voltage of a real battery falls a little as it runs down; $3,85 V$ is an average value.)
+
+## Practice
+
+- What potential does a charge of $−4 nC$ create at $20 cm$?
+- A charge of $5 µC$ goes from $12 V$ to $0 V$. How much work does the field do?
+- At what speed does a proton arrive if it starts at rest and crosses $500 V$? ($m = 1,67·10⁻²⁷ kg$)
+- In the dipole figure, what is the potential along the vertical line in the centre? How much does it cost to move a charge along it?

@@ -1,0 +1,28 @@
+tipo: campo
+descripcion: Un dipolo con sus líneas de campo y, perpendiculares a ellas, las curvas equipotenciales,
+  que rodean cada carga|A dipole with its field lines and, at right angles to them, the equipotential
+  curves, which surround each charge
+x:
+- -3.6
+- 3.6
+y:
+- -2.6
+- 2.6
+cargas:
+- en:
+  - -1.3
+  - 0
+  q: 1
+- en:
+  - 1.3
+  - 0
+  q: -1
+lineas: 12
+equipotenciales:
+- -1.1
+- -0.5
+- -0.2
+- 0
+- 0.2
+- 0.5
+- 1.1

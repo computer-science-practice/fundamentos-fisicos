@@ -1,0 +1,11 @@
+nombre: { es: "Energía potencial eléctrica", en: "Electric potential energy" }
+tipo: definicion
+definicion:
+  es: "La que guarda una pareja de cargas por estar a una distancia. Es positiva si se repelen y negativa si se atraen; muy lejos vale cero."
+  en: "The energy stored by a pair of charges because of their distance. It is positive if they repel and negative if they attract; very far apart it is zero."
+formula: "$U = K\\,\\dfrac{q_1\\,q_2}{r}$"
+alias: { es: ["energía de dos cargas", "U", "julios"], en: ["energy of two charges", "U", "joules"] }
+relacionados: [potencial-electrico, energia-de-varias-cargas, ley-de-coulomb]
+errores:
+  - es: "Elevar la distancia al cuadrado, como en la fuerza."
+    en: "Squaring the distance, as in the force."

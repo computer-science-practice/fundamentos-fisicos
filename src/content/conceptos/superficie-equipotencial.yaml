@@ -1,0 +1,7 @@
+nombre: { es: "Superficie equipotencial", en: "Equipotential surface" }
+tipo: definicion
+definicion:
+  es: "La que une puntos con el mismo potencial. Es perpendicular a las líneas de campo, y mover una carga por ella no cuesta trabajo."
+  en: "One that joins points with the same potential. It is perpendicular to the field lines, and moving a charge along it takes no work."
+alias: { es: ["curva equipotencial", "curvas de nivel"], en: ["equipotential curve", "contour lines"] }
+relacionados: [lineas-de-campo, campo-y-potencial, trabajo-del-campo]

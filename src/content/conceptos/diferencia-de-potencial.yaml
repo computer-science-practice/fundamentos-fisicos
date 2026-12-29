@@ -1,0 +1,8 @@
+nombre: { es: "Diferencia de potencial", en: "Potential difference" }
+tipo: definicion
+definicion:
+  es: "Lo que cambia el potencial entre dos puntos. También se llama tensión o voltaje."
+  en: "How much the potential changes between two points. It is also called voltage."
+formula: "$V_{AB} = V_A - V_B$"
+alias: { es: ["tensión", "voltaje", "tierra", "masa"], en: ["voltage", "ground"] }
+relacionados: [potencial-electrico, trabajo-del-campo]
