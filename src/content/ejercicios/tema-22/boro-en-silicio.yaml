@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-p
+enunciado:
+  es: El dibujo muestra silicio dopado con boro. ¿Qué tipo de material es y qué conduce?
+  en: The drawing shows silicon doped with boron. What type of material is it, and what conducts?
+figura:
+  diagrama:
+    tipo: cristal
+    dopante: B
+    hueco: true
+opciones:
+- texto:
+    es: De tipo p, con electrones
+    en: P-type, with electrons
+  porque:
+    es: Los mayoritarios son los huecos.
+    en: The majority carriers are holes.
+- texto:
+    es: De tipo n, con huecos
+    en: N-type, with holes
+  porque:
+    es: En el tipo n sobran electrones.
+    en: In n-type there are spare electrons.
+- texto:
+    es: De tipo p, con huecos
+    en: P-type, with holes
+  correcta: true
+  porque:
+    es: Al boro le falta un electrón.
+    en: Boron is one electron short.
+- texto:
+    es: De tipo n, con electrones
+    en: N-type, with electrons
+  porque:
+    es: Eso es con fósforo.
+    en: That is with phosphorus.
+pistas:
+- es: El boro tiene tres electrones para enlazarse.
+  en: Boron has three electrons for bonding.
+explicacion:
+  es: Es un aceptor ([[semiconductor-tipo-p|tipo p]]).
+  en: It is an acceptor ([[semiconductor-tipo-p|p-type]]).

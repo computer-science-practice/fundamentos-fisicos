@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hueco
+enunciado:
+  es: Con un campo hacia la derecha, ¿hacia dónde van los electrones y los huecos?
+  en: With a field to the right, which way do electrons and holes go?
+opciones:
+- texto:
+    es: Los electrones a la izquierda y los huecos a la derecha
+    en: Electrons to the left and holes to the right
+  correcta: true
+  porque:
+    es: Los huecos van con el campo, como cargas positivas.
+    en: Holes go with the field, like positive charges.
+- texto:
+    es: Los electrones a la derecha y los huecos a la izquierda
+    en: Electrons to the right and holes to the left
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: Los dos a la derecha, uno detrás del otro
+    en: Both to the right, one behind the other
+  porque:
+    es: Tienen signos contrarios.
+    en: They have opposite signs.
+- texto:
+    es: Los electrones a la izquierda y los huecos no se mueven
+    en: Electrons to the left, and holes do not move
+  porque:
+    es: Los huecos también se mueven.
+    en: Holes move too.
+pistas:
+- es: $\vec{F} = q\,\vec{E}$.
+  en: $\vec{F} = q\,\vec{E}$.
+explicacion:
+  es: 'Van en sentidos contrarios, y las dos corrientes van a la derecha: se suman ([[hueco|hueco]]).'
+  en: 'They go in opposite directions, and both currents point to the right: they add up ([[hueco|hole]]).'

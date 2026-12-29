@@ -49,7 +49,7 @@ A condensed version of each topic, for revision.
 
 ## Semiconductors
 
-22. Semiconductors: bands and doping
+22. [Semiconductors: bands and doping](tema-22/)
 23. The p-n junction: diodes, LEDs and photodiodes
 24. The MOSFET transistor
 25. From transistors to logic gates and memories

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- semiconductor-tipo-n
+- semiconductor-tipo-p
+enunciado:
+  es: Un trozo de silicio tiene $3 \cdot 10^{21}\ 1/\text{m}^3$ átomos de fósforo y $8 \cdot 10^{21}\
+    1/\text{m}^3$ de boro. ¿Qué tipo de material es?
+  en: A piece of silicon has $3 \cdot 10^{21}\ 1/\text{m}^3$ phosphorus atoms and $8 \cdot 10^{21}\ 1/\text{m}^3$
+    boron atoms. What type of material is it?
+opciones:
+- texto:
+    es: De tipo p, con $8 \cdot 10^{21}$ huecos por metro cúbico
+    en: P-type, with $8 \cdot 10^{21}$ holes per cubic metre
+  porque:
+    es: Falta restar el fósforo.
+    en: Phosphorus must be subtracted.
+- texto:
+    es: De los dos tipos, con $11 \cdot 10^{21}$ portadores por metro cúbico
+    en: Both types, with $11 \cdot 10^{21}$ carriers per cubic metre
+  porque:
+    es: Se compensan, no se suman.
+    en: They compensate, they do not add up.
+- texto:
+    es: De tipo n, con $3 \cdot 10^{21}$ electrones por metro cúbico
+    en: N-type, with $3 \cdot 10^{21}$ electrons per cubic metre
+  porque:
+    es: Los huecos del boro se los comen.
+    en: The holes from boron use them up.
+- texto:
+    es: De tipo p, con $5 \cdot 10^{21}$ huecos por metro cúbico
+    en: P-type, with $5 \cdot 10^{21}$ holes per cubic metre
+  correcta: true
+  porque:
+    es: Se compensan y sobra boro.
+    en: They compensate, with boron left over.
+pistas:
+- es: Cada electrón del fósforo tapa un hueco del boro.
+  en: Each electron from phosphorus fills a hole from boron.
+- es: ¿Cuál gana, y por cuánto?
+  en: Which wins, and by how much?
+explicacion:
+  es: $p \approx N_A - N_D = 5 \cdot 10^{21}\ 1/\text{m}^3$ ([[semiconductor-tipo-p|tipo p]]).
+  en: $p \approx N_A - N_D = 5 \cdot 10^{21}\ 1/\text{m}^3$ ([[semiconductor-tipo-p|p-type]]).

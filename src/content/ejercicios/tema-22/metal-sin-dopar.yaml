@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bandas-de-energia
+- conductividad-de-un-semiconductor
+enunciado:
+  es: ¿Por qué no se dopa el cobre para controlar cuánto conduce?
+  en: Why is copper not doped to control how well it conducts?
+opciones:
+- texto:
+    es: El fósforo no se puede mezclar con el cobre de ninguna manera
+    en: Phosphorus cannot be mixed with copper in any way
+  porque:
+    es: Se puede; el problema es otro.
+    en: It can; the problem is another one.
+- texto:
+    es: El cobre tiene un *gap* demasiado grande para los dopantes
+    en: The gap of copper is too large for dopants
+  porque:
+    es: No tiene *gap*.
+    en: It has no gap.
+- texto:
+    es: Ya tiene un electrón libre por átomo, y unos pocos más no se notan
+    en: It already has a free electron per atom, and a few more go unnoticed
+  correcta: true
+  porque:
+    es: En el silicio puro hay uno por cada cinco billones de átomos.
+    en: Pure silicon has one for every five trillion atoms.
+- texto:
+    es: El cobre dopado se volvería de tipo p y dejaría de conducir
+    en: Doped copper would become p-type and stop conducting
+  porque:
+    es: El tipo p también conduce.
+    en: P-type conducts too.
+pistas:
+- es: ¿Cuántos portadores hay en cada uno?
+  en: How many carriers are there in each?
+- es: Con un átomo de cada millón, ¿qué parte cambia?
+  en: With one atom in a million, what share changes?
+explicacion:
+  es: Un átomo por millón cambia el cobre una millonésima y el silicio, millones de veces ([[bandas-de-energia|bandas]]).
+  en: One atom in a million changes copper by a millionth and silicon millions of times ([[bandas-de-energia|bands]]).

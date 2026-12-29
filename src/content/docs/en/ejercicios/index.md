@@ -48,3 +48,7 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 19. [Reflection, refraction and optical fibre](tema-19/) · [exam](tema-19/examen/)
 20. [Interference and diffraction](tema-20/) · [exam](tema-20/examen/)
 21. [Photons, light emission and lasers](tema-21/) · [exam](tema-21/examen/)
+
+## Semiconductors
+
+22. [Semiconductors: bands and doping](tema-22/) · [exam](tema-22/examen/)

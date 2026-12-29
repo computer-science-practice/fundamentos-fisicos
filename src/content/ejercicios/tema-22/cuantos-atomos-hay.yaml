@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- semiconductor-tipo-n
+enunciado:
+  es: La zona activa de un transistor diminuto es un cubo de $20\ \text{nm}$ de lado, dopado con $10^{24}\
+    1/\text{m}^3$. ¿Cuántos átomos de dopante tiene, de media?
+  en: The active area of a tiny transistor is a cube $20\ \text{nm}$ on a side, doped with $10^{24}\ 1/\text{m}^3$.
+    How many dopant atoms does it have, on average?
+opciones:
+- texto:
+    es: 'Unos $8$: no hay dos transistores iguales'
+    en: 'About $8$: no two transistors are the same'
+  correcta: true
+  porque:
+    es: El azar pone $5$ en uno y $11$ en otro.
+    en: Chance puts $5$ in one and $11$ in another.
+- texto:
+    es: 'Menos de uno: no se podría dopar'
+    en: 'Fewer than one: it could not be doped'
+  porque:
+    es: $8 \cdot 10^{-24} \cdot 10^{24} = 8$.
+    en: $8 \cdot 10^{-24} \cdot 10^{24} = 8$.
+- texto:
+    es: 'Unos $8000$: son tantos que el azar no se nota'
+    en: 'About $8000$: so many that chance is not noticed'
+  porque:
+    es: $(20\ \text{nm})^3 = 8 \cdot 10^{-24}\ \text{m}^3$.
+    en: $(20\ \text{nm})^3 = 8 \cdot 10^{-24}\ \text{m}^3$.
+- texto:
+    es: 'Unos $20$: uno por cada nanómetro de lado'
+    en: 'About $20$: one for each nanometre of side'
+  porque:
+    es: Hay que usar el volumen.
+    en: The volume must be used.
+pistas:
+- es: Volumen del cubo por átomos por metro cúbico.
+  en: Volume of the cube times atoms per cubic metre.
+- es: 'El número varía como el de los fotones: $\pm\sqrt{N}$.'
+  en: 'The number varies as that of photons does: $\pm\sqrt{N}$.'
+explicacion:
+  es: '$8 \cdot 10^{-24}\ \text{m}^3 \cdot 10^{24}\ 1/\text{m}^3 = 8$, con una variación de $\pm 3$: es
+    un problema real de los chips actuales ([[semiconductor-tipo-n|dopaje]]).'
+  en: '$8 \cdot 10^{-24}\ \text{m}^3 \cdot 10^{24}\ 1/\text{m}^3 = 8$, with a variation of $\pm 3$: a
+    real problem in today''s chips ([[semiconductor-tipo-n|doping]]).'

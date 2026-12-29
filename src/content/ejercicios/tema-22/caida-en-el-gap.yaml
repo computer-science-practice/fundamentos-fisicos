@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nivel-de-fermi
+- bandas-de-energia
+enunciado:
+  es: En el silicio puro, la banda de conducción empieza $0{,}56\ \text{eV}$ por encima de $E_F$. A temperatura
+    ambiente ($k_B\,T = 0{,}0259\ \text{eV}$), ¿qué probabilidad tiene de estar ocupado su primer nivel?
+  en: In pure silicon, the conduction band starts $0{,}56\ \text{eV}$ above $E_F$. At room temperature
+    ($k_B\,T = 0{,}0259\ \text{eV}$), what is the probability that its first level is occupied?
+opciones:
+- texto:
+    es: Alrededor de una entre dos mil millones
+    en: About one in two billion
+  correcta: true
+  porque:
+    es: $e^{-21{,}6}$.
+    en: $e^{-21{,}6}$.
+- texto:
+    es: Alrededor de una entre dos
+    en: About one in two
+  porque:
+    es: Eso, justo en $E_F$.
+    en: That is right at $E_F$.
+- texto:
+    es: 'Ninguna: es justo cero'
+    en: 'None: it is exactly zero'
+  porque:
+    es: Es pequeñísima, pero hay muchísimos niveles.
+    en: It is tiny, but there are very many levels.
+- texto:
+    es: Alrededor de una entre veintidós
+    en: About one in twenty-two
+  porque:
+    es: Falta la exponencial.
+    en: The exponential is missing.
+pistas:
+- es: El exponente es $\dfrac{0{,}56}{0{,}0259} = 21{,}6$.
+  en: The exponent is $\dfrac{0{,}56}{0{,}0259} = 21{,}6$.
+- es: Con un exponente así, el $1$ del denominador no se nota.
+  en: With such an exponent, the $1$ in the denominator goes unnoticed.
+explicacion:
+  es: $e^{21{,}6} = 2{,}4 \cdot 10^9$. Pocos, pero suficientes para los $10^{16}$ electrones por metro
+    cúbico ([[nivel-de-fermi|nivel de Fermi]]).
+  en: $e^{21{,}6} = 2{,}4 \cdot 10^9$. Few, but enough for the $10^{16}$ electrons per cubic metre ([[nivel-de-fermi|Fermi
+    level]]).

@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- semiconductor-intrinseco
+- generacion-y-recombinacion
+enunciado:
+  es: En un semiconductor puro hay $4 \cdot 10^{17}$ electrones libres por metro cúbico. ¿Cuántos huecos
+    hay? Escribe solo el número.
+  en: A pure semiconductor has $4 \cdot 10^{17}$ free electrons per cubic metre. How many holes are there?
+    Write only the number.
+respuesta: 4·10^17
+pistas:
+- es: Nacen por parejas.
+  en: They are born in pairs.
+explicacion:
+  es: $p = n = n_i$ ([[semiconductor-intrinseco|intrínseco]]).
+  en: $p = n = n_i$ ([[semiconductor-intrinseco|intrinsic]]).

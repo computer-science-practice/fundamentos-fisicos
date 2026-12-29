@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bandas-de-energia
+enunciado:
+  es: Un material tiene un *gap* de $6\ \text{eV}$. ¿Qué es?
+  en: A material has a gap of $6\ \text{eV}$. What is it?
+opciones:
+- texto:
+    es: Un superconductor
+    en: A superconductor
+  porque:
+    es: No tiene que ver con ese *gap*.
+    en: It has nothing to do with that gap.
+- texto:
+    es: Un aislante
+    en: An insulator
+  correcta: true
+  porque:
+    es: El calor casi no sube electrones tan alto.
+    en: Heat hardly takes electrons that high.
+- texto:
+    es: Un metal
+    en: A metal
+  porque:
+    es: Los metales no tienen *gap*.
+    en: Metals have no gap.
+- texto:
+    es: Un semiconductor
+    en: A semiconductor
+  porque:
+    es: Suelen tener uno o dos electronvoltios.
+    en: They usually have one or two electronvolts.
+pistas:
+- es: Compara con el silicio, $1{,}12\ \text{eV}$, y con el vidrio, unos $9\ \text{eV}$.
+  en: Compare with silicon, $1{,}12\ \text{eV}$, and with glass, about $9\ \text{eV}$.
+explicacion:
+  es: Un *gap* grande es de aislante ([[bandas-de-energia|bandas]]).
+  en: A large gap means an insulator ([[bandas-de-energia|bands]]).

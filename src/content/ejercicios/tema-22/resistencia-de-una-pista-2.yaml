@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+- resistividad
+enunciado:
+  es: Una pista de silicio de tipo n mide $1\ \text{mm}$ de largo, $100\ \mu \text{m}$ de ancho y $10\
+    \mu \text{m}$ de grueso. Tiene $2 \cdot 10^{22}\ 1/\text{m}^3$ donadores, y $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$. ¿Cuál es su resistencia?
+  en: A strip of n-type silicon is $1\ \text{mm}$ long, $100\ \mu \text{m}$ wide and $10\ \mu \text{m}$
+    thick. It has $2 \cdot 10^{22}\ 1/\text{m}^3$ donors, and $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$. What is its resistance?
+respuesta: 2,31 kΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: 'Calcula la resistividad: $ρ = \dfrac{1}{e\,N_D\,μ_n}$.'
+  en: 'Work out the resistivity: $ρ = \dfrac{1}{e\,N_D\,μ_n}$.'
+- es: $R = ρ\,\dfrac{L}{S}$.
+  en: $R = ρ\,\dfrac{L}{S}$.
+explicacion:
+  es: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 2 \cdot 10^{22}\ 1/\text{m}^3 \cdot 0{,}135\
+    \text{m}^2/(\text{V}\cdot \text{s})} = 0{,}00231\ \Omega \cdot \text{m}$ y $R = 0{,}002315\ \Omega
+    \cdot \text{m} \cdot \dfrac{1\ \text{mm}}{100\ \mu \text{m} \cdot 10\ \mu \text{m}} = 2{,}31\ \text{k}\Omega
+    $ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 2 \cdot 10^{22}\ 1/\text{m}^3 \cdot 0{,}135\
+    \text{m}^2/(\text{V}\cdot \text{s})} = 0{,}00231\ \Omega \cdot \text{m}$ and $R = 0{,}002315\ \Omega
+    \cdot \text{m} \cdot \dfrac{1\ \text{mm}}{100\ \mu \text{m} \cdot 10\ \mu \text{m}} = 2{,}31\ \text{k}\Omega
+    $ ([[conductividad-de-un-semiconductor|conductivity]]).

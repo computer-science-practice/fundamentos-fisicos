@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+enunciado:
+  es: Se dopa silicio puro con $10^{20}\ 1/\text{m}^3$ átomos de fósforo ($n_i = 10^{16}\ 1/\text{m}^3$,
+    $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$, $μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$).
+    ¿Cuántas veces menor se hace su resistividad?
+  en: Pure silicon is doped with $10^{20}\ 1/\text{m}^3$ phosphorus atoms ($n_i = 10^{16}\ 1/\text{m}^3$,
+    $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$, $μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$).
+    How many times smaller does its resistivity become?
+respuesta: '7380'
+tolerancia: 0.02
+pistas:
+- es: 'Puro: $σ = e\,n_i\,(μ_n + μ_p)$.'
+  en: 'Pure: $σ = e\,n_i\,(μ_n + μ_p)$.'
+- es: 'Dopado: $σ \approx e\,N_D\,μ_n$.'
+  en: 'Doped: $σ \approx e\,N_D\,μ_n$.'
+explicacion:
+  es: $\dfrac{10^{20} \cdot 0{,}135}{10^{16} \cdot (0{,}135 + 0{,}048)} = 7377$ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $\dfrac{10^{20} \cdot 0{,}135}{10^{16} \cdot (0{,}135 + 0{,}048)} = 7377$ ([[conductividad-de-un-semiconductor|conductivity]]).

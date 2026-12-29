@@ -1,0 +1,46 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-n
+enunciado:
+  es: El fósforo tiene cinco electrones para enlazarse. ¿Qué pasa al poner unos pocos átomos suyos en
+    un cristal de silicio?
+  en: Phosphorus has five electrons for bonding. What happens when a few of its atoms are put in a silicon
+    crystal?
+figura:
+  diagrama:
+    tipo: cristal
+    dopante: P
+    electron: true
+opciones:
+- texto:
+    es: Aparecen electrones libres
+    en: Free electrons appear
+  correcta: true
+  porque:
+    es: El quinto queda suelto.
+    en: The fifth is left loose.
+- texto:
+    es: El cristal se vuelve negativo
+    en: The crystal becomes negative
+  porque:
+    es: 'Es neutro: trae también un protón de más.'
+    en: 'It is neutral: it also brings an extra proton.'
+- texto:
+    es: Aparecen huecos libres
+    en: Free holes appear
+  porque:
+    es: Eso es con boro.
+    en: That is with boron.
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: Cambia muchísimo la resistividad.
+    en: Resistivity changes enormously.
+pistas:
+- es: El silicio usa cuatro.
+  en: Silicon uses four.
+explicacion:
+  es: 'Es un donador: tipo n ([[semiconductor-tipo-n|tipo n]]).'
+  en: 'It is a donor: n-type ([[semiconductor-tipo-n|n-type]]).'

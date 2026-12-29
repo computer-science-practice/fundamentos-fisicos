@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- semiconductor-tipo-n
+enunciado:
+  es: El silicio tiene $5 \cdot 10^{28}$ átomos por metro cúbico. Se cambia **uno de cada millón** por
+    fósforo. ¿Cuántos electrones libres hay por metro cúbico? Escribe solo el número.
+  en: Silicon has $5 \cdot 10^{28}$ atoms per cubic metre. **One in a million** is replaced by phosphorus.
+    How many free electrons are there per cubic metre? Write only the number.
+respuesta: 5·10^22
+pistas:
+- es: Calcula $N_D$.
+  en: Work out $N_D$.
+- es: Cada uno da un electrón.
+  en: Each gives one electron.
+explicacion:
+  es: $n \approx N_D = \dfrac{5 \cdot 10^{28}}{10^6} = 5 \cdot 10^{22}$ ([[semiconductor-tipo-n|tipo n]]).
+  en: $n \approx N_D = \dfrac{5 \cdot 10^{28}}{10^6} = 5 \cdot 10^{22}$ ([[semiconductor-tipo-n|n-type]]).

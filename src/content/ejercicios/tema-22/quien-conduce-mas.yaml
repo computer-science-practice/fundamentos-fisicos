@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- movilidad
+- conductividad-de-un-semiconductor
+enunciado:
+  es: Dos muestras iguales de silicio, una con $10^{22}\ 1/\text{m}^3$ de fósforo y otra con $10^{22}\
+    1/\text{m}^3$ de boro. ¿Cuál conduce más?
+  en: Two equal samples of silicon, one with $10^{22}\ 1/\text{m}^3$ of phosphorus and one with $10^{22}\
+    1/\text{m}^3$ of boron. Which conducts better?
+opciones:
+- texto:
+    es: La de boro
+    en: The boron one
+  porque:
+    es: Los huecos son más lentos.
+    en: Holes are slower.
+- texto:
+    es: Las dos igual
+    en: Both the same
+  porque:
+    es: Hay los mismos portadores, pero no la misma movilidad.
+    en: There are as many carriers, but not the same mobility.
+- texto:
+    es: La de fósforo
+    en: The phosphorus one
+  correcta: true
+  porque:
+    es: Los electrones se mueven casi tres veces mejor.
+    en: Electrons move almost three times better.
+- texto:
+    es: Ninguna conduce
+    en: Neither conducts
+  porque:
+    es: Las dos conducen mucho más que el silicio puro.
+    en: Both conduct far better than pure silicon.
+pistas:
+- es: El número de portadores es el mismo.
+  en: The number of carriers is the same.
+- es: $μ_n = 0{,}135$ y $μ_p = 0{,}048$.
+  en: $μ_n = 0{,}135$ and $μ_p = 0{,}048$.
+explicacion:
+  es: $\dfrac{0{,}135}{0{,}048} = 2{,}81$ veces más ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $\dfrac{0{,}135}{0{,}048} = 2{,}81$ times better ([[conductividad-de-un-semiconductor|conductivity]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- hueco
+enunciado:
+  es: ¿Qué es un hueco?
+  en: What is a hole?
+opciones:
+- texto:
+    es: Un protón que se ha soltado
+    en: A proton that has broken loose
+  porque:
+    es: Los protones no salen de los núcleos.
+    en: Protons do not leave the nuclei.
+- texto:
+    es: Un átomo que falta en el cristal
+    en: An atom missing from the crystal
+  porque:
+    es: Falta un electrón, no un átomo.
+    en: An electron is missing, not an atom.
+- texto:
+    es: Un enlace al que le falta un electrón
+    en: A bond that is missing an electron
+  correcta: true
+  porque:
+    es: Se comporta como una carga positiva.
+    en: It behaves like a positive charge.
+- texto:
+    es: Un agujero hecho en el cristal
+    en: A gap drilled in the crystal
+  porque:
+    es: Los átomos siguen todos en su sitio.
+    en: All the atoms are still in place.
+pistas:
+- es: Piensa en lo que deja un electrón al pasar a la banda de conducción.
+  en: Think of what an electron leaves behind on going to the conduction band.
+explicacion:
+  es: Es el sitio vacío que queda en la banda de valencia ([[hueco|hueco]]).
+  en: It is the empty place left in the valence band ([[hueco|hole]]).

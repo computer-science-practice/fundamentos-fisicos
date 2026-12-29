@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- hueco
+- semiconductor-tipo-p
+enunciado:
+  es: Se mide la tensión Hall de dos muestras, una de tipo n y otra de tipo p, con la misma corriente
+    y el mismo imán. ¿Qué se ve?
+  en: The Hall voltage of two samples, one n-type and one p-type, is measured with the same current and
+    magnet. What is seen?
+opciones:
+- texto:
+    es: Los signos son contrarios
+    en: The signs are opposite
+  correcta: true
+  porque:
+    es: Los portadores se van al mismo lado, pero su carga es distinta.
+    en: Carriers go to the same side, but their charge differs.
+- texto:
+    es: En las dos es cero
+    en: It is zero in both
+  porque:
+    es: Hay corriente e imán.
+    en: There is current and a magnet.
+- texto:
+    es: Los signos son iguales
+    en: The signs are the same
+  porque:
+    es: Lo serían si solo se movieran electrones.
+    en: They would be if only electrons moved.
+- texto:
+    es: En la de tipo p es cero
+    en: It is zero in the p-type one
+  porque:
+    es: Los huecos también se desvían.
+    en: Holes are deflected too.
+pistas:
+- es: La fuerza $q\,\vec{v} \times \vec{B}$ es la misma si cambian a la vez $q$ y $\vec{v}$.
+  en: The force $q\,\vec{v} \times \vec{B}$ is the same if both $q$ and $\vec{v}$ change.
+- es: ¿Qué carga se acumula en ese lado?
+  en: What charge builds up on that side?
+explicacion:
+  es: 'Se acumulan en el mismo borde cargas negativas o positivas: así se sabe quién conduce ([[hueco|hueco]]).'
+  en: 'Negative or positive charges build up at the same edge: that is how we know what conducts ([[hueco|hole]]).'

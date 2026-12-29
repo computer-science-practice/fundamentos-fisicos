@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- generacion-y-recombinacion
+- bandas-de-energia
+enunciado:
+  es: ¿Por qué el vidrio es transparente y el silicio, no?
+  en: Why is glass transparent while silicon is not?
+opciones:
+- texto:
+    es: El silicio refleja toda la luz, porque es un metal pulido
+    en: Silicon reflects all light, because it is a polished metal
+  porque:
+    es: No es un metal.
+    en: It is not a metal.
+- texto:
+    es: El vidrio tiene electrones libres y el silicio puro casi no tiene
+    en: Glass has free electrons and pure silicon has hardly any
+  porque:
+    es: El vidrio tiene aún menos.
+    en: Glass has even fewer.
+- texto:
+    es: El vidrio es mucho más fino que el silicio, y la luz pasa antes
+    en: Glass is much thinner than silicon, and light gets through sooner
+  porque:
+    es: Un vidrio grueso también es transparente.
+    en: Thick glass is transparent too.
+- texto:
+    es: La luz visible no llega al *gap* del vidrio y sí supera el del silicio
+    en: Visible light falls short of the gap of glass but exceeds that of silicon
+  correcta: true
+  porque:
+    es: Lleva entre $1{,}6\ \text{eV}$ y $3{,}3\ \text{eV}$.
+    en: It carries between $1{,}6\ \text{eV}$ and $3{,}3\ \text{eV}$.
+pistas:
+- es: ¿Qué energía lleva un fotón de luz visible?
+  en: What energy does a photon of visible light carry?
+- es: Compárala con $1{,}12\ \text{eV}$ y con $9\ \text{eV}$.
+  en: Compare it with $1{,}12\ \text{eV}$ and $9\ \text{eV}$.
+explicacion:
+  es: Un fotón que no llega al *gap* no se puede absorber, y pasa ([[generacion-y-recombinacion|generación]]).
+  en: A photon that falls short of the gap cannot be absorbed, and goes through ([[generacion-y-recombinacion|generation]]).

@@ -48,3 +48,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 19. [Reflexión, refracción y fibra óptica](tema-19/) · [examen](tema-19/examen/)
 20. [Interferencia y difracción](tema-20/) · [examen](tema-20/examen/)
 21. [Fotones, emisión de luz y láser](tema-21/) · [examen](tema-21/examen/)
+
+## Semiconductores
+
+22. [Semiconductores: bandas y dopaje](tema-22/) · [examen](tema-22/examen/)

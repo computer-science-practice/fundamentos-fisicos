@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generacion-y-recombinacion
+enunciado:
+  es: Un fotón con más energía que el *gap* entra en un semiconductor y se absorbe. ¿Qué aparece?
+  en: A photon with more energy than the gap enters a semiconductor and is absorbed. What appears?
+opciones:
+- texto:
+    es: Un electrón libre y un hueco
+    en: A free electron and a hole
+  correcta: true
+  porque:
+    es: Siempre a la vez.
+    en: Always at once.
+- texto:
+    es: Dos electrones libres
+    en: Two free electrons
+  porque:
+    es: Sube uno solo.
+    en: Only one goes up.
+- texto:
+    es: Solo un electrón libre
+    en: Just a free electron
+  porque:
+    es: Deja un hueco en su enlace.
+    en: It leaves a hole in its bond.
+- texto:
+    es: Un ion fijo
+    en: A fixed ion
+  porque:
+    es: Eso lo dejan los dopantes.
+    en: That is what dopants leave.
+pistas:
+- es: El electrón deja un sitio vacío.
+  en: The electron leaves an empty place.
+explicacion:
+  es: Es la generación de una pareja ([[generacion-y-recombinacion|generación]]).
+  en: A pair is generated ([[generacion-y-recombinacion|generation]]).

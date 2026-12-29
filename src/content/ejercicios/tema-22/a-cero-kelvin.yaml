@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nivel-de-fermi
+- bandas-de-energia
+enunciado:
+  es: A una temperatura casi de cero kelvin, ¿cómo están los niveles de un semiconductor puro?
+  en: At a temperature of almost zero kelvin, how are the levels of a pure semiconductor?
+opciones:
+- texto:
+    es: Vacíos por debajo de $E_F$ y llenos por encima
+    en: Empty below $E_F$ and full above
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: Todos vacíos, porque los electrones se paran
+    en: All empty, because electrons stop
+  porque:
+    es: Los electrones siguen en los niveles bajos.
+    en: Electrons are still in the low levels.
+- texto:
+    es: 'Todos ocupados a medias: conduce muy bien'
+    en: 'All half occupied: it conducts very well'
+  porque:
+    es: Solo valdría $\frac{1}{2}$ justo en $E_F$.
+    en: It would be $\frac{1}{2}$ only at $E_F$ itself.
+- texto:
+    es: 'Llenos por debajo de $E_F$ y vacíos por encima: aísla'
+    en: 'Full below $E_F$ and empty above: it insulates'
+  correcta: true
+  porque:
+    es: La función pasa de golpe de $1$ a $0$.
+    en: The function drops at once from $1$ to $0$.
+pistas:
+- es: Con $T$ muy pequeña, el exponente es enorme, positivo o negativo.
+  en: With a very small $T$, the exponent is huge, positive or negative.
+- es: ¿Qué queda en la banda de conducción?
+  en: What is left in the conduction band?
+explicacion:
+  es: 'Valencia llena y conducción vacía: sin portadores ([[nivel-de-fermi|nivel de Fermi]]).'
+  en: 'Valence full and conduction empty: no carriers ([[nivel-de-fermi|Fermi level]]).'

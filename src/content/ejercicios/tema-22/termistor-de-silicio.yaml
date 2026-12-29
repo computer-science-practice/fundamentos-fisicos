@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- semiconductor-intrinseco
+- conductividad-de-un-semiconductor
+enunciado:
+  es: Un sensor de silicio **puro** tiene $80\ \text{k}\Omega $ a $25$ °C. Si los portadores se doblan
+    cada $10$ grados y la movilidad casi no cambia, ¿cuánto mide a $45$ °C?
+  en: A sensor of **pure** silicon has $80\ \text{k}\Omega $ at $25$ °C. If carriers double every $10$
+    degrees and mobility hardly changes, what does it measure at $45$ °C?
+respuesta: 20 kΩ
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas veces más portadores hay?
+  en: How many times more carriers are there?
+- es: La resistencia va al revés que los portadores.
+  en: Resistance goes the opposite way to carriers.
+explicacion:
+  es: '$20$ grados son $2^2 = 4$ veces más portadores: $\dfrac{80\ \text{k}\Omega }{4} = 20\ \text{k}\Omega
+    $ ([[semiconductor-intrinseco|intrínseco]]).'
+  en: '$20$ degrees means $2^2 = 4$ times more carriers: $\dfrac{80\ \text{k}\Omega }{4} = 20\ \text{k}\Omega
+    $ ([[semiconductor-intrinseco|intrinsic]]).'

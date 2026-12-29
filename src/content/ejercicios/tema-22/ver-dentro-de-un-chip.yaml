@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- generacion-y-recombinacion
+enunciado:
+  es: ¿Con qué luz se puede mirar **a través** de una lasca de silicio?
+  en: With what light can one look **through** a sliver of silicon?
+opciones:
+- texto:
+    es: Ultravioleta, de $300\ \text{nm}$
+    en: Ultraviolet, of $300\ \text{nm}$
+  porque:
+    es: '$4{,}13\ \text{eV}$: se absorbe.'
+    en: '$4{,}13\ \text{eV}$: it is absorbed.'
+- texto:
+    es: Infrarroja de $900\ \text{nm}$
+    en: Infrared, of $900\ \text{nm}$
+  porque:
+    es: '$1{,}38\ \text{eV}$: se absorbe.'
+    en: '$1{,}38\ \text{eV}$: it is absorbed.'
+- texto:
+    es: Infrarroja de $1300\ \text{nm}$
+    en: Infrared, of $1300\ \text{nm}$
+  correcta: true
+  porque:
+    es: $0{,}95\ \text{eV}$, menos que el *gap*.
+    en: $0{,}95\ \text{eV}$, less than the gap.
+- texto:
+    es: Roja, de $650\ \text{nm}$
+    en: Red, of $650\ \text{nm}$
+  porque:
+    es: '$1{,}91\ \text{eV}$: se absorbe.'
+    en: '$1{,}91\ \text{eV}$: it is absorbed.'
+pistas:
+- es: No tiene que llegar a $1{,}12\ \text{eV}$.
+  en: It must fall short of $1{,}12\ \text{eV}$.
+- es: $\dfrac{1240}{1{,}12} = 1107$.
+  en: $\dfrac{1240}{1{,}12} = 1107$.
+explicacion:
+  es: 'Hace falta más de $1107\ \text{nm}$: a esas ondas el silicio es transparente, y algunos chips llevan
+    dentro guías de luz de silicio ([[generacion-y-recombinacion|generación]]).'
+  en: 'More than $1107\ \text{nm}$ is needed: at those waves silicon is transparent, and some chips have
+    silicon light guides inside ([[generacion-y-recombinacion|generation]]).'

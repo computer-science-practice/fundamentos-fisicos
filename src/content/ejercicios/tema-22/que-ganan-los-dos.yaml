@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- conductividad-de-un-semiconductor
+- hueco
+enunciado:
+  es: En el silicio puro, ¿qué parte de la corriente llevan los electrones? ($μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$ y $μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$).
+  en: In pure silicon, what share of the current do electrons carry? ($μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$ and $μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$).
+respuesta: 73,8 %
+tolerancia: 0.02
+pistas:
+- es: Hay tantos electrones como huecos.
+  en: There are as many electrons as holes.
+- es: Cada uno aporta según su movilidad.
+  en: Each contributes according to its mobility.
+explicacion:
+  es: $\dfrac{0{,}135}{0{,}135 + 0{,}048} = 0{,}738$. El resto lo llevan los huecos, en el mismo sentido
+    ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $\dfrac{0{,}135}{0{,}135 + 0{,}048} = 0{,}738$. Holes carry the rest, in the same direction ([[conductividad-de-un-semiconductor|conductivity]]).

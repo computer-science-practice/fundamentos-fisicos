@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- movilidad
+- velocidad-de-deriva
+enunciado:
+  es: Una barra de silicio de tipo n ($n = 10^{22}\ 1/\text{m}^3$, $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$) mide $1\ \text{cm}$ de largo y $1\ \text{mm}^2$ de sección. Se le ponen $5\ \text{V}$
+    entre los extremos. ¿Qué corriente pasa?
+  en: An n-type silicon bar ($n = 10^{22}\ 1/\text{m}^3$, $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$)
+    is $1\ \text{cm}$ long with a cross-section of $1\ \text{mm}^2$. $5\ \text{V}$ is applied between
+    its ends. What current flows?
+respuesta: 108 mA
+tolerancia: 0.02
+pistas:
+- es: El campo es $\dfrac{V}{L}$, y $v = μ\,E$.
+  en: The field is $\dfrac{V}{L}$, and $v = μ\,E$.
+- es: $I = n\,e\,v\,S$.
+  en: $I = n\,e\,v\,S$.
+explicacion:
+  es: $E = \dfrac{5\ \text{V}}{1\ \text{cm}} = 500\ \text{V}/\text{m}$, $v = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s}) \cdot 500\ \text{V}/\text{m} = 67{,}5\ \text{m}/\text{s}$ e $I = 10^{22}\ 1/\text{m}^3 \cdot
+    1{,}6 \cdot 10^{-19}\ \text{C} \cdot 67{,}5\ \text{m}/\text{s} \cdot 1\ \text{mm}^2 = 108\ \text{mA}$
+    ([[movilidad|movilidad]]).
+  en: $E = \dfrac{5\ \text{V}}{1\ \text{cm}} = 500\ \text{V}/\text{m}$, $v = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s}) \cdot 500\ \text{V}/\text{m} = 67{,}5\ \text{m}/\text{s}$ and $I = 10^{22}\ 1/\text{m}^3
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 67{,}5\ \text{m}/\text{s} \cdot 1\ \text{mm}^2 = 108\ \text{mA}$
+    ([[movilidad|mobility]]).

@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- semiconductor-tipo-n
+- semiconductor-tipo-p
+- ley-de-accion-de-masas
+enunciado:
+  es: Una lasca es de tipo p, con $2 \cdot 10^{21}\ 1/\text{m}^3$ de boro. En una zona se añaden $5 \cdot
+    10^{22}\ 1/\text{m}^3$ de fósforo ($n_i = 10^{16}\ 1/\text{m}^3$). ¿Cuántos electrones y huecos hay
+    allí por metro cúbico?
+  en: A sliver is p-type, with $2 \cdot 10^{21}\ 1/\text{m}^3$ of boron. In one area $5 \cdot 10^{22}\
+    1/\text{m}^3$ of phosphorus is added ($n_i = 10^{16}\ 1/\text{m}^3$). How many electrons and holes
+    are there per cubic metre there?
+casillas:
+- nombre:
+    es: electrones
+    en: electrons
+  respuesta: 4,8·10^22
+  tolerancia: 0.02
+- nombre:
+    es: huecos
+    en: holes
+  respuesta: 2,08·10^9
+  tolerancia: 0.02
+pistas:
+- es: 'Se compensan: cuenta $N_D - N_A$.'
+  en: 'They compensate: $N_D - N_A$ is what counts.'
+- es: Los huecos salen de $n\,p = n_i^2$.
+  en: Holes come from $n\,p = n_i^2$.
+explicacion:
+  es: $n \approx 5 \cdot 10^{22} - 2 \cdot 10^{21} = 4{,}8 \cdot 10^{22}$ y $p = \dfrac{10^{32}}{4{,}8
+    \cdot 10^{22}} = 2{,}08 \cdot 10^9$. Así se hace una isla n dentro de una lasca p ([[semiconductor-tipo-n|tipo
+    n]]).
+  en: $n \approx 5 \cdot 10^{22} - 2 \cdot 10^{21} = 4{,}8 \cdot 10^{22}$ and $p = \dfrac{10^{32}}{4{,}8
+    \cdot 10^{22}} = 2{,}08 \cdot 10^9$. This is how an n island is made in a p sliver ([[semiconductor-tipo-n|n-type]]).

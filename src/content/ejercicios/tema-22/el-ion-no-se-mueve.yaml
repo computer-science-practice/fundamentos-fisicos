@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-n
+enunciado:
+  es: ¿Verdadero o falso? En el silicio de tipo n, los donadores que han soltado su electrón también se
+    mueven con el campo y ayudan a conducir.
+  en: True or false? In n-type silicon, donors that have released their electron also move with the field
+    and help to conduct.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Dónde está el átomo de fósforo?
+  en: Where is the phosphorus atom?
+explicacion:
+  es: 'Son iones enlazados al cristal: no se mueven ([[semiconductor-tipo-n|tipo n]]).'
+  en: 'They are ions bonded to the crystal: they do not move ([[semiconductor-tipo-n|n-type]]).'

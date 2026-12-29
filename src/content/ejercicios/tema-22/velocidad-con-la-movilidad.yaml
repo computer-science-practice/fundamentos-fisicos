@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- movilidad
+enunciado:
+  es: En el silicio, $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$ para los electrones. ¿A qué
+    velocidad derivan con un campo de $2000\ \text{V}/\text{m}$?
+  en: In silicon, $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$ for electrons. How fast do they
+    drift in a field of $2000\ \text{V}/\text{m}$?
+respuesta: 270 m/s
+pistas:
+- es: $v = μ\,E$.
+  en: $v = μ\,E$.
+explicacion:
+  es: $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s}) \cdot 2000\ \text{V}/\text{m} = 270\ \text{m}/\text{s}$
+    ([[movilidad|movilidad]]).
+  en: $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s}) \cdot 2000\ \text{V}/\text{m} = 270\ \text{m}/\text{s}$
+    ([[movilidad|mobility]]).

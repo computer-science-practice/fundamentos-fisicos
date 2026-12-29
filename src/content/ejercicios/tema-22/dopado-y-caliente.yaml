@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- semiconductor-tipo-n
+- semiconductor-intrinseco
+enunciado:
+  es: A $300$ °C, $n_i$ vale en el silicio unos $2 \cdot 10^{21}\ 1/\text{m}^3$. Una zona dopada con $10^{20}\
+    1/\text{m}^3$ de fósforo, ¿cómo se comporta a esa temperatura?
+  en: At $300$ °C, $n_i$ in silicon is about $2 \cdot 10^{21}\ 1/\text{m}^3$. How does an area doped with
+    $10^{20}\ 1/\text{m}^3$ of phosphorus behave at that temperature?
+opciones:
+- texto:
+    es: Casi como si fuera silicio puro
+    en: Almost as if it were pure silicon
+  correcta: true
+  porque:
+    es: Los portadores del calor son veinte veces más.
+    en: Carriers from heat are twenty times more.
+- texto:
+    es: Como un tipo p, porque el calor crea sobre todo huecos
+    en: As p-type, because heat creates mostly holes
+  porque:
+    es: Crea parejas.
+    en: It creates pairs.
+- texto:
+    es: Como un aislante, porque los átomos vibran demasiado
+    en: As an insulator, because atoms vibrate too much
+  porque:
+    es: Hay muchos más portadores.
+    en: There are many more carriers.
+- texto:
+    es: Como un tipo n, igual que a temperatura ambiente
+    en: As n-type, the same as at room temperature
+  porque:
+    es: $n \approx N_D$ solo vale si $N_D$ es mucho mayor que $n_i$.
+    en: $n \approx N_D$ only holds if $N_D$ is much larger than $n_i$.
+pistas:
+- es: Compara $N_D$ con $n_i$.
+  en: Compare $N_D$ with $n_i$.
+- es: ¿De dónde vienen casi todos los electrones?
+  en: Where do almost all the electrons come from?
+explicacion:
+  es: 'Con $n_i \gg N_D$, $n \approx p \approx n_i$: el dopaje deja de notarse y el chip ya no funciona
+    ([[semiconductor-intrinseco|intrínseco]]).'
+  en: 'With $n_i \gg N_D$, $n \approx p \approx n_i$: doping is no longer noticed and the chip stops working
+    ([[semiconductor-intrinseco|intrinsic]]).'

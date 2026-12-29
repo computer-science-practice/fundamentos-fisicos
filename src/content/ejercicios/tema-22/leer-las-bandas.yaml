@@ -1,0 +1,55 @@
+tipo: test
+dificultad: media
+conceptos:
+- nivel-de-fermi
+- bandas-de-energia
+enunciado:
+  es: ¿Qué material es el del dibujo?
+  en: What material is the one in the drawing?
+figura:
+  diagrama:
+    tipo: bandas
+    columnas:
+    - gap: 1.12
+      aceptor: true
+      fermi: 0.2
+      huecos: 5
+    descripcion: Un gap de 1,12 eV con un nivel aceptor y el nivel de Fermi cerca de la banda de valencia,
+      donde hay cinco huecos.|A gap of 1.12 eV with an acceptor level and the Fermi level near the valence
+      band, where there are five holes.
+opciones:
+- texto:
+    es: Silicio de tipo p
+    en: P-type silicon
+  correcta: true
+  porque:
+    es: Hay huecos, y $E_F$ está abajo.
+    en: There are holes, and $E_F$ is low.
+- texto:
+    es: Silicio de tipo n
+    en: N-type silicon
+  porque:
+    es: Tendría $E_F$ arriba.
+    en: It would have $E_F$ high up.
+- texto:
+    es: Silicio puro
+    en: Pure silicon
+  porque:
+    es: Tendría $E_F$ en el centro.
+    en: It would have $E_F$ at the centre.
+- texto:
+    es: Un metal
+    en: A metal
+  porque:
+    es: No tendría *gap*.
+    en: It would have no gap.
+pistas:
+- es: ¿De cuánto es el *gap*?
+  en: How large is the gap?
+- es: ¿De qué banda está más cerca $E_F$?
+  en: Which band is $E_F$ closer to?
+explicacion:
+  es: $1{,}12\ \text{eV}$ es silicio, y $E_F$ cerca de la banda de valencia, tipo p ([[nivel-de-fermi|nivel
+    de Fermi]]).
+  en: $1{,}12\ \text{eV}$ means silicon, and $E_F$ near the valence band, p-type ([[nivel-de-fermi|Fermi
+    level]]).

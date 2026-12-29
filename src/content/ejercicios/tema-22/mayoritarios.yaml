@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-p
+enunciado:
+  es: En un semiconductor de tipo p, los portadores **minoritarios** son…
+  en: In a p-type semiconductor, the **minority** carriers are…
+opciones:
+- texto:
+    es: los aceptores
+    en: acceptors
+  porque:
+    es: 'Están fijos: no son portadores.'
+    en: 'They are fixed: they are not carriers.'
+- texto:
+    es: los electrones
+    en: electrons
+  correcta: true
+  porque:
+    es: Quedan muy pocos.
+    en: Very few are left.
+- texto:
+    es: los protones
+    en: protons
+  porque:
+    es: No se mueven.
+    en: They do not move.
+- texto:
+    es: los huecos
+    en: holes
+  porque:
+    es: Son los mayoritarios.
+    en: They are the majority.
+pistas:
+- es: En el tipo p abundan los huecos.
+  en: In p-type, holes are plentiful.
+explicacion:
+  es: Muchos huecos se comen a casi todos los electrones ([[semiconductor-tipo-p|tipo p]]).
+  en: Many holes use up almost all the electrons ([[semiconductor-tipo-p|p-type]]).

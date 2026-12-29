@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+- resistividad
+enunciado:
+  es: Una pista de silicio de tipo n mide $20\ \mu \text{m}$ de largo, $2\ \mu \text{m}$ de ancho y $500\
+    \text{nm}$ de grueso. Tiene $10^{24}\ 1/\text{m}^3$ donadores, y $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$. ¿Cuál es su resistencia?
+  en: A strip of n-type silicon is $20\ \mu \text{m}$ long, $2\ \mu \text{m}$ wide and $500\ \text{nm}$
+    thick. It has $10^{24}\ 1/\text{m}^3$ donors, and $μ_n = 0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$.
+    What is its resistance?
+respuesta: 926 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: 'Calcula la resistividad: $ρ = \dfrac{1}{e\,N_D\,μ_n}$.'
+  en: 'Work out the resistivity: $ρ = \dfrac{1}{e\,N_D\,μ_n}$.'
+- es: $R = ρ\,\dfrac{L}{S}$.
+  en: $R = ρ\,\dfrac{L}{S}$.
+explicacion:
+  es: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{24}\ 1/\text{m}^3 \cdot 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})} = 4{,}63 \cdot 10^{-5}\ \Omega \cdot \text{m}$ y $R = 4{,}63 \cdot 10^{-5}\ \Omega \cdot
+    \text{m} \cdot \dfrac{20\ \mu \text{m}}{2\ \mu \text{m} \cdot 500\ \text{nm}} = 926\ \Omega $ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{24}\ 1/\text{m}^3 \cdot 0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})} = 4{,}63 \cdot 10^{-5}\ \Omega \cdot \text{m}$ and $R = 4{,}63 \cdot 10^{-5}\ \Omega \cdot
+    \text{m} \cdot \dfrac{20\ \mu \text{m}}{2\ \mu \text{m} \cdot 500\ \text{nm}} = 926\ \Omega $ ([[conductividad-de-un-semiconductor|conductivity]]).

@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-n
+enunciado:
+  es: ¿Verdadero o falso? Un trozo de silicio de tipo n tiene carga eléctrica negativa.
+  en: True or false? A piece of n-type silicon has a negative electric charge.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuántos protones trae cada átomo de fósforo?
+  en: How many protons does each phosphorus atom bring?
+explicacion:
+  es: 'Cada donador trae un electrón de más y un protón de más: el trozo es neutro ([[semiconductor-tipo-n|tipo
+    n]]).'
+  en: 'Each donor brings one extra electron and one extra proton: the piece is neutral ([[semiconductor-tipo-n|n-type]]).'

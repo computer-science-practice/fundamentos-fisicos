@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- generacion-y-recombinacion
+- flujo-de-fotones
+enunciado:
+  es: Una lasca de silicio absorbe $2\ \text{mW}$ de luz de $620\ \text{nm}$, y cada fotón crea una pareja
+    electrón-hueco. ¿Cuántas parejas se crean por segundo?
+  en: A silicon sliver absorbs $2\ \text{mW}$ of $620\ \text{nm}$ light, and each photon creates an electron-hole
+    pair. How many pairs are created per second?
+respuesta: 6,25·10^15
+tolerancia: 0.02
+pistas:
+- es: 'Cuenta los fotones: $\dfrac{P}{E}$.'
+  en: 'Count the photons: $\dfrac{P}{E}$.'
+- es: Cada fotón lleva $2\ \text{eV}$; lo que pasa del *gap* se pierde en calor.
+  en: Each photon carries $2\ \text{eV}$; what exceeds the gap is lost as heat.
+explicacion:
+  es: $\dfrac{2\ \text{mJ}}{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{J}} = 6{,}25 \cdot 10^{15}$ ([[generacion-y-recombinacion|generación]]).
+  en: $\dfrac{2\ \text{mJ}}{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{J}} = 6{,}25 \cdot 10^{15}$ ([[generacion-y-recombinacion|generation]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- bandas-de-energia
+- semiconductor-intrinseco
+enunciado:
+  es: El carburo de silicio tiene un *gap* de $3{,}3\ \text{eV}$. ¿Por qué se usa en la electrónica de
+    los coches eléctricos, que se calienta mucho?
+  en: Silicon carbide has a gap of $3{,}3\ \text{eV}$. Why is it used in the electronics of electric cars,
+    which get very hot?
+opciones:
+- texto:
+    es: El calor lo convierte en un metal, que conduce mejor
+    en: Heat turns it into a metal, which conducts better
+  porque:
+    es: Sigue siendo semiconductor.
+    en: It is still a semiconductor.
+- texto:
+    es: Tiene tantos portadores que no hace falta doparlo
+    en: It has so many carriers that it needs no doping
+  porque:
+    es: Puro no tiene casi ninguno.
+    en: When pure it has hardly any.
+- texto:
+    es: Absorbe la luz visible, y así no se calienta
+    en: It absorbs visible light, and so does not heat up
+  porque:
+    es: No tiene que ver con la luz.
+    en: It has nothing to do with light.
+- texto:
+    es: El calor casi no crea portadores en él
+    en: Heat creates hardly any carriers in it
+  correcta: true
+  porque:
+    es: Con casi el triple de *gap*, el dopaje sigue mandando.
+    en: With almost three times the gap, doping still rules.
+pistas:
+- es: ¿Por qué falla el silicio en caliente?
+  en: Why does silicon fail when hot?
+- es: ¿De qué depende que el calor suba un electrón?
+  en: What does it depend on whether heat takes an electron up?
+explicacion:
+  es: Cuanto mayor es el *gap*, más caliente tiene que estar para que $n_i$ alcance al dopaje ([[bandas-de-energia|bandas]]).
+  en: The larger the gap, the hotter it must be for $n_i$ to catch up with doping ([[bandas-de-energia|bands]]).

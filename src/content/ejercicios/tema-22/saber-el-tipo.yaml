@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-accion-de-masas
+enunciado:
+  es: En una muestra de silicio ($n_i = 10^{16}\ 1/\text{m}^3$) hay $4 \cdot 10^{12}$ electrones libres
+    por metro cúbico. ¿Qué tipo de material es?
+  en: A silicon sample ($n_i = 10^{16}\ 1/\text{m}^3$) has $4 \cdot 10^{12}$ free electrons per cubic
+    metre. What type of material is it?
+opciones:
+- texto:
+    es: No se puede saber sin conocer el dopante
+    en: It cannot be known without the dopant
+  porque:
+    es: Basta con $n\,p = n_i^2$.
+    en: $n\,p = n_i^2$ is enough.
+- texto:
+    es: 'De tipo p: hay muchos más huecos'
+    en: 'P-type: there are many more holes'
+  correcta: true
+  porque:
+    es: $p = \dfrac{10^{32}}{4 \cdot 10^{12}} = 2{,}5 \cdot 10^{19}$.
+    en: $p = \dfrac{10^{32}}{4 \cdot 10^{12}} = 2{,}5 \cdot 10^{19}$.
+- texto:
+    es: 'Puro: hay tantos huecos como electrones'
+    en: 'Pure: there are as many holes as electrons'
+  porque:
+    es: Habría $10^{16}$.
+    en: There would be $10^{16}$.
+- texto:
+    es: 'De tipo n: hay muchísimos electrones'
+    en: 'N-type: there are a great many electrons'
+  porque:
+    es: Son menos que en el puro.
+    en: They are fewer than in pure silicon.
+pistas:
+- es: Compara $n$ con $n_i$.
+  en: Compare $n$ with $n_i$.
+- es: Calcula $p$ con $n\,p = n_i^2$.
+  en: Work out $p$ from $n\,p = n_i^2$.
+explicacion:
+  es: '$n$ es menor que $n_i$, así que $p$ es mayor: mandan los huecos ([[ley-de-accion-de-masas|acción
+    de masas]]).'
+  en: '$n$ is smaller than $n_i$, so $p$ is larger: holes rule ([[ley-de-accion-de-masas|mass action]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+- ley-de-accion-de-masas
+enunciado:
+  es: Con un dopaje de boro muy ligero, el silicio llega a conducir **menos** que el puro. ¿Cómo puede
+    ser?
+  en: With very light boron doping, silicon can conduct **less** than when pure. How can that be?
+opciones:
+- texto:
+    es: El boro se queda con los huecos y no queda ningún portador
+    en: Boron keeps the holes and no carriers are left
+  porque:
+    es: El boro crea huecos.
+    en: Boron creates holes.
+- texto:
+    es: El boro pone carga negativa, que frena a los demás portadores
+    en: Boron adds negative charge, which slows the other carriers
+  porque:
+    es: El material sigue siendo neutro.
+    en: The material is still neutral.
+- texto:
+    es: Aumenta el *gap*, y el calor ya no crea parejas
+    en: The gap grows, and heat no longer creates pairs
+  porque:
+    es: El *gap* no cambia.
+    en: The gap does not change.
+- texto:
+    es: Pierde electrones, que son rápidos, y gana huecos, que son lentos
+    en: It loses electrons, which are fast, and gains holes, which are slow
+  correcta: true
+  porque:
+    es: Al principio pesa más lo que se pierde.
+    en: At first what is lost weighs more.
+pistas:
+- es: '$n\,p = n_i^2$: si sube $p$, baja $n$.'
+  en: '$n\,p = n_i^2$: if $p$ rises, $n$ falls.'
+- es: $σ = e\,(n\,μ_n + p\,μ_p)$, y $μ_n$ es casi tres veces $μ_p$.
+  en: $σ = e\,(n\,μ_n + p\,μ_p)$, and $μ_n$ is almost three times $μ_p$.
+explicacion:
+  es: 'Por ejemplo, con $p = 2\,n_i$ y $n = \dfrac{n_i}{2}$: $0{,}5 \cdot 0{,}135 + 2 \cdot 0{,}048 =
+    0{,}1635$, menos que $0{,}135 + 0{,}048 = 0{,}183$ ([[conductividad-de-un-semiconductor|conductividad]]).'
+  en: 'For instance, with $p = 2\,n_i$ and $n = \dfrac{n_i}{2}$: $0{,}5 \cdot 0{,}135 + 2 \cdot 0{,}048
+    = 0{,}1635$, less than $0{,}135 + 0{,}048 = 0{,}183$ ([[conductividad-de-un-semiconductor|conductivity]]).'

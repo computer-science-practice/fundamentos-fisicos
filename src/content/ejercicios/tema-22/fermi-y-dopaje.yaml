@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nivel-de-fermi
+enunciado:
+  es: ¿Qué le pasa al nivel de Fermi del silicio al añadirle **donadores**?
+  en: What happens to the Fermi level of silicon when **donors** are added?
+opciones:
+- texto:
+    es: Baja hacia la banda de valencia
+    en: It goes down towards the valence band
+  porque:
+    es: Eso es con aceptores.
+    en: That is with acceptors.
+- texto:
+    es: Desaparece
+    en: It disappears
+  porque:
+    es: Siempre hay uno.
+    en: There is always one.
+- texto:
+    es: Sube hacia la banda de conducción
+    en: It goes up towards the conduction band
+  correcta: true
+  porque:
+    es: Hay más electrones arriba.
+    en: There are more electrons up there.
+- texto:
+    es: Se queda en el centro del *gap*
+    en: It stays at the centre of the gap
+  porque:
+    es: Eso, en el puro.
+    en: That is for pure silicon.
+pistas:
+- es: Cuantos más electrones, más arriba.
+  en: The more electrons, the higher.
+explicacion:
+  es: Tiene que haber más niveles ocupados en la banda de conducción ([[nivel-de-fermi|nivel de Fermi]]).
+  en: More levels must be occupied in the conduction band ([[nivel-de-fermi|Fermi level]]).

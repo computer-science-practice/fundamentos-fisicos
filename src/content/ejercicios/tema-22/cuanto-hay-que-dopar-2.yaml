@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+- ley-de-accion-de-masas
+enunciado:
+  es: Se quiere silicio de tipo p con $0{,}05\ \Omega \cdot \text{m}$ de resistividad. La movilidad de
+    sus mayoritarios es de $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ y $n_i = 10^{16}\ 1/\text{m}^3$.
+    ¿Cuántos aceptores por metro cúbico hacen falta, y cuántos minoritarios quedan?
+  en: p-type silicon with a resistivity of $0{,}05\ \Omega \cdot \text{m}$ is wanted. The mobility of
+    its majority carriers is $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ and $n_i = 10^{16}\ 1/\text{m}^3$.
+    How many acceptors per cubic metre are needed, and how many minority carriers are left?
+casillas:
+- nombre:
+    es: aceptores
+    en: acceptors
+  respuesta: 2,6·10^21
+  tolerancia: 0.02
+- nombre:
+    es: minoritarios
+    en: minority
+  respuesta: 3,84·10^10
+  tolerancia: 0.03
+pistas:
+- es: Despeja la cantidad de $\dfrac{1}{ρ} = e\,N\,μ$.
+  en: Solve $\dfrac{1}{ρ} = e\,N\,μ$ for the number.
+- es: Los minoritarios salen de $n\,p = n_i^2$.
+  en: Minority carriers come from $n\,p = n_i^2$.
+explicacion:
+  es: $N = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 0{,}05\ \Omega \cdot \text{m} \cdot 0{,}048\
+    \text{m}^2/(\text{V}\cdot \text{s})} = 2{,}6 \cdot 10^{21}\ 1/\text{m}^3$, y $\dfrac{(10^{16}\ 1/\text{m}^3)^2}{2{,}604
+    \cdot 10^{21}\ 1/\text{m}^3} = 3{,}84 \cdot 10^{10}\ 1/\text{m}^3$ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $N = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 0{,}05\ \Omega \cdot \text{m} \cdot 0{,}048\
+    \text{m}^2/(\text{V}\cdot \text{s})} = 2{,}6 \cdot 10^{21}\ 1/\text{m}^3$, and $\dfrac{(10^{16}\ 1/\text{m}^3)^2}{2{,}604
+    \cdot 10^{21}\ 1/\text{m}^3} = 3{,}84 \cdot 10^{10}\ 1/\text{m}^3$ ([[conductividad-de-un-semiconductor|conductivity]]).

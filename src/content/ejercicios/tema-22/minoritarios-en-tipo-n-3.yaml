@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-accion-de-masas
+- semiconductor-tipo-n
+enunciado:
+  es: Silicio ($n_i = 10^{16}\ 1/\text{m}^3$) con $2 \cdot 10^{22}\ 1/\text{m}^3$ donadores. ¿Cuántos
+    huecos hay por metro cúbico? Escribe solo el número.
+  en: Silicon ($n_i = 10^{16}\ 1/\text{m}^3$) with $2 \cdot 10^{22}\ 1/\text{m}^3$ donors. How many holes
+    are there per cubic metre? Write only the number.
+respuesta: 5·10^9
+etiqueta:
+  es: $p =$
+  en: $p =$
+tolerancia: 0.02
+pistas:
+- es: $n \approx N_D$ y $n\,p = n_i^2$.
+  en: $n \approx N_D$ and $n\,p = n_i^2$.
+explicacion:
+  es: $p = \dfrac{(10^{16}\ 1/\text{m}^3)^2}{2 \cdot 10^{22}\ 1/\text{m}^3} = 5 \cdot 10^{9}\ 1/\text{m}^3$
+    ([[ley-de-accion-de-masas|acción de masas]]).
+  en: $p = \dfrac{(10^{16}\ 1/\text{m}^3)^2}{2 \cdot 10^{22}\ 1/\text{m}^3} = 5 \cdot 10^{9}\ 1/\text{m}^3$
+    ([[ley-de-accion-de-masas|mass action]]).

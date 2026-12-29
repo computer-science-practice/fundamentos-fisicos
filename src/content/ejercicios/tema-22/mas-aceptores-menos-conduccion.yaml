@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conductividad-de-un-semiconductor
+- semiconductor-tipo-p
+enunciado:
+  es: A un silicio de tipo n se le va añadiendo boro poco a poco. ¿Qué hace su resistividad?
+  en: Boron is gradually added to n-type silicon. What does its resistivity do?
+opciones:
+- texto:
+    es: Sube siempre, porque el boro estorba a los electrones
+    en: It always rises, because boron gets in the way of electrons
+  porque:
+    es: Al final mandan los huecos.
+    en: In the end holes take over.
+- texto:
+    es: Baja siempre, porque cada vez hay más dopante
+    en: It always falls, because there is more and more dopant
+  porque:
+    es: Al principio los huecos tapan electrones.
+    en: At first holes use up electrons.
+- texto:
+    es: Sube hasta que se igualan y después baja
+    en: It rises until they are equal and then falls
+  correcta: true
+  porque:
+    es: Al compensarse no queda casi ningún portador.
+    en: When they compensate, hardly any carriers are left.
+- texto:
+    es: No cambia, porque cada boro se anula con un fósforo
+    en: It does not change, because each boron cancels a phosphorus
+  porque:
+    es: Eso reduce los portadores.
+    en: That reduces carriers.
+pistas:
+- es: Los portadores son la diferencia, $N_D - N_A$.
+  en: The carriers are the difference, $N_D - N_A$.
+- es: ¿Cuándo es mínima esa diferencia?
+  en: When is that difference smallest?
+explicacion:
+  es: 'Con $N_A = N_D$ se comporta casi como puro: máxima resistividad ([[conductividad-de-un-semiconductor|conductividad]]).'
+  en: 'With $N_A = N_D$ it behaves almost as if pure: maximum resistivity ([[conductividad-de-un-semiconductor|conductivity]]).'

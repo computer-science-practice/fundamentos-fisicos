@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- semiconductor-intrinseco
+enunciado:
+  es: La cantidad $n_i$ del silicio se dobla cada $10$ grados. Si a $25$ °C es de $10^{16}\ 1/\text{m}^3$,
+    ¿cuánto vale, más o menos, a $65$ °C? Escribe solo el número.
+  en: The value of $n_i$ in silicon doubles every $10$ degrees. If it is $10^{16}\ 1/\text{m}^3$ at $25$
+    °C, what is it, roughly, at $65$ °C? Write only the number.
+respuesta: 1,6·10^17
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas veces se dobla?
+  en: How many times does it double?
+- es: $2^4$.
+  en: $2^4$.
+explicacion:
+  es: '$40$ grados son cuatro veces: $10^{16} \cdot 2^4 = 1{,}6 \cdot 10^{17}$ ([[semiconductor-intrinseco|intrínseco]]).'
+  en: '$40$ degrees means four times: $10^{16} \cdot 2^4 = 1{,}6 \cdot 10^{17}$ ([[semiconductor-intrinseco|intrinsic]]).'

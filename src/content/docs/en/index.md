@@ -72,7 +72,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Semiconductors
 
-22. Semiconductors: bands and doping
+22. [Semiconductors: bands and doping](temario/tema-22/) · [summary](resumen/tema-22/) · [exercises](ejercicios/tema-22/) · [exam](ejercicios/tema-22/examen/)
 23. The p-n junction: diodes, LEDs and photodiodes
 24. The MOSFET transistor
 25. From transistors to logic gates and memories

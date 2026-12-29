@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-accion-de-masas
+enunciado:
+  es: En un silicio de tipo n se multiplica por diez la cantidad de donadores. ¿Qué les pasa a los electrones
+    y a los huecos?
+  en: In n-type silicon the number of donors is multiplied by ten. What happens to electrons and holes?
+opciones:
+- texto:
+    es: Los mismos electrones y diez veces menos huecos
+    en: The same electrons and ten times fewer holes
+  porque:
+    es: $n \approx N_D$.
+    en: $n \approx N_D$.
+- texto:
+    es: Diez veces más electrones y los mismos huecos
+    en: Ten times more electrons and the same holes
+  porque:
+    es: Más electrones se comen más huecos.
+    en: More electrons use up more holes.
+- texto:
+    es: Diez veces más electrones y diez veces más huecos
+    en: Ten times more electrons and ten times more holes
+  porque:
+    es: $n\,p$ sería cien veces mayor.
+    en: $n\,p$ would be a hundred times larger.
+- texto:
+    es: Diez veces más electrones y diez veces menos huecos
+    en: Ten times more electrons and ten times fewer holes
+  correcta: true
+  porque:
+    es: El producto no cambia.
+    en: The product does not change.
+pistas:
+- es: $n \approx N_D$.
+  en: $n \approx N_D$.
+- es: $n\,p = n_i^2$ no cambia.
+  en: $n\,p = n_i^2$ does not change.
+explicacion:
+  es: Si $n$ se multiplica por diez, $p$ se divide entre diez ([[ley-de-accion-de-masas|acción de masas]]).
+  en: If $n$ is multiplied by ten, $p$ is divided by ten ([[ley-de-accion-de-masas|mass action]]).

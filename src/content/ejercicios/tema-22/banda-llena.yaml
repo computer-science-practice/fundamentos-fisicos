@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- bandas-de-energia
+enunciado:
+  es: ¿Por qué una banda **llena** de electrones no conduce?
+  en: Why does a band **full** of electrons not conduct?
+opciones:
+- texto:
+    es: Los electrones son demasiado pesados
+    en: Electrons are too heavy
+  porque:
+    es: Son los mismos.
+    en: They are the same ones.
+- texto:
+    es: Los electrones chocan entre sí y se paran
+    en: Electrons collide and stop
+  porque:
+    es: El problema es que no hay sitio.
+    en: The problem is that there is no room.
+- texto:
+    es: Los electrones se han quedado sin carga
+    en: Electrons have run out of charge
+  porque:
+    es: La carga no se pierde.
+    en: Charge is not lost.
+- texto:
+    es: No hay niveles libres a los que pasar
+    en: There are no free levels to go to
+  correcta: true
+  porque:
+    es: Para moverse hay que ganar algo de energía.
+    en: To move, some energy must be gained.
+pistas:
+- es: Un electrón que se acelera cambia de energía.
+  en: An electron that speeds up changes its energy.
+explicacion:
+  es: Sin un nivel vacío cerca, no puede cambiar de estado ([[bandas-de-energia|bandas]]).
+  en: With no empty level nearby, it cannot change state ([[bandas-de-energia|bands]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-tipo-n
+- semiconductor-tipo-p
+enunciado:
+  es: Se quiere una zona de silicio con muchos electrones libres. ¿Qué átomo hay que añadir?
+  en: An area of silicon with many free electrons is wanted. Which atom must be added?
+opciones:
+- texto:
+    es: Boro, con tres electrones de enlace
+    en: Boron, with three bonding electrons
+  porque:
+    es: Da huecos.
+    en: It gives holes.
+- texto:
+    es: Germanio, con cuatro electrones de enlace
+    en: Germanium, with four bonding electrons
+  porque:
+    es: Tiene los mismos que el silicio.
+    en: It has as many as silicon.
+- texto:
+    es: Aluminio, con tres electrones de enlace
+    en: Aluminium, with three bonding electrons
+  porque:
+    es: Da huecos.
+    en: It gives holes.
+- texto:
+    es: Arsénico, con cinco electrones de enlace
+    en: Arsenic, with five bonding electrons
+  correcta: true
+  porque:
+    es: Le sobra uno.
+    en: It has one to spare.
+pistas:
+- es: El silicio usa cuatro electrones para sus enlaces.
+  en: Silicon uses four electrons for its bonds.
+explicacion:
+  es: 'El quinto electrón queda libre: es un donador ([[semiconductor-tipo-n|tipo n]]).'
+  en: 'The fifth electron is left free: it is a donor ([[semiconductor-tipo-n|n-type]]).'

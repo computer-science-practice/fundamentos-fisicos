@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- nivel-de-fermi
+enunciado:
+  es: En un metal, un nivel que está $0{,}04\ \text{eV}$ por encima de $E_F$ está ocupado con probabilidad
+    $0{,}3$. ¿A qué temperatura está, en kelvin?
+  en: In a metal, a level $0{,}04\ \text{eV}$ above $E_F$ is occupied with probability $0{,}3$. What is
+    its temperature, in kelvin?
+respuesta: 547 K
+tolerancia: 0.02
+pistas:
+- es: 'Despeja la exponencial: $e^x = \dfrac{1}{f} - 1$.'
+  en: 'Solve for the exponential: $e^x = \dfrac{1}{f} - 1$.'
+- es: $x = \dfrac{E - E_F}{k_B\,T}$, con $k_B = 1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}$.
+  en: $x = \dfrac{E - E_F}{k_B\,T}$, with $k_B = 1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}$.
+explicacion:
+  es: $x = \ln(2{,}33) = 0{,}847$, y $T = \dfrac{0{,}04 \cdot 1{,}6 \cdot 10^{-19}\ \text{J}}{0{,}847
+    \cdot 1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}} = 547\ \text{K}$ ([[nivel-de-fermi|nivel de Fermi]]).
+  en: $x = \ln(2{,}33) = 0{,}847$, and $T = \dfrac{0{,}04 \cdot 1{,}6 \cdot 10^{-19}\ \text{J}}{0{,}847
+    \cdot 1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}} = 547\ \text{K}$ ([[nivel-de-fermi|Fermi level]]).

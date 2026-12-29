@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- generacion-y-recombinacion
+- foton
+enunciado:
+  es: El *gap* del nitruro de galio es de $3{,}4\ \text{eV}$. ¿Cuál es la mayor longitud de onda que crea
+    parejas electrón-hueco en él?
+  en: The gap of gallium nitride is $3{,}4\ \text{eV}$. What is the longest wavelength that creates electron-hole
+    pairs in it?
+respuesta: 365 nm
+tolerancia: 0.02
+pistas:
+- es: El fotón tiene que llevar al menos $E_g$.
+  en: The photon must carry at least $E_g$.
+- es: $λ = \dfrac{1240}{E}$, en nanómetros.
+  en: $λ = \dfrac{1240}{E}$, in nanometres.
+explicacion:
+  es: $\dfrac{1240}{3{,}4} = 365$ nanómetros ([[generacion-y-recombinacion|generación]]).
+  en: $\dfrac{1240}{3{,}4} = 365$ nanometres ([[generacion-y-recombinacion|generation]]).

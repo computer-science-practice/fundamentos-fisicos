@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- conductividad-de-un-semiconductor
+enunciado:
+  es: La resistividad de una muestra es de $0{,}02\ \Omega \cdot \text{m}$. ¿Cuál es su conductividad,
+    en $S/m$? Escribe solo el número.
+  en: The resistivity of a sample is $0{,}02\ \Omega \cdot \text{m}$. What is its conductivity, in $S/m$?
+    Write only the number.
+respuesta: '50'
+etiqueta:
+  es: $σ =$
+  en: $σ =$
+pistas:
+- es: $σ = \dfrac{1}{ρ}$.
+  en: $σ = \dfrac{1}{ρ}$.
+explicacion:
+  es: $\dfrac{1}{0{,}02\ \Omega \cdot \text{m}} = 50\ \text{S}/\text{m}$ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $\dfrac{1}{0{,}02\ \Omega \cdot \text{m}} = 50\ \text{S}/\text{m}$ ([[conductividad-de-un-semiconductor|conductivity]]).

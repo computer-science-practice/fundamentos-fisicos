@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- semiconductor-intrinseco
+enunciado:
+  es: Al calentarlos un poco, un hilo de cobre y un trozo de silicio puro…
+  en: When heated slightly, a copper wire and a piece of pure silicon…
+opciones:
+- texto:
+    es: el cobre conduce peor y el silicio, mejor
+    en: copper conducts worse and silicon better
+  correcta: true
+  porque:
+    es: En el silicio aparecen más portadores.
+    en: More carriers appear in silicon.
+- texto:
+    es: el cobre conduce mejor y el silicio, peor
+    en: copper conducts better and silicon worse
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: los dos conducen peor
+    en: both conduct worse
+  porque:
+    es: En el silicio, $n_i$ se dobla cada diez grados.
+    en: In silicon, $n_i$ doubles every ten degrees.
+- texto:
+    es: los dos conducen mejor
+    en: both conduct better
+  porque:
+    es: En el cobre no hay más electrones, solo más choques.
+    en: Copper has no more electrons, just more collisions.
+pistas:
+- es: ¿Dónde cambia la cantidad de portadores?
+  en: Where does the number of carriers change?
+explicacion:
+  es: El calor rompe enlaces y crea parejas electrón-hueco ([[semiconductor-intrinseco|intrínseco]]).
+  en: Heat breaks bonds and creates electron-hole pairs ([[semiconductor-intrinseco|intrinsic]]).

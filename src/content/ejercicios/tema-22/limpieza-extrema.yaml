@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- semiconductor-intrinseco
+- semiconductor-tipo-n
+enunciado:
+  es: ¿Por qué hace falta un silicio tan puro **antes** de doparlo?
+  en: Why must silicon be so pure **before** doping it?
+opciones:
+- texto:
+    es: Una suciedad mínima ya cambiaría el número de portadores
+    en: A tiny bit of dirt would already change the number of carriers
+  correcta: true
+  porque:
+    es: Basta un átomo entre millones.
+    en: One atom among millions is enough.
+- texto:
+    es: El fósforo solo entra en cristales sin otras impurezas
+    en: Phosphorus only enters crystals with no other impurities
+  porque:
+    es: Entraría igual.
+    en: It would enter all the same.
+- texto:
+    es: El silicio sucio pesa más y el chip sería frágil
+    en: Dirty silicon is heavier and the chip would be fragile
+  porque:
+    es: El problema es eléctrico.
+    en: The problem is electrical.
+- texto:
+    es: El silicio sucio es opaco y no dejaría pasar la luz
+    en: Dirty silicon is opaque and would not let light through
+  porque:
+    es: El silicio ya es opaco a la luz visible.
+    en: Silicon is already opaque to visible light.
+pistas:
+- es: ¿Cuántos átomos de dopante se añaden?
+  en: How many dopant atoms are added?
+- es: Compáralos con las impurezas que ya hubiera.
+  en: Compare them with any impurities already there.
+explicacion:
+  es: 'Se dopa con uno entre millones: las impurezas tienen que ser muchísimas menos ([[semiconductor-tipo-n|dopaje]]).'
+  en: 'Doping is one atom in millions: impurities must be far fewer ([[semiconductor-tipo-n|doping]]).'

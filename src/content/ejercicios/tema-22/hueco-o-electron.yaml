@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- hueco
+- movilidad
+enunciado:
+  es: 'Un compañero dice: "Los huecos no existen: solo se mueven electrones, así que en un tipo p la corriente
+    va al revés". ¿Dónde está el fallo?'
+  en: 'A classmate says: "Holes do not exist: only electrons move, so in p-type the current goes the other
+    way". Where is the mistake?'
+opciones:
+- texto:
+    es: Se mueven electrones, pero la corriente sale igual que con cargas positivas
+    en: Electrons do move, but the current comes out as with positive charges
+  correcta: true
+  porque:
+    es: Electrones hacia un lado son huecos hacia el otro, y la corriente no cambia de sentido.
+    en: Electrons one way are holes the other way, and the current does not change direction.
+- texto:
+    es: 'En un tipo p no se mueve nada: la corriente la llevan los iones fijos'
+    en: 'In p-type nothing moves: the current is carried by the fixed ions'
+  porque:
+    es: Un ion fijo no lleva corriente.
+    en: A fixed ion carries no current.
+- texto:
+    es: 'No hay fallo: en un tipo p la corriente va del negativo al positivo'
+    en: 'There is no mistake: in p-type current goes from negative to positive'
+  porque:
+    es: Va con el campo, como siempre.
+    en: It goes with the field, as always.
+- texto:
+    es: En un tipo p se mueven los protones, y por eso la corriente es positiva
+    en: In p-type protons move, and that is why the current is positive
+  porque:
+    es: Los protones no se mueven.
+    en: Protons do not move.
+pistas:
+- es: Con el campo hacia la derecha, los electrones de los enlaces saltan a la izquierda.
+  en: With the field to the right, electrons in the bonds jump to the left.
+- es: Carga negativa hacia la izquierda, ¿qué corriente es?
+  en: 'Negative charge to the left: what current is that?'
+explicacion:
+  es: Es corriente hacia la derecha, la misma que la de un hueco que va a la derecha ([[hueco|hueco]]).
+  en: It is current to the right, the same as that of a hole going right ([[hueco|hole]]).

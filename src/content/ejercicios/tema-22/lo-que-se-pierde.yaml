@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- generacion-y-recombinacion
+- foton
+enunciado:
+  es: Un fotón azul de $3\ \text{eV}$ y uno rojo de $1{,}8\ \text{eV}$ se absorben en silicio. ¿Cuál crea
+    más parejas electrón-hueco?
+  en: A blue photon of $3\ \text{eV}$ and a red one of $1{,}8\ \text{eV}$ are absorbed in silicon. Which
+    creates more electron-hole pairs?
+opciones:
+- texto:
+    es: El rojo, porque está más cerca del *gap*
+    en: The red one, because it is closer to the gap
+  porque:
+    es: Basta con superarlo.
+    en: Exceeding it is enough.
+- texto:
+    es: El azul, porque lleva casi el triple del *gap*
+    en: The blue one, because it carries almost three times the gap
+  porque:
+    es: El fotón sube un solo electrón.
+    en: The photon takes up a single electron.
+- texto:
+    es: Ninguno, porque ninguno vale justo $1{,}12\ \text{eV}$
+    en: Neither, because neither is exactly $1{,}12\ \text{eV}$
+  porque:
+    es: En una banda hay muchos niveles a los que llegar.
+    en: A band has many levels to reach.
+- texto:
+    es: Los dos crean una
+    en: Both create one
+  correcta: true
+  porque:
+    es: Lo que sobra del *gap* calienta el cristal.
+    en: What exceeds the gap heats the crystal.
+pistas:
+- es: Un fotón se absorbe entero, en un electrón.
+  en: A photon is absorbed whole, by one electron.
+- es: ¿Qué pasa con la energía que sobra?
+  en: What happens to the energy left over?
+explicacion:
+  es: Una pareja cada uno; del azul se pierden $1{,}88\ \text{eV}$ en calor. A diferencia de un átomo,
+    vale cualquier energía mayor que el *gap* ([[generacion-y-recombinacion|generación]]).
+  en: One pair each; from the blue one $1{,}88\ \text{eV}$ is lost as heat. Unlike in an atom, any energy
+    above the gap will do ([[generacion-y-recombinacion|generation]]).

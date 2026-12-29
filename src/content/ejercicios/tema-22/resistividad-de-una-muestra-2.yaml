@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- conductividad-de-un-semiconductor
+enunciado:
+  es: Se dopa silicio con $10^{22}\ 1/\text{m}^3$ átomos de boro. La movilidad de los portadores mayoritarios
+    es de $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$. ¿Cuál es su resistividad?
+  en: Silicon is doped with $10^{22}\ 1/\text{m}^3$ atoms of boron. The mobility of the majority carriers
+    is $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$. What is its resistivity?
+respuesta: 0,013 Ω·m
+etiqueta:
+  es: $ρ =$
+  en: $ρ =$
+tolerancia: 0.02
+pistas:
+- es: 'Los minoritarios no cuentan: $σ \approx e\,N\,μ$.'
+  en: 'Minority carriers do not count: $σ \approx e\,N\,μ$.'
+- es: $ρ = \dfrac{1}{σ}$.
+  en: $ρ = \dfrac{1}{σ}$.
+explicacion:
+  es: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{22}\ 1/\text{m}^3 \cdot 0{,}048\ \text{m}^2/(\text{V}\cdot
+    \text{s})} = 0{,}013\ \Omega \cdot \text{m}$ ([[conductividad-de-un-semiconductor|conductividad]]).
+  en: $ρ = \dfrac{1}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{22}\ 1/\text{m}^3 \cdot 0{,}048\ \text{m}^2/(\text{V}\cdot
+    \text{s})} = 0{,}013\ \Omega \cdot \text{m}$ ([[conductividad-de-un-semiconductor|conductivity]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- generacion-y-recombinacion
+- foton
+enunciado:
+  es: El *gap* del germanio es de $0{,}66\ \text{eV}$. ¿Cuál es la mayor longitud de onda que crea parejas
+    electrón-hueco en él?
+  en: The gap of germanium is $0{,}66\ \text{eV}$. What is the longest wavelength that creates electron-hole
+    pairs in it?
+respuesta: 1880 nm
+tolerancia: 0.02
+pistas:
+- es: El fotón tiene que llevar al menos $E_g$.
+  en: The photon must carry at least $E_g$.
+- es: $λ = \dfrac{1240}{E}$, en nanómetros.
+  en: $λ = \dfrac{1240}{E}$, in nanometres.
+explicacion:
+  es: $\dfrac{1240}{0{,}66} = 1880$ nanómetros ([[generacion-y-recombinacion|generación]]).
+  en: $\dfrac{1240}{0{,}66} = 1880$ nanometres ([[generacion-y-recombinacion|generation]]).

@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- movilidad
+enunciado:
+  es: ¿Qué campo hace falta para que los **huecos** del silicio ($μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot
+    \text{s})$) deriven a $120\ \text{m}/\text{s}$?
+  en: What field is needed for the **holes** of silicon ($μ_p = 0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$)
+    to drift at $120\ \text{m}/\text{s}$?
+respuesta: 2500 V/m
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: $v = μ\,E$.
+  en: $v = μ\,E$.
+- es: Usa la movilidad de los huecos y despeja $E$.
+  en: Use the mobility of holes and solve for $E$.
+explicacion:
+  es: $E = \dfrac{120\ \text{m}/\text{s}}{0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})} = 2500\ \text{V}/\text{m}$
+    ([[movilidad|movilidad]]).
+  en: $E = \dfrac{120\ \text{m}/\text{s}}{0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})} = 2500\ \text{V}/\text{m}$
+    ([[movilidad|mobility]]).

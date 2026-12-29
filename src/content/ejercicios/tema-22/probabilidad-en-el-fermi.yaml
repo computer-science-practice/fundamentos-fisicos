@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- nivel-de-fermi
+enunciado:
+  es: ¿Qué probabilidad tiene de estar ocupado un nivel cuya energía es justo $E_F$?
+  en: What is the probability that a level whose energy is exactly $E_F$ is occupied?
+respuesta: 0,5
+pistas:
+- es: Pon $E = E_F$ en la función.
+  en: Put $E = E_F$ in the function.
+explicacion:
+  es: $\dfrac{1}{e^0 + 1} = \dfrac{1}{2}$ ([[nivel-de-fermi|nivel de Fermi]]).
+  en: $\dfrac{1}{e^0 + 1} = \dfrac{1}{2}$ ([[nivel-de-fermi|Fermi level]]).

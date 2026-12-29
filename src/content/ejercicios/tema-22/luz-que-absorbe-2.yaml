@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- generacion-y-recombinacion
+- foton
+enunciado:
+  es: El *gap* del arseniuro de galio es de $1{,}42\ \text{eV}$. ¿Cuál es la mayor longitud de onda que
+    crea parejas electrón-hueco en él?
+  en: The gap of gallium arsenide is $1{,}42\ \text{eV}$. What is the longest wavelength that creates
+    electron-hole pairs in it?
+respuesta: 873 nm
+tolerancia: 0.02
+pistas:
+- es: El fotón tiene que llevar al menos $E_g$.
+  en: The photon must carry at least $E_g$.
+- es: $λ = \dfrac{1240}{E}$, en nanómetros.
+  en: $λ = \dfrac{1240}{E}$, in nanometres.
+explicacion:
+  es: $\dfrac{1240}{1{,}42} = 873$ nanómetros ([[generacion-y-recombinacion|generación]]).
+  en: $\dfrac{1240}{1{,}42} = 873$ nanometres ([[generacion-y-recombinacion|generation]]).
