@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- filtro
+enunciado:
+  es: Un altavoz de graves debe recibir solo los sonidos graves. ¿Qué filtro se le pone delante?
+  en: A bass loudspeaker should get only the low sounds. Which filter is placed before it?
+opciones:
+- texto:
+    es: Un paso alto
+    en: A high-pass one
+  porque:
+    es: Ese deja los agudos.
+    en: That one leaves the high ones.
+- texto:
+    es: Ninguno sirve
+    en: None would work
+  porque:
+    es: Es su uso más corriente.
+    en: It is its most common use.
+- texto:
+    es: Un paso bajo
+    en: A low-pass one
+  correcta: true
+  porque:
+    es: Grave es frecuencia baja.
+    en: Low sounds have low frequencies.
+- texto:
+    es: Un paso banda en los agudos
+    en: A band-pass one at the high ones
+  porque:
+    es: Quitaría justo lo que se quiere.
+    en: It would remove just what is wanted.
+pistas:
+- es: Los graves tienen frecuencias bajas.
+  en: Low sounds have low frequencies.
+explicacion:
+  es: 'Paso bajo: pasan las frecuencias menores que la de corte ([[filtro|filtro]]).'
+  en: 'Low-pass: frequencies below the cutoff go through ([[filtro|filter]]).'

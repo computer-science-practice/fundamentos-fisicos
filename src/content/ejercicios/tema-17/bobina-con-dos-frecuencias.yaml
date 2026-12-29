@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- potencia-media
+- reactancia
+enunciado:
+  es: Una bobina real tiene $6\ \Omega $ y $X_L = 8\ \Omega $ a $50\ \text{Hz}$. Con $100\ \text{V}$ eficaces,
+    ¿qué potencia gasta a $50\ \text{Hz}$ y a $100\ \text{Hz}$?
+  en: A real coil has $6\ \Omega $ and $X_L = 8\ \Omega $ at $50\ \text{Hz}$. With $100\ \text{V}$ RMS,
+    what power does it use at $50\ \text{Hz}$ and at $100\ \text{Hz}$?
+casillas:
+- nombre:
+    es: a $50\ \text{Hz}$
+    en: at $50\ \text{Hz}$
+  respuesta: 600 W
+- nombre:
+    es: a $100\ \text{Hz}$
+    en: at $100\ \text{Hz}$
+  respuesta: 205 W
+  tolerancia: 0.02
+pistas:
+- es: $P = R\,I_{ef}^2$, con la corriente de cada caso.
+  en: $P = R\,I_{ef}^2$, with the current in each case.
+- es: A $100\ \text{Hz}$, $X_L = 16\ \Omega $.
+  en: At $100\ \text{Hz}$, $X_L = 16\ \Omega $.
+explicacion:
+  es: A $50\ \text{Hz}$, $I_{ef} = \dfrac{100\ \text{V}}{10\ \Omega } = 10\ \text{A}$ y $6\ \Omega \cdot
+    (10\ \text{A})^2 = 600\ \text{W}$. A $100\ \text{Hz}$, $Z = \sqrt{(6\ \Omega )^2 + (16\ \Omega )^2}
+    = 17{,}09\ \Omega $, $I_{ef} = 5{,}85\ \text{A}$ y $6\ \Omega \cdot (5{,}85\ \text{A})^2 = 205\ \text{W}$
+    ([[potencia-media|potencia media]]).
+  en: At $50\ \text{Hz}$, $I_{ef} = \dfrac{100\ \text{V}}{10\ \Omega } = 10\ \text{A}$ and $6\ \Omega
+    \cdot (10\ \text{A})^2 = 600\ \text{W}$. At $100\ \text{Hz}$, $Z = \sqrt{(6\ \Omega )^2 + (16\ \Omega
+    )^2} = 17{,}09\ \Omega $, $I_{ef} = 5{,}85\ \text{A}$ and $6\ \Omega \cdot (5{,}85\ \text{A})^2 =
+    205\ \text{W}$ ([[potencia-media|average power]]).

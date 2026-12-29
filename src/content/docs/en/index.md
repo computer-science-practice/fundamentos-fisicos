@@ -61,7 +61,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 14. [Charging and discharging: RC and RL](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/) · [exam](ejercicios/tema-14/examen/)
 15. [Oscillations: LC and RLC](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. [Alternating current and impedance](temario/tema-16/) · [summary](resumen/tema-16/) · [exercises](ejercicios/tema-16/) · [exam](ejercicios/tema-16/examen/)
-17. Power, resonance and filters
+17. [Power, resonance and filters](temario/tema-17/) · [summary](resumen/tema-17/) · [exercises](ejercicios/tema-17/) · [exam](ejercicios/tema-17/examen/)
 
 ### Waves and light
 

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: La etiqueta de un equipo dice $45\ \text{W}$ y $60\ \text{VA}$. ¿Cuál es su factor de potencia?
+  en: The label of a device says $45\ \text{W}$ and $60\ \text{VA}$. What is its power factor?
+respuesta: 0,75
+pistas:
+- es: Potencia activa entre aparente.
+  en: Active power over apparent power.
+explicacion:
+  es: $\cos φ = \dfrac{45\ \text{W}}{60\ \text{VA}} = 0{,}75$ ([[factor-de-potencia|factor de potencia]]).
+  en: $\cos φ = \dfrac{45\ \text{W}}{60\ \text{VA}} = 0{,}75$ ([[factor-de-potencia|power factor]]).

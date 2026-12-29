@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- valor-eficaz
+enunciado:
+  es: Una tensión vale $+6\ \text{V}$ la mitad del tiempo y $-6\ \text{V}$ la otra mitad. ¿Cuál es su
+    valor eficaz?
+  en: A voltage is $+6\ \text{V}$ half the time and $-6\ \text{V}$ the other half. What is its RMS value?
+respuesta: 6 V
+pistas:
+- es: 'La fórmula de $\sqrt{2}$ es solo para cosenos: vuelve a la definición.'
+  en: 'The $\sqrt{2}$ formula is only for cosines: go back to the definition.'
+- es: ¿Qué potencia da en una resistencia cuando vale $-6\ \text{V}$?
+  en: What power does it give in a resistor when it is $-6\ \text{V}$?
+explicacion:
+  es: '$\dfrac{V^2}{R}$ es siempre la misma, $\dfrac{(6\ \text{V})^2}{R}$: calienta igual que $6\ \text{V}$
+    continuos ([[valor-eficaz|valor eficaz]]).'
+  en: '$\dfrac{V^2}{R}$ is always the same, $\dfrac{(6\ \text{V})^2}{R}$: it heats just like a direct
+    $6\ \text{V}$ ([[valor-eficaz|RMS value]]).'

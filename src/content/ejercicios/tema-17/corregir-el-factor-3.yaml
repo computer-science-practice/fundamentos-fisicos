@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-potencia
+- reactancia
+enunciado:
+  es: Un motor gasta $300\ \text{W}$ a $120\ \text{V}$ eficaces y $60\ \text{Hz}$, con la corriente atrasada
+    y un factor de potencia de $0{,}5$. ¿Qué potencia reactiva tiene y qué condensador en paralelo deja
+    el factor de potencia en $1$?
+  en: A motor uses $300\ \text{W}$ at $120\ \text{V}$ RMS and $60\ \text{Hz}$, with the current lagging
+    and a power factor of $0{,}5$. What is its reactive power, and what capacitor in parallel brings the
+    power factor to $1$?
+casillas:
+- nombre:
+    es: reactiva
+    en: reactive
+  respuesta: 519,6 var
+  tolerancia: 0.02
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 95,7 µF
+  tolerancia: 0.02
+pistas:
+- es: Halla $S = \dfrac{P}{\cos φ}$ y después la reactiva, $\sqrt{S^2 - P^2}$.
+  en: Find $S = \dfrac{P}{\cos φ}$ and then the reactive power, $\sqrt{S^2 - P^2}$.
+- es: 'El condensador tiene que poner la misma: $\dfrac{V_{ef}^2}{X_C}$.'
+  en: 'The capacitor must give the same: $\dfrac{V_{ef}^2}{X_C}$.'
+explicacion:
+  es: $S = 600\ \text{VA}$ y la reactiva, $\sqrt{(600\ \text{VA})^2 - (300\ \text{W})^2} = 519{,}6\ \text{var}$.
+    $X_C = \dfrac{(120\ \text{V})^2}{519{,}6\ \text{var}} = 27{,}71\ \Omega $ y $C = \dfrac{1}{2\pi \cdot
+    60\ \text{Hz} \cdot 27{,}71\ \Omega } = 95{,}7\ \mu \text{F}$ ([[factor-de-potencia|factor de potencia]]).
+  en: $S = 600\ \text{VA}$ and the reactive power, $\sqrt{(600\ \text{VA})^2 - (300\ \text{W})^2} = 519{,}6\
+    \text{var}$. $X_C = \dfrac{(120\ \text{V})^2}{519{,}6\ \text{var}} = 27{,}71\ \Omega $ and $C = \dfrac{1}{2\pi
+    \cdot 60\ \text{Hz} \cdot 27{,}71\ \Omega } = 95{,}7\ \mu \text{F}$ ([[factor-de-potencia|power factor]]).

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- decibelio
+enunciado:
+  es: Un circuito tiene una ganancia de $0{,}001$. ¿Cuántos **decibelios** son? Escribe solo el número.
+  en: A circuit has a gain of $0{,}001$. How many **decibels** is that? Write only the number.
+respuesta: '-60'
+pistas:
+- es: $20 \log_{10} G$.
+  en: $20 \log_{10} G$.
+explicacion:
+  es: $\log_{10} 0{,}001 = -3$, y por $20$ son $-60$ dB ([[decibelio|decibelio]]).
+  en: $\log_{10} 0{,}001 = -3$, and times $20$ that is $-60$ dB ([[decibelio|decibel]]).

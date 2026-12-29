@@ -38,7 +38,7 @@ A condensed version of each topic, for revision.
 14. [Charging and discharging: RC and RL](tema-14/)
 15. [Oscillations: LC and RLC](tema-15/)
 16. [Alternating current and impedance](tema-16/)
-17. Power, resonance and filters
+17. [Power, resonance and filters](tema-17/)
 
 ## Waves and light
 

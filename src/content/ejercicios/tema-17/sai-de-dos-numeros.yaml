@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: Un equipo de alimentación da como mucho $1000\ \text{VA}$ y $600\ \text{W}$. ¿Puede con un servidor
+    que gasta $500\ \text{W}$ con un factor de potencia de $0{,}45$?
+  en: A power supply unit gives at most $1000\ \text{VA}$ and $600\ \text{W}$. Can it handle a server
+    that uses $500\ \text{W}$ with a power factor of $0{,}45$?
+opciones:
+- texto:
+    es: 'Sí: $500\ \text{W}$ es menos que $600\ \text{W}$'
+    en: 'Yes: $500\ \text{W}$ is less than $600\ \text{W}$'
+  porque:
+    es: Hay que cumplir los dos límites.
+    en: Both limits must be met.
+- texto:
+    es: 'No: pide $1111\ \text{VA}$'
+    en: 'No: it asks for $1111\ \text{VA}$'
+  correcta: true
+  porque:
+    es: $\dfrac{500\ \text{W}}{0{,}45}$.
+    en: $\dfrac{500\ \text{W}}{0{,}45}$.
+- texto:
+    es: 'Sí: pide solo $225\ \text{VA}$'
+    en: 'Yes: it only asks for $225\ \text{VA}$'
+  porque:
+    es: Se divide, no se multiplica.
+    en: You divide, not multiply.
+- texto:
+    es: 'No: pide $1111\ \text{W}$'
+    en: 'No: it asks for $1111\ \text{W}$'
+  porque:
+    es: Son voltamperios.
+    en: They are volt-amperes.
+pistas:
+- es: 'Hay dos límites: uno de vatios y otro de voltamperios.'
+  en: 'There are two limits: one of watts and one of volt-amperes.'
+- es: $S = \dfrac{P}{\cos φ}$.
+  en: $S = \dfrac{P}{\cos φ}$.
+explicacion:
+  es: 'Los vatios caben, pero la corriente no: $\dfrac{500\ \text{W}}{0{,}45} = 1111\ \text{VA}$ ([[factor-de-potencia|factor
+    de potencia]]).'
+  en: 'The watts fit, but the current does not: $\dfrac{500\ \text{W}}{0{,}45} = 1111\ \text{VA}$ ([[factor-de-potencia|power
+    factor]]).'

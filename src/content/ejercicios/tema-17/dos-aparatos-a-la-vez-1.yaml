@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-potencia
+- potencia-media
+enunciado:
+  es: A un enchufe de $230\ \text{V}$ eficaces se conectan una estufa de $1000\ \text{W}$ (solo resistencia)
+    y un motor de $1500\ \text{W}$ con factor de potencia $0{,}6$. ¿Qué corriente eficaz total sale del
+    enchufe y cuál es el factor de potencia del conjunto?
+  en: A $1000\ \text{W}$ heater (only resistance) and a $1500\ \text{W}$ motor with a power factor of
+    $0{,}6$ are connected to a $230\ \text{V}$ RMS socket. What total RMS current leaves the socket and
+    what is the power factor of the whole?
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 13,9 A
+  tolerancia: 0.02
+- nombre:
+    es: factor
+    en: factor
+  respuesta: 0,781
+  tolerancia: 0.02
+pistas:
+- es: Las potencias activas se suman, y las reactivas también; las aparentes no.
+  en: Active powers add up, and so do reactive ones; apparent ones do not.
+- es: La reactiva del motor es $\sqrt{S^2 - P^2}$.
+  en: The reactive power of the motor is $\sqrt{S^2 - P^2}$.
+explicacion:
+  es: 'Activa: $1000\ \text{W} + 1500\ \text{W} = 2500\ \text{W}$. Reactiva: solo la del motor, $2000\
+    \text{var}$. $S = \sqrt{(2500\ \text{W})^2 + (2000\ \text{var})^2} = 3202\ \text{VA}$: $\dfrac{3202\
+    \text{VA}}{230\ \text{V}} = 13{,}9\ \text{A}$ y $\dfrac{2500\ \text{W}}{3202\ \text{VA}} = 0{,}781$
+    ([[factor-de-potencia|factor de potencia]]).'
+  en: 'Active: $1000\ \text{W} + 1500\ \text{W} = 2500\ \text{W}$. Reactive: only that of the motor, $2000\
+    \text{var}$. $S = \sqrt{(2500\ \text{W})^2 + (2000\ \text{var})^2} = 3202\ \text{VA}$: $\dfrac{3202\
+    \text{VA}}{230\ \text{V}} = 13{,}9\ \text{A}$ and $\dfrac{2500\ \text{W}}{3202\ \text{VA}} = 0{,}781$
+    ([[factor-de-potencia|power factor]]).'

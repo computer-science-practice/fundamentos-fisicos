@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- potencia-media
+- resonancia
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Una fuente tiene una impedancia de Thévenin de $50 + 30j$, en ohmios. ¿Qué impedancia hay que conectarle
+    para que reciba la **máxima** potencia?
+  en: A source has a Thévenin impedance of $50 + 30j$, in ohms. What impedance must be connected to it
+    to receive the **largest** power?
+respuesta:
+  valor: 50 - 30j
+complejo: true
+forma: binomica
+pistas:
+- es: 'Primero, que la corriente sea la mayor: la parte imaginaria total tiene que ser cero.'
+  en: 'First, make the current largest: the total imaginary part must be zero.'
+- es: 'Después queda el caso de continua: resistencias iguales.'
+  en: 'Then the direct-current case is left: equal resistances.'
+explicacion:
+  es: 'La parte imaginaria contraria, $-30j$, y la misma resistencia, $50$: $50 - 30j$. Es una resonancia
+    hecha a propósito ([[maxima-transferencia-de-potencia|máxima potencia]]).'
+  en: 'The opposite imaginary part, $-30j$, and the same resistance, $50$: $50 - 30j$. It is a resonance
+    made on purpose ([[maxima-transferencia-de-potencia|maximum power]]).'

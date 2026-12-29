@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- resonancia
+- decibelio
+enunciado:
+  es: Un RLC en serie tiene $R = 5\ \Omega $, $L = 1\ \text{mH}$ y $C = 100\ \text{nF}$. A una frecuencia
+    $1{,}5$ veces la de resonancia, ¿por cuánto se divide la corriente respecto a la máxima, y cuántos
+    decibelios son?
+  en: A series RLC circuit has $R = 5\ \Omega $, $L = 1\ \text{mH}$ and $C = 100\ \text{nF}$. At a frequency
+    $1{,}5$ times the resonant one, by how much is the current divided relative to its maximum, and how
+    many decibels is that?
+casillas:
+- nombre:
+    es: se divide entre
+    en: divided by
+  respuesta: 16,7
+  tolerancia: 0.02
+- nombre:
+    es: decibelios
+    en: decibels
+  respuesta: -24,5
+  tolerancia: 0.02
+pistas:
+- es: En la resonancia, $X_L = X_C = \sqrt{\dfrac{L}{C}}$. A $1{,}5$ veces esa frecuencia, $X_L$ se multiplica
+    por $1{,}5$ y $X_C$ se divide.
+  en: At resonance, $X_L = X_C = \sqrt{\dfrac{L}{C}}$. At $1{,}5$ times that frequency, $X_L$ is multiplied
+    by $1{,}5$ and $X_C$ is divided by it.
+- es: Compara $\sqrt{R^2 + (X_L - X_C)^2}$ con $R$.
+  en: Compare $\sqrt{R^2 + (X_L - X_C)^2}$ with $R$.
+explicacion:
+  es: 'En la resonancia son $100\ \Omega $; ahora, $X_L = 150\ \Omega $ y $X_C = 66{,}67\ \Omega $. La
+    impedancia es de $83{,}48\ \Omega $: $\dfrac{83{,}48\ \Omega }{5\ \Omega } = 16{,}7$ veces más, y
+    $-20 \log_{10} 16{,}7 = -24{,}5$ ([[resonancia|resonancia]]).'
+  en: 'At resonance they are $100\ \Omega $; now, $X_L = 150\ \Omega $ and $X_C = 66{,}67\ \Omega $. The
+    impedance is $83{,}48\ \Omega $: $\dfrac{83{,}48\ \Omega }{5\ \Omega } = 16{,}7$ times more, and $-20
+    \log_{10} 16{,}7 = -24{,}5$ ([[resonancia|resonance]]).'

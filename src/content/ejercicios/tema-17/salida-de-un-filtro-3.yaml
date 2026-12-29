@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- filtro
+enunciado:
+  es: A un filtro RC paso bajo le entran $5\ \text{V}$ de amplitud a una frecuencia que es $0{,}75$ veces
+    la de corte. ¿Qué amplitud sale?
+  en: $5\ \text{V}$ of amplitude go into an RC low-pass filter at a frequency that is $0{,}75$ times the
+    cutoff one. What amplitude comes out?
+respuesta: 4 V
+tolerancia: 0.02
+pistas:
+- es: Aquí $\dfrac{f}{f_c} = 0{,}75$.
+  en: Here $\dfrac{f}{f_c} = 0{,}75$.
+- es: 'Ganancia: $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$.'
+  en: 'Gain: $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$.'
+explicacion:
+  es: $G = \dfrac{1}{\sqrt{1 + 0{,}75^2}} = 0{,}8$ y salen $5\ \text{V} \cdot 0{,}8 = 4\ \text{V}$ ([[filtro|filtro]]).
+  en: $G = \dfrac{1}{\sqrt{1 + 0{,}75^2}} = 0{,}8$ and $5\ \text{V} \cdot 0{,}8 = 4\ \text{V}$ come out
+    ([[filtro|filter]]).

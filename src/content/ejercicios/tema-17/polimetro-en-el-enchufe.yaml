@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-eficaz
+enunciado:
+  es: ¿Verdadero o falso? Un polímetro en alterna marca $230\ \text{V}$ en el enchufe. Ese número es la
+    amplitud de la tensión.
+  en: True or false? A multimeter set to AC shows $230\ \text{V}$ at the socket. That number is the amplitude
+    of the voltage.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué dan los polímetros?
+  en: What do multimeters give?
+explicacion:
+  es: Es el valor eficaz. La amplitud es $\sqrt{2} \cdot 230\ \text{V} = 325\ \text{V}$ ([[valor-eficaz|valor
+    eficaz]]).
+  en: It is the RMS value. The amplitude is $\sqrt{2} \cdot 230\ \text{V} = 325\ \text{V}$ ([[valor-eficaz|RMS
+    value]]).

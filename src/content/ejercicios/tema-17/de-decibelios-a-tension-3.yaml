@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- decibelio
+enunciado:
+  es: Una señal de $100\ \text{mV}$ pasa por un circuito de $14$ dB. ¿Qué amplitud sale?
+  en: A signal of $100\ \text{mV}$ goes through a circuit of $14$ dB. What amplitude comes out?
+respuesta: 501 mV
+tolerancia: 0.02
+pistas:
+- es: $G = 10^{G_{dB}/20}$.
+  en: $G = 10^{G_{dB}/20}$.
+- es: Un número negativo de decibelios da una ganancia menor que $1$.
+  en: A negative number of decibels gives a gain below $1$.
+explicacion:
+  es: $G = 10^{0{,}7} = 5{,}01$ y salen $100\ \text{mV} \cdot 5{,}01 = 501\ \text{mV}$ ([[decibelio|decibelio]]).
+  en: $G = 10^{0{,}7} = 5{,}01$ and $100\ \text{mV} \cdot 5{,}01 = 501\ \text{mV}$ come out ([[decibelio|decibel]]).

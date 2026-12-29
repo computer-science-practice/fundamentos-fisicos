@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-eficaz
+enunciado:
+  es: $5\ \text{V}$ eficaces calientan una resistencia igual que…
+  en: $5\ \text{V}$ RMS heat a resistor just like…
+opciones:
+- texto:
+    es: $7{,}07\ \text{V}$ continuos
+    en: a direct $7{,}07\ \text{V}$
+  porque:
+    es: Esa es la amplitud.
+    en: That is the amplitude.
+- texto:
+    es: $3{,}54\ \text{V}$ continuos
+    en: a direct $3{,}54\ \text{V}$
+  porque:
+    es: Ya está dividido.
+    en: It is already divided.
+- texto:
+    es: $5\ \text{V}$ continuos
+    en: a direct $5\ \text{V}$
+  correcta: true
+  porque:
+    es: Es la definición.
+    en: That is the definition.
+- texto:
+    es: $2{,}5\ \text{V}$ continuos
+    en: a direct $2{,}5\ \text{V}$
+  porque:
+    es: No es la mitad.
+    en: It is not half.
+pistas:
+- es: El valor eficaz se define por el calor.
+  en: The RMS value is defined by heat.
+explicacion:
+  es: Misma potencia media, mismo calor ([[valor-eficaz|valor eficaz]]).
+  en: Same average power, same heat ([[valor-eficaz|RMS value]]).

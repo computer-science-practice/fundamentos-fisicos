@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resonancia
+enunciado:
+  es: Una radio tiene una bobina de $10\ \text{nH}$. ¿Qué condensador en serie la hace resonar a $868\
+    \text{MHz}$?
+  en: A radio has a coil of $10\ \text{nH}$. What capacitor in series makes it resonate at $868\ \text{MHz}$?
+respuesta: 3,36 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+tolerancia: 0.02
+pistas:
+- es: $ω_0 = 2\pi\,f_0$.
+  en: $ω_0 = 2\pi\,f_0$.
+- es: De $ω_0^2 = \dfrac{1}{L\,C}$ sale $C = \dfrac{1}{ω_0^2\,L}$.
+  en: $ω_0^2 = \dfrac{1}{L\,C}$ gives $C = \dfrac{1}{ω_0^2\,L}$.
+explicacion:
+  es: $ω_0 = 2\pi \cdot 868\ \text{MHz} = 5{,}454 \cdot 10^{9}\ \text{rad}/\text{s}$ y $C = \dfrac{1}{(5{,}454
+    \cdot 10^{9}\ \text{rad}/\text{s})^2 \cdot 10\ \text{nH}} = 3{,}36\ \text{pF}$ ([[resonancia|resonancia]]).
+  en: $ω_0 = 2\pi \cdot 868\ \text{MHz} = 5{,}454 \cdot 10^{9}\ \text{rad}/\text{s}$ and $C = \dfrac{1}{(5{,}454
+    \cdot 10^{9}\ \text{rad}/\text{s})^2 \cdot 10\ \text{nH}} = 3{,}36\ \text{pF}$ ([[resonancia|resonance]]).

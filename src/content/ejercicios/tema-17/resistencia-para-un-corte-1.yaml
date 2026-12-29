@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: ¿Qué resistencia hay que poner con un condensador de $10\ \text{nF}$ para que el filtro corte a
+    $2\ \text{kHz}$?
+  en: What resistor must be used with a capacitor of $10\ \text{nF}$ for the filter to cut at $2\ \text{kHz}$?
+respuesta: 7,96 kΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: En el corte, $R$ es igual a la reactancia.
+  en: At the cutoff, $R$ equals the reactance.
+- es: $R = \dfrac{1}{2\pi\,f_c\,C}$.
+  en: $R = \dfrac{1}{2\pi\,f_c\,C}$.
+explicacion:
+  es: $R = \dfrac{1}{2\pi \cdot 2\ \text{kHz} \cdot 10\ \text{nF}} = 7{,}96\ \text{k}\Omega $ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $R = \dfrac{1}{2\pi \cdot 2\ \text{kHz} \cdot 10\ \text{nF}} = 7{,}96\ \text{k}\Omega $ ([[frecuencia-de-corte|cutoff
+    frequency]]).

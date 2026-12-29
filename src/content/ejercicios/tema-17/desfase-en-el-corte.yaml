@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-de-corte
+- impedancia
+enunciado:
+  es: En un filtro RC paso bajo, a la frecuencia de corte, ¿cuál es la fase de la salida respecto a la
+    entrada?
+  en: In an RC low-pass filter, at the cutoff frequency, what is the phase of the output relative to the
+    input?
+respuesta: -45°
+pistas:
+- es: En el corte, $X_C = R$.
+  en: At the cutoff, $X_C = R$.
+- es: La salida es la entrada por $\dfrac{-jR}{R - jR} = \dfrac{1}{1 + j}$.
+  en: The output is the input times $\dfrac{-jR}{R - jR} = \dfrac{1}{1 + j}$.
+explicacion:
+  es: 'El ángulo de $1 + j$ es $45^\circ $, y dividir lo resta: la salida va atrasada $45^\circ $ ([[frecuencia-de-corte|frecuencia
+    de corte]]).'
+  en: 'The angle of $1 + j$ is $45^\circ $, and dividing subtracts it: the output lags by $45^\circ $
+    ([[frecuencia-de-corte|cutoff frequency]]).'

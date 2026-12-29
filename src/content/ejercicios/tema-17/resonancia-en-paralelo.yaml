@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resonancia
+- asociar-impedancias
+enunciado:
+  es: Una bobina y un condensador ideales están en **paralelo**, y el conjunto, en serie con una resistencia.
+    La salida se toma en la **resistencia**. ¿Qué hace el circuito a la frecuencia a la que $X_L = X_C$?
+  en: An ideal coil and capacitor are in **parallel**, and the pair is in series with a resistor. The
+    output is taken across the **resistor**. What does the circuit do at the frequency at which $X_L =
+    X_C$?
+opciones:
+- texto:
+    es: Deja justo la mitad de la señal
+    en: It leaves exactly half the signal
+  porque:
+    es: No pasa corriente.
+    en: No current flows.
+- texto:
+    es: No deja pasar esa frecuencia
+    en: It does not let that frequency through
+  correcta: true
+  porque:
+    es: La pareja es un hueco.
+    en: The pair is a gap.
+- texto:
+    es: Deja pasar todas por igual
+    en: It lets them all through equally
+  porque:
+    es: La pareja depende de la frecuencia.
+    en: The pair depends on the frequency.
+- texto:
+    es: Solo deja pasar esa frecuencia
+    en: It only lets that frequency through
+  porque:
+    es: Eso, con la pareja en serie.
+    en: That is with the pair in series.
+pistas:
+- es: En paralelo, $Z = \dfrac{Z_L\,Z_C}{Z_L + Z_C}$. ¿Cuánto vale el denominador?
+  en: In parallel, $Z = \dfrac{Z_L\,Z_C}{Z_L + Z_C}$. What is the denominator?
+- es: Con una impedancia enorme en serie, ¿qué llega a la resistencia?
+  en: With a huge impedance in series, what reaches the resistor?
+explicacion:
+  es: 'El denominador es cero: la pareja es un hueco y no llega nada. Es un filtro que quita **una** frecuencia,
+    como un zumbido ([[resonancia|resonancia]]).'
+  en: 'The denominator is zero: the pair is a gap and nothing arrives. It is a filter that removes **one**
+    frequency, such as a hum ([[resonancia|resonance]]).'

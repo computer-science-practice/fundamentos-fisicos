@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- filtro
+enunciado:
+  es: A un filtro RC paso alto le entran $4\ \text{V}$ de amplitud a una frecuencia que es $0{,}5$ veces
+    la de corte. ¿Qué amplitud sale?
+  en: $4\ \text{V}$ of amplitude go into an RC high-pass filter at a frequency that is $0{,}5$ times the
+    cutoff one. What amplitude comes out?
+respuesta: 1,79 V
+tolerancia: 0.02
+pistas:
+- es: Aquí $\dfrac{f}{f_c} = 0{,}5$.
+  en: Here $\dfrac{f}{f_c} = 0{,}5$.
+- es: 'Ganancia: $\dfrac{f/f_c}{\sqrt{1 + (f/f_c)^2}}$.'
+  en: 'Gain: $\dfrac{f/f_c}{\sqrt{1 + (f/f_c)^2}}$.'
+explicacion:
+  es: $G = \dfrac{0{,}5}{\sqrt{1 + 0{,}5^2}} = 0{,}447$ y salen $4\ \text{V} \cdot 0{,}447 = 1{,}79\ \text{V}$
+    ([[filtro|filtro]]).
+  en: $G = \dfrac{0{,}5}{\sqrt{1 + 0{,}5^2}} = 0{,}447$ and $4\ \text{V} \cdot 0{,}447 = 1{,}79\ \text{V}$
+    come out ([[filtro|filter]]).

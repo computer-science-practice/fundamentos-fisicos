@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resonancia
+enunciado:
+  es: Un circuito resuena a $8\ \text{MHz}$. ¿A qué frecuencia lo hace si se cambia el condensador por
+    otro **cuatro** veces mayor?
+  en: A circuit resonates at $8\ \text{MHz}$. At what frequency does it do so if the capacitor is replaced
+    by one **four** times larger?
+respuesta: 4 MHz
+pistas:
+- es: $f_0$ depende de $\sqrt{L\,C}$.
+  en: $f_0$ depends on $\sqrt{L\,C}$.
+- es: $\sqrt{4} = 2$, y está en el denominador.
+  en: $\sqrt{4} = 2$, and it is in the denominator.
+explicacion:
+  es: $\dfrac{8\ \text{MHz}}{\sqrt{4}} = 4\ \text{MHz}$ ([[resonancia|resonancia]]).
+  en: $\dfrac{8\ \text{MHz}}{\sqrt{4}} = 4\ \text{MHz}$ ([[resonancia|resonance]]).

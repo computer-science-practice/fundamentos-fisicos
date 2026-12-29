@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- valor-eficaz
+- potencia-media
+enunciado:
+  es: Un hervidor es una resistencia de $26{,}5\ \Omega $ enchufada a $230\ \text{V}$ eficaces. ¿Qué potencia
+    media gasta y cuál es su potencia en el instante de tensión máxima?
+  en: A kettle is a $26{,}5\ \Omega $ resistor plugged into $230\ \text{V}$ RMS. What average power does
+    it use, and what is its power at the instant of largest voltage?
+casillas:
+- nombre:
+    es: media
+    en: average
+  respuesta: 2,00 kW
+  tolerancia: 0.02
+- nombre:
+    es: máxima
+    en: largest
+  respuesta: 3,99 kW
+  tolerancia: 0.02
+pistas:
+- es: 'La media sale con el valor eficaz: $\dfrac{V_{ef}^2}{R}$.'
+  en: 'The average uses the RMS value: $\dfrac{V_{ef}^2}{R}$.'
+- es: 'La máxima, con la amplitud: es el doble.'
+  en: 'The largest, the amplitude: it is twice as much.'
+explicacion:
+  es: '$\dfrac{(230\ \text{V})^2}{26{,}5\ \Omega } = 2{,}00\ \text{kW}$. En el máximo hay $325\ \text{V}$:
+    $\dfrac{(325\ \text{V})^2}{26{,}5\ \Omega } = 3{,}99\ \text{kW}$ ([[valor-eficaz|valor eficaz]]).'
+  en: '$\dfrac{(230\ \text{V})^2}{26{,}5\ \Omega } = 2{,}00\ \text{kW}$. At the maximum there are $325\
+    \text{V}$: $\dfrac{(325\ \text{V})^2}{26{,}5\ \Omega } = 3{,}99\ \text{kW}$ ([[valor-eficaz|RMS value]]).'

@@ -1,0 +1,78 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- resonancia
+- factor-de-calidad
+enunciado:
+  es: La fuente da $2\ \text{V}$ de amplitud a la frecuencia de resonancia. ¿Cuáles son el factor de calidad
+    y la amplitud de la tensión en el condensador?
+  en: The source gives $2\ \text{V}$ of amplitude at the resonant frequency. What are the quality factor
+    and the amplitude of the voltage across the capacitor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 2 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 10 Ω
+    - tipo: bobina
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: L
+      valor: 5 mH
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 200 nF
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $Q$
+    en: $Q$
+  respuesta: 15,8
+  tolerancia: 0.02
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: 31,6 V
+  tolerancia: 0.02
+pistas:
+- es: Primero $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: First $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+- es: $V_C = Q\,V$.
+  en: $V_C = Q\,V$.
+explicacion:
+  es: $ω_0 = 31620\ \text{rad}/\text{s}$, $Q = \dfrac{31620\ \text{rad}/\text{s} \cdot 5\ \text{mH}}{10\
+    \Omega } = 15{,}8$ y $V_C = 15{,}8 \cdot 2\ \text{V} = 31{,}6\ \text{V}$ ([[factor-de-calidad|factor
+    de calidad]]).
+  en: $ω_0 = 31620\ \text{rad}/\text{s}$, $Q = \dfrac{31620\ \text{rad}/\text{s} \cdot 5\ \text{mH}}{10\
+    \Omega } = 15{,}8$ and $V_C = 15{,}8 \cdot 2\ \text{V} = 31{,}6\ \text{V}$ ([[factor-de-calidad|quality
+    factor]]).

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: En la resonancia, $X_L = 600\ \Omega $ y $R = 12\ \Omega $, en serie. ¿Cuál es el factor de calidad?
+  en: At resonance, $X_L = 600\ \Omega $ and $R = 12\ \Omega $, in series. What is the quality factor?
+respuesta: '50'
+pistas:
+- es: $Q = \dfrac{ω_0\,L}{R}$.
+  en: $Q = \dfrac{ω_0\,L}{R}$.
+explicacion:
+  es: $\dfrac{600\ \Omega }{12\ \Omega } = 50$ ([[factor-de-calidad|factor de calidad]]).
+  en: $\dfrac{600\ \Omega }{12\ \Omega } = 50$ ([[factor-de-calidad|quality factor]]).

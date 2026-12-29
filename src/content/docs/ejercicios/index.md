@@ -40,3 +40,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 14. [Carga y descarga: RC y RL](tema-14/) · [examen](tema-14/examen/)
 15. [Oscilaciones: LC y RLC](tema-15/) · [examen](tema-15/examen/)
 16. [Corriente alterna e impedancia](tema-16/) · [examen](tema-16/examen/)
+17. [Potencia, resonancia y filtros](tema-17/) · [examen](tema-17/examen/)

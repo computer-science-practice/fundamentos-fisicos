@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-calidad
+- resonancia
+enunciado:
+  es: Diseña un paso banda RLC en serie con resonancia en $455\ \text{kHz}$ y un ancho de banda de $10\
+    \text{kHz}$. La resistencia total es de $5\ \Omega $. ¿Qué bobina y qué condensador hacen falta?
+  en: Design a series RLC band-pass filter with resonance at $455\ \text{kHz}$ and a bandwidth of $10\
+    \text{kHz}$. The total resistance is $5\ \Omega $. What coil and what capacitor are needed?
+casillas:
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 79,6 µH
+  tolerancia: 0.02
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 1,54 nF
+  tolerancia: 0.02
+pistas:
+- es: $Q = \dfrac{f_0}{Δf}$ y $L = \dfrac{Q\,R}{ω_0}$.
+  en: $Q = \dfrac{f_0}{Δf}$ and $L = \dfrac{Q\,R}{ω_0}$.
+- es: 'El condensador tiene la misma reactancia que la bobina: $C = \dfrac{1}{ω_0\,Q\,R}$.'
+  en: 'The capacitor has the same reactance as the coil: $C = \dfrac{1}{ω_0\,Q\,R}$.'
+explicacion:
+  es: $Q = \dfrac{455\ \text{kHz}}{10\ \text{kHz}} = 45{,}5$, así que las dos reactancias son de $45{,}5
+    \cdot 5\ \Omega  = 227{,}5\ \Omega $. $L = \dfrac{227{,}5\ \Omega }{2\pi \cdot 455\ \text{kHz}} =
+    79{,}6\ \mu \text{H}$ y $C = \dfrac{1}{2\pi \cdot 455\ \text{kHz} \cdot 227{,}5\ \Omega } = 1{,}54\
+    \text{nF}$ ([[factor-de-calidad|factor de calidad]]).
+  en: $Q = \dfrac{455\ \text{kHz}}{10\ \text{kHz}} = 45{,}5$, so both reactances are $45{,}5 \cdot 5\
+    \Omega  = 227{,}5\ \Omega $. $L = \dfrac{227{,}5\ \Omega }{2\pi \cdot 455\ \text{kHz}} = 79{,}6\ \mu
+    \text{H}$ and $C = \dfrac{1}{2\pi \cdot 455\ \text{kHz} \cdot 227{,}5\ \Omega } = 1{,}54\ \text{nF}$
+    ([[factor-de-calidad|quality factor]]).

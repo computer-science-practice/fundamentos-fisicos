@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- decibelio
+enunciado:
+  es: Una señal de $2\ \text{V}$ pasa por un circuito de $-40$ dB. ¿Qué amplitud sale?
+  en: A signal of $2\ \text{V}$ goes through a circuit of $-40$ dB. What amplitude comes out?
+respuesta: 20 mV
+tolerancia: 0.02
+pistas:
+- es: $G = 10^{G_{dB}/20}$.
+  en: $G = 10^{G_{dB}/20}$.
+- es: Un número negativo de decibelios da una ganancia menor que $1$.
+  en: A negative number of decibels gives a gain below $1$.
+explicacion:
+  es: $G = 10^{-2} = 0{,}01$ y salen $2\ \text{V} \cdot 0{,}01 = 20\ \text{mV}$ ([[decibelio|decibelio]]).
+  en: $G = 10^{-2} = 0{,}01$ and $2\ \text{V} \cdot 0{,}01 = 20\ \text{mV}$ come out ([[decibelio|decibel]]).

@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- valor-eficaz
+enunciado:
+  es: ¿Qué corriente eficaz hace que una resistencia de $20\ \Omega $ gaste $45\ \text{W}$, y cuál es
+    su amplitud?
+  en: What RMS current makes a $20\ \Omega $ resistor use $45\ \text{W}$, and what is its amplitude?
+casillas:
+- nombre:
+    es: eficaz
+    en: RMS
+  respuesta: 1,5 A
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 2,12 A
+  tolerancia: 0.02
+pistas:
+- es: $P = R\,I_{ef}^2$.
+  en: $P = R\,I_{ef}^2$.
+- es: La amplitud es $\sqrt{2}$ veces el valor eficaz.
+  en: The amplitude is $\sqrt{2}$ times the RMS value.
+explicacion:
+  es: $I_{ef} = \sqrt{\dfrac{45\ \text{W}}{20\ \Omega }} = 1{,}5\ \text{A}$ e $I = \sqrt{2} \cdot 1{,}5\
+    \text{A} = 2{,}12\ \text{A}$ ([[valor-eficaz|valor eficaz]]).
+  en: $I_{ef} = \sqrt{\dfrac{45\ \text{W}}{20\ \Omega }} = 1{,}5\ \text{A}$ and $I = \sqrt{2} \cdot 1{,}5\
+    \text{A} = 2{,}12\ \text{A}$ ([[valor-eficaz|RMS value]]).

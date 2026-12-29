@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- valor-eficaz
+enunciado:
+  es: Una corriente alterna tiene $200\ \text{mA}$ de amplitud. ¿Cuál es su valor eficaz?
+  en: An alternating current has an amplitude of $200\ \text{mA}$. What is its RMS value?
+respuesta: 141 mA
+tolerancia: 0.02
+pistas:
+- es: Divide la amplitud entre $\sqrt{2}$.
+  en: Divide the amplitude by $\sqrt{2}$.
+explicacion:
+  es: $\dfrac{200\ \text{mA}}{\sqrt{2}} = 141\ \text{mA}$ ([[valor-eficaz|valor eficaz]]).
+  en: $\dfrac{200\ \text{mA}}{\sqrt{2}} = 141\ \text{mA}$ ([[valor-eficaz|RMS value]]).

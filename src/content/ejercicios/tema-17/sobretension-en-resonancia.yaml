@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: Un RLC en serie con $Q = 80$ recibe $6\ \text{V}$ **eficaces** en la resonancia. Su condensador
+    aguanta $500\ \text{V}$. ¿Qué pasa?
+  en: A series RLC circuit with $Q = 80$ receives $6\ \text{V}$ **RMS** at resonance. Its capacitor can
+    stand $500\ \text{V}$. What happens?
+opciones:
+- texto:
+    es: 'Se estropea: llega a $679\ \text{V}$'
+    en: 'It breaks down: it reaches $679\ \text{V}$'
+  correcta: true
+  porque:
+    es: $\sqrt{2} \cdot 80 \cdot 6\ \text{V}$.
+    en: $\sqrt{2} \cdot 80 \cdot 6\ \text{V}$.
+- texto:
+    es: 'Aguanta: llega a $6\ \text{V}$'
+    en: 'It holds: it reaches $6\ \text{V}$'
+  porque:
+    es: La tensión se multiplica por $Q$.
+    en: The voltage is multiplied by $Q$.
+- texto:
+    es: 'Aguanta: llega a $480\ \text{V}$'
+    en: 'It holds: it reaches $480\ \text{V}$'
+  porque:
+    es: Ese es el valor eficaz.
+    en: That is the RMS value.
+- texto:
+    es: 'Aguanta: en la resonancia no hay tensión en él'
+    en: 'It holds: at resonance there is no voltage across it'
+  porque:
+    es: Solo se anula junto con la de la bobina.
+    en: It only cancels together with that of the coil.
+pistas:
+- es: La tensión del condensador es $Q$ veces la de la fuente.
+  en: The voltage of the capacitor is $Q$ times that of the source.
+- es: Lo que rompe un condensador es la amplitud.
+  en: What breaks a capacitor is the amplitude.
+explicacion:
+  es: $80 \cdot 6\ \text{V} = 480\ \text{V}$ eficaces, con una amplitud de $\sqrt{2} \cdot 480\ \text{V}
+    = 679\ \text{V}$ ([[factor-de-calidad|factor de calidad]]).
+  en: $80 \cdot 6\ \text{V} = 480\ \text{V}$ RMS, with an amplitude of $\sqrt{2} \cdot 480\ \text{V} =
+    679\ \text{V}$ ([[factor-de-calidad|quality factor]]).

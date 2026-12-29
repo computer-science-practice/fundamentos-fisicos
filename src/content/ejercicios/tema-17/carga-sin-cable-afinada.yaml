@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- resonancia
+- inductancia-mutua
+enunciado:
+  es: La bobina de un cargador sin cable, de $24\ \mu \text{H}$ y $0{,}1\ \Omega $, tiene un condensador
+    en serie y trabaja a $130\ \text{kHz}$, su resonancia. ¿Qué amplitud de tensión hace falta para que
+    pasen $2\ \text{A}$, y cuánta haría falta **sin** el condensador?
+  en: The coil of a wireless charger, of $24\ \mu \text{H}$ and $0{,}1\ \Omega $, has a capacitor in series
+    and works at $130\ \text{kHz}$, its resonance. What amplitude of voltage is needed for $2\ \text{A}$
+    to flow, and how much would be needed **without** the capacitor?
+casillas:
+- nombre:
+    es: con condensador
+    en: with it
+  respuesta: 0,2 V
+- nombre:
+    es: sin él
+    en: without it
+  respuesta: 39,2 V
+  tolerancia: 0.02
+pistas:
+- es: En la resonancia la impedancia es solo $R$.
+  en: At resonance the impedance is just $R$.
+- es: Sin condensador queda $\sqrt{R^2 + X_L^2}$.
+  en: Without the capacitor, $\sqrt{R^2 + X_L^2}$ is left.
+explicacion:
+  es: $2\ \text{A} \cdot 0{,}1\ \Omega  = 0{,}2\ \text{V}$. Sin él, $X_L = 2\pi \cdot 130\ \text{kHz}
+    \cdot 24\ \mu \text{H} = 19{,}6\ \Omega $, y harían falta $2\ \text{A} \cdot 19{,}6\ \Omega  = 39{,}2\
+    \text{V}$. Por eso los cargadores sin cable trabajan en resonancia ([[resonancia|resonancia]]).
+  en: $2\ \text{A} \cdot 0{,}1\ \Omega  = 0{,}2\ \text{V}$. Without it, $X_L = 2\pi \cdot 130\ \text{kHz}
+    \cdot 24\ \mu \text{H} = 19{,}6\ \Omega $, and $2\ \text{A} \cdot 19{,}6\ \Omega  = 39{,}2\ \text{V}$
+    would be needed. That is why wireless chargers work at resonance ([[resonancia|resonance]]).

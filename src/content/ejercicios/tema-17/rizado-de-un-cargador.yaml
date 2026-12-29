@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- filtro
+- frecuencia-de-corte
+enunciado:
+  es: Un cargador da $5\ \text{V}$ continuos con un rizado de $200\ \text{mV}$ de amplitud a $100\ \text{kHz}$.
+    Pasa por un filtro paso bajo de $1\ \Omega $ y $100\ \mu \text{F}$. ¿Qué rizado queda, y cuánta tensión
+    continua?
+  en: A charger gives a direct $5\ \text{V}$ with a ripple of $200\ \text{mV}$ of amplitude at $100\ \text{kHz}$.
+    It goes through a low-pass filter of $1\ \Omega $ and $100\ \mu \text{F}$. What ripple is left, and
+    how much direct voltage?
+casillas:
+- nombre:
+    es: rizado
+    en: ripple
+  respuesta: 3,18 mV
+  tolerancia: 0.02
+- nombre:
+    es: continua
+    en: direct
+  respuesta: 5 V
+pistas:
+- es: $f_c = \dfrac{1}{2\pi\,R\,C}$, y compárala con $100\ \text{kHz}$.
+  en: $f_c = \dfrac{1}{2\pi\,R\,C}$, and compare it with $100\ \text{kHz}$.
+- es: La continua tiene frecuencia cero.
+  en: Direct voltage has zero frequency.
+explicacion:
+  es: $f_c = \dfrac{1}{2\pi \cdot 1\ \Omega \cdot 100\ \mu \text{F}} = 1{,}592\ \text{kHz}$, y $\dfrac{100\
+    \text{kHz}}{1{,}592\ \text{kHz}} = 62{,}8$. Queda $\dfrac{200\ \text{mV}}{\sqrt{1 + 62{,}8^2}} = 3{,}18\
+    \text{mV}$; la continua pasa entera, porque aquí no hay nada conectado que tome corriente ([[filtro|filtro]]).
+  en: $f_c = \dfrac{1}{2\pi \cdot 1\ \Omega \cdot 100\ \mu \text{F}} = 1{,}592\ \text{kHz}$, and $\dfrac{100\
+    \text{kHz}}{1{,}592\ \text{kHz}} = 62{,}8$. $\dfrac{200\ \text{mV}}{\sqrt{1 + 62{,}8^2}} = 3{,}18\
+    \text{mV}$ is left; the direct part goes through whole, because nothing drawing current is connected
+    here ([[filtro|filter]]).

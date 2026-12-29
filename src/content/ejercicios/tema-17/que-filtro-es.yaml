@@ -1,0 +1,89 @@
+tipo: test
+dificultad: baja
+conceptos:
+- filtro
+enunciado:
+  es: ¿Qué filtro es el del dibujo, con la salida entre A y B?
+  en: Which filter is the one in the drawing, with the output between A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+opciones:
+- texto:
+    es: Paso banda
+    en: Band-pass
+  porque:
+    es: Hace falta también una bobina.
+    en: A coil is needed too.
+- texto:
+    es: 'Ninguno: deja pasar todo'
+    en: 'None: it lets everything through'
+  porque:
+    es: A frecuencia cero no pasa nada.
+    en: At zero frequency nothing goes through.
+- texto:
+    es: Paso alto
+    en: High-pass
+  correcta: true
+  porque:
+    es: El condensador corta las bajas.
+    en: The capacitor cuts the low ones.
+- texto:
+    es: Paso bajo
+    en: Low-pass
+  porque:
+    es: Para eso, la salida en el condensador.
+    en: For that, the output is across the capacitor.
+pistas:
+- es: ¿Qué hace el condensador con frecuencias bajas?
+  en: What does the capacitor do at low frequencies?
+explicacion:
+  es: Con frecuencias bajas es un hueco y no llega corriente a la resistencia. Con altas, un cable ([[filtro|filtro]]).
+  en: At low frequencies it is a gap and no current reaches the resistor. At high ones, a wire ([[filtro|filter]]).

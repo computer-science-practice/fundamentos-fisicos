@@ -38,7 +38,7 @@ Versión condensada de cada tema, pensada para repasar.
 14. [Carga y descarga: RC y RL](tema-14/)
 15. [Oscilaciones: LC y RLC](tema-15/)
 16. [Corriente alterna e impedancia](tema-16/)
-17. Potencia, resonancia y filtros
+17. [Potencia, resonancia y filtros](tema-17/)
 
 ## Ondas y luz
 

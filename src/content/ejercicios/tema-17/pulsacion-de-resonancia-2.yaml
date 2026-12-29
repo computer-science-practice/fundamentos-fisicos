@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resonancia
+enunciado:
+  es: Una bobina de $40\ \text{mH}$ y un condensador de $25\ \mu \text{F}$ están en serie con una resistencia.
+    ¿Cuál es $ω_0$, la frecuencia angular de resonancia?
+  en: A coil of $40\ \text{mH}$ and a capacitor of $25\ \mu \text{F}$ are in series with a resistor. What
+    is $ω_0$, the angular frequency of resonance?
+respuesta: 1000 rad/s
+etiqueta:
+  es: $ω_0 =$
+  en: $ω_0 =$
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+explicacion:
+  es: $\dfrac{1}{\sqrt{40\ \text{mH} \cdot 25\ \mu \text{F}}} = 1000\ \text{rad}/\text{s}$ ([[resonancia|resonancia]]).
+  en: $\dfrac{1}{\sqrt{40\ \text{mH} \cdot 25\ \mu \text{F}}} = 1000\ \text{rad}/\text{s}$ ([[resonancia|resonance]]).

@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- frecuencia-de-corte
+- filtro
+enunciado:
+  es: Una señal de $20\ \text{kHz}$ lleva un ruido de $1\ \text{MHz}$ de la misma amplitud. Un filtro
+    RC paso bajo debe dejar el ruido en el $5$ %. ¿Qué frecuencia de corte hace falta, y qué ganancia
+    tiene entonces la señal?
+  en: A signal of $20\ \text{kHz}$ carries noise of $1\ \text{MHz}$ of the same amplitude. An RC low-pass
+    filter must bring the noise down to $5$%. What cutoff frequency is needed, and what gain does the
+    signal then have?
+casillas:
+- nombre:
+    es: corte
+    en: cutoff
+  respuesta: 50,1 kHz
+  tolerancia: 0.02
+- nombre:
+    es: ganancia de la señal
+    en: gain of the signal
+  respuesta: 0,929
+  tolerancia: 0.02
+pistas:
+- es: '$\dfrac{1}{\sqrt{1 + (f/f_c)^2}} = 0{,}05$: despeja $\dfrac{f}{f_c}$.'
+  en: '$\dfrac{1}{\sqrt{1 + (f/f_c)^2}} = 0{,}05$: solve for $\dfrac{f}{f_c}$.'
+- es: Con $f_c$, la ganancia a la frecuencia de la señal.
+  en: With $f_c$, the gain at the frequency of the signal.
+explicacion:
+  es: $\dfrac{f}{f_c} = \sqrt{\dfrac{1}{0{,}05^2} - 1} = 19{,}97$ y $f_c = \dfrac{1\ \text{MHz}}{19{,}97}
+    = 50{,}1\ \text{kHz}$. La señal queda con $\dfrac{1}{\sqrt{1 + 0{,}3995^2}} = 0{,}929$ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $\dfrac{f}{f_c} = \sqrt{\dfrac{1}{0{,}05^2} - 1} = 19{,}97$ and $f_c = \dfrac{1\ \text{MHz}}{19{,}97}
+    = 50{,}1\ \text{kHz}$. The signal is left with $\dfrac{1}{\sqrt{1 + 0{,}3995^2}} = 0{,}929$ ([[frecuencia-de-corte|cutoff
+    frequency]]).

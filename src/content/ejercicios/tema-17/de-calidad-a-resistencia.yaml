@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: Un circuito en serie resuena con $ω_0 = 10^6\ \text{rad}/\text{s}$ y $L = 0{,}2\ \text{mH}$. ¿Qué
+    resistencia total hace falta para que $Q = 40$?
+  en: A series circuit resonates at $ω_0 = 10^6\ \text{rad}/\text{s}$ with $L = 0{,}2\ \text{mH}$. What
+    total resistance is needed for $Q = 40$?
+respuesta: 5 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: $Q = \dfrac{ω_0\,L}{R}$.
+  en: $Q = \dfrac{ω_0\,L}{R}$.
+- es: Primero $ω_0\,L$.
+  en: First $ω_0\,L$.
+explicacion:
+  es: $\dfrac{10^6\ \text{rad}/\text{s} \cdot 0{,}2\ \text{mH}}{40} = \dfrac{200\ \Omega }{40} = 5\ \Omega
+    $ ([[factor-de-calidad|factor de calidad]]).
+  en: $\dfrac{10^6\ \text{rad}/\text{s} \cdot 0{,}2\ \text{mH}}{40} = \dfrac{200\ \Omega }{40} = 5\ \Omega
+    $ ([[factor-de-calidad|quality factor]]).

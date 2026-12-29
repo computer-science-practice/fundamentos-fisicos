@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: Un circuito resuena a $100\ \text{kHz}$ con $Q = 25$. ¿Cuál es su ancho de banda?
+  en: A circuit resonates at $100\ \text{kHz}$ with $Q = 25$. What is its bandwidth?
+respuesta: 4 kHz
+pistas:
+- es: $Δf = \dfrac{f_0}{Q}$.
+  en: $Δf = \dfrac{f_0}{Q}$.
+explicacion:
+  es: $\dfrac{100\ \text{kHz}}{25} = 4\ \text{kHz}$ ([[factor-de-calidad|factor de calidad]]).
+  en: $\dfrac{100\ \text{kHz}}{25} = 4\ \text{kHz}$ ([[factor-de-calidad|quality factor]]).

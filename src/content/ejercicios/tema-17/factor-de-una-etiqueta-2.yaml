@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: La etiqueta de un equipo dice $1800\ \text{W}$ y $2000\ \text{VA}$. ¿Cuál es su factor de potencia?
+  en: The label of a device says $1800\ \text{W}$ and $2000\ \text{VA}$. What is its power factor?
+respuesta: 0,9
+pistas:
+- es: Potencia activa entre aparente.
+  en: Active power over apparent power.
+explicacion:
+  es: $\cos φ = \dfrac{1800\ \text{W}}{2000\ \text{VA}} = 0{,}9$ ([[factor-de-potencia|factor de potencia]]).
+  en: $\cos φ = \dfrac{1800\ \text{W}}{2000\ \text{VA}} = 0{,}9$ ([[factor-de-potencia|power factor]]).

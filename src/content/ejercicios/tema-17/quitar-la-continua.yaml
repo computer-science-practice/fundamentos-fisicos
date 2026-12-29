@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtro
+enunciado:
+  es: Un micrófono da una señal de sonido montada sobre $2\ \text{V}$ continuos. ¿Cómo se quitan esos
+    $2\ \text{V}$ sin tocar el sonido?
+  en: A microphone gives a sound signal riding on a direct $2\ \text{V}$. How can those $2\ \text{V}$
+    be removed without touching the sound?
+opciones:
+- texto:
+    es: Con una resistencia en serie de $2\ \Omega $, sin nada más
+    en: With a $2\ \Omega $ resistor in series, and nothing else
+  porque:
+    es: Baja todas las frecuencias por igual.
+    en: It lowers all frequencies equally.
+- texto:
+    es: Con un paso bajo de corte muy bajo, unos $10\ \text{Hz}$
+    en: With a low-pass filter with a very low cutoff, about $10\ \text{Hz}$
+  porque:
+    es: Dejaría la continua y quitaría el sonido.
+    en: It would leave the direct part and remove the sound.
+- texto:
+    es: Con un paso alto de corte muy bajo, unos $10\ \text{Hz}$
+    en: With a high-pass filter with a very low cutoff, about $10\ \text{Hz}$
+  correcta: true
+  porque:
+    es: La continua es frecuencia cero.
+    en: Direct voltage is zero frequency.
+- texto:
+    es: Con un paso alto de corte muy alto, unos $20\ \text{kHz}$
+    en: With a high-pass filter with a very high cutoff, about $20\ \text{kHz}$
+  porque:
+    es: Quitaría también el sonido.
+    en: It would remove the sound too.
+pistas:
+- es: ¿Qué frecuencia tiene una tensión continua?
+  en: What frequency does a direct voltage have?
+- es: El sonido va de $20\ \text{Hz}$ a $20\ \text{kHz}$.
+  en: Sound goes from $20\ \text{Hz}$ to $20\ \text{kHz}$.
+explicacion:
+  es: 'Basta un condensador en serie y una resistencia: lo llevan casi todos los circuitos de sonido ([[filtro|filtro]]).'
+  en: 'A capacitor in series and a resistor are enough: almost all sound circuits have them ([[filtro|filter]]).'

@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- potencia-media
+enunciado:
+  es: Una bobina real toma $2\ \text{A}$ eficaces a $50\ \text{V}$ eficaces y gasta $60\ \text{W}$. ¿Cuáles
+    son su resistencia y su reactancia?
+  en: A real coil draws $2\ \text{A}$ RMS at $50\ \text{V}$ RMS and uses $60\ \text{W}$. What are its
+    resistance and its reactance?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 15 Ω
+- nombre:
+    es: $X_L$
+    en: $X_L$
+  respuesta: 20 Ω
+pistas:
+- es: 'La potencia da la resistencia: $P = R\,I_{ef}^2$.'
+  en: 'The power gives the resistance: $P = R\,I_{ef}^2$.'
+- es: La impedancia mide $\dfrac{50\ \text{V}}{2\ \text{A}}$.
+  en: The impedance is $\dfrac{50\ \text{V}}{2\ \text{A}}$.
+explicacion:
+  es: $R = \dfrac{60\ \text{W}}{(2\ \text{A})^2} = 15\ \Omega $. $Z = 25\ \Omega $ y $X_L = \sqrt{(25\
+    \Omega )^2 - (15\ \Omega )^2} = 20\ \Omega $ ([[potencia-media|potencia media]]).
+  en: $R = \dfrac{60\ \text{W}}{(2\ \text{A})^2} = 15\ \Omega $. $Z = 25\ \Omega $ and $X_L = \sqrt{(25\
+    \Omega )^2 - (15\ \Omega )^2} = 20\ \Omega $ ([[potencia-media|average power]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: Un canal de wifi ocupa $20\ \text{MHz}$ alrededor de $2{,}4\ \text{GHz}$. ¿Qué $Q$ le va bien a
+    su filtro?
+  en: A wifi channel takes up $20\ \text{MHz}$ around $2{,}4\ \text{GHz}$. What $Q$ suits its filter?
+opciones:
+- texto:
+    es: Unos $100$
+    en: About $100$
+  correcta: true
+  porque:
+    es: Ancho de banda de $24\ \text{MHz}$.
+    en: Bandwidth of $24\ \text{MHz}$.
+- texto:
+    es: Cuanto mayor, mejor
+    en: The larger, the better
+  porque:
+    es: Tiene que caber el canal.
+    en: The channel must fit.
+- texto:
+    es: Unos $2$
+    en: About $2$
+  porque:
+    es: Entrarían muchas otras señales.
+    en: Many other signals would get in.
+- texto:
+    es: Unos $10\,000$
+    en: About $10\,000$
+  porque:
+    es: Se quedaría fuera casi todo el canal.
+    en: Almost the whole channel would be left out.
+pistas:
+- es: $Q = \dfrac{f_0}{Δf}$.
+  en: $Q = \dfrac{f_0}{Δf}$.
+- es: El ancho de banda tiene que ser algo mayor que el canal.
+  en: The bandwidth must be slightly larger than the channel.
+explicacion:
+  es: '$\dfrac{2{,}4\ \text{GHz}}{20\ \text{MHz}} = 120$: algo menos de eso deja pasar todo el canal ([[factor-de-calidad|factor
+    de calidad]]).'
+  en: '$\dfrac{2{,}4\ \text{GHz}}{20\ \text{MHz}} = 120$: slightly less than that lets the whole channel
+    through ([[factor-de-calidad|quality factor]]).'

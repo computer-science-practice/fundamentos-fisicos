@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: Un motor gasta $1200\ \text{W}$ y su potencia aparente es de $1300\ \text{VA}$. ¿Cuál es la reactiva?
+  en: A motor uses $1200\ \text{W}$ and its apparent power is $1300\ \text{VA}$. What is the reactive
+    one?
+respuesta: 500 var
+pistas:
+- es: 'No es la resta: son los lados de un triángulo rectángulo.'
+  en: 'It is not the difference: they are the sides of a right triangle.'
+- es: $\sqrt{S^2 - P^2}$.
+  en: $\sqrt{S^2 - P^2}$.
+explicacion:
+  es: $\sqrt{(1300\ \text{VA})^2 - (1200\ \text{W})^2} = 500\ \text{var}$ ([[factor-de-potencia|factor
+    de potencia]]).
+  en: $\sqrt{(1300\ \text{VA})^2 - (1200\ \text{W})^2} = 500\ \text{var}$ ([[factor-de-potencia|power
+    factor]]).

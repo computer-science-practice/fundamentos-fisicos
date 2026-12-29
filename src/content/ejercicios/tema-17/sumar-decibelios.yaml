@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- decibelio
+enunciado:
+  es: 'Una señal pasa por dos filtros seguidos, que no se estorban: uno de $-6$ dB y otro de $-20$ dB.
+    ¿Cuántos decibelios son en total? Escribe solo el número.'
+  en: 'A signal goes through two filters in a row that do not disturb each other: one of $-6$ dB and another
+    of $-20$ dB. How many decibels in all? Write only the number.'
+respuesta: '-26'
+pistas:
+- es: Los decibelios se suman.
+  en: Decibels add up.
+explicacion:
+  es: $-6 + (-20) = -26$ ([[decibelio|decibelio]]).
+  en: $-6 + (-20) = -26$ ([[decibelio|decibel]]).

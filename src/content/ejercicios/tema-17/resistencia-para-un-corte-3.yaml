@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: ¿Qué resistencia hay que poner con un condensador de $1\ \mu \text{F}$ para que el filtro corte
+    a $50\ \text{Hz}$?
+  en: What resistor must be used with a capacitor of $1\ \mu \text{F}$ for the filter to cut at $50\ \text{Hz}$?
+respuesta: 3,18 kΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: En el corte, $R$ es igual a la reactancia.
+  en: At the cutoff, $R$ equals the reactance.
+- es: $R = \dfrac{1}{2\pi\,f_c\,C}$.
+  en: $R = \dfrac{1}{2\pi\,f_c\,C}$.
+explicacion:
+  es: $R = \dfrac{1}{2\pi \cdot 50\ \text{Hz} \cdot 1\ \mu \text{F}} = 3{,}18\ \text{k}\Omega $ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $R = \dfrac{1}{2\pi \cdot 50\ \text{Hz} \cdot 1\ \mu \text{F}} = 3{,}18\ \text{k}\Omega $ ([[frecuencia-de-corte|cutoff
+    frequency]]).

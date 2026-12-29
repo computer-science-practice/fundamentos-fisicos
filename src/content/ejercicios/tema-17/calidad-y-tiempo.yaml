@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-calidad
+- amortiguamiento
+enunciado:
+  es: Un circuito resuena a $13{,}56\ \text{MHz}$, la frecuencia de las tarjetas sin contacto, y debe
+    dejar pasar una franja de $1\ \text{MHz}$. ¿Cuál es su $Q$, y qué resistencia total necesita con una
+    bobina de $1{,}2\ \mu \text{H}$?
+  en: A circuit resonates at $13{,}56\ \text{MHz}$, the frequency of contactless cards, and must let through
+    a band of $1\ \text{MHz}$. What is its $Q$, and what total resistance does it need with a $1{,}2\
+    \mu \text{H}$ coil?
+casillas:
+- nombre:
+    es: $Q$
+    en: $Q$
+  respuesta: 13,6
+  tolerancia: 0.02
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 7,54 Ω
+  tolerancia: 0.02
+pistas:
+- es: $Q = \dfrac{f_0}{Δf}$.
+  en: $Q = \dfrac{f_0}{Δf}$.
+- es: $R = \dfrac{ω_0\,L}{Q}$.
+  en: $R = \dfrac{ω_0\,L}{Q}$.
+explicacion:
+  es: $Q = \dfrac{13{,}56\ \text{MHz}}{1\ \text{MHz}} = 13{,}56$. $ω_0\,L = 2\pi \cdot 13{,}56\ \text{MHz}
+    \cdot 1{,}2\ \mu \text{H} = 102{,}2\ \Omega $ y $R = \dfrac{102{,}2\ \Omega }{13{,}56} = 7{,}54\ \Omega
+    $ ([[factor-de-calidad|factor de calidad]]).
+  en: $Q = \dfrac{13{,}56\ \text{MHz}}{1\ \text{MHz}} = 13{,}56$. $ω_0\,L = 2\pi \cdot 13{,}56\ \text{MHz}
+    \cdot 1{,}2\ \mu \text{H} = 102{,}2\ \Omega $ and $R = \dfrac{102{,}2\ \Omega }{13{,}56} = 7{,}54\
+    \Omega $ ([[factor-de-calidad|quality factor]]).

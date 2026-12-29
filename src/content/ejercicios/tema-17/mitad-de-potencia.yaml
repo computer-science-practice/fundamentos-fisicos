@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- decibelio
+enunciado:
+  es: Un circuito deja pasar la mitad de la **potencia**. ¿Cuántos decibelios son?
+  en: A circuit lets half the **power** through. How many decibels is that?
+opciones:
+- texto:
+    es: $-20$ dB
+    en: $-20$ dB
+  porque:
+    es: Eso es una décima parte de la tensión.
+    en: That is a tenth of the voltage.
+- texto:
+    es: $-6$ dB
+    en: $-6$ dB
+  porque:
+    es: Eso es la mitad de la tensión.
+    en: That is half the voltage.
+- texto:
+    es: $-3$ dB
+    en: $-3$ dB
+  correcta: true
+  porque:
+    es: $10 \log_{10} 0{,}5 = -3$.
+    en: $10 \log_{10} 0{,}5 = -3$.
+- texto:
+    es: $-50$ dB
+    en: $-50$ dB
+  porque:
+    es: No es un porcentaje.
+    en: It is not a percentage.
+pistas:
+- es: Con potencias se usa $10 \log_{10}$.
+  en: With powers, $10 \log_{10}$ is used.
+- es: Es lo mismo que una ganancia de $\dfrac{1}{\sqrt{2}}$ en tensión.
+  en: It is the same as a voltage gain of $\dfrac{1}{\sqrt{2}}$.
+explicacion:
+  es: $10 \log_{10} 0{,}5 = -3$, lo mismo que en la frecuencia de corte ([[decibelio|decibelio]]).
+  en: $10 \log_{10} 0{,}5 = -3$, the same as at the cutoff frequency ([[decibelio|decibel]]).

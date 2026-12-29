@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- valor-eficaz
+enunciado:
+  es: 'Para bajar el brillo de un LED se enciende y se apaga muy deprisa: $5\ \text{V}$ el $36$ % del
+    tiempo y $0\ \text{V}$ el resto. ¿Cuál es el valor **eficaz** de esa tensión?'
+  en: 'To dim an LED it is switched on and off very fast: $5\ \text{V}$ for $36$% of the time and $0\
+    \text{V}$ the rest. What is the **RMS** value of that voltage?'
+respuesta: 3 V
+pistas:
+- es: Halla la potencia media en una resistencia cualquiera.
+  en: Find the average power in any resistor.
+- es: $V_{ef}^2$ es la media de $v^2$.
+  en: $V_{ef}^2$ is the average of $v^2$.
+explicacion:
+  es: La media de $v^2$ es $0{,}36 \cdot (5\ \text{V})^2 = 9\ \text{V}^2$, y $\sqrt{9\ \text{V}^2} = 3\
+    \text{V}$ ([[valor-eficaz|valor eficaz]]).
+  en: The average of $v^2$ is $0{,}36 \cdot (5\ \text{V})^2 = 9\ \text{V}^2$, and $\sqrt{9\ \text{V}^2}
+    = 3\ \text{V}$ ([[valor-eficaz|RMS value]]).

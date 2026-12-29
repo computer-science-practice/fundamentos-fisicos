@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: En un RLC en serie se cambia la resistencia por otra mayor. ¿Qué pasa con la resonancia?
+  en: In a series RLC circuit the resistor is replaced by a larger one. What happens to the resonance?
+opciones:
+- texto:
+    es: 'Desaparece: ya no hay resonancia'
+    en: 'It vanishes: there is no resonance'
+  porque:
+    es: $X_L = X_C$ sigue ocurriendo.
+    en: $X_L = X_C$ still happens.
+- texto:
+    es: Es más ancha y más baja
+    en: It is wider and lower
+  correcta: true
+  porque:
+    es: $Q$ baja y la corriente máxima también.
+    en: $Q$ falls, and so does the largest current.
+- texto:
+    es: Es más estrecha y más alta
+    en: It is narrower and higher
+  porque:
+    es: Eso, con menos resistencia.
+    en: That is with less resistance.
+- texto:
+    es: Se va a una frecuencia más alta
+    en: It moves to a higher frequency
+  porque:
+    es: $f_0$ no depende de $R$.
+    en: $f_0$ does not depend on $R$.
+pistas:
+- es: $Q = \dfrac{ω_0\,L}{R}$ e $I = \dfrac{V}{R}$.
+  en: $Q = \dfrac{ω_0\,L}{R}$ and $I = \dfrac{V}{R}$.
+explicacion:
+  es: Con más $R$ bajan las dos cosas; $f_0$ no cambia ([[factor-de-calidad|factor de calidad]]).
+  en: With more $R$ both fall; $f_0$ does not change ([[factor-de-calidad|quality factor]]).

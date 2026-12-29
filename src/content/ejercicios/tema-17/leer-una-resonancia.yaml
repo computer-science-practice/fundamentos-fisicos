@@ -1,0 +1,62 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: La gráfica da la corriente de un RLC en serie. Los dos puntos están al $70{,}7$ % del máximo. ¿Cuál
+    es su factor de calidad?
+  en: The graph gives the current of a series RLC circuit. The two points are at $70{,}7$% of the maximum.
+    What is its quality factor?
+figura:
+  grafica:
+    descripcion: Corriente según la frecuencia. El máximo, 10 miliamperios, está a 20 kilohercios, y la
+      corriente vale 7,07 miliamperios a unos 18 y 22 kilohercios.|Current against frequency. The maximum,
+      10 milliamperes, is at 20 kilohertz, and the current is 7.07 milliamperes at about 18 and 22 kilohertz.
+    x:
+    - 0
+    - 40
+    y:
+    - 0
+    - 12
+    paso:
+    - 10
+    - 5
+    ejes:
+    - f (kHz)
+    - I (mA)
+    curvas:
+    - f: 10/raiz(1+25*(x/20-20/x)^2)
+      desde: 0.5
+      hasta: 40
+      color: 0
+    puntos:
+    - en:
+      - 20
+      - 10
+      etiqueta: '20'
+      lado: n
+      color: 0
+    - en:
+      - 18.1
+      - 7.07
+      etiqueta: 18,1
+      lado: o
+      color: 1
+    - en:
+      - 22.1
+      - 7.07
+      etiqueta: 22,1
+      lado: e
+      color: 1
+respuesta: '5'
+tolerancia: 0.02
+pistas:
+- es: El ancho de banda va de un punto al otro.
+  en: The bandwidth goes from one point to the other.
+- es: $Q = \dfrac{f_0}{Δf}$.
+  en: $Q = \dfrac{f_0}{Δf}$.
+explicacion:
+  es: $Δf = 22{,}1\ \text{kHz} - 18{,}1\ \text{kHz} = 4\ \text{kHz}$ y $Q = \dfrac{20\ \text{kHz}}{4\
+    \text{kHz}} = 5$ ([[factor-de-calidad|factor de calidad]]).
+  en: $Δf = 22{,}1\ \text{kHz} - 18{,}1\ \text{kHz} = 4\ \text{kHz}$ and $Q = \dfrac{20\ \text{kHz}}{4\
+    \text{kHz}} = 5$ ([[factor-de-calidad|quality factor]]).

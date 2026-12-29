@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- resonancia
+- decibelio
+enunciado:
+  es: Un RLC en serie tiene $R = 10\ \Omega $, $L = 20\ \text{mH}$ y $C = 500\ \text{nF}$. A una frecuencia
+    $2$ veces la de resonancia, ¿por cuánto se divide la corriente respecto a la máxima, y cuántos decibelios
+    son?
+  en: A series RLC circuit has $R = 10\ \Omega $, $L = 20\ \text{mH}$ and $C = 500\ \text{nF}$. At a frequency
+    $2$ times the resonant one, by how much is the current divided relative to its maximum, and how many
+    decibels is that?
+casillas:
+- nombre:
+    es: se divide entre
+    en: divided by
+  respuesta: '30'
+  tolerancia: 0.02
+- nombre:
+    es: decibelios
+    en: decibels
+  respuesta: -29,5
+  tolerancia: 0.02
+pistas:
+- es: En la resonancia, $X_L = X_C = \sqrt{\dfrac{L}{C}}$. A $2$ veces esa frecuencia, $X_L$ se multiplica
+    por $2$ y $X_C$ se divide.
+  en: At resonance, $X_L = X_C = \sqrt{\dfrac{L}{C}}$. At $2$ times that frequency, $X_L$ is multiplied
+    by $2$ and $X_C$ is divided by it.
+- es: Compara $\sqrt{R^2 + (X_L - X_C)^2}$ con $R$.
+  en: Compare $\sqrt{R^2 + (X_L - X_C)^2}$ with $R$.
+explicacion:
+  es: 'En la resonancia son $200\ \Omega $; ahora, $X_L = 400\ \Omega $ y $X_C = 100\ \Omega $. La impedancia
+    es de $300{,}2\ \Omega $: $\dfrac{300{,}2\ \Omega }{10\ \Omega } = 30$ veces más, y $-20 \log_{10}
+    30 = -29{,}5$ ([[resonancia|resonancia]]).'
+  en: 'At resonance they are $200\ \Omega $; now, $X_L = 400\ \Omega $ and $X_C = 100\ \Omega $. The impedance
+    is $300{,}2\ \Omega $: $\dfrac{300{,}2\ \Omega }{10\ \Omega } = 30$ times more, and $-20 \log_{10}
+    30 = -29{,}5$ ([[resonancia|resonance]]).'

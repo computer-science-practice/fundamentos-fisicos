@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- factor-de-calidad
+enunciado:
+  es: En la resonancia, un RLC en serie de $R = 50\ \Omega $ gasta $8\ \text{mW}$. ¿Cuánto gasta en los
+    bordes del ancho de banda, con la misma tensión?
+  en: At resonance, a series RLC circuit with $R = 50\ \Omega $ uses $8\ \text{mW}$. How much does it
+    use at the edges of the bandwidth, for the same voltage?
+respuesta: 4 mW
+pistas:
+- es: La corriente baja al $70{,}7$ %.
+  en: The current falls to $70{,}7$%.
+- es: La potencia va con el cuadrado de la corriente.
+  en: Power goes with the square of the current.
+explicacion:
+  es: '$0{,}707^2 = 0{,}5$: $8\ \text{mW} \cdot 0{,}5 = 4\ \text{mW}$ ([[factor-de-calidad|factor de calidad]]).'
+  en: '$0{,}707^2 = 0{,}5$: $8\ \text{mW} \cdot 0{,}5 = 4\ \text{mW}$ ([[factor-de-calidad|quality factor]]).'

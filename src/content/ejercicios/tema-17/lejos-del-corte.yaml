@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- decibelio
+- filtro
+enunciado:
+  es: Un filtro RC paso bajo corta a $1\ \text{kHz}$. ¿Cuántos decibelios da, más o menos, a $1\ \text{MHz}$?
+  en: An RC low-pass filter cuts at $1\ \text{kHz}$. Roughly how many decibels does it give at $1\ \text{MHz}$?
+opciones:
+- texto:
+    es: $-3$ dB
+    en: $-3$ dB
+  porque:
+    es: Eso, a $1\ \text{kHz}$.
+    en: That is at $1\ \text{kHz}$.
+- texto:
+    es: $-60$ dB
+    en: $-60$ dB
+  correcta: true
+  porque:
+    es: Tres veces por diez, $-20$ dB cada una.
+    en: Three times by ten, $-20$ dB each.
+- texto:
+    es: $-1000$ dB
+    en: $-1000$ dB
+  porque:
+    es: Falta el logaritmo.
+    en: The logarithm is missing.
+- texto:
+    es: $-20$ dB
+    en: $-20$ dB
+  porque:
+    es: Eso, a $10\ \text{kHz}$.
+    en: That is at $10\ \text{kHz}$.
+pistas:
+- es: Lejos del corte, cada vez que la frecuencia se multiplica por diez la salida se divide entre diez.
+  en: Far from the cutoff, each time the frequency is multiplied by ten the output is divided by ten.
+- es: ¿Cuántas veces por diez hay de $1\ \text{kHz}$ a $1\ \text{MHz}$?
+  en: How many times ten are there from $1\ \text{kHz}$ to $1\ \text{MHz}$?
+explicacion:
+  es: 'La ganancia es $\dfrac{1}{1000}$: $20 \cdot (-3) = -60$ ([[decibelio|decibelio]]).'
+  en: 'The gain is $\dfrac{1}{1000}$: $20 \cdot (-3) = -60$ ([[decibelio|decibel]]).'

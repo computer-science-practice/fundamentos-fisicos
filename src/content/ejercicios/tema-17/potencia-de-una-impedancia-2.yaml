@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- potencia-media
+- impedancia
+enunciado:
+  es: Se conectan $100\ \text{V}$ **eficaces** a una resistencia de $24\ \Omega $ en serie con un condensador
+    de $32\ \Omega $ de reactancia. ¿Qué corriente eficaz pasa y qué potencia media se gasta?
+  en: $100\ \text{V}$ **RMS** are connected to a $24\ \Omega $ resistor in series with a capacitor of
+    $32\ \Omega $ of reactance. What RMS current flows and what average power is used?
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 2,5 A
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 150 W
+  tolerancia: 0.02
+pistas:
+- es: $Z = \sqrt{R^2 + X^2}$.
+  en: $Z = \sqrt{R^2 + X^2}$.
+- es: 'Solo gasta la resistencia: $R\,I_{ef}^2$.'
+  en: 'Only the resistor uses power: $R\,I_{ef}^2$.'
+explicacion:
+  es: $Z = 40\ \Omega $, $I_{ef} = \dfrac{100\ \text{V}}{40\ \Omega } = 2{,}5\ \text{A}$ y $P = 24\ \Omega
+    \cdot (2{,}5\ \text{A})^2 = 150\ \text{W}$ ([[potencia-media|potencia media]]).
+  en: $Z = 40\ \Omega $, $I_{ef} = \dfrac{100\ \text{V}}{40\ \Omega } = 2{,}5\ \text{A}$ and $P = 24\
+    \Omega \cdot (2{,}5\ \text{A})^2 = 150\ \text{W}$ ([[potencia-media|average power]]).

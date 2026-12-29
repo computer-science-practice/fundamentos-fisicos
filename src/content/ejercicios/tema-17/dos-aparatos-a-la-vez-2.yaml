@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-potencia
+- potencia-media
+enunciado:
+  es: A un enchufe de $230\ \text{V}$ eficaces se conectan una estufa de $460\ \text{W}$ (solo resistencia)
+    y un motor de $690\ \text{W}$ con factor de potencia $0{,}8$. ¿Qué corriente eficaz total sale del
+    enchufe y cuál es el factor de potencia del conjunto?
+  en: A $460\ \text{W}$ heater (only resistance) and a $690\ \text{W}$ motor with a power factor of $0{,}8$
+    are connected to a $230\ \text{V}$ RMS socket. What total RMS current leaves the socket and what is
+    the power factor of the whole?
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 5,48 A
+  tolerancia: 0.02
+- nombre:
+    es: factor
+    en: factor
+  respuesta: 0,912
+  tolerancia: 0.02
+pistas:
+- es: Las potencias activas se suman, y las reactivas también; las aparentes no.
+  en: Active powers add up, and so do reactive ones; apparent ones do not.
+- es: La reactiva del motor es $\sqrt{S^2 - P^2}$.
+  en: The reactive power of the motor is $\sqrt{S^2 - P^2}$.
+explicacion:
+  es: 'Activa: $460\ \text{W} + 690\ \text{W} = 1150\ \text{W}$. Reactiva: solo la del motor, $517{,}5\
+    \text{var}$. $S = \sqrt{(1150\ \text{W})^2 + (517{,}5\ \text{var})^2} = 1261\ \text{VA}$: $\dfrac{1261\
+    \text{VA}}{230\ \text{V}} = 5{,}48\ \text{A}$ y $\dfrac{1150\ \text{W}}{1261\ \text{VA}} = 0{,}912$
+    ([[factor-de-potencia|factor de potencia]]).'
+  en: 'Active: $460\ \text{W} + 690\ \text{W} = 1150\ \text{W}$. Reactive: only that of the motor, $517{,}5\
+    \text{var}$. $S = \sqrt{(1150\ \text{W})^2 + (517{,}5\ \text{var})^2} = 1261\ \text{VA}$: $\dfrac{1261\
+    \text{VA}}{230\ \text{V}} = 5{,}48\ \text{A}$ and $\dfrac{1150\ \text{W}}{1261\ \text{VA}} = 0{,}912$
+    ([[factor-de-potencia|power factor]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- decibelio
+enunciado:
+  es: A un móvil le llega una señal con una potencia $10^{12}$ veces menor que la que sale de la antena
+    de telefonía. ¿Cuántos decibelios se han perdido?
+  en: A phone receives a signal with a power $10^{12}$ times smaller than the one leaving the mobile mast.
+    How many decibels have been lost?
+opciones:
+- texto:
+    es: $120$ dB
+    en: $120$ dB
+  correcta: true
+  porque:
+    es: $10 \log_{10} 10^{12}$.
+    en: $10 \log_{10} 10^{12}$.
+- texto:
+    es: $60$ dB
+    en: $60$ dB
+  porque:
+    es: Eso sería un millón de veces menos potencia.
+    en: That would be a million times less power.
+- texto:
+    es: $12$ dB
+    en: $12$ dB
+  porque:
+    es: Falta multiplicar por $10$.
+    en: It must still be multiplied by $10$.
+- texto:
+    es: $240$ dB
+    en: $240$ dB
+  porque:
+    es: Con potencias se usa $10$, no $20$.
+    en: With powers, $10$ is used, not $20$.
+pistas:
+- es: Es una potencia, no una tensión.
+  en: It is a power, not a voltage.
+- es: $10 \log_{10}$ de lo que se ha dividido.
+  en: $10 \log_{10}$ of the factor.
+explicacion:
+  es: $10 \cdot 12 = 120$. La tensión es solo $10^6$ veces menor, y $20 \cdot 6$ da lo mismo ([[decibelio|decibelio]]).
+  en: $10 \cdot 12 = 120$. The voltage is only $10^6$ times smaller, and $20 \cdot 6$ gives the same ([[decibelio|decibel]]).

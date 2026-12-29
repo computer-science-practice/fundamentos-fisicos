@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: Un motor gasta $1840\ \text{W}$ a $230\ \text{V}$ eficaces con un factor de potencia de $0{,}8$.
+    ¿Qué corriente eficaz toma, y cuál tomaría con factor de potencia $1$?
+  en: A motor uses $1840\ \text{W}$ at $230\ \text{V}$ RMS with a power factor of $0{,}8$. What RMS current
+    does it draw, and what would it draw with a power factor of $1$?
+casillas:
+- nombre:
+    es: ahora
+    en: now
+  respuesta: 10 A
+- nombre:
+    es: con $1$
+    en: with $1$
+  respuesta: 8 A
+pistas:
+- es: Despeja la corriente en $P = V_{ef}\,I_{ef} \cos φ$.
+  en: Solve $P = V_{ef}\,I_{ef} \cos φ$ for the current.
+- es: La potencia activa es la misma en los dos casos.
+  en: The active power is the same in both cases.
+explicacion:
+  es: '$\dfrac{1840\ \text{W}}{230\ \text{V} \cdot 0{,}8} = 10\ \text{A}$ y $\dfrac{1840\ \text{W}}{230\
+    \text{V}} = 8\ \text{A}$: la misma potencia con menos corriente por los cables ([[factor-de-potencia|factor
+    de potencia]]).'
+  en: '$\dfrac{1840\ \text{W}}{230\ \text{V} \cdot 0{,}8} = 10\ \text{A}$ and $\dfrac{1840\ \text{W}}{230\
+    \text{V}} = 8\ \text{A}$: the same power with less current in the wires ([[factor-de-potencia|power
+    factor]]).'

@@ -1,0 +1,94 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtro
+- decibelio
+enunciado:
+  es: La gráfica da la ganancia de tres filtros. ¿Cuál es paso alto?
+  en: The graph gives the gain of three filters. Which one is high-pass?
+figura:
+  grafica:
+    descripcion: Ganancia de tres filtros según la frecuencia. A empieza en 1 y baja; B empieza en 0,
+      sube y se acerca a 1; C sube hasta 1 cerca de 2 kilohercios y vuelve a bajar.|Gain of three filters
+      against frequency. A starts at 1 and falls; B starts at 0, rises and approaches 1; C rises to 1
+      near 2 kilohertz and falls again.
+    x:
+    - 0
+    - 8
+    y:
+    - 0
+    - 1.2
+    paso:
+    - 2
+    - 0.5
+    ejes:
+    - f (kHz)
+    - G
+    curvas:
+    - f: 1/raiz(1+x^2)
+      desde: 0
+      hasta: 8
+      color: 0
+    - f: x/raiz(1+x^2)
+      desde: 0
+      hasta: 8
+      color: 1
+    - f: 1/raiz(1+16*(x/2-2/x)^2)
+      desde: 0.05
+      hasta: 8
+      color: 2
+    puntos:
+    - en:
+      - 0.4
+      - 0.928
+      etiqueta: A
+      lado: ne
+      color: 0
+    - en:
+      - 6
+      - 0.986
+      etiqueta: B
+      lado: n
+      color: 1
+    - en:
+      - 2.6
+      - 0.424
+      etiqueta: C
+      lado: e
+      color: 2
+opciones:
+- texto:
+    es: La A y la C
+    en: A and C
+  porque:
+    es: Las dos bajan con frecuencias altas.
+    en: Both fall at high frequencies.
+- texto:
+    es: La curva A
+    en: Curve A
+  porque:
+    es: Esa es paso bajo.
+    en: That one is low-pass.
+- texto:
+    es: La curva C
+    en: Curve C
+  porque:
+    es: Esa es paso banda.
+    en: That one is band-pass.
+- texto:
+    es: La curva B
+    en: Curve B
+  correcta: true
+  porque:
+    es: Empieza en cero y acaba cerca de $1$.
+    en: It starts at zero and ends near $1$.
+pistas:
+- es: ¿Cuál deja pasar las frecuencias altas?
+  en: Which lets high frequencies through?
+- es: Mira qué hace cada curva a la derecha.
+  en: Look at what each curve does on the right.
+explicacion:
+  es: B corta las bajas y deja las altas; A hace lo contrario; C solo deja una franja alrededor de $2\
+    \text{kHz}$ ([[filtro|filtro]]).
+  en: B cuts the low ones and leaves the high ones; A does the opposite; C only leaves a band around $2\
+    \text{kHz}$ ([[filtro|filter]]).

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: Un servidor toma $4\ \text{A}$ eficaces a $230\ \text{V}$ eficaces. ¿Cuál es su potencia aparente?
+  en: A server draws $4\ \text{A}$ RMS at $230\ \text{V}$ RMS. What is its apparent power?
+respuesta: 920 VA
+pistas:
+- es: $S = V_{ef}\,I_{ef}$, sin mirar el desfase.
+  en: $S = V_{ef}\,I_{ef}$, without looking at the phase shift.
+explicacion:
+  es: $230\ \text{V} \cdot 4\ \text{A} = 920\ \text{VA}$ ([[factor-de-potencia|factor de potencia]]).
+  en: $230\ \text{V} \cdot 4\ \text{A} = 920\ \text{VA}$ ([[factor-de-potencia|power factor]]).

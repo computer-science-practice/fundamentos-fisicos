@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: Entran $10\ \text{V}$ de amplitud en un filtro RC, justo a su frecuencia de corte. ¿Qué amplitud
+    sale?
+  en: $10\ \text{V}$ of amplitude go into an RC filter, exactly at its cutoff frequency. What amplitude
+    comes out?
+respuesta: 7,07 V
+tolerancia: 0.02
+pistas:
+- es: La ganancia ahí es $\dfrac{1}{\sqrt{2}}$.
+  en: The gain there is $\dfrac{1}{\sqrt{2}}$.
+explicacion:
+  es: $\dfrac{10\ \text{V}}{\sqrt{2}} = 7{,}07\ \text{V}$ ([[frecuencia-de-corte|frecuencia de corte]]).
+  en: $\dfrac{10\ \text{V}}{\sqrt{2}} = 7{,}07\ \text{V}$ ([[frecuencia-de-corte|cutoff frequency]]).

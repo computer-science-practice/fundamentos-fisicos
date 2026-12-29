@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-media
+enunciado:
+  es: Un aparato recibe $120\ \text{V}$ eficaces y $1{,}5\ \text{A}$ eficaces, con un desfase de $36{,}87^\circ
+    $. ¿Qué potencia media gasta?
+  en: A device receives $120\ \text{V}$ RMS and $1{,}5\ \text{A}$ RMS, with a phase shift of $36{,}87^\circ
+    $. What average power does it use?
+respuesta: 144 W
+tolerancia: 0.02
+pistas:
+- es: $P = V_{ef}\,I_{ef} \cos φ$.
+  en: $P = V_{ef}\,I_{ef} \cos φ$.
+explicacion:
+  es: $120\ \text{V} \cdot 1{,}5\ \text{A} \cdot \cos 36{,}87^\circ  = 144\ \text{W}$ ([[potencia-media|potencia
+    media]]).
+  en: $120\ \text{V} \cdot 1{,}5\ \text{A} \cdot \cos 36{,}87^\circ  = 144\ \text{W}$ ([[potencia-media|average
+    power]]).

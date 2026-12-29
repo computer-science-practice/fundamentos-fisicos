@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: Un filtro RC tiene $R = 47\ \text{k}\Omega $ y $C = 1\ \text{nF}$. ¿Cuál es su frecuencia de corte?
+  en: An RC filter has $R = 47\ \text{k}\Omega $ and $C = 1\ \text{nF}$. What is its cutoff frequency?
+respuesta: 3,39 kHz
+etiqueta:
+  es: $f_c =$
+  en: $f_c =$
+tolerancia: 0.02
+pistas:
+- es: $f_c = \dfrac{1}{2\pi\,R\,C}$.
+  en: $f_c = \dfrac{1}{2\pi\,R\,C}$.
+explicacion:
+  es: $\dfrac{1}{2\pi \cdot 47\ \text{k}\Omega \cdot 1\ \text{nF}} = 3{,}39\ \text{kHz}$ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $\dfrac{1}{2\pi \cdot 47\ \text{k}\Omega \cdot 1\ \text{nF}} = 3{,}39\ \text{kHz}$ ([[frecuencia-de-corte|cutoff
+    frequency]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- filtro
+enunciado:
+  es: A un filtro RC paso bajo le entran $10\ \text{V}$ de amplitud a una frecuencia que es $3$ veces
+    la de corte. ¿Qué amplitud sale?
+  en: $10\ \text{V}$ of amplitude go into an RC low-pass filter at a frequency that is $3$ times the cutoff
+    one. What amplitude comes out?
+respuesta: 3,16 V
+tolerancia: 0.02
+pistas:
+- es: Aquí $\dfrac{f}{f_c} = 3$.
+  en: Here $\dfrac{f}{f_c} = 3$.
+- es: 'Ganancia: $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$.'
+  en: 'Gain: $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$.'
+explicacion:
+  es: $G = \dfrac{1}{\sqrt{1 + 3^2}} = 0{,}316$ y salen $10\ \text{V} \cdot 0{,}316 = 3{,}16\ \text{V}$
+    ([[filtro|filtro]]).
+  en: $G = \dfrac{1}{\sqrt{1 + 3^2}} = 0{,}316$ and $10\ \text{V} \cdot 0{,}316 = 3{,}16\ \text{V}$ come
+    out ([[filtro|filter]]).

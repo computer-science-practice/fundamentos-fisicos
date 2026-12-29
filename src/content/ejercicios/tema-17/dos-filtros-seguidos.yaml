@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- decibelio
+- filtro
+enunciado:
+  es: Dos filtros paso bajo iguales, que no se estorban, van seguidos. ¿Cuántos decibelios da el conjunto
+    a la frecuencia de corte de cada uno? Escribe solo el número.
+  en: Two equal low-pass filters, which do not disturb each other, are placed in a row. How many decibels
+    does the whole give at the cutoff frequency of each one? Write only the number.
+respuesta: '-6'
+tolerancia: 0.02
+pistas:
+- es: Cada uno da $-3$ dB.
+  en: Each one gives $-3$ dB.
+- es: La ganancia total es $\dfrac{1}{\sqrt{2}} \cdot \dfrac{1}{\sqrt{2}}$.
+  en: The total gain is $\dfrac{1}{\sqrt{2}} \cdot \dfrac{1}{\sqrt{2}}$.
+explicacion:
+  es: '$-3 - 3 = -6$: queda la mitad de la tensión ([[decibelio|decibelio]]).'
+  en: '$-3 - 3 = -6$: half the voltage is left ([[decibelio|decibel]]).'

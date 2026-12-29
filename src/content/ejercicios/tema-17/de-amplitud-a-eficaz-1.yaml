@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- valor-eficaz
+enunciado:
+  es: Una tensión alterna tiene $325\ \text{V}$ de amplitud. ¿Cuál es su valor eficaz?
+  en: An alternating voltage has an amplitude of $325\ \text{V}$. What is its RMS value?
+respuesta: 230 V
+tolerancia: 0.02
+pistas:
+- es: Divide la amplitud entre $\sqrt{2}$.
+  en: Divide the amplitude by $\sqrt{2}$.
+explicacion:
+  es: $\dfrac{325\ \text{V}}{\sqrt{2}} = 230\ \text{V}$ ([[valor-eficaz|valor eficaz]]).
+  en: $\dfrac{325\ \text{V}}{\sqrt{2}} = 230\ \text{V}$ ([[valor-eficaz|RMS value]]).

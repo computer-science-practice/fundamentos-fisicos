@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- valor-eficaz
+enunciado:
+  es: En un aparato, un condensador queda unido directamente a los $230\ \text{V}$ eficaces del enchufe.
+    ¿Cuál es el que sirve?
+  en: In a device, a capacitor is joined directly to the $230\ \text{V}$ RMS of the socket. Which one
+    is suitable?
+opciones:
+- texto:
+    es: Uno que aguante $163\ \text{V}$
+    en: One rated for $163\ \text{V}$
+  porque:
+    es: Eso es dividir otra vez entre $\sqrt{2}$.
+    en: That is dividing by $\sqrt{2}$ again.
+- texto:
+    es: Uno que aguante $400\ \text{V}$
+    en: One rated for $400\ \text{V}$
+  correcta: true
+  porque:
+    es: Llega a $325\ \text{V}$ en cada ciclo.
+    en: It reaches $325\ \text{V}$ in each cycle.
+- texto:
+    es: Uno que aguante $250\ \text{V}$
+    en: One rated for $250\ \text{V}$
+  porque:
+    es: La amplitud es mayor.
+    en: The amplitude is larger.
+- texto:
+    es: Uno que aguante $230\ \text{V}$
+    en: One rated for $230\ \text{V}$
+  porque:
+    es: Eso es solo el valor eficaz.
+    en: That is only the RMS value.
+pistas:
+- es: ¿A qué tensión se llega de verdad en cada ciclo?
+  en: What voltage is really reached in each cycle?
+- es: $\sqrt{2} \cdot 230\ \text{V}$.
+  en: $\sqrt{2} \cdot 230\ \text{V}$.
+explicacion:
+  es: Tiene que aguantar la amplitud, $325\ \text{V}$, con algo de margen ([[valor-eficaz|valor eficaz]]).
+  en: It must stand the amplitude, $325\ \text{V}$, with some margin ([[valor-eficaz|RMS value]]).

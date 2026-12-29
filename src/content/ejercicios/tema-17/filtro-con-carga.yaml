@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- filtro
+- divisor-de-tension
+enunciado:
+  es: A la salida de un filtro paso bajo con $R = 1\ \text{k}\Omega $ y $C = 100\ \text{nF}$ se conecta
+    un aparato de $1\ \text{k}\Omega $, en paralelo con el condensador. ¿Cuál es ahora la ganancia con
+    frecuencias muy bajas, y a qué frecuencia cae al $70{,}7$ % de ese valor?
+  en: A $1\ \text{k}\Omega $ device is connected to the output of a low-pass filter with $R = 1\ \text{k}\Omega
+    $ and $C = 100\ \text{nF}$, in parallel with the capacitor. What is the gain now at very low frequencies,
+    and at what frequency does it fall to $70{,}7$% of that value?
+casillas:
+- nombre:
+    es: ganancia
+    en: gain
+  respuesta: 0,5
+- nombre:
+    es: corte
+    en: cutoff
+  respuesta: 3,18 kHz
+  tolerancia: 0.02
+pistas:
+- es: 'Con frecuencias bajas el condensador es un hueco: quedan dos resistencias iguales.'
+  en: 'At low frequencies the capacitor is a gap: two equal resistors are left.'
+- es: El equivalente de Thévenin visto por el condensador tiene $R_{th} = 500\ \Omega $.
+  en: The Thévenin equivalent seen by the capacitor has $R_{th} = 500\ \Omega $.
+explicacion:
+  es: $\dfrac{1\ \text{k}\Omega }{1\ \text{k}\Omega  + 1\ \text{k}\Omega } = 0{,}5$, y $f_c = \dfrac{1}{2\pi
+    \cdot 500\ \Omega \cdot 100\ \text{nF}} = 3{,}18\ \text{kHz}$, el doble que sin aparato. Lo que se
+    conecta a un filtro lo cambia ([[filtro|filtro]]).
+  en: $\dfrac{1\ \text{k}\Omega }{1\ \text{k}\Omega  + 1\ \text{k}\Omega } = 0{,}5$, and $f_c = \dfrac{1}{2\pi
+    \cdot 500\ \Omega \cdot 100\ \text{nF}} = 3{,}18\ \text{kHz}$, twice that without the device. What
+    is connected to a filter changes it ([[filtro|filter]]).

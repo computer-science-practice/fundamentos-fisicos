@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-media
+enunciado:
+  es: Un aparato recibe $230\ \text{V}$ eficaces y $2\ \text{A}$ eficaces, con un desfase de $60^\circ
+    $. ¿Qué potencia media gasta?
+  en: A device receives $230\ \text{V}$ RMS and $2\ \text{A}$ RMS, with a phase shift of $60^\circ $.
+    What average power does it use?
+respuesta: 230 W
+tolerancia: 0.02
+pistas:
+- es: $P = V_{ef}\,I_{ef} \cos φ$.
+  en: $P = V_{ef}\,I_{ef} \cos φ$.
+explicacion:
+  es: $230\ \text{V} \cdot 2\ \text{A} \cdot \cos 60^\circ  = 230\ \text{W}$ ([[potencia-media|potencia
+    media]]).
+  en: $230\ \text{V} \cdot 2\ \text{A} \cdot \cos 60^\circ  = 230\ \text{W}$ ([[potencia-media|average
+    power]]).

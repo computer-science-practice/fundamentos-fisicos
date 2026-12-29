@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: Un filtro RC tiene $R = 8\ \Omega $ y $C = 20\ \mu \text{F}$. ¿Cuál es su frecuencia de corte?
+  en: An RC filter has $R = 8\ \Omega $ and $C = 20\ \mu \text{F}$. What is its cutoff frequency?
+respuesta: 995 Hz
+etiqueta:
+  es: $f_c =$
+  en: $f_c =$
+tolerancia: 0.02
+pistas:
+- es: $f_c = \dfrac{1}{2\pi\,R\,C}$.
+  en: $f_c = \dfrac{1}{2\pi\,R\,C}$.
+explicacion:
+  es: $\dfrac{1}{2\pi \cdot 8\ \Omega \cdot 20\ \mu \text{F}} = 995\ \text{Hz}$ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $\dfrac{1}{2\pi \cdot 8\ \Omega \cdot 20\ \mu \text{F}} = 995\ \text{Hz}$ ([[frecuencia-de-corte|cutoff
+    frequency]]).

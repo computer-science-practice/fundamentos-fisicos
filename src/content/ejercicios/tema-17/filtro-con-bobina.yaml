@@ -1,0 +1,92 @@
+tipo: test
+dificultad: media
+conceptos:
+- filtro
+- reactancia
+enunciado:
+  es: ¿Qué filtro es el del dibujo, con la salida entre A y B?
+  en: Which filter is the one in the drawing, with the output between A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: bobina
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: L
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+opciones:
+- texto:
+    es: 'Paso bajo: la bobina frena las altas'
+    en: 'Low-pass: the coil blocks the high ones'
+  correcta: true
+  porque:
+    es: $X_L = ω L$ crece.
+    en: $X_L = ω L$ grows.
+- texto:
+    es: 'Paso alto: la bobina frena las bajas'
+    en: 'High-pass: the coil blocks the low ones'
+  porque:
+    es: Con frecuencias bajas es un cable.
+    en: At low frequencies it is a wire.
+- texto:
+    es: 'Paso alto: la resistencia frena las bajas'
+    en: 'High-pass: the resistor blocks the low ones'
+  porque:
+    es: La resistencia no distingue frecuencias.
+    en: The resistor does not tell frequencies apart.
+- texto:
+    es: 'Paso banda: solo pasa una franja'
+    en: 'Band-pass: only a band goes through'
+  porque:
+    es: No hay condensador.
+    en: There is no capacitor.
+pistas:
+- es: 'Mira los dos extremos: frecuencia cero y frecuencia enorme.'
+  en: 'Look at both extremes: zero frequency and a huge one.'
+- es: Con frecuencia enorme la bobina es un hueco.
+  en: At a huge frequency the coil is a gap.
+explicacion:
+  es: Con frecuencia cero la bobina es un cable y sale todo; con frecuencias altas, casi nada ([[filtro|filtro]]).
+  en: At zero frequency the coil is a wire and everything comes out; at high ones, almost nothing ([[filtro|filter]]).

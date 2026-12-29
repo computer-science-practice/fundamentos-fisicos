@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- filtro
+- frecuencia-de-corte
+enunciado:
+  es: Un altavoz de $8\ \Omega $ recibe la música a través de un condensador de $10\ \mu \text{F}$ en
+    serie. ¿Qué amplitud llega al altavoz con un tono de $1\ \text{kHz}$, si el amplificador da $4\ \text{V}$?
+  en: An $8\ \Omega $ loudspeaker gets the music through a $10\ \mu \text{F}$ capacitor in series. What
+    amplitude reaches the loudspeaker for a $1\ \text{kHz}$ tone, if the amplifier gives $4\ \text{V}$?
+respuesta: 1,80 V
+tolerancia: 0.02
+pistas:
+- es: 'Es un paso alto: la salida está en la resistencia.'
+  en: 'It is a high-pass filter: the output is across the resistor.'
+- es: $X_C = \dfrac{1}{2\pi \cdot 1\ \text{kHz} \cdot 10\ \mu \text{F}} = 15{,}92\ \Omega $.
+  en: $X_C = \dfrac{1}{2\pi \cdot 1\ \text{kHz} \cdot 10\ \mu \text{F}} = 15{,}92\ \Omega $.
+explicacion:
+  es: '$4\ \text{V} \cdot \dfrac{8}{\sqrt{8^2 + 15{,}92^2}} = 1{,}80\ \text{V}$. Su corte está en $1{,}99\
+    \text{kHz}$: es un altavoz de agudos ([[filtro|filtro]]).'
+  en: '$4\ \text{V} \cdot \dfrac{8}{\sqrt{8^2 + 15{,}92^2}} = 1{,}80\ \text{V}$. Its cutoff is at $1{,}99\
+    \text{kHz}$: it is a loudspeaker for high sounds ([[filtro|filter]]).'

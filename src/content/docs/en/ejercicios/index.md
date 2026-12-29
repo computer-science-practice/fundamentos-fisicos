@@ -40,3 +40,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 14. [Charging and discharging: RC and RL](tema-14/) · [exam](tema-14/examen/)
 15. [Oscillations: LC and RLC](tema-15/) · [exam](tema-15/examen/)
 16. [Alternating current and impedance](tema-16/) · [exam](tema-16/examen/)
+17. [Power, resonance and filters](tema-17/) · [exam](tema-17/examen/)

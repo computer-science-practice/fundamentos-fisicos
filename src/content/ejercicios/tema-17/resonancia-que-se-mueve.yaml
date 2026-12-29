@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resonancia
+enunciado:
+  es: Un termómetro sin pilas es un circuito LC cuya resonancia baja de $10{,}00\ \text{MHz}$ a $9{,}80\
+    \text{MHz}$ al calentarse, porque cambia su condensador. ¿En qué **porcentaje** ha aumentado la capacidad?
+  en: A battery-free thermometer is an LC circuit whose resonance falls from $10{,}00\ \text{MHz}$ to
+    $9{,}80\ \text{MHz}$ when heated, because its capacitor changes. By what **percentage** has the capacitance
+    increased?
+respuesta: 4,1 %
+tolerancia: 0.03
+pistas:
+- es: $C$ va con $\dfrac{1}{f_0^2}$.
+  en: $C$ goes with $\dfrac{1}{f_0^2}$.
+- es: $\left(\dfrac{10{,}00}{9{,}80}\right)^2$.
+  en: $\left(\dfrac{10{,}00}{9{,}80}\right)^2$.
+explicacion:
+  es: '$\left(\dfrac{10{,}00}{9{,}80}\right)^2 = 1{,}041$: un $4{,}1$ % más ([[resonancia|resonancia]]).'
+  en: '$\left(\dfrac{10{,}00}{9{,}80}\right)^2 = 1{,}041$: $4{,}1$% more ([[resonancia|resonance]]).'

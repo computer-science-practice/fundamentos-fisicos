@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- resonancia
+- reactancia
+enunciado:
+  es: Un RLC en serie se alimenta con una frecuencia **menor** que la de resonancia. ¿Cómo se comporta?
+  en: A series RLC circuit is fed at a frequency **below** resonance. How does it behave?
+opciones:
+- texto:
+    es: 'Como un cable: su impedancia es cero'
+    en: 'Like a wire: its impedance is zero'
+  porque:
+    es: Nunca baja de $R$.
+    en: It never falls below $R$.
+- texto:
+    es: 'Como un condensador: la corriente va adelantada'
+    en: 'Like a capacitor: the current leads'
+  correcta: true
+  porque:
+    es: $X_C > X_L$.
+    en: $X_C > X_L$.
+- texto:
+    es: 'Como una resistencia: no hay desfase'
+    en: 'Like a resistor: there is no phase shift'
+  porque:
+    es: Eso es justo en la resonancia.
+    en: That is exactly at resonance.
+- texto:
+    es: 'Como una bobina: la corriente va atrasada'
+    en: 'Like a coil: the current lags'
+  porque:
+    es: Eso pasa por encima.
+    en: That happens above it.
+pistas:
+- es: Con frecuencias bajas, ¿cuál de las dos reactancias es mayor?
+  en: At low frequencies, which of the two reactances is larger?
+- es: $X_C = \dfrac{1}{ω C}$ crece al bajar $ω$.
+  en: $X_C = \dfrac{1}{ω C}$ grows as $ω$ falls.
+explicacion:
+  es: Gana el condensador y la parte imaginaria es negativa ([[resonancia|resonancia]]).
+  en: The capacitor wins and the imaginary part is negative ([[resonancia|resonance]]).

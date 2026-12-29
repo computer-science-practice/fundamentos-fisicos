@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- potencia-media
+- valor-eficaz
+enunciado:
+  es: 'Alguien calcula la potencia de $Z = 60 + 80j$, en ohmios, con $200\ \text{V}$ de **amplitud**:
+    "(1) $Z = 100\ \Omega $. (2) $I = 2\ \text{A}$. (3) $\cos φ = 0{,}6$. (4) $P = 200\ \text{V} \cdot
+    2\ \text{A} \cdot 0{,}6 = 240\ \text{W}$". ¿Dónde está el fallo?'
+  en: 'Someone works out the power in $Z = 60 + 80j$, in ohms, with $200\ \text{V}$ of **amplitude**:
+    "(1) $Z = 100\ \Omega $. (2) $I = 2\ \text{A}$. (3) $\cos φ = 0{,}6$. (4) $P = 200\ \text{V} \cdot
+    2\ \text{A} \cdot 0{,}6 = 240\ \text{W}$". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (4): sobra el factor $0{,}6$ del coseno'
+    en: 'In (4): the factor $0{,}6$ is not needed'
+  porque:
+    es: 'Hay desfase: hace falta.'
+    en: 'There is a phase shift: it is needed.'
+- texto:
+    es: 'En (3): el coseno del desfase es $0{,}8$'
+    en: 'In (3): the cosine of the phase shift is $0{,}8$'
+  porque:
+    es: $\cos φ = \dfrac{R}{Z}$.
+    en: $\cos φ = \dfrac{R}{Z}$.
+- texto:
+    es: 'En (1): la distancia es de $140\ \Omega $, no $100\ \Omega $'
+    en: 'In (1): the distance is $140\ \Omega $, not $100\ \Omega $'
+  porque:
+    es: $\sqrt{60^2 + 80^2} = 100$.
+    en: $\sqrt{60^2 + 80^2} = 100$.
+- texto:
+    es: 'En (4): usa amplitudes, no valores eficaces'
+    en: 'In (4): it uses amplitudes, not RMS values'
+  correcta: true
+  porque:
+    es: Sale el doble de lo que es.
+    en: It gives twice the right value.
+pistas:
+- es: Comprueba con $R\,I_{ef}^2$.
+  en: Check with $R\,I_{ef}^2$.
+- es: $I_{ef} = \dfrac{2\ \text{A}}{\sqrt{2}} = 1{,}414\ \text{A}$.
+  en: $I_{ef} = \dfrac{2\ \text{A}}{\sqrt{2}} = 1{,}414\ \text{A}$.
+explicacion:
+  es: $60\ \Omega \cdot (1{,}414\ \text{A})^2 = 120\ \text{W}$. Con amplitudes hay que dividir entre $2$
+    ([[potencia-media|potencia media]]).
+  en: $60\ \Omega \cdot (1{,}414\ \text{A})^2 = 120\ \text{W}$. With amplitudes you must divide by $2$
+    ([[potencia-media|average power]]).

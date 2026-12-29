@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencia-media
+enunciado:
+  es: ¿Qué potencia media gasta un condensador ideal enchufado a $230\ \text{V}$ eficaces?
+  en: What average power does an ideal capacitor use when plugged into $230\ \text{V}$ RMS?
+opciones:
+- texto:
+    es: La misma que una resistencia igual
+    en: The same as an equal resistor
+  porque:
+    es: $\cos 90^\circ  = 0$.
+    en: $\cos 90^\circ  = 0$.
+- texto:
+    es: Depende de su reactancia
+    en: It depends on its reactance
+  porque:
+    es: La corriente sí; la potencia es cero.
+    en: The current does; the power is zero.
+- texto:
+    es: Una cantidad negativa
+    en: A negative amount
+  porque:
+    es: No produce energía.
+    en: It does not produce energy.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: Devuelve lo que guarda.
+    en: It gives back what it stores.
+pistas:
+- es: El desfase es de $90^\circ $.
+  en: The phase shift is $90^\circ $.
+explicacion:
+  es: $P = V_{ef}\,I_{ef} \cos 90^\circ  = 0$ ([[potencia-media|potencia media]]).
+  en: $P = V_{ef}\,I_{ef} \cos 90^\circ  = 0$ ([[potencia-media|average power]]).

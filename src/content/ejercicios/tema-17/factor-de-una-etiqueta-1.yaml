@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- factor-de-potencia
+enunciado:
+  es: La etiqueta de un equipo dice $300\ \text{W}$ y $500\ \text{VA}$. ¿Cuál es su factor de potencia?
+  en: The label of a device says $300\ \text{W}$ and $500\ \text{VA}$. What is its power factor?
+respuesta: 0,6
+pistas:
+- es: Potencia activa entre aparente.
+  en: Active power over apparent power.
+explicacion:
+  es: $\cos φ = \dfrac{300\ \text{W}}{500\ \text{VA}} = 0{,}6$ ([[factor-de-potencia|factor de potencia]]).
+  en: $\cos φ = \dfrac{300\ \text{W}}{500\ \text{VA}} = 0{,}6$ ([[factor-de-potencia|power factor]]).

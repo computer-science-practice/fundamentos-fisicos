@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resonancia
+enunciado:
+  es: Una bobina de $200\ \text{nH}$ y un condensador de $5\ \text{pF}$ están en serie con una resistencia.
+    ¿Cuál es $ω_0$, la frecuencia angular de resonancia?
+  en: A coil of $200\ \text{nH}$ and a capacitor of $5\ \text{pF}$ are in series with a resistor. What
+    is $ω_0$, the angular frequency of resonance?
+respuesta: 10^9 rad/s
+etiqueta:
+  es: $ω_0 =$
+  en: $ω_0 =$
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+explicacion:
+  es: $\dfrac{1}{\sqrt{200\ \text{nH} \cdot 5\ \text{pF}}} = 10^{9}\ \text{rad}/\text{s}$ ([[resonancia|resonancia]]).
+  en: $\dfrac{1}{\sqrt{200\ \text{nH} \cdot 5\ \text{pF}}} = 10^{9}\ \text{rad}/\text{s}$ ([[resonancia|resonance]]).

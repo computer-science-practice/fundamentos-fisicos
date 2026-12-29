@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resonancia
+enunciado:
+  es: Una radio tiene una bobina de $200\ \mu \text{H}$. ¿Qué condensador en serie la hace resonar a $1\
+    \text{MHz}$?
+  en: A radio has a coil of $200\ \mu \text{H}$. What capacitor in series makes it resonate at $1\ \text{MHz}$?
+respuesta: 127 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+tolerancia: 0.02
+pistas:
+- es: $ω_0 = 2\pi\,f_0$.
+  en: $ω_0 = 2\pi\,f_0$.
+- es: De $ω_0^2 = \dfrac{1}{L\,C}$ sale $C = \dfrac{1}{ω_0^2\,L}$.
+  en: $ω_0^2 = \dfrac{1}{L\,C}$ gives $C = \dfrac{1}{ω_0^2\,L}$.
+explicacion:
+  es: $ω_0 = 2\pi \cdot 1\ \text{MHz} = 6{,}283 \cdot 10^{6}\ \text{rad}/\text{s}$ y $C = \dfrac{1}{(6{,}283
+    \cdot 10^{6}\ \text{rad}/\text{s})^2 \cdot 200\ \mu \text{H}} = 127\ \text{pF}$ ([[resonancia|resonancia]]).
+  en: $ω_0 = 2\pi \cdot 1\ \text{MHz} = 6{,}283 \cdot 10^{6}\ \text{rad}/\text{s}$ and $C = \dfrac{1}{(6{,}283
+    \cdot 10^{6}\ \text{rad}/\text{s})^2 \cdot 200\ \mu \text{H}} = 127\ \text{pF}$ ([[resonancia|resonance]]).

@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resonancia
+enunciado:
+  es: Un circuito en serie tiene $R = 15\ \Omega $ y, en la resonancia, $X_L = X_C = 200\ \Omega $. ¿Cuál
+    es la impedancia ahí?
+  en: A series circuit has $R = 15\ \Omega $ and, at resonance, $X_L = X_C = 200\ \Omega $. What is the
+    impedance there?
+respuesta: 15 Ω
+pistas:
+- es: $Z = R + j\,(X_L - X_C)$.
+  en: $Z = R + j\,(X_L - X_C)$.
+explicacion:
+  es: 'Las reactancias se anulan: queda $R = 15\ \Omega $ ([[resonancia|resonancia]]).'
+  en: 'The reactances cancel out: $R = 15\ \Omega $ is left ([[resonancia|resonance]]).'

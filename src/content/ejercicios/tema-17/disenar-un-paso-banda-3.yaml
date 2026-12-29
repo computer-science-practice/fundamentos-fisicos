@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- factor-de-calidad
+- resonancia
+enunciado:
+  es: Diseña un paso banda RLC en serie con resonancia en $100\ \text{MHz}$ y un ancho de banda de $2\
+    \text{MHz}$. La resistencia total es de $2\ \Omega $. ¿Qué bobina y qué condensador hacen falta?
+  en: Design a series RLC band-pass filter with resonance at $100\ \text{MHz}$ and a bandwidth of $2\
+    \text{MHz}$. The total resistance is $2\ \Omega $. What coil and what capacitor are needed?
+casillas:
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 159 nH
+  tolerancia: 0.02
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 15,9 pF
+  tolerancia: 0.02
+pistas:
+- es: $Q = \dfrac{f_0}{Δf}$ y $L = \dfrac{Q\,R}{ω_0}$.
+  en: $Q = \dfrac{f_0}{Δf}$ and $L = \dfrac{Q\,R}{ω_0}$.
+- es: 'El condensador tiene la misma reactancia que la bobina: $C = \dfrac{1}{ω_0\,Q\,R}$.'
+  en: 'The capacitor has the same reactance as the coil: $C = \dfrac{1}{ω_0\,Q\,R}$.'
+explicacion:
+  es: $Q = \dfrac{100\ \text{MHz}}{2\ \text{MHz}} = 50$, así que las dos reactancias son de $50 \cdot
+    2\ \Omega  = 100\ \Omega $. $L = \dfrac{100\ \Omega }{2\pi \cdot 100\ \text{MHz}} = 159\ \text{nH}$
+    y $C = \dfrac{1}{2\pi \cdot 100\ \text{MHz} \cdot 100\ \Omega } = 15{,}9\ \text{pF}$ ([[factor-de-calidad|factor
+    de calidad]]).
+  en: $Q = \dfrac{100\ \text{MHz}}{2\ \text{MHz}} = 50$, so both reactances are $50 \cdot 2\ \Omega  =
+    100\ \Omega $. $L = \dfrac{100\ \Omega }{2\pi \cdot 100\ \text{MHz}} = 159\ \text{nH}$ and $C = \dfrac{1}{2\pi
+    \cdot 100\ \text{MHz} \cdot 100\ \Omega } = 15{,}9\ \text{pF}$ ([[factor-de-calidad|quality factor]]).

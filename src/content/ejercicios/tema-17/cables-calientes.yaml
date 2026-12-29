@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- factor-de-potencia
+- efecto-joule
+enunciado:
+  es: Una fábrica pasa de un factor de potencia de $0{,}5$ a $1$ sin cambiar la potencia que gasta. ¿Qué
+    pasa con el calor en los cables?
+  en: A factory goes from a power factor of $0{,}5$ to $1$ without changing the power it uses. What happens
+    to the heat in the wires?
+opciones:
+- texto:
+    es: Se queda igual
+    en: It stays the same
+  porque:
+    es: La corriente ha cambiado.
+    en: The current has changed.
+- texto:
+    es: Baja a la cuarta parte
+    en: It falls to a quarter
+  correcta: true
+  porque:
+    es: La mitad de corriente, al cuadrado.
+    en: Half the current, squared.
+- texto:
+    es: Baja a la mitad
+    en: It falls to half
+  porque:
+    es: Eso hace la corriente.
+    en: That is what the current does.
+- texto:
+    es: Se dobla
+    en: It doubles
+  porque:
+    es: La corriente baja.
+    en: The current falls.
+pistas:
+- es: ¿Cuánto cambia la corriente?
+  en: How much does the current change?
+- es: El calor es $R\,I_{ef}^2$.
+  en: The heat is $R\,I_{ef}^2$.
+explicacion:
+  es: $I_{ef} = \dfrac{P}{V_{ef} \cos φ}$ baja a la mitad, y $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$
+    ([[factor-de-potencia|factor de potencia]]).
+  en: $I_{ef} = \dfrac{P}{V_{ef} \cos φ}$ falls to half, and $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$
+    ([[factor-de-potencia|power factor]]).

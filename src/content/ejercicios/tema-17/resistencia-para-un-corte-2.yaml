@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-de-corte
+enunciado:
+  es: ¿Qué resistencia hay que poner con una bobina de $2\ \text{mH}$ para que el filtro corte a $5\ \text{kHz}$?
+  en: What resistor must be used with a coil of $2\ \text{mH}$ for the filter to cut at $5\ \text{kHz}$?
+respuesta: 62,8 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: En el corte, $R$ es igual a la reactancia.
+  en: At the cutoff, $R$ equals the reactance.
+- es: $R = 2\pi\,f_c\,L$.
+  en: $R = 2\pi\,f_c\,L$.
+explicacion:
+  es: $R = 2\pi \cdot 5\ \text{kHz} \cdot 2\ \text{mH} = 62{,}8\ \Omega $ ([[frecuencia-de-corte|frecuencia
+    de corte]]).
+  en: $R = 2\pi \cdot 5\ \text{kHz} \cdot 2\ \text{mH} = 62{,}8\ \Omega $ ([[frecuencia-de-corte|cutoff
+    frequency]]).

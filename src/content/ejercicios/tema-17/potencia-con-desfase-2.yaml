@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-media
+enunciado:
+  es: Un aparato recibe $24\ \text{V}$ eficaces y $5\ \text{A}$ eficaces, con un desfase de $0^\circ $.
+    ¿Qué potencia media gasta?
+  en: A device receives $24\ \text{V}$ RMS and $5\ \text{A}$ RMS, with a phase shift of $0^\circ $. What
+    average power does it use?
+respuesta: 120 W
+tolerancia: 0.02
+pistas:
+- es: $P = V_{ef}\,I_{ef} \cos φ$.
+  en: $P = V_{ef}\,I_{ef} \cos φ$.
+explicacion:
+  es: $24\ \text{V} \cdot 5\ \text{A} \cdot \cos 0^\circ  = 120\ \text{W}$ ([[potencia-media|potencia
+    media]]).
+  en: $24\ \text{V} \cdot 5\ \text{A} \cdot \cos 0^\circ  = 120\ \text{W}$ ([[potencia-media|average power]]).
