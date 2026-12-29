@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: Se triplica la tensión de un condensador. ¿Por cuánto se multiplica su energía?
+  en: The voltage of a capacitor is tripled. By how much is its energy multiplied?
+respuesta:
+  valor: '9'
+pistas:
+- es: ¿Cómo aparece $V$ en la energía?
+  en: How does $V$ appear in the energy?
+- es: $U = \frac{1}{2}\,C\,V^2$.
+  en: $U = \frac{1}{2}\,C\,V^2$.
+explicacion:
+  es: '$V$ va al cuadrado: $3^2 = 9$. La carga se triplica y, además, cada culombio sube el triple ([[energia-de-un-condensador|energía]]).'
+  en: '$V$ is squared: $3^2 = 9$. The charge triples and, besides, each coulomb is raised three times
+    as much ([[energia-de-un-condensador|energy]]).'

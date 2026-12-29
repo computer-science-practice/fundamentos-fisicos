@@ -1,0 +1,62 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-de-un-condensador
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué energía guardan entre los dos?
+  en: How much energy do the two store altogether?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 20 V
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_1
+      valor: 2 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_2
+      valor: 6 µF
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 1,6 mJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Júntalos en uno solo.
+  en: Combine them into a single one.
+- es: $U = \frac{1}{2}\,C\,V^2$.
+  en: $U = \frac{1}{2}\,C\,V^2$.
+explicacion:
+  es: 'Equivalen a $2\ \mu \text{F} + 6\ \mu \text{F} = 8\ \mu \text{F}$: $U = \frac{1}{2} \cdot 8 \cdot
+    10^{-6}\ \text{F} \cdot (20\ \text{V})^2 = 1{,}6\ \text{mJ}$ ([[energia-de-un-condensador|energía]]).'
+  en: 'They are equivalent to $2\ \mu \text{F} + 6\ \mu \text{F} = 8\ \mu \text{F}$: $U = \frac{1}{2}
+    \cdot 8 \cdot 10^{-6}\ \text{F} \cdot (20\ \text{V})^2 = 1{,}6\ \text{mJ}$ ([[energia-de-un-condensador|energy]]).'

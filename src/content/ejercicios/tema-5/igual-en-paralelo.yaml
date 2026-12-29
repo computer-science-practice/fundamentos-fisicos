@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué tienen igual dos condensadores distintos conectados en paralelo?
+  en: What do two different capacitors connected in parallel have in common?
+opciones:
+- texto:
+    es: La carga
+    en: The charge
+  porque:
+    es: Tiene más el de más capacidad.
+    en: The one with more capacitance has more.
+- texto:
+    es: La energía
+    en: The energy
+  porque:
+    es: Con la misma tensión, guarda más el mayor.
+    en: At the same voltage, the larger one stores more.
+- texto:
+    es: La tensión
+    en: The voltage
+  correcta: true
+  porque:
+    es: Están unidos a los mismos dos puntos.
+    en: They are joined to the same two points.
+- texto:
+    es: La capacidad
+    en: The capacitance
+  porque:
+    es: 'Son distintos: cada uno tiene la suya.'
+    en: 'They are different: each has its own.'
+pistas:
+- es: ¿A qué puntos está conectado cada uno?
+  en: Which points is each one connected to?
+explicacion:
+  es: '[[condensadores-en-paralelo|En paralelo]] comparten los dos extremos, y con ellos la tensión.'
+  en: '[[condensadores-en-paralelo|In parallel]] they share both ends, and so the voltage.'

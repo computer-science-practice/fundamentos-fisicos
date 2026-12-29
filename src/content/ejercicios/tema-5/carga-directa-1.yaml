@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- capacidad
+enunciado:
+  es: Un condensador de $47\ \text{nF}$ está conectado a $3{,}3\ \text{V}$. ¿Qué carga tiene?
+  en: A capacitor of $47\ \text{nF}$ is connected to $3{,}3\ \text{V}$. What charge does it have?
+respuesta: 155 nC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: La capacidad son los culombios que caben por cada voltio.
+  en: Capacitance is the coulombs that fit per volt.
+explicacion:
+  es: $Q = C\,V = 4{,}7 \cdot 10^{-8}\ \text{F} \cdot 3{,}3\ \text{V} = 155\ \text{nC}$ ([[capacidad|capacidad]]).
+  en: $Q = C\,V = 4{,}7 \cdot 10^{-8}\ \text{F} \cdot 3{,}3\ \text{V} = 155\ \text{nC}$ ([[capacidad|capacitance]]).

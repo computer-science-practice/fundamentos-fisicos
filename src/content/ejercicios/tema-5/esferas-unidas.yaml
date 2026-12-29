@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: Dos bolas metálicas cargadas, una grande y otra pequeña, se unen con un cable. ¿Cuándo deja de pasar
+    carga?
+  en: Two charged metal balls, one large and one small, are joined with a wire. When does charge stop
+    flowing?
+opciones:
+- texto:
+    es: Cuando la pequeña se queda sin carga
+    en: When the small one has no charge left
+  porque:
+    es: Las dos se quedan con parte.
+    en: Both keep part of it.
+- texto:
+    es: Cuando tienen la misma carga
+    en: When they have the same charge
+  porque:
+    es: La grande se queda con más.
+    en: The large one keeps more.
+- texto:
+    es: Cuando el campo es igual junto a las dos
+    en: When the field is equal next to both
+  porque:
+    es: Junto a la pequeña es mayor.
+    en: It is larger next to the small one.
+- texto:
+    es: Cuando están al mismo potencial
+    en: When they are at the same potential
+  correcta: true
+  porque:
+    es: Unidas son un solo conductor.
+    en: Joined, they are a single conductor.
+pistas:
+- es: ¿Qué hace que una carga se mueva por un cable?
+  en: What makes a charge move along a wire?
+- es: Un conductor en equilibrio es todo él una equipotencial.
+  en: A conductor in equilibrium is all one equipotential.
+explicacion:
+  es: Mientras haya diferencia de potencial, la carga se mueve. En equilibrio, todo el [[conductor-en-equilibrio|conductor]]
+    está al mismo potencial.
+  en: While there is a potential difference, charge moves. In equilibrium, the whole [[conductor-en-equilibrio|conductor]]
+    is at the same potential.

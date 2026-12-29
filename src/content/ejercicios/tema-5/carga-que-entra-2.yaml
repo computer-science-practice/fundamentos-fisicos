@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-conectado-o-aislado
+- dielectrico
+enunciado:
+  es: Un condensador de aire de $150\ \text{pF}$ sigue **conectado** a $12\ \text{V}$ mientras se llena
+    con un dieléctrico de $ε_r = 3$. ¿Cuánta carga **más** le llega?
+  en: An air capacitor of $150\ \text{pF}$ stays **connected** to $12\ \text{V}$ while it is filled with
+    a dielectric with $ε_r = 3$. How much **extra** charge reaches it?
+respuesta: 3600 pC
+etiqueta:
+  es: $ΔQ =$
+  en: $ΔQ =$
+pistas:
+- es: Con la pila puesta, la tensión no cambia.
+  en: With the battery on, the voltage does not change.
+- es: Calcula la carga antes y después, y resta.
+  en: Work out the charge before and after, and subtract.
+explicacion:
+  es: 'Antes: $150\ \text{pF} \cdot 12\ \text{V} = 1800\ \text{pC}$. Después, con $3 \cdot 150\ \text{pF}
+    = 450\ \text{pF}$: $450\ \text{pF} \cdot 12\ \text{V} = 5400\ \text{pC}$. Entran $5400\ \text{pC}
+    - 1800\ \text{pC} = 3600\ \text{pC}$ ([[condensador-conectado-o-aislado|conectado]]).'
+  en: 'Before: $150\ \text{pF} \cdot 12\ \text{V} = 1800\ \text{pC}$. After, with $3 \cdot 150\ \text{pF}
+    = 450\ \text{pF}$: $450\ \text{pF} \cdot 12\ \text{V} = 5400\ \text{pC}$. $5400\ \text{pC} - 1800\
+    \text{pC} = 3600\ \text{pC}$ come in ([[condensador-conectado-o-aislado|connected]]).'

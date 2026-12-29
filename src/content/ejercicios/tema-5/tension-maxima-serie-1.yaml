@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- condensadores-en-serie
+- dielectrico
+enunciado:
+  es: Un condensador de $2\ \mu \text{F}$ y otro de $8\ \mu \text{F}$ aguantan $50\ \text{V}$ cada uno.
+    Se ponen en serie, descargados. ¿Qué tensión máxima se puede dar al conjunto?
+  en: A $2\ \mu \text{F}$ capacitor and a $8\ \mu \text{F}$ one withstand $50\ \text{V}$ each. They are
+    placed in series, uncharged. What is the largest voltage that can be given to the pair?
+respuesta: 62,5 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: ¿Cuál de los dos llega antes a su límite?
+  en: Which of the two reaches its limit first?
+- es: 'Los dos tienen la misma carga: la del pequeño cuando está en su límite.'
+  en: 'Both have the same charge: that of the small one when it is at its limit.'
+explicacion:
+  es: 'Con la misma carga, el más pequeño tiene más tensión y llega antes: $Q = 2\ \mu \text{F} \cdot
+    50\ \text{V} = 100\ \mu \text{C}$. El otro tiene entonces $\dfrac{100\ \mu \text{C}}{8\ \mu \text{F}}
+    = 12{,}5\ \text{V}$. En total, $50\ \text{V} + 12{,}5\ \text{V} = 62{,}5\ \text{V}$, y no $100\ \text{V}$
+    ([[condensadores-en-serie|en serie]]).'
+  en: 'With the same charge, the smaller one has more voltage and gets there first: $Q = 2\ \mu \text{F}
+    \cdot 50\ \text{V} = 100\ \mu \text{C}$. The other then has $\dfrac{100\ \mu \text{C}}{8\ \mu \text{F}}
+    = 12{,}5\ \text{V}$. In total, $50\ \text{V} + 12{,}5\ \text{V} = 62{,}5\ \text{V}$, and not $100\
+    \text{V}$ ([[condensadores-en-serie|in series]]).'

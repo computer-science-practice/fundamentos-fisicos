@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: Se pone carga en una bola maciza de aluminio. ¿Dónde acaba?
+  en: Charge is placed on a solid aluminium ball. Where does it end up?
+opciones:
+- texto:
+    es: Toda en la superficie
+    en: All on the surface
+  correcta: true
+  porque:
+    es: Sus trozos se repelen y se alejan lo que pueden.
+    en: Its parts repel and move as far apart as they can.
+- texto:
+    es: Repartida por todo el volumen
+    en: Spread throughout the volume
+  porque:
+    es: Eso pasa en un aislante cargado por dentro.
+    en: That happens in an insulator charged inside.
+- texto:
+    es: Toda en el centro
+    en: All at the centre
+  porque:
+    es: 'Las cargas iguales se repelen: no se juntan.'
+    en: 'Equal charges repel: they do not gather.'
+- texto:
+    es: Donde se haya tocado la bola
+    en: Where the ball was touched
+  porque:
+    es: 'Es un conductor: la carga se mueve.'
+    en: 'It is a conductor: the charge moves.'
+pistas:
+- es: Dentro no puede haber campo. ¿Qué dice entonces la ley de Gauss?
+  en: There can be no field inside. What does Gauss's law say then?
+explicacion:
+  es: 'Sin campo dentro no hay carga encerrada: toda está en la [[conductor-en-equilibrio|superficie]].'
+  en: 'With no field inside there is no enclosed charge: it is all on the [[conductor-en-equilibrio|surface]].'

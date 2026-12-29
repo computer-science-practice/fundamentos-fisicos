@@ -1,0 +1,55 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- condensadores-en-serie
+enunciado:
+  es: ¿Qué capacidad tienen los dos juntos?
+  en: What is the capacitance of the two together?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 20 nF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 30 nF
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+respuesta: 12 nF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: 'Uno va detrás del otro: el total tiene que salir menor que el más pequeño.'
+  en: 'One comes after the other: the total must be smaller than the smallest one.'
+explicacion:
+  es: '[[condensadores-en-serie|En serie]]: $C = \dfrac{C_1 C_2}{C_1 + C_2} = \dfrac{20\ \text{nF} \cdot
+    30\ \text{nF}}{20\ \text{nF} + 30\ \text{nF}} = 12\ \text{nF}$.'
+  en: '[[condensadores-en-serie|In series]]: $C = \dfrac{C_1 C_2}{C_1 + C_2} = \dfrac{20\ \text{nF} \cdot
+    30\ \text{nF}}{20\ \text{nF} + 30\ \text{nF}} = 12\ \text{nF}$.'

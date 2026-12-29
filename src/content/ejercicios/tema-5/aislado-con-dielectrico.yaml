@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- condensador-conectado-o-aislado
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador cargado y desconectado se llena con un dieléctrico. ¿Qué pasa con su energía?
+  en: A charged, disconnected capacitor is filled with a dielectric. What happens to its energy?
+opciones:
+- texto:
+    es: Se hace cero
+    en: It becomes zero
+  porque:
+    es: Sigue teniendo carga y tensión.
+    en: It still has charge and voltage.
+- texto:
+    es: Sube, porque sube la capacidad
+    en: It rises, because the capacitance rises
+  porque:
+    es: Eso valdría con la tensión fija.
+    en: That would hold with the voltage fixed.
+- texto:
+    es: 'Baja: el campo tira de la lámina y hace trabajo'
+    en: 'It falls: the field pulls the sheet in and does work'
+  correcta: true
+  porque:
+    es: $U = Q^2/(2C)$, con $C$ mayor.
+    en: $U = Q^2/(2C)$, with a larger $C$.
+- texto:
+    es: No cambia, porque está desconectado
+    en: It does not change, because it is disconnected
+  porque:
+    es: Lo que no cambia es la carga.
+    en: What does not change is the charge.
+pistas:
+- es: Elige la fórmula de la energía que lleva lo que no cambia.
+  en: Choose the energy formula containing what does not change.
+- es: $U = \dfrac{Q^2}{2\ \text{C}}$.
+  en: $U = \dfrac{Q^2}{2\ \text{C}}$.
+explicacion:
+  es: Con $Q$ fija y $C$ mayor, $U = \dfrac{Q^2}{2\ \text{C}}$ baja. El campo atrae al dieléctrico hacia
+    dentro, y ese trabajo sale de la energía guardada ([[energia-de-un-condensador|energía]]).
+  en: With $Q$ fixed and a larger $C$, $U = \dfrac{Q^2}{2\ \text{C}}$ falls. The field pulls the dielectric
+    in, and that work comes from the stored energy ([[energia-de-un-condensador|energy]]).

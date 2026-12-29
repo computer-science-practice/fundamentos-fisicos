@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: ¿Qué energía guarda un condensador de $4{,}7\ \mu \text{F}$ cargado a $5\ \text{V}$?
+  en: How much energy does a $4{,}7\ \mu \text{F}$ capacitor charged to $5\ \text{V}$ store?
+respuesta: 58,8 µJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: No olvides el $\frac{1}{2}$ ni el cuadrado.
+  en: Do not forget the $\frac{1}{2}$ or the square.
+explicacion:
+  es: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 4{,}7 \cdot 10^{-6}\ \text{F} \cdot (5\ \text{V})^2
+    = 58{,}8\ \mu \text{J}$ ([[energia-de-un-condensador|energía]]).
+  en: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 4{,}7 \cdot 10^{-6}\ \text{F} \cdot (5\ \text{V})^2
+    = 58{,}8\ \mu \text{J}$ ([[energia-de-un-condensador|energy]]).

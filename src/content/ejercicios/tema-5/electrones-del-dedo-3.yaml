@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- capacidad
+- carga-elemental
+enunciado:
+  es: En un cruce de una pantalla táctil hay $2\ \text{pF}$. Al acercar el dedo, la capacidad baja un
+    $12\ \%$, con la tensión fija en $1{,}8\ \text{V}$. ¿Cuántos electrones menos hay en la cinta que
+    se mide? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: At a crossing of a touch screen there are $2\ \text{pF}$. When a finger comes near, the capacitance
+    falls by $12\ \%$, with the voltage fixed at $1{,}8\ \text{V}$. How many fewer electrons are there
+    on the strip being measured? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+respuesta: 2,7·10^6
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Calcula lo que baja la capacidad y, con ella, la carga.
+  en: Work out how much the capacitance falls and, with it, the charge.
+- es: Divide la carga entre la de un electrón.
+  en: Divide the charge by that of one electron.
+explicacion:
+  es: 'La capacidad baja $0{,}12 \cdot 2\ \text{pF} = 0{,}24\ \text{pF}$. Con la tensión fija, la carga
+    baja $2{,}4 \cdot 10^{-13}\ \text{F} \cdot 1{,}8\ \text{V} = 4{,}32 \cdot 10^{-13}\ \text{C}$. Son
+    $\dfrac{4{,}32 \cdot 10^{-13}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 2{,}7 \cdot 10^{6}$ electrones:
+    muchos, pero es una carga diminuta ([[capacidad|capacidad]]).'
+  en: 'The capacitance falls by $0{,}12 \cdot 2\ \text{pF} = 0{,}24\ \text{pF}$. With the voltage fixed,
+    the charge falls by $2{,}4 \cdot 10^{-13}\ \text{F} \cdot 1{,}8\ \text{V} = 4{,}32 \cdot 10^{-13}\
+    \text{C}$. That is $\dfrac{4{,}32 \cdot 10^{-13}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 2{,}7
+    \cdot 10^{6}$ electrons: a lot, but a tiny charge ([[capacidad|capacitance]]).'

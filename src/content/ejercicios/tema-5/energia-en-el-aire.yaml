@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: Justo antes de saltar una chispa, el campo en el aire llega a $3 \cdot 10^6\ \text{V}/\text{m}$.
+    ¿Cuánta energía hay en cada metro cúbico de ese campo? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+  en: Just before a spark jumps, the field in air reaches $3 \cdot 10^6\ \text{V}/\text{m}$. How much
+    energy is there in each cubic metre of that field? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+respuesta: 39,8 J/m³
+etiqueta:
+  es: $u =$
+  en: $u =$
+pistas:
+- es: 'La energía está en el campo: $u = \frac{1}{2} ε_0 E^2$.'
+  en: 'The energy is in the field: $u = \frac{1}{2} ε_0 E^2$.'
+- es: Eleva también el $10^6$ al cuadrado.
+  en: Square the $10^6$ too.
+explicacion:
+  es: '$u = \frac{1}{2} \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot (3 \cdot 10^6\ \text{V}/\text{m})^2
+    = 39{,}8\ \text{J}/\text{m}^3$. Es lo máximo que se puede guardar en aire: una pila pequeña tiene
+    miles de julios en unos centímetros cúbicos ([[energia-de-un-condensador|energía]]).'
+  en: '$u = \frac{1}{2} \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot (3 \cdot 10^6\ \text{V}/\text{m})^2
+    = 39{,}8\ \text{J}/\text{m}^3$. It is the most that can be stored in air: a small battery holds thousands
+    of joules in a few cubic centimetres ([[energia-de-un-condensador|energy]]).'

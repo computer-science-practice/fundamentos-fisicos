@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condensadores-en-serie
+enunciado:
+  es: Dos condensadores distintos, descargados, se conectan en serie a una pila. ¿Qué tienen igual?
+  en: Two different, uncharged capacitors are connected in series to a battery. What do they have in common?
+opciones:
+- texto:
+    es: El campo entre las armaduras
+    en: The field between the plates
+  porque:
+    es: Depende del área de cada uno.
+    en: It depends on the area of each.
+- texto:
+    es: La tensión
+    en: The voltage
+  porque:
+    es: El más pequeño se queda con más.
+    en: The smaller one takes more.
+- texto:
+    es: La carga
+    en: The charge
+  correcta: true
+  porque:
+    es: Lo que entra en la armadura de uno sale de la del otro.
+    en: What enters a plate of one leaves a plate of the other.
+- texto:
+    es: La energía
+    en: The energy
+  porque:
+    es: $Q^2/(2C)$ es mayor en el pequeño.
+    en: $Q^2/(2C)$ is larger in the small one.
+pistas:
+- es: Las dos armaduras de en medio solo están unidas entre sí.
+  en: The two plates in the middle are only joined to each other.
+explicacion:
+  es: 'Las armaduras de en medio empiezan sin carga: si una se queda con $-Q$, la otra tiene $+Q$ ([[condensadores-en-serie|en
+    serie]]).'
+  en: 'The middle plates start with no charge: if one takes $-Q$, the other has $+Q$ ([[condensadores-en-serie|in
+    series]]).'

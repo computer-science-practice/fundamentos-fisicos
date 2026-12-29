@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- condensador-de-placas
+- conductor-en-equilibrio
+enunciado:
+  es: Entre las placas de un condensador, separadas una distancia $d$, se mete una lámina de cobre de
+    grosor $d/3$ sin tocarlas. ¿Por cuánto se multiplica la capacidad?
+  en: Between the plates of a capacitor, a distance $d$ apart, a copper sheet of thickness $d/3$ is inserted
+    without touching them. By how much is the capacitance multiplied?
+respuesta:
+  valor: 3/2
+pistas:
+- es: 'Dentro del cobre no hay campo: ese trozo no suma tensión.'
+  en: 'There is no field inside the copper: that part adds no voltage.'
+- es: Es como si las placas estuvieran a $d - d/3$.
+  en: It is as if the plates were $d - d/3$ apart.
+explicacion:
+  es: La tensión solo se reparte en los huecos, que suman $\frac{2}{3} d$. La capacidad es $\dfrac{ε_0\
+    \text{S}}{2 d/3}$, es decir, $\frac{3}{2}$ de la de antes, da igual a qué altura esté la lámina ([[conductor-en-equilibrio|conductor
+    en equilibrio]]).
+  en: The voltage only falls across the gaps, which add up to $\frac{2}{3} d$. The capacitance is $\dfrac{ε_0\
+    \text{S}}{2 d/3}$, that is, $\frac{3}{2}$ of the previous one, whatever the height of the sheet ([[conductor-en-equilibrio|conductor
+    in equilibrium]]).

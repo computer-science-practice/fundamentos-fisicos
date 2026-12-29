@@ -1,0 +1,88 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué carga tiene cada condensador?
+  en: What charge does each capacitor have?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 10 µF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 14 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_3
+      valor: 16 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $Q_1$
+    en: $Q_1$
+  respuesta: 90 µC
+- nombre:
+    es: $Q_2$
+    en: $Q_2$
+  respuesta: 42 µC
+- nombre:
+    es: $Q_3$
+    en: $Q_3$
+  respuesta: 48 µC
+pistas:
+- es: 'Redúcelos a uno solo: su carga es la de $C_1$.'
+  en: 'Reduce them to a single one: its charge is that of $C_1$.'
+- es: Con ella, calcula la tensión del grupo en paralelo, que es la misma para $C_2$ y $C_3$.
+  en: With it, work out the voltage of the parallel group, which is the same for $C_2$ and $C_3$.
+explicacion:
+  es: 'En paralelo: $14\ \mu \text{F} + 16\ \mu \text{F} = 30\ \mu \text{F}$. En serie con $C_1$: $\dfrac{10\
+    \mu \text{F} \cdot 30\ \mu \text{F}}{10\ \mu \text{F} + 30\ \mu \text{F}} = 7{,}5\ \mu \text{F}$.
+    La carga es $Q_1 = 7{,}5\ \mu \text{F} \cdot 12\ \text{V} = 90\ \mu \text{C}$. El grupo tiene esa
+    misma carga y una tensión de $\dfrac{90\ \mu \text{C}}{30\ \mu \text{F}} = 3\ \text{V}$. Así, $Q_2
+    = 14\ \mu \text{F} \cdot 3\ \text{V} = 42\ \mu \text{C}$ y $Q_3 = 16\ \mu \text{F} \cdot 3\ \text{V}
+    = 48\ \mu \text{C}$, que suman $Q_1$ ([[condensadores-en-serie|serie]] y [[condensadores-en-paralelo|paralelo]]).'
+  en: 'In parallel: $14\ \mu \text{F} + 16\ \mu \text{F} = 30\ \mu \text{F}$. In series with $C_1$: $\dfrac{10\
+    \mu \text{F} \cdot 30\ \mu \text{F}}{10\ \mu \text{F} + 30\ \mu \text{F}} = 7{,}5\ \mu \text{F}$.
+    The charge is $Q_1 = 7{,}5\ \mu \text{F} \cdot 12\ \text{V} = 90\ \mu \text{C}$. The group has that
+    same charge and a voltage of $\dfrac{90\ \mu \text{C}}{30\ \mu \text{F}} = 3\ \text{V}$. So $Q_2 =
+    14\ \mu \text{F} \cdot 3\ \text{V} = 42\ \mu \text{C}$ and $Q_3 = 16\ \mu \text{F} \cdot 3\ \text{V}
+    = 48\ \mu \text{C}$, which add up to $Q_1$ ([[condensadores-en-serie|series]] and [[condensadores-en-paralelo|parallel]]).'

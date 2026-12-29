@@ -1,0 +1,93 @@
+tipo: test
+dificultad: media
+conceptos:
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Cómo están conectados?
+  en: How are they connected?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 2 µF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 3 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_3
+      valor: 5 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: Los tres en paralelo
+    en: All three in parallel
+  porque:
+    es: $C_1$ no está conectado directamente a los dos polos.
+    en: $C_1$ is not connected directly to both terminals.
+- texto:
+    es: $C_1$ y $C_2$ en serie, y $C_3$ en paralelo con ellos
+    en: $C_1$ and $C_2$ in series, and $C_3$ in parallel with them
+  porque:
+    es: Entre $C_1$ y $C_2$ hay un cable que se va a $C_3$.
+    en: Between $C_1$ and $C_2$ a wire branches off to $C_3$.
+- texto:
+    es: $C_2$ y $C_3$ en paralelo, y $C_1$ en serie con ellos
+    en: $C_2$ and $C_3$ in parallel, and $C_1$ in series with them
+  correcta: true
+  porque:
+    es: $C_2$ y $C_3$ comparten los dos extremos.
+    en: $C_2$ and $C_3$ share both ends.
+- texto:
+    es: Los tres en serie
+    en: All three in series
+  porque:
+    es: Después de $C_1$ hay dos caminos.
+    en: After $C_1$ there are two paths.
+pistas:
+- es: Busca dos que compartan sus dos extremos.
+  en: Look for two that share both ends.
+- es: 'Sigue el cable desde la pila: ¿dónde se divide?'
+  en: 'Follow the wire from the battery: where does it split?'
+explicacion:
+  es: 'Los dos extremos de $C_2$ y $C_3$ son los mismos: [[condensadores-en-paralelo|en paralelo]]. A
+    ese grupo se llega solo a través de $C_1$: [[condensadores-en-serie|en serie]].'
+  en: 'Both ends of $C_2$ and $C_3$ are the same: [[condensadores-en-paralelo|in parallel]]. That group
+    is reached only through $C_1$: [[condensadores-en-serie|in series]].'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- energia-de-un-condensador
+- condensadores-en-serie
+enunciado:
+  es: Uno de $1\ \mu \text{F}$ y otro de $100\ \mu \text{F}$, descargados, se ponen en serie con una pila.
+    ¿Cuál guarda más energía?
+  en: One of $1\ \mu \text{F}$ and one of $100\ \mu \text{F}$, uncharged, are placed in series with a
+    battery. Which stores more energy?
+opciones:
+- texto:
+    es: El de $100\ \mu \text{F}$, 100 veces más
+    en: The $100\ \mu \text{F}$ one, 100 times more
+  porque:
+    es: Sería así en paralelo.
+    en: It would be so in parallel.
+- texto:
+    es: El de $1\ \mu \text{F}$, 10 000 veces más
+    en: The $1\ \mu \text{F}$ one, 10 000 times more
+  porque:
+    es: La capacidad no va al cuadrado.
+    en: The capacitance is not squared.
+- texto:
+    es: El de $1\ \mu \text{F}$, 100 veces más
+    en: The $1\ \mu \text{F}$ one, 100 times more
+  correcta: true
+  porque:
+    es: Con la misma carga, $U = Q^2/(2C)$.
+    en: With the same charge, $U = Q^2/(2C)$.
+- texto:
+    es: Los dos igual
+    en: Both the same
+  porque:
+    es: Lo que tienen igual es la carga.
+    en: What they have in common is the charge.
+pistas:
+- es: ¿Qué tienen igual en serie?
+  en: What do they have in common in series?
+- es: Usa la fórmula de la energía con $Q$ y $C$.
+  en: Use the energy formula with $Q$ and $C$.
+explicacion:
+  es: Tienen la misma carga, y $U = \dfrac{Q^2}{2\ \text{C}}$ es mayor en el de menos capacidad, que se
+    queda con casi toda la tensión ([[energia-de-un-condensador|energía]]).
+  en: They have the same charge, and $U = \dfrac{Q^2}{2\ \text{C}}$ is larger in the one with less capacitance,
+    which takes almost all the voltage ([[energia-de-un-condensador|energy]]).

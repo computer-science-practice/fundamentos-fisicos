@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- dielectrico
+enunciado:
+  es: Un condensador con aire tiene $12\ \text{pF}$. ¿Cuánto tiene si se llena el hueco con papel ($ε_r
+    = 3$)?
+  en: A capacitor with air has $12\ \text{pF}$. What does it have if the gap is filled with paper ($ε_r
+    = 3$)?
+respuesta: 36 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: $ε_r$ es cuántas veces se multiplica.
+  en: $ε_r$ is how many times it is multiplied.
+explicacion:
+  es: $C = 3 \cdot 12\ \text{pF} = 36\ \text{pF}$ ([[dielectrico|dieléctrico]]).
+  en: $C = 3 \cdot 12\ \text{pF} = 36\ \text{pF}$ ([[dielectrico|dielectric]]).

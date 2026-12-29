@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capacidad
+enunciado:
+  es: ¿Qué es un faradio?
+  en: What is a farad?
+opciones:
+- texto:
+    es: Un julio por culombio
+    en: One joule per coulomb
+  porque:
+    es: Eso es un voltio.
+    en: That is a volt.
+- texto:
+    es: Un voltio por culombio
+    en: One volt per coulomb
+  porque:
+    es: Está al revés.
+    en: It is the other way round.
+- texto:
+    es: Un culombio por voltio
+    en: One coulomb per volt
+  correcta: true
+  porque:
+    es: Es la carga que cabe por cada voltio.
+    en: It is the charge that fits per volt.
+- texto:
+    es: Un voltio por metro
+    en: One volt per metre
+  porque:
+    es: Es la unidad del campo.
+    en: That is the unit of the field.
+pistas:
+- es: $C = Q/V$.
+  en: $C = Q/V$.
+explicacion:
+  es: De $C = Q/V$ sale $1\ \text{F} = 1\ \text{C}/\text{V}$ ([[capacidad|capacidad]]).
+  en: $C = Q/V$ gives $1\ \text{F} = 1\ \text{C}/\text{V}$ ([[capacidad|capacitance]]).

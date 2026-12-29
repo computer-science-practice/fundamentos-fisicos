@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: La superficie de una esfera de cobre está a $200\ \text{V}$. ¿A qué potencial está su centro?
+  en: The surface of a copper sphere is at $200\ \text{V}$. What is the potential at its centre?
+respuesta: 200 V
+pistas:
+- es: Dentro no hay campo. ¿Cambia el potencial por el camino?
+  en: There is no field inside. Does the potential change along the way?
+explicacion:
+  es: 'Sin campo el potencial no cambia: también $200\ \text{V}$. Lo que vale cero es el campo ([[conductor-en-equilibrio|conductor
+    en equilibrio]]).'
+  en: 'With no field the potential does not change: also $200\ \text{V}$. What is zero is the field ([[conductor-en-equilibrio|conductor
+    in equilibrium]]).'

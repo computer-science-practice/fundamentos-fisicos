@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- dielectrico
+- capacidad
+enunciado:
+  es: El plástico de un condensador de $22\ \mu \text{F}$ tiene un grosor de $5\ \mu \text{m}$ y se perfora
+    con un campo de $1{,}5 \cdot 10^{7}\ \text{V}/\text{m}$. ¿Qué carga máxima admite?
+  en: The plastic of a $22\ \mu \text{F}$ capacitor is $5\ \mu \text{m}$ thick and is pierced by a field
+    of $1{,}5 \cdot 10^{7}\ \text{V}/\text{m}$. What is the largest charge it can take?
+respuesta: 1,65 mC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: Calcula primero la tensión que da ese campo.
+  en: First work out the voltage that gives that field.
+- es: $V = E\,d$ y $Q = C\,V$.
+  en: $V = E\,d$ and $Q = C\,V$.
+explicacion:
+  es: La tensión máxima es $V = E\,d = 1{,}5 \cdot 10^{7}\ \text{V}/\text{m} \cdot 5 \cdot 10^{-6}\ \text{m}
+    = 75\ \text{V}$. Con ella, $Q = 2{,}2 \cdot 10^{-5}\ \text{F} \cdot 75\ \text{V} = 1{,}65\ \text{mC}$
+    ([[dielectrico|ruptura]]).
+  en: The largest voltage is $V = E\,d = 1{,}5 \cdot 10^{7}\ \text{V}/\text{m} \cdot 5 \cdot 10^{-6}\
+    \text{m} = 75\ \text{V}$. With it, $Q = 2{,}2 \cdot 10^{-5}\ \text{F} \cdot 75\ \text{V} = 1{,}65\
+    \text{mC}$ ([[dielectrico|breakdown]]).

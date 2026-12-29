@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: ¿Por qué los pararrayos acaban en punta?
+  en: Why do lightning rods end in a point?
+opciones:
+- texto:
+    es: La punta aísla el edificio
+    en: The point insulates the building
+  porque:
+    es: Es un conductor, y lleva la carga al suelo.
+    en: It is a conductor, and it takes the charge to the ground.
+- texto:
+    es: En las puntas la carga se junta y el campo es mayor
+    en: At points the charge gathers and the field is larger
+  correcta: true
+  porque:
+    es: Ahí es donde antes salta la chispa.
+    en: That is where the spark jumps first.
+- texto:
+    es: En las puntas no hay carga
+    en: There is no charge at points
+  porque:
+    es: Es donde más junta está.
+    en: It is where it is most concentrated.
+- texto:
+    es: La punta tiene más potencial que el resto
+    en: The point has a higher potential than the rest
+  porque:
+    es: Todo el conductor está al mismo.
+    en: The whole conductor is at the same one.
+pistas:
+- es: ¿Cómo se reparte la carga en un conductor que no es una esfera?
+  en: How is the charge spread on a conductor that is not a sphere?
+explicacion:
+  es: En las [[conductor-en-equilibrio|zonas picudas]] hay más carga por metro cuadrado, y $E = σ/ε_0$
+    es mayor.
+  en: At [[conductor-en-equilibrio|pointed parts]] there is more charge per square metre, and $E = σ/ε_0$
+    is larger.

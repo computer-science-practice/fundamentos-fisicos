@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- capacidad
+enunciado:
+  es: ¿Verdadero o falso? Al duplicar la tensión de un condensador, se duplica su capacidad.
+  en: True or false? On doubling the voltage of a capacitor, its capacitance doubles.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De qué depende la capacidad?
+  en: What does capacitance depend on?
+explicacion:
+  es: Se duplica la **carga**. La [[capacidad|capacidad]] solo depende de la forma y del aislante.
+  en: The **charge** doubles. The [[capacidad|capacitance]] only depends on the shape and the insulator.

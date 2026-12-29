@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-conectado-o-aislado
+- dielectrico
+enunciado:
+  es: Un condensador de aire de $20\ \text{pF}$ sigue **conectado** a $5\ \text{V}$ mientras se llena
+    con un dieléctrico de $ε_r = 4$. ¿Cuánta carga **más** le llega?
+  en: An air capacitor of $20\ \text{pF}$ stays **connected** to $5\ \text{V}$ while it is filled with
+    a dielectric with $ε_r = 4$. How much **extra** charge reaches it?
+respuesta: 300 pC
+etiqueta:
+  es: $ΔQ =$
+  en: $ΔQ =$
+pistas:
+- es: Con la pila puesta, la tensión no cambia.
+  en: With the battery on, the voltage does not change.
+- es: Calcula la carga antes y después, y resta.
+  en: Work out the charge before and after, and subtract.
+explicacion:
+  es: 'Antes: $20\ \text{pF} \cdot 5\ \text{V} = 100\ \text{pC}$. Después, con $4 \cdot 20\ \text{pF}
+    = 80\ \text{pF}$: $80\ \text{pF} \cdot 5\ \text{V} = 400\ \text{pC}$. Entran $400\ \text{pC} - 100\
+    \text{pC} = 300\ \text{pC}$ ([[condensador-conectado-o-aislado|conectado]]).'
+  en: 'Before: $20\ \text{pF} \cdot 5\ \text{V} = 100\ \text{pC}$. After, with $4 \cdot 20\ \text{pF}
+    = 80\ \text{pF}$: $80\ \text{pF} \cdot 5\ \text{V} = 400\ \text{pC}$. $400\ \text{pC} - 100\ \text{pC}
+    = 300\ \text{pC}$ come in ([[condensador-conectado-o-aislado|connected]]).'

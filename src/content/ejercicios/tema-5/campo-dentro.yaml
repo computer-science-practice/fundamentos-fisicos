@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: ¿Cuánto vale el campo dentro de un trozo de cobre con las cargas ya quietas?
+  en: What is the field inside a piece of copper once its charges are at rest?
+opciones:
+- texto:
+    es: El máximo posible
+    en: The largest possible
+  porque:
+    es: 'Es al revés: no queda nada.'
+    en: 'It is the opposite: none is left.'
+- texto:
+    es: Depende de la carga que tenga
+    en: It depends on the charge it has
+  porque:
+    es: Esa carga cambia el campo de fuera.
+    en: That charge changes the field outside.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Si hubiera campo, los electrones libres se moverían.
+    en: If there were a field, the free electrons would move.
+- texto:
+    es: Lo mismo que fuera
+    en: The same as outside
+  porque:
+    es: Los electrones se colocan hasta anularlo dentro.
+    en: The electrons arrange themselves until it is cancelled inside.
+pistas:
+- es: ¿Qué harían los electrones libres si hubiera campo?
+  en: What would the free electrons do if there were a field?
+explicacion:
+  es: En equilibrio no se mueve ninguna carga, así que [[conductor-en-equilibrio|dentro no hay campo]].
+  en: In equilibrium no charge moves, so [[conductor-en-equilibrio|there is no field inside]].

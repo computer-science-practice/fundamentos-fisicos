@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: ¿Por qué la energía de un condensador es $\frac{1}{2} Q V$ y no $Q V$?
+  en: Why is the energy of a capacitor $\frac{1}{2} Q V$ and not $Q V$?
+opciones:
+- texto:
+    es: Porque la carga de una armadura es $Q/2$
+    en: Because the charge on a plate is $Q/2$
+  porque:
+    es: Cada una tiene $Q$ entera.
+    en: Each has the whole $Q$.
+- texto:
+    es: Porque la tensión empieza en cero y sube poco a poco
+    en: Because the voltage starts at zero and rises gradually
+  correcta: true
+  porque:
+    es: De media, la carga sube $V/2$.
+    en: On average, the charge is raised by $V/2$.
+- texto:
+    es: Porque el dieléctrico se queda con la mitad
+    en: Because the dielectric takes half
+  porque:
+    es: También pasa en el vacío.
+    en: It also happens in a vacuum.
+- texto:
+    es: Porque solo una armadura guarda energía
+    en: Because only one plate stores energy
+  porque:
+    es: La energía está en el campo entre las dos.
+    en: The energy is in the field between both.
+pistas:
+- es: ¿Le cuesta lo mismo llegar a la primera carga que a la última?
+  en: Does the first charge find it as hard to arrive as the last one?
+- es: Con el condensador vacío, la tensión es cero.
+  en: With the capacitor empty, the voltage is zero.
+explicacion:
+  es: 'La primera carga no sube casi nada y la última sube $V$: de media, $V/2$ ([[energia-de-un-condensador|energía]]).'
+  en: 'The first charge is hardly raised at all and the last one is raised by $V$: on average, $V/2$ ([[energia-de-un-condensador|energy]]).'

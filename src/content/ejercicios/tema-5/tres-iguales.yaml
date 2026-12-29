@@ -1,0 +1,49 @@
+tipo: test
+dificultad: media
+conceptos:
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: Hay tres condensadores de $6\ \mu \text{F}$ y se usan los tres. ¿Qué capacidad **no** se puede conseguir?
+  en: There are three $6\ \mu \text{F}$ capacitors and all three are used. Which capacitance **cannot**
+    be obtained?
+opciones:
+- texto:
+    es: Una de $12\ \mu \text{F}$
+    en: One of $12\ \mu \text{F}$
+  correcta: true
+  porque:
+    es: Harían falta solo dos en paralelo.
+    en: Only two in parallel would be needed.
+- texto:
+    es: Una de $2\ \mu \text{F}$
+    en: One of $2\ \mu \text{F}$
+  porque:
+    es: Los tres en serie.
+    en: All three in series.
+- texto:
+    es: Una de $4\ \mu \text{F}$
+    en: One of $4\ \mu \text{F}$
+  porque:
+    es: Dos en paralelo, y el otro en serie con ellos.
+    en: Two in parallel, and the other in series with them.
+- texto:
+    es: Una de $9\ \mu \text{F}$
+    en: One of $9\ \mu \text{F}$
+  porque:
+    es: Dos en serie, y el otro en paralelo con ellos.
+    en: Two in series, and the other in parallel with them.
+pistas:
+- es: Hay cuatro formas de juntarlos.
+  en: There are four ways of combining them.
+- es: Los tres en serie, los tres en paralelo, dos en serie y dos en paralelo.
+  en: All three in series, all three in parallel, two in series and two in parallel.
+explicacion:
+  es: Salen $2\ \mu \text{F}$, $4\ \mu \text{F}$, $9\ \mu \text{F}$ y $18\ \mu \text{F}$; por ejemplo,
+    $\dfrac{12\ \mu \text{F} \cdot 6\ \mu \text{F}}{12\ \mu \text{F} + 6\ \mu \text{F}} = 4\ \mu \text{F}$
+    y $3\ \mu \text{F} + 6\ \mu \text{F} = 9\ \mu \text{F}$ ([[condensadores-en-serie|en serie]] y [[condensadores-en-paralelo|en
+    paralelo]]).
+  en: They give $2\ \mu \text{F}$, $4\ \mu \text{F}$, $9\ \mu \text{F}$ and $18\ \mu \text{F}$; for example,
+    $\dfrac{12\ \mu \text{F} \cdot 6\ \mu \text{F}}{12\ \mu \text{F} + 6\ \mu \text{F}} = 4\ \mu \text{F}$
+    and $3\ \mu \text{F} + 6\ \mu \text{F} = 9\ \mu \text{F}$ ([[condensadores-en-serie|in series]] and
+    [[condensadores-en-paralelo|in parallel]]).

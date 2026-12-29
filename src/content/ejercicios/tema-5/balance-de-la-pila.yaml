@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- condensador-conectado-o-aislado
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador con $1\ \text{mJ}$ sigue conectado a la pila mientras se llena con un dieléctrico
+    de $ε_r = 3$. ¿Cuánta energía da la pila en ese rato?
+  en: A capacitor with $1\ \text{mJ}$ stays connected to the battery while it is filled with a dielectric
+    with $ε_r = 3$. How much energy does the battery give meanwhile?
+respuesta: 4 mJ
+pistas:
+- es: 'La pila da $V$ julios por cada culombio que entra: $W = V\,ΔQ$, sin el $\frac{1}{2}$.'
+  en: 'The battery gives $V$ joules per coulomb coming in: $W = V\,ΔQ$, without the $\frac{1}{2}$.'
+- es: Al principio, $Q\,V = 2\ \text{mJ}$. ¿Cuánta carga más entra?
+  en: At the start, $Q\,V = 2\ \text{mJ}$. How much more charge comes in?
+explicacion:
+  es: 'Al principio $\frac{1}{2} Q V = 1\ \text{mJ}$, así que $Q V = 2\ \text{mJ}$. La carga pasa a $3
+    Q$: entran $2 Q$, y la pila da $2 Q V = 4\ \text{mJ}$. El condensador solo gana $3\ \text{mJ} - 1\
+    \text{mJ} = 2\ \text{mJ}$; los otros $2\ \text{mJ}$ son el trabajo de meter el dieléctrico, del que
+    tira el campo ([[condensador-conectado-o-aislado|conectado]]).'
+  en: 'At the start $\frac{1}{2} Q V = 1\ \text{mJ}$, so $Q V = 2\ \text{mJ}$. The charge becomes $3 Q$:
+    $2 Q$ come in, and the battery gives $2 Q V = 4\ \text{mJ}$. The capacitor only gains $3\ \text{mJ}
+    - 1\ \text{mJ} = 2\ \text{mJ}$; the other $2\ \text{mJ}$ are the work of pulling the dielectric in,
+    done by the field ([[condensador-conectado-o-aislado|connected]]).'

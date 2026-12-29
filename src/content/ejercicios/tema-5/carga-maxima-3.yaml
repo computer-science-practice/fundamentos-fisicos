@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- dielectrico
+- capacidad
+enunciado:
+  es: El plástico de un condensador de $0{,}1\ \mu \text{F}$ tiene un grosor de $10\ \mu \text{m}$ y se
+    perfora con un campo de $4 \cdot 10^{7}\ \text{V}/\text{m}$. ¿Qué carga máxima admite?
+  en: The plastic of a $0{,}1\ \mu \text{F}$ capacitor is $10\ \mu \text{m}$ thick and is pierced by a
+    field of $4 \cdot 10^{7}\ \text{V}/\text{m}$. What is the largest charge it can take?
+respuesta: 40 µC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: Calcula primero la tensión que da ese campo.
+  en: First work out the voltage that gives that field.
+- es: $V = E\,d$ y $Q = C\,V$.
+  en: $V = E\,d$ and $Q = C\,V$.
+explicacion:
+  es: La tensión máxima es $V = E\,d = 4 \cdot 10^{7}\ \text{V}/\text{m} \cdot 10^{-5}\ \text{m} = 400\
+    \text{V}$. Con ella, $Q = 10^{-7}\ \text{F} \cdot 400\ \text{V} = 40\ \mu \text{C}$ ([[dielectrico|ruptura]]).
+  en: The largest voltage is $V = E\,d = 4 \cdot 10^{7}\ \text{V}/\text{m} \cdot 10^{-5}\ \text{m} = 400\
+    \text{V}$. With it, $Q = 10^{-7}\ \text{F} \cdot 400\ \text{V} = 40\ \mu \text{C}$ ([[dielectrico|breakdown]]).

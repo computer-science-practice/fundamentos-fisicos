@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: Dos esferas metálicas, una con el triple de radio que la otra, están unidas por un cable largo.
+    ¿Cómo es el campo junto a la pequeña, comparado con el que hay junto a la grande?
+  en: Two metal spheres, one with three times the radius of the other, are joined by a long wire. What
+    is the field next to the small one like, compared with that next to the large one?
+opciones:
+- texto:
+    es: El triple
+    en: Three times as large
+  correcta: true
+  porque:
+    es: $E = V/R$, con la misma $V$.
+    en: $E = V/R$, with the same $V$.
+- texto:
+    es: Nueve veces mayor
+    en: Nine times as large
+  porque:
+    es: Sería así con la misma carga en las dos.
+    en: It would be so with the same charge on both.
+- texto:
+    es: Un tercio
+    en: One third
+  porque:
+    es: La pequeña tiene menos carga, pero mucha menos superficie.
+    en: The small one has less charge, but much less surface.
+- texto:
+    es: Igual
+    en: The same
+  porque:
+    es: Lo que es igual es el potencial.
+    en: What is equal is the potential.
+pistas:
+- es: Las dos están al mismo potencial.
+  en: Both are at the same potential.
+- es: '$V = K\,Q/R$ y $E = K\,Q/R^2$: ¿cuánto vale $E/V$?'
+  en: '$V = K\,Q/R$ and $E = K\,Q/R^2$: what is $E/V$?'
+explicacion:
+  es: '$E = \dfrac{K Q}{R^2} = \dfrac{V}{R}$: con el mismo potencial, a menos radio, más campo. Es la
+    razón de que en las [[conductor-en-equilibrio|puntas]] haya más campo.'
+  en: '$E = \dfrac{K Q}{R^2} = \dfrac{V}{R}$: at the same potential, the smaller the radius, the larger
+    the field. It is the reason why there is more field at [[conductor-en-equilibrio|points]].'

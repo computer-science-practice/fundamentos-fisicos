@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-de-un-condensador
+- conservacion-de-la-carga
+- condensadores-en-paralelo
+enunciado:
+  es: Un condensador de $5\ \mu \text{F}$ cargado a $20\ \text{V}$ se desconecta de la pila y se une,
+    borne con borne, a otro de $15\ \mu \text{F}$ descargado. ¿Cuánta energía se pierde?
+  en: A $5\ \mu \text{F}$ capacitor charged to $20\ \text{V}$ is disconnected from the battery and joined,
+    terminal to terminal, to another one of $15\ \mu \text{F}$ with no charge. How much energy is lost?
+respuesta: 750 µJ
+etiqueta:
+  es: $ΔU =$
+  en: $ΔU =$
+pistas:
+- es: La carga total no cambia, y al final los dos tienen la misma tensión.
+  en: The total charge does not change, and at the end both have the same voltage.
+- es: Calcula la tensión final con $Q/(C_1 + C_2)$ y compara las energías.
+  en: Work out the final voltage with $Q/(C_1 + C_2)$ and compare the energies.
+explicacion:
+  es: La carga es $5\ \mu \text{F} \cdot 20\ \text{V} = 100\ \mu \text{C}$. Al repartirse, $V' = \dfrac{100\
+    \mu \text{C}}{5\ \mu \text{F} + 15\ \mu \text{F}} = 5\ \text{V}$. Antes había $\frac{1}{2} \cdot 5\
+    \mu \text{F} \cdot (20\ \text{V})^2 = 1000\ \mu \text{J}$; después, $\frac{1}{2} \cdot 20\ \mu \text{F}
+    \cdot (5\ \text{V})^2 = 250\ \mu \text{J}$. Se pierden $750\ \mu \text{J}$, en calor y en la chispa
+    ([[energia-de-un-condensador|energía]]).
+  en: The charge is $5\ \mu \text{F} \cdot 20\ \text{V} = 100\ \mu \text{C}$. Once shared, $V' = \dfrac{100\
+    \mu \text{C}}{5\ \mu \text{F} + 15\ \mu \text{F}} = 5\ \text{V}$. Before there were $\frac{1}{2} \cdot
+    5\ \mu \text{F} \cdot (20\ \text{V})^2 = 1000\ \mu \text{J}$; after, $\frac{1}{2} \cdot 20\ \mu \text{F}
+    \cdot (5\ \text{V})^2 = 250\ \mu \text{J}$. $750\ \mu \text{J}$ are lost, as heat and in the spark
+    ([[energia-de-un-condensador|energy]]).

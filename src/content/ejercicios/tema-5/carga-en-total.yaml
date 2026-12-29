@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- capacidad
+- conservacion-de-la-carga
+enunciado:
+  es: Un condensador "tiene una carga de $30\ \mu \text{C}$". ¿Cuánta carga hay sumando sus dos armaduras?
+  en: A capacitor "has a charge of $30\ \mu \text{C}$". How much charge is there adding its two plates?
+opciones:
+- texto:
+    es: Son $30\ \mu \text{C}$
+    en: It is $30\ \mu \text{C}$
+  porque:
+    es: Esa es la de una sola armadura.
+    en: That is on just one plate.
+- texto:
+    es: Son $60\ \mu \text{C}$
+    en: It is $60\ \mu \text{C}$
+  porque:
+    es: Tienen signos contrarios.
+    en: They have opposite signs.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Una tiene $+30\ \mu \text{C}$ y la otra, $-30\ \mu \text{C}$.
+    en: One has $+30\ \mu \text{C}$ and the other, $-30\ \mu \text{C}$.
+- texto:
+    es: Son $15\ \mu \text{C}$
+    en: It is $15\ \mu \text{C}$
+  porque:
+    es: La carga no se reparte a medias.
+    en: The charge is not split in half.
+pistas:
+- es: ¿De dónde salen los electrones que llegan a la negativa?
+  en: Where do the electrons that reach the negative plate come from?
+- es: 'La carga no se crea: pasa de una armadura a la otra.'
+  en: 'Charge is not created: it goes from one plate to the other.'
+explicacion:
+  es: $30\ \mu \text{C} - 30\ \mu \text{C} = 0\ \mu \text{C}$. La pila solo pasa electrones de una [[capacidad|armadura]]
+    a la otra.
+  en: $30\ \mu \text{C} - 30\ \mu \text{C} = 0\ \mu \text{C}$. The battery only moves electrons from one
+    [[capacidad|plate]] to the other.

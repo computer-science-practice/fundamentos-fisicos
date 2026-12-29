@@ -1,0 +1,62 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-de-un-condensador
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué energía guardan entre los dos?
+  en: How much energy do the two store altogether?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_1
+      valor: 30 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_2
+      valor: 70 µF
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 5 mJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: Júntalos en uno solo.
+  en: Combine them into a single one.
+- es: $U = \frac{1}{2}\,C\,V^2$.
+  en: $U = \frac{1}{2}\,C\,V^2$.
+explicacion:
+  es: 'Equivalen a $30\ \mu \text{F} + 70\ \mu \text{F} = 100\ \mu \text{F}$: $U = \frac{1}{2} \cdot 10^{-4}\
+    \text{F} \cdot (10\ \text{V})^2 = 5\ \text{mJ}$ ([[energia-de-un-condensador|energía]]).'
+  en: 'They are equivalent to $30\ \mu \text{F} + 70\ \mu \text{F} = 100\ \mu \text{F}$: $U = \frac{1}{2}
+    \cdot 10^{-4}\ \text{F} \cdot (10\ \text{V})^2 = 5\ \text{mJ}$ ([[energia-de-un-condensador|energy]]).'

@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- capacidad
+enunciado:
+  es: Un condensador conectado a $4{,}5\ \text{V}$ tiene una carga de $90\ \mu \text{C}$. ¿Cuál es su
+    capacidad?
+  en: A capacitor connected to $4{,}5\ \text{V}$ has a charge of $90\ \mu \text{C}$. What is its capacitance?
+respuesta: 20 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: Culombios por voltio.
+  en: Coulombs per volt.
+explicacion:
+  es: $C = \dfrac{Q}{V} = \dfrac{90\ \mu \text{C}}{4{,}5\ \text{V}} = 20\ \mu \text{F}$ ([[capacidad|capacidad]]).
+  en: $C = \dfrac{Q}{V} = \dfrac{90\ \mu \text{C}}{4{,}5\ \text{V}} = 20\ \mu \text{F}$ ([[capacidad|capacitance]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-de-placas
+- dielectrico
+enunciado:
+  es: Se quiere un condensador de $100\ \text{pF}$ con placas de $10\ \text{cm}^2$ y un dieléctrico de
+    $ε_r = 5$. ¿Qué grosor tiene que tener? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+  en: We want a $100\ \text{pF}$ capacitor with plates of $10\ \text{cm}^2$ and a dielectric with $ε_r
+    = 5$. How thick must it be? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+respuesta: 0,443 mm
+etiqueta:
+  es: $d =$
+  en: $d =$
+pistas:
+- es: Despeja $d$ de $C = ε_r\,ε_0\,S/d$.
+  en: Solve $C = ε_r\,ε_0\,S/d$ for $d$.
+- es: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+  en: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+explicacion:
+  es: $d = \dfrac{ε_r\,ε_0\,S}{C} = \dfrac{5 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 0{,}001\
+    \text{m}^2}{10^{-10}\ \text{F}} = 0{,}443\ \text{mm}$ ([[condensador-de-placas|condensador de placas]]).
+  en: $d = \dfrac{ε_r\,ε_0\,S}{C} = \dfrac{5 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 0{,}001\
+    \text{m}^2}{10^{-10}\ \text{F}} = 0{,}443\ \text{mm}$ ([[condensador-de-placas|parallel-plate capacitor]]).

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condensador-conectado-o-aislado
+enunciado:
+  es: Se carga un condensador, se desconecta de la pila y se separan sus placas. ¿Qué es lo que no cambia?
+  en: A capacitor is charged, disconnected from the battery and its plates are moved apart. What does
+    not change?
+opciones:
+- texto:
+    es: La carga
+    en: The charge
+  correcta: true
+  porque:
+    es: No tiene por dónde irse.
+    en: It has nowhere to go.
+- texto:
+    es: La energía
+    en: The energy
+  porque:
+    es: $Q^2/(2C)$ sube al bajar $C$.
+    en: $Q^2/(2C)$ rises as $C$ falls.
+- texto:
+    es: La tensión
+    en: The voltage
+  porque:
+    es: 'Sin pila, nada la sujeta: aquí sube.'
+    en: 'With no battery, nothing holds it: here it rises.'
+- texto:
+    es: La capacidad
+    en: The capacitance
+  porque:
+    es: 'Depende de la distancia: baja.'
+    en: 'It depends on the distance: it falls.'
+pistas:
+- es: ¿Por dónde podrían salir los electrones?
+  en: Which way could the electrons leave?
+explicacion:
+  es: '[[condensador-conectado-o-aislado|Desconectado]], la carga se queda donde está.'
+  en: When [[condensador-conectado-o-aislado|disconnected]], the charge stays where it is.

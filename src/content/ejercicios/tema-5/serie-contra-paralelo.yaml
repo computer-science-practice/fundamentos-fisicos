@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- energia-de-un-condensador
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: Tres condensadores iguales se conectan a una pila, primero en serie y luego en paralelo. ¿Cuántas
+    veces más energía guardan en paralelo?
+  en: Three equal capacitors are connected to a battery, first in series and then in parallel. How many
+    times more energy do they store in parallel?
+respuesta:
+  valor: '9'
+pistas:
+- es: 'La tensión total es la misma: compara las capacidades.'
+  en: 'The total voltage is the same: compare the capacitances.'
+- es: En serie, $C/3$; en paralelo, $3\ \text{C}$.
+  en: In series, $C/3$; in parallel, $3\ \text{C}$.
+explicacion:
+  es: 'Con la misma tensión, la energía va con la capacidad total: $\dfrac{3\ \text{C}}{C/3} = 9$ ([[energia-de-un-condensador|energía]]).'
+  en: 'With the same voltage, the energy goes with the total capacitance: $\dfrac{3\ \text{C}}{C/3} =
+    9$ ([[energia-de-un-condensador|energy]]).'

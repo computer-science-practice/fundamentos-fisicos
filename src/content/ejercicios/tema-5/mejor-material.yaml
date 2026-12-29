@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dielectrico
+- energia-de-un-condensador
+enunciado:
+  es: Se comparan dos plásticos para guardar la máxima energía en el mismo volumen. El A tiene el doble
+    de $ε_r$ que el B; el B aguanta el doble de campo que el A. ¿Cuál es mejor?
+  en: Two plastics are compared for storing the most energy in the same volume. A has twice the $ε_r$
+    of B; B withstands twice the field of A. Which is better?
+opciones:
+- texto:
+    es: 'El B: guarda el doble'
+    en: 'B: it stores twice as much'
+  correcta: true
+  porque:
+    es: La energía va con $ε_r$, pero con el cuadrado del campo.
+    en: The energy goes with $ε_r$, but with the square of the field.
+- texto:
+    es: 'El A: guarda el doble'
+    en: 'A: it stores twice as much'
+  porque:
+    es: El campo cuenta más, porque va al cuadrado.
+    en: The field counts for more, because it is squared.
+- texto:
+    es: 'El B: guarda cuatro veces más'
+    en: 'B: it stores four times as much'
+  porque:
+    es: Falta contar que su $ε_r$ es la mitad.
+    en: That leaves out that its $ε_r$ is half.
+- texto:
+    es: Los dos igual
+    en: Both the same
+  porque:
+    es: 'El campo va al cuadrado: no se compensan.'
+    en: 'The field is squared: they do not cancel out.'
+pistas:
+- es: Pon $C = ε_r\,ε_0\,S/d$ y $V = E\,d$ en $\frac{1}{2}\,C\,V^2$.
+  en: Put $C = ε_r\,ε_0\,S/d$ and $V = E\,d$ into $\frac{1}{2}\,C\,V^2$.
+- es: Sale $U = \frac{1}{2}\,ε_r\,ε_0\,E^2 \cdot S\,d$, y $S\,d$ es el volumen.
+  en: The result is $U = \frac{1}{2}\,ε_r\,ε_0\,E^2 \cdot S\,d$, and $S\,d$ is the volume.
+explicacion:
+  es: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\ \text{S}}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$.
+    En el B, $ε_r$ es la mitad y $E^2$, cuatro veces mayor: $4/2 = 2$ ([[energia-de-un-condensador|energía]]).'
+  en: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\ \text{S}}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$.
+    In B, $ε_r$ is half and $E^2$, four times as large: $4/2 = 2$ ([[energia-de-un-condensador|energy]]).'

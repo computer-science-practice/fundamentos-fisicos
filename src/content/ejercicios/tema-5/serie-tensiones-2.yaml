@@ -1,0 +1,67 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- condensadores-en-serie
+- capacidad
+enunciado:
+  es: ¿Qué tensión tiene cada condensador?
+  en: What voltage does each capacitor have?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 2 nF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 7 nF
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $V_1$
+    en: $V_1$
+  respuesta: 7 V
+- nombre:
+    es: $V_2$
+    en: $V_2$
+  respuesta: 2 V
+pistas:
+- es: Calcula antes la capacidad total y, con ella, la carga.
+  en: First work out the total capacitance and, with it, the charge.
+- es: 'Los dos tienen esa misma carga: $V_1 = Q/C_1$.'
+  en: 'Both have that same charge: $V_1 = Q/C_1$.'
+explicacion:
+  es: $C = \dfrac{2\ \text{nF} \cdot 7\ \text{nF}}{2\ \text{nF} + 7\ \text{nF}} = 1{,}56\ \text{nF}$ y
+    $Q = 1{,}56\ \text{nF} \cdot 9\ \text{V} = 14\ \text{nC}$, la misma en los dos. $V_1 = \dfrac{14\
+    \text{nC}}{2\ \text{nF}} = 7\ \text{V}$ y $V_2 = \dfrac{14\ \text{nC}}{7\ \text{nF}} = 2\ \text{V}$.
+    Suman $9\ \text{V}$ ([[condensadores-en-serie|en serie]]).
+  en: $C = \dfrac{2\ \text{nF} \cdot 7\ \text{nF}}{2\ \text{nF} + 7\ \text{nF}} = 1{,}56\ \text{nF}$ and
+    $Q = 1{,}56\ \text{nF} \cdot 9\ \text{V} = 14\ \text{nC}$, the same in both. $V_1 = \dfrac{14\ \text{nC}}{2\
+    \text{nF}} = 7\ \text{V}$ and $V_2 = \dfrac{14\ \text{nC}}{7\ \text{nF}} = 2\ \text{V}$. They add
+    up to $9\ \text{V}$ ([[condensadores-en-serie|in series]]).

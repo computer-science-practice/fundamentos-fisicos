@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conservacion-de-la-carga
+- condensadores-en-paralelo
+enunciado:
+  es: 'Un condensador de $6\ \mu \text{F}$ y otro de $2\ \mu \text{F}$ se cargan a $12\ \text{V}$ cada
+    uno y se desconectan. Después se unen **al revés**: el borne positivo de cada uno con el negativo
+    del otro. ¿Qué tensión queda?'
+  en: 'A $6\ \mu \text{F}$ capacitor and a $2\ \mu \text{F}$ one are charged to $12\ \text{V}$ each and
+    disconnected. Then they are joined **the wrong way round**: the positive terminal of each with the
+    negative one of the other. What voltage is left?'
+respuesta: 6 V
+pistas:
+- es: 'Las cargas que se juntan tienen signos contrarios: se restan.'
+  en: 'The charges that meet have opposite signs: they are subtracted.'
+- es: Lo que queda se reparte entre $6\ \mu \text{F} + 2\ \mu \text{F}$.
+  en: What is left is shared between $6\ \mu \text{F} + 2\ \mu \text{F}$.
+explicacion:
+  es: 'Tenían $6\ \mu \text{F} \cdot 12\ \text{V} = 72\ \mu \text{C}$ y $2\ \mu \text{F} \cdot 12\ \text{V}
+    = 24\ \mu \text{C}$. En cada unión quedan $72\ \mu \text{C} - 24\ \mu \text{C} = 48\ \mu \text{C}$,
+    para $6\ \mu \text{F} + 2\ \mu \text{F} = 8\ \mu \text{F}$: $V = \dfrac{48\ \mu \text{C}}{8\ \mu \text{F}}
+    = 6\ \text{V}$ ([[conservacion-de-la-carga|conservación de la carga]]).'
+  en: 'They had $6\ \mu \text{F} \cdot 12\ \text{V} = 72\ \mu \text{C}$ and $2\ \mu \text{F} \cdot 12\
+    \text{V} = 24\ \mu \text{C}$. At each joint $72\ \mu \text{C} - 24\ \mu \text{C} = 48\ \mu \text{C}$
+    are left, for $6\ \mu \text{F} + 2\ \mu \text{F} = 8\ \mu \text{F}$: $V = \dfrac{48\ \mu \text{C}}{8\
+    \mu \text{F}} = 6\ \text{V}$ ([[conservacion-de-la-carga|conservation of charge]]).'

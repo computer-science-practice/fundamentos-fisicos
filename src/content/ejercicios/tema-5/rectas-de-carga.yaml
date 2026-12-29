@@ -1,0 +1,71 @@
+tipo: test
+dificultad: media
+conceptos:
+- capacidad
+enunciado:
+  es: Estas rectas dan la carga de dos condensadores según la tensión. ¿Cuál tiene más capacidad?
+  en: These lines give the charge of two capacitors against the voltage. Which has more capacitance?
+figura:
+  grafica:
+    descripcion:
+      es: Dos rectas que salen del origen. La A llega a 8 microculombios con 4 voltios; la B, a 4 microculombios
+        con 8 voltios
+      en: Two lines from the origin. Line A reaches 8 microcoulombs at 4 volts; line B, 4 microcoulombs
+        at 8 volts
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 9
+    curvas:
+    - f: 2*x
+      desde: 0
+      hasta: 4
+      etiqueta: A
+    - f: x/2
+      desde: 0
+      hasta: 8
+      etiqueta: B
+    ejes:
+    - V (V)
+    - Q (µC)
+    paso:
+    - 1
+    - 1
+opciones:
+- texto:
+    es: El B, con $2\ \mu \text{F}$
+    en: B, with $2\ \mu \text{F}$
+  porque:
+    es: El B tiene $0{,}5\ \mu \text{F}$.
+    en: B has $0{,}5\ \mu \text{F}$.
+- texto:
+    es: El A, con $2\ \mu \text{F}$
+    en: A, with $2\ \mu \text{F}$
+  correcta: true
+  porque:
+    es: $8\ \mu \text{C} / 4\ \text{V}$.
+    en: $8\ \mu \text{C} / 4\ \text{V}$.
+- texto:
+    es: Los dos igual
+    en: Both the same
+  porque:
+    es: Con la misma tensión, el A tiene más carga.
+    en: At the same voltage, A has more charge.
+- texto:
+    es: El A, con $32\ \mu \text{F}$
+    en: A, with $32\ \mu \text{F}$
+  porque:
+    es: Hay que dividir, no multiplicar.
+    en: Divide, do not multiply.
+pistas:
+- es: La capacidad es la carga por cada voltio.
+  en: Capacitance is the charge per volt.
+- es: ¿Qué es eso en la gráfica?
+  en: What is that on the graph?
+explicacion:
+  es: 'La [[capacidad|capacidad]] es la pendiente: $8\ \mu \text{C} / 4\ \text{V} = 2\ \mu \text{F}$ en
+    A y $4\ \mu \text{C} / 8\ \text{V} = 0{,}5\ \mu \text{F}$ en B.'
+  en: 'The [[capacidad|capacitance]] is the slope: $8\ \mu \text{C} / 4\ \text{V} = 2\ \mu \text{F}$ in
+    A and $4\ \mu \text{C} / 8\ \text{V} = 0{,}5\ \mu \text{F}$ in B.'

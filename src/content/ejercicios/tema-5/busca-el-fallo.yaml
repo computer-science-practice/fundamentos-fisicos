@@ -1,0 +1,53 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condensador-conectado-o-aislado
+- energia-de-un-condensador
+enunciado:
+  es: 'Un condensador de $4\ \mu \text{F}$ a $10\ \text{V}$ se **desconecta** y se acercan las placas
+    a la mitad de distancia. Alguien escribe: "(1) $C$ pasa a $8\ \mu \text{F}$. (2) $U = \frac{1}{2}
+    \cdot 8\ \mu \text{F} \cdot (10\ \text{V})^2 = 400\ \mu \text{J}$. (3) La energía se ha duplicado".
+    ¿Dónde está el primer fallo?'
+  en: 'A $4\ \mu \text{F}$ capacitor at $10\ \text{V}$ is **disconnected** and the plates are brought
+    to half the distance. Someone writes: "(1) $C$ becomes $8\ \mu \text{F}$. (2) $U = \frac{1}{2} \cdot
+    8\ \mu \text{F} \cdot (10\ \text{V})^2 = 400\ \mu \text{J}$. (3) The energy has doubled". Where is
+    the first mistake?'
+opciones:
+- texto:
+    es: 'En (3): se ha multiplicado por 4'
+    en: 'In (3): it has been multiplied by 4'
+  porque:
+    es: El error está antes.
+    en: The mistake comes earlier.
+- texto:
+    es: 'En (1): la capacidad baja a $2\ \mu \text{F}$'
+    en: 'In (1): the capacitance falls to $2\ \mu \text{F}$'
+  porque:
+    es: Al acercar las placas, la capacidad sube.
+    en: Moving the plates closer raises the capacitance.
+- texto:
+    es: 'En (2): la tensión ya no es de $10\ \text{V}$'
+    en: 'In (2): the voltage is no longer $10\ \text{V}$'
+  correcta: true
+  porque:
+    es: Con $Q$ fija y el doble de $C$, baja a $5\ \text{V}$.
+    en: With $Q$ fixed and twice the $C$, it falls to $5\ \text{V}$.
+- texto:
+    es: 'En (2): sobra el $\frac{1}{2}$'
+    en: 'In (2): the $\frac{1}{2}$ should not be there'
+  porque:
+    es: El $\frac{1}{2}$ está bien puesto.
+    en: The $\frac{1}{2}$ is right.
+pistas:
+- es: ¿Qué no cambia al estar desconectado?
+  en: What does not change when it is disconnected?
+- es: Calcula la carga y, con ella, la tensión nueva.
+  en: Work out the charge and, with it, the new voltage.
+explicacion:
+  es: La carga sigue siendo $4\ \mu \text{F} \cdot 10\ \text{V} = 40\ \mu \text{C}$, y la tensión pasa
+    a $\dfrac{40\ \mu \text{C}}{8\ \mu \text{F}} = 5\ \text{V}$. La energía es $\frac{1}{2} \cdot 8\ \mu
+    \text{F} \cdot (5\ \text{V})^2 = 100\ \mu \text{J}$, la mitad de los $200\ \mu \text{J}$ de antes
+    ([[condensador-conectado-o-aislado|desconectado]]).
+  en: The charge is still $4\ \mu \text{F} \cdot 10\ \text{V} = 40\ \mu \text{C}$, and the voltage becomes
+    $\dfrac{40\ \mu \text{C}}{8\ \mu \text{F}} = 5\ \text{V}$. The energy is $\frac{1}{2} \cdot 8\ \mu
+    \text{F} \cdot (5\ \text{V})^2 = 100\ \mu \text{J}$, half of the previous $200\ \mu \text{J}$ ([[condensador-conectado-o-aislado|disconnected]]).

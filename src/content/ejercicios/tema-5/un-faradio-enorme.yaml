@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-de-placas
+enunciado:
+  es: ¿Qué área harían falta para tener $1\ \text{F}$ con placas a $0{,}1\ \text{mm}$ y aire en medio?
+    ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+  en: What area would be needed to get $1\ \text{F}$ with plates $0{,}1\ \text{mm}$ apart and air between
+    them? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+respuesta: 1,13·10^7 m²
+etiqueta:
+  es: $S =$
+  en: $S =$
+pistas:
+- es: Despeja $S$ de $C = ε_0\,S/d$.
+  en: Solve $C = ε_0\,S/d$ for $S$.
+- es: Pasa la distancia a metros.
+  en: Convert the distance to metres.
+explicacion:
+  es: $S = \dfrac{C\,d}{ε_0} = \dfrac{1\ \text{F} \cdot 10^{-4}\ \text{m}}{8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}}
+    = 1{,}13 \cdot 10^7\ \text{m}^2$, unos 11 kilómetros cuadrados. Por eso lo normal son `µF` y menos
+    ([[condensador-de-placas|condensador de placas]]).
+  en: $S = \dfrac{C\,d}{ε_0} = \dfrac{1\ \text{F} \cdot 10^{-4}\ \text{m}}{8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}}
+    = 1{,}13 \cdot 10^7\ \text{m}^2$, about 11 square kilometres. That is why `µF` and less are the usual
+    values ([[condensador-de-placas|parallel-plate capacitor]]).

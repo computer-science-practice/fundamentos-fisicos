@@ -1,0 +1,33 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- dielectrico
+- condensadores-en-serie
+- condensador-de-placas
+enunciado:
+  es: 'Entre dos placas de $20\ \text{cm}^2$ hay dos láminas, una encima de otra, que llenan el hueco:
+    una de $0{,}1\ \text{mm}$ con $ε_r = 2$ y otra de $0{,}3\ \text{mm}$ con $ε_r = 6$. ¿Qué capacidad
+    tiene? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)'
+  en: 'Between two plates of $20\ \text{cm}^2$ there are two sheets, one on top of the other, that fill
+    the gap: one of $0{,}1\ \text{mm}$ with $ε_r = 2$ and another of $0{,}3\ \text{mm}$ with $ε_r = 6$.
+    What is its capacitance? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)'
+respuesta: 177 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: 'La separación entre las láminas es una equipotencial: imagina ahí una hoja de metal muy fina.'
+  en: 'The boundary between the sheets is an equipotential: imagine a very thin metal foil there.'
+- es: Son dos condensadores en serie.
+  en: They are two capacitors in series.
+explicacion:
+  es: 'Son dos condensadores [[condensadores-en-serie|en serie]]: $C_1 = \dfrac{2 \cdot 8{,}85 \cdot 10^{-12}\
+    \text{F}/\text{m} \cdot 0{,}002\ \text{m}^2}{10^{-4}\ \text{m}} = 354\ \text{pF}$ y $C_2 = \dfrac{6
+    \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 0{,}002\ \text{m}^2}{3 \cdot 10^{-4}\ \text{m}}
+    = 354\ \text{pF}$. En total, $C = \dfrac{354\ \text{pF} \cdot 354\ \text{pF}}{354\ \text{pF} + 354\
+    \text{pF}} = 177\ \text{pF}$ ([[dielectrico|dieléctrico]]).'
+  en: 'They are two capacitors [[condensadores-en-serie|in series]]: $C_1 = \dfrac{2 \cdot 8{,}85 \cdot
+    10^{-12}\ \text{F}/\text{m} \cdot 0{,}002\ \text{m}^2}{10^{-4}\ \text{m}} = 354\ \text{pF}$ and $C_2
+    = \dfrac{6 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 0{,}002\ \text{m}^2}{3 \cdot 10^{-4}\
+    \text{m}} = 354\ \text{pF}$. In total, $C = \dfrac{354\ \text{pF} \cdot 354\ \text{pF}}{354\ \text{pF}
+    + 354\ \text{pF}} = 177\ \text{pF}$ ([[dielectrico|dielectric]]).'

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condensador-conectado-o-aislado
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador cargado y desconectado tiene $2\ \text{mJ}$. Se separan las placas al triple de distancia.
+    ¿Qué energía tiene ahora y de dónde sale la diferencia?
+  en: A charged, disconnected capacitor has $2\ \text{mJ}$. The plates are moved to three times the distance.
+    What is its energy now and where does the difference come from?
+opciones:
+- texto:
+    es: $18\ \text{mJ}$; de quien separa las placas
+    en: $18\ \text{mJ}$; from whoever separates the plates
+  porque:
+    es: La capacidad está dividida entre 3, sin elevar.
+    en: The capacitance is divided by 3, not squared.
+- texto:
+    es: $6\ \text{mJ}$; de quien separa las placas
+    en: $6\ \text{mJ}$; from whoever separates the plates
+  correcta: true
+  porque:
+    es: 'Se atraen: separarlas cuesta trabajo.'
+    en: 'They attract: separating them takes work.'
+- texto:
+    es: $0{,}67\ \text{mJ}$; se pierde en calor
+    en: $0{,}67\ \text{mJ}$; it is lost as heat
+  porque:
+    es: '$Q$ no cambia y $C$ baja: la energía sube.'
+    en: '$Q$ does not change and $C$ falls: the energy rises.'
+- texto:
+    es: $6\ \text{mJ}$; de la pila
+    en: $6\ \text{mJ}$; from the battery
+  porque:
+    es: 'Está desconectada: no puede dar nada.'
+    en: 'It is disconnected: it cannot give anything.'
+pistas:
+- es: $U = \dfrac{Q^2}{2\ \text{C}}$, con $Q$ fija.
+  en: $U = \dfrac{Q^2}{2\ \text{C}}$, with $Q$ fixed.
+- es: 'Las placas tienen cargas contrarias: ¿qué hacen entre sí?'
+  en: 'The plates have opposite charges: what do they do to each other?'
+explicacion:
+  es: '$C$ se divide entre 3, y $U = \dfrac{Q^2}{2\ \text{C}}$ se multiplica por 3: $3 \cdot 2\ \text{mJ}
+    = 6\ \text{mJ}$. Los $4\ \text{mJ}$ de más los pone quien vence la atracción de las placas ([[condensador-conectado-o-aislado|desconectado]]).'
+  en: '$C$ is divided by 3, and $U = \dfrac{Q^2}{2\ \text{C}}$ is multiplied by 3: $3 \cdot 2\ \text{mJ}
+    = 6\ \text{mJ}$. The extra $4\ \text{mJ}$ come from whoever overcomes the attraction of the plates
+    ([[condensador-conectado-o-aislado|disconnected]]).'

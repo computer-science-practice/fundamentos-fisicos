@@ -1,0 +1,33 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- dielectrico
+- condensadores-en-serie
+- condensador-de-placas
+enunciado:
+  es: 'Entre dos placas de $5\ \text{cm}^2$ hay dos láminas, una encima de otra, que llenan el hueco:
+    una de $0{,}06\ \text{mm}$ con $ε_r = 3$ y otra de $0{,}05\ \text{mm}$ con $ε_r = 5$. ¿Qué capacidad
+    tiene? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)'
+  en: 'Between two plates of $5\ \text{cm}^2$ there are two sheets, one on top of the other, that fill
+    the gap: one of $0{,}06\ \text{mm}$ with $ε_r = 3$ and another of $0{,}05\ \text{mm}$ with $ε_r =
+    5$. What is its capacitance? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)'
+respuesta: 148 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: 'La separación entre las láminas es una equipotencial: imagina ahí una hoja de metal muy fina.'
+  en: 'The boundary between the sheets is an equipotential: imagine a very thin metal foil there.'
+- es: Son dos condensadores en serie.
+  en: They are two capacitors in series.
+explicacion:
+  es: 'Son dos condensadores [[condensadores-en-serie|en serie]]: $C_1 = \dfrac{3 \cdot 8{,}85 \cdot 10^{-12}\
+    \text{F}/\text{m} \cdot 5 \cdot 10^{-4}\ \text{m}^2}{6 \cdot 10^{-5}\ \text{m}} = 221\ \text{pF}$
+    y $C_2 = \dfrac{5 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 5 \cdot 10^{-4}\ \text{m}^2}{5
+    \cdot 10^{-5}\ \text{m}} = 443\ \text{pF}$. En total, $C = \dfrac{221\ \text{pF} \cdot 443\ \text{pF}}{221\
+    \text{pF} + 443\ \text{pF}} = 148\ \text{pF}$ ([[dielectrico|dieléctrico]]).'
+  en: 'They are two capacitors [[condensadores-en-serie|in series]]: $C_1 = \dfrac{3 \cdot 8{,}85 \cdot
+    10^{-12}\ \text{F}/\text{m} \cdot 5 \cdot 10^{-4}\ \text{m}^2}{6 \cdot 10^{-5}\ \text{m}} = 221\ \text{pF}$
+    and $C_2 = \dfrac{5 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot 5 \cdot 10^{-4}\ \text{m}^2}{5
+    \cdot 10^{-5}\ \text{m}} = 443\ \text{pF}$. In total, $C = \dfrac{221\ \text{pF} \cdot 443\ \text{pF}}{221\
+    \text{pF} + 443\ \text{pF}} = 148\ \text{pF}$ ([[dielectrico|dielectric]]).'

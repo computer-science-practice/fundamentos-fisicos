@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- condensadores-en-serie
+enunciado:
+  es: ¿Cuántos condensadores de $12\ \mu \text{F}$ hay que poner en serie para tener $1{,}5\ \mu \text{F}$?
+  en: How many $12\ \mu \text{F}$ capacitors must be placed in series to get $1{,}5\ \mu \text{F}$?
+respuesta:
+  valor: '8'
+pistas:
+- es: Con $n$ iguales, $\dfrac{1}{C} = n \cdot \dfrac{1}{C_1}$.
+  en: With $n$ equal ones, $\dfrac{1}{C} = n \cdot \dfrac{1}{C_1}$.
+- es: La capacidad se divide entre $n$.
+  en: The capacitance is divided by $n$.
+explicacion:
+  es: 'Con $n$ iguales [[condensadores-en-serie|en serie]] queda $C_1/n$: $12\ \mu \text{F} / 8 = 1{,}5\
+    \mu \text{F}$.'
+  en: 'With $n$ equal ones [[condensadores-en-serie|in series]] the result is $C_1/n$: $12\ \mu \text{F}
+    / 8 = 1{,}5\ \mu \text{F}$.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condensador-de-placas
+enunciado:
+  es: ¿Qué hay que hacer para que un condensador de placas tenga más capacidad?
+  en: What must be done for a parallel-plate capacitor to have more capacitance?
+opciones:
+- texto:
+    es: Hacerlas más pequeñas
+    en: Make them smaller
+  porque:
+    es: Con menos área cabe menos carga.
+    en: With less area, less charge fits.
+- texto:
+    es: Acercar las placas
+    en: Move the plates closer
+  correcta: true
+  porque:
+    es: $d$ está dividiendo.
+    en: $d$ is in the denominator.
+- texto:
+    es: Separar las placas
+    en: Move the plates apart
+  porque:
+    es: 'Así baja: $d$ está dividiendo.'
+    en: 'That lowers it: $d$ is in the denominator.'
+- texto:
+    es: Conectarlo a más tensión
+    en: Connect it to more voltage
+  porque:
+    es: Sube la carga, no la capacidad.
+    en: The charge rises, not the capacitance.
+pistas:
+- es: $C = ε_0\,S/d$.
+  en: $C = ε_0\,S/d$.
+explicacion:
+  es: Con $d$ más pequeña, $C = ε_0\,S/d$ es mayor ([[condensador-de-placas|condensador de placas]]).
+  en: With a smaller $d$, $C = ε_0\,S/d$ is larger ([[condensador-de-placas|parallel-plate capacitor]]).

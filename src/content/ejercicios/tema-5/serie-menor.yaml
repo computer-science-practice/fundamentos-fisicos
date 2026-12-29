@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condensadores-en-serie
+enunciado:
+  es: ¿Verdadero o falso? Dos condensadores en serie tienen, juntos, menos capacidad que cualquiera de
+    los dos.
+  en: True or false? Two capacitors in series have, together, less capacitance than either of them.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Prueba con dos iguales.
+  en: Try with two equal ones.
+explicacion:
+  es: Es como separar más las placas. Con dos iguales sale la mitad ([[condensadores-en-serie|en serie]]).
+  en: It is like moving the plates further apart. With two equal ones, the result is half ([[condensadores-en-serie|in
+    series]]).

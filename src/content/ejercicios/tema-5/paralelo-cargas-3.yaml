@@ -1,0 +1,67 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- condensadores-en-paralelo
+- capacidad
+enunciado:
+  es: ¿Qué carga tiene cada condensador?
+  en: What charge does each capacitor have?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_1
+      valor: 6 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_2
+      valor: 2 µF
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $Q_1$
+    en: $Q_1$
+  respuesta: 54 µC
+- nombre:
+    es: $Q_2$
+    en: $Q_2$
+  respuesta: 18 µC
+pistas:
+- es: ¿Qué tensión tiene cada uno?
+  en: What voltage does each one have?
+- es: $Q = C\,V$, con la tensión de la pila en los dos.
+  en: $Q = C\,V$, with the battery voltage in both.
+explicacion:
+  es: '[[condensadores-en-paralelo|En paralelo]], los dos están a $9\ \text{V}$: $Q_1 = 6\ \mu \text{F}
+    \cdot 9\ \text{V} = 54\ \mu \text{C}$ y $Q_2 = 2\ \mu \text{F} \cdot 9\ \text{V} = 18\ \mu \text{C}$.'
+  en: '[[condensadores-en-paralelo|In parallel]], both are at $9\ \text{V}$: $Q_1 = 6\ \mu \text{F} \cdot
+    9\ \text{V} = 54\ \mu \text{C}$ and $Q_2 = 2\ \mu \text{F} \cdot 9\ \text{V} = 18\ \mu \text{C}$.'

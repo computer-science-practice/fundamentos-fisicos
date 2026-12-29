@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- capacidad
+enunciado:
+  es: Un condensador de $220\ \mu \text{F}$ está conectado a $5\ \text{V}$. ¿Qué carga tiene?
+  en: A capacitor of $220\ \mu \text{F}$ is connected to $5\ \text{V}$. What charge does it have?
+respuesta: 1,1 mC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: La capacidad son los culombios que caben por cada voltio.
+  en: Capacitance is the coulombs that fit per volt.
+explicacion:
+  es: $Q = C\,V = 2{,}2 \cdot 10^{-4}\ \text{F} \cdot 5\ \text{V} = 1{,}1\ \text{mC}$ ([[capacidad|capacidad]]).
+  en: $Q = C\,V = 2{,}2 \cdot 10^{-4}\ \text{F} \cdot 5\ \text{V} = 1{,}1\ \text{mC}$ ([[capacidad|capacitance]]).

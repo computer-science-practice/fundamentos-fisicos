@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condensador-de-placas
+- energia-de-un-condensador
+enunciado:
+  es: El campo entre dos placas con cargas $+Q$ y $-Q$ es $E$. ¿Con qué fuerza se atraen?
+  en: The field between two plates with charges $+Q$ and $-Q$ is $E$. With what force do they attract?
+opciones:
+- texto:
+    es: Con $2 Q E$
+    en: With $2 Q E$
+  porque:
+    es: Las dos fuerzas son una pareja, no se suman.
+    en: The two forces are a pair, they do not add up.
+- texto:
+    es: Con $Q E/2$
+    en: With $Q E/2$
+  correcta: true
+  porque:
+    es: A cada placa la empuja solo el campo de la otra, que es $E/2$.
+    en: Each plate is only pushed by the field of the other, which is $E/2$.
+- texto:
+    es: Con $Q E$
+    en: With $Q E$
+  porque:
+    es: $E$ incluye el campo de la propia placa.
+    en: $E$ includes the field of the plate itself.
+- texto:
+    es: Con ninguna
+    en: With none
+  porque:
+    es: Tienen cargas contrarias.
+    en: They have opposite charges.
+pistas:
+- es: ¿Se empuja una placa a sí misma?
+  en: Does a plate push itself?
+- es: El campo de una sola lámina es $σ/(2 ε_0)$.
+  en: The field of a single sheet is $σ/(2 ε_0)$.
+explicacion:
+  es: '$E = σ/ε_0$ es la suma de los campos de las dos placas, $σ/(2 ε_0)$ cada una. Sobre una placa solo
+    actúa el de la otra: $F = Q\,\dfrac{E}{2}$. Con esa fuerza, separarlas $d$ cuesta $\frac{1}{2} Q E
+    d = \frac{1}{2} Q V$, que es su [[energia-de-un-condensador|energía]].'
+  en: '$E = σ/ε_0$ is the sum of the fields of the two plates, $σ/(2 ε_0)$ each. Only the other one acts
+    on a plate: $F = Q\,\dfrac{E}{2}$. With that force, separating them by $d$ takes $\frac{1}{2} Q E
+    d = \frac{1}{2} Q V$, which is their [[energia-de-un-condensador|energy]].'

@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- capacidad
+- potencial-de-una-carga-puntual
+enunciado:
+  es: 'Una esfera sola también tiene capacidad: la carga que admite por cada voltio de su superficie,
+    con el cero de potencial en el infinito. ¿Cuál es la de la Tierra, de $6370\ \text{km}$ de radio?
+    ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)'
+  en: 'A single sphere also has a capacitance: the charge it takes per volt on its surface, with the zero
+    of potential at infinity. What is that of the Earth, with a radius of $6370\ \text{km}$? ($K = 9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)'
+respuesta: 708 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: ¿A qué potencial está la superficie de una esfera con carga $Q$?
+  en: What is the potential on the surface of a sphere with charge $Q$?
+- es: $V = K\,\dfrac{Q}{R}$. Divide $Q$ entre $V$.
+  en: $V = K\,\dfrac{Q}{R}$. Divide $Q$ by $V$.
+explicacion:
+  es: $C = \dfrac{Q}{V} = \dfrac{Q}{K Q/R} = \dfrac{R}{K} = \dfrac{6{,}37 \cdot 10^6\ \text{m}}{9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2} = 7{,}08 \cdot 10^{-4}\ \text{F}$. Un condensador de unos
+    céntimos tiene más ([[capacidad|capacidad]]).
+  en: $C = \dfrac{Q}{V} = \dfrac{Q}{K Q/R} = \dfrac{R}{K} = \dfrac{6{,}37 \cdot 10^6\ \text{m}}{9 \cdot
+    10^9\ \text{N}\cdot \text{m}^2/\text{C}^2} = 7{,}08 \cdot 10^{-4}\ \text{F}$. A capacitor costing
+    a few cents has more ([[capacidad|capacitance]]).

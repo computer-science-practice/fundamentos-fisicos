@@ -1,0 +1,59 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué capacidad tienen los dos juntos?
+  en: What is the capacitance of the two together?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_1
+      valor: 10 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_2
+      valor: 22 µF
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 32 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: ¿Comparten la tensión o la carga?
+  en: Do they share the voltage or the charge?
+explicacion:
+  es: 'Están conectados a los mismos dos puntos, [[condensadores-en-paralelo|en paralelo]]: $C = 10\ \mu
+    \text{F} + 22\ \mu \text{F} = 32\ \mu \text{F}$.'
+  en: 'They are connected to the same two points, [[condensadores-en-paralelo|in parallel]]: $C = 10\
+    \mu \text{F} + 22\ \mu \text{F} = 32\ \mu \text{F}$.'

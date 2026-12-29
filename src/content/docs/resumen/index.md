@@ -17,7 +17,7 @@ Versión condensada de cada tema, pensada para repasar.
 2. [Carga, fuerza y campo eléctrico](tema-2/)
 3. [Flujo y ley de Gauss](tema-3/)
 4. [Energía y potencial eléctrico](tema-4/)
-5. Conductores, dieléctricos y condensadores
+5. [Conductores, dieléctricos y condensadores](tema-5/)
 
 ## Circuitos de corriente continua
 

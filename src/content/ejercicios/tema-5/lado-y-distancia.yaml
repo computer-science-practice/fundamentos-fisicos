@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- condensador-de-placas
+enunciado:
+  es: Las placas cuadradas de un condensador se cambian por otras del doble de **lado**, y se ponen al
+    doble de distancia. ¿Por cuánto se multiplica la capacidad?
+  en: The square plates of a capacitor are replaced with others with twice the **side**, and set at twice
+    the distance. By how much is the capacitance multiplied?
+respuesta:
+  valor: '2'
+pistas:
+- es: El área de un cuadrado es el lado al cuadrado.
+  en: The area of a square is the side squared.
+- es: $C = ε_0\,S/d$.
+  en: $C = ε_0\,S/d$.
+explicacion:
+  es: 'El área se multiplica por 4 y la distancia, por 2: $4/2 = 2$ ([[condensador-de-placas|condensador
+    de placas]]).'
+  en: 'The area is multiplied by 4 and the distance, by 2: $4/2 = 2$ ([[condensador-de-placas|parallel-plate
+    capacitor]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- condensador-conectado-o-aislado
+enunciado:
+  es: Con la pila puesta, se separan las placas de un condensador. ¿Qué pasa?
+  en: With the battery on, the plates of a capacitor are moved apart. What happens?
+opciones:
+- texto:
+    es: Sube la tensión
+    en: The voltage rises
+  porque:
+    es: La pila la mantiene.
+    en: The battery keeps it.
+- texto:
+    es: Llega más carga de la pila
+    en: More charge comes from the battery
+  porque:
+    es: Eso pasa al acercarlas.
+    en: That happens when moving them closer.
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: La capacidad depende de la distancia.
+    en: Capacitance depends on the distance.
+- texto:
+    es: Vuelve carga a la pila
+    en: Charge goes back to the battery
+  correcta: true
+  porque:
+    es: Baja $C$ y $V$ no cambia, así que $Q$ baja.
+    en: $C$ falls and $V$ does not change, so $Q$ falls.
+pistas:
+- es: ¿Qué mantiene fijo la pila?
+  en: What does the battery keep fixed?
+- es: Mira cómo cambia $Q = C\,V$.
+  en: Look at how $Q = C\,V$ changes.
+explicacion:
+  es: La tensión es la de la pila; la capacidad baja, y la carga que ya no cabe vuelve ([[condensador-conectado-o-aislado|conectado]]).
+  en: The voltage is that of the battery; the capacitance falls, and the charge that no longer fits goes
+    back ([[condensador-conectado-o-aislado|connected]]).

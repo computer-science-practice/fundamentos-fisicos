@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- conductor-en-equilibrio
+- potencial-de-una-carga-puntual
+enunciado:
+  es: Una esfera metálica de $6\ \text{cm}$ de radio con $20\ \text{nC}$ se une, con un cable largo, a
+    otra de $2\ \text{cm}$ descargada. ¿Con cuánta carga se queda la **pequeña**?
+  en: A metal sphere with a radius of $6\ \text{cm}$ and $20\ \text{nC}$ is joined, with a long wire,
+    to another of $2\ \text{cm}$ with no charge. How much charge does the **small** one end up with?
+respuesta: 5 nC
+pistas:
+- es: Al final están al mismo potencial.
+  en: In the end they are at the same potential.
+- es: $\dfrac{Q_1}{6} = \dfrac{Q_2}{2}$ y $Q_1 + Q_2 = 20\ \text{nC}$.
+  en: $\dfrac{Q_1}{6} = \dfrac{Q_2}{2}$ and $Q_1 + Q_2 = 20\ \text{nC}$.
+explicacion:
+  es: 'Con $V = K\,Q/R$ igual en las dos, la carga va con el radio: la grande tiene el triple. $Q_1 =
+    3 Q_2$ y $4 Q_2 = 20\ \text{nC}$, así que $Q_2 = 5\ \text{nC}$ ([[conductor-en-equilibrio|un solo
+    conductor]]).'
+  en: 'With $V = K\,Q/R$ equal in both, the charge goes with the radius: the large one has three times
+    as much. $Q_1 = 3 Q_2$ and $4 Q_2 = 20\ \text{nC}$, so $Q_2 = 5\ \text{nC}$ ([[conductor-en-equilibrio|a
+    single conductor]]).'

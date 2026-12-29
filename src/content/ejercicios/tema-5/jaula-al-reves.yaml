@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- jaula-de-faraday
+enunciado:
+  es: ¿Verdadero o falso? Una bolita cargada se encierra en una caja metálica sin carga, aislada del suelo.
+    Fuera de la caja se nota el campo de la bolita.
+  en: True or false? A small charged ball is enclosed in an uncharged metal box, insulated from the ground.
+    Outside the box the field of the ball can be noticed.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Usa una superficie de Gauss que rodee toda la caja.
+  en: Use a Gaussian surface surrounding the whole box.
+- es: ¿Cuánta carga encierra en total?
+  en: How much charge does it enclose in total?
+explicacion:
+  es: La superficie de Gauss encierra la carga de la bolita, así que hay flujo y campo. La [[jaula-de-faraday|jaula]]
+    protege lo de dentro de lo de fuera; para lo contrario hay que conectarla al suelo, que se lleva la
+    carga de la cara exterior.
+  en: The Gaussian surface encloses the charge of the ball, so there is flux and a field. The [[jaula-de-faraday|cage]]
+    protects the inside from the outside; for the opposite it must be connected to the ground, which takes
+    away the charge on the outer face.

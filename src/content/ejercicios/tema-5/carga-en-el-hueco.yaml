@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- jaula-de-faraday
+- conductor-en-equilibrio
+- ley-de-gauss
+enunciado:
+  es: Una caja metálica sin carga tiene dentro, sin tocarla, una bolita de $+5\ \text{nC}$. ¿Qué carga
+    aparece en la cara **interior** de la caja?
+  en: An uncharged metal box holds, without touching it, a small ball of $+5\ \text{nC}$. What charge
+    appears on the **inner** face of the box?
+respuesta: -5 nC
+pistas:
+- es: Imagina una superficie de Gauss metida en la chapa.
+  en: Imagine a Gaussian surface inside the metal sheet.
+- es: 'En la chapa no hay campo: ¿cuánta carga encierra?'
+  en: 'There is no field in the metal: how much charge does it enclose?'
+explicacion:
+  es: 'En la chapa $E = 0$, así que el flujo es cero y la carga encerrada también: $5\ \text{nC} - 5\
+    \text{nC} = 0\ \text{nC}$. Los $+5\ \text{nC}$ que faltan para que la caja siga sin carga se van a
+    la cara de fuera ([[jaula-de-faraday|jaula de Faraday]]).'
+  en: 'In the metal $E = 0$, so the flux is zero and so is the enclosed charge: $5\ \text{nC} - 5\ \text{nC}
+    = 0\ \text{nC}$. The $+5\ \text{nC}$ needed for the box to remain uncharged go to the outer face ([[jaula-de-faraday|Faraday
+    cage]]).'

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: ¿Qué energía guarda un condensador de $100\ \mu \text{F}$ cargado a $300\ \text{V}$?
+  en: How much energy does a $100\ \mu \text{F}$ capacitor charged to $300\ \text{V}$ store?
+respuesta: 4,5 J
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: No olvides el $\frac{1}{2}$ ni el cuadrado.
+  en: Do not forget the $\frac{1}{2}$ or the square.
+explicacion:
+  es: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 10^{-4}\ \text{F} \cdot (300\ \text{V})^2 = 4{,}5\
+    \text{J}$ ([[energia-de-un-condensador|energía]]).
+  en: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 10^{-4}\ \text{F} \cdot (300\ \text{V})^2 = 4{,}5\
+    \text{J}$ ([[energia-de-un-condensador|energy]]).

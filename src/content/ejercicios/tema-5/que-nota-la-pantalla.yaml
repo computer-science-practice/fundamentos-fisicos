@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- capacidad
+- conductor-y-aislante
+enunciado:
+  es: ¿Con cuál de estas cosas, cogida con la mano desnuda, funcionaría una pantalla táctil de condensadores?
+  en: Which of these things, held in a bare hand, would work on a capacitive touch screen?
+opciones:
+- texto:
+    es: Una goma de borrar
+    en: A rubber eraser
+  porque:
+    es: La goma es aislante.
+    en: Rubber is an insulator.
+- texto:
+    es: Una regla de madera seca
+    en: A dry wooden ruler
+  porque:
+    es: La madera seca apenas conduce.
+    en: Dry wood hardly conducts.
+- texto:
+    es: Un bolígrafo de plástico
+    en: A plastic pen
+  porque:
+    es: El plástico es aislante.
+    en: Plastic is an insulator.
+- texto:
+    es: Una salchicha
+    en: A sausage
+  correcta: true
+  porque:
+    es: 'Tiene agua con sales: conduce, como un dedo.'
+    en: 'It has salty water: it conducts, like a finger.'
+pistas:
+- es: La pantalla nota cosas que cambian el campo entre sus cintas.
+  en: The screen notices things that change the field between its strips.
+- es: Tiene que ser un conductor.
+  en: It must be a conductor.
+explicacion:
+  es: Hace falta un [[conductor-y-aislante|conductor]] que se lleve parte del campo y cambie la [[capacidad|capacidad]].
+  en: It takes a [[conductor-y-aislante|conductor]] that diverts part of the field and changes the [[capacidad|capacitance]].

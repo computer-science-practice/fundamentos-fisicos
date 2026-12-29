@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dielectrico
+- condensador-de-placas
+enunciado:
+  es: En los chips, una capa de aislante de $1\ \text{nm}$ dejaba escapar electrones. Se cambió por otro
+    de $ε_r$ cinco veces mayor. ¿Para qué?
+  en: In chips, a $1\ \text{nm}$ layer of insulator let electrons leak. It was replaced with another one
+    with an $ε_r$ five times larger. What for?
+opciones:
+- texto:
+    es: Para bajar la capacidad sin cambiar el grosor
+    en: To lower the capacitance without changing the thickness
+  porque:
+    es: Con más $ε_r$, la capacidad sube.
+    en: With more $ε_r$, the capacitance rises.
+- texto:
+    es: Para que la capa conduzca mejor
+    en: To make the layer conduct better
+  porque:
+    es: 'Se quiere lo contrario: que no escape nada.'
+    en: 'The opposite is wanted: no leaks.'
+- texto:
+    es: Para poner una capa más gruesa con la misma capacidad
+    en: To use a thicker layer with the same capacitance
+  correcta: true
+  porque:
+    es: Con $d$ y $ε_r$ cinco veces mayores, $C$ no cambia.
+    en: With $d$ and $ε_r$ five times larger, $C$ does not change.
+- texto:
+    es: Para poner una capa todavía más fina
+    en: To use an even thinner layer
+  porque:
+    es: Se escaparían más electrones.
+    en: More electrons would leak.
+pistas:
+- es: $C = ε_r\,ε_0\,S/d$.
+  en: $C = ε_r\,ε_0\,S/d$.
+- es: ¿Qué se puede hacer con $d$ si $ε_r$ sube?
+  en: What can be done with $d$ if $ε_r$ rises?
+explicacion:
+  es: La capacidad depende de $ε_r/d$. Con $ε_r$ cinco veces mayor, la capa puede ser de $5\ \text{nm}$
+    y guardar lo mismo, y por una capa gruesa se escapan muchos menos ([[dielectrico|dieléctrico]]).
+  en: Capacitance depends on $ε_r/d$. With $ε_r$ five times larger, the layer can be $5\ \text{nm}$ thick
+    and store the same, and far fewer leak through a thick layer ([[dielectrico|dielectric]]).

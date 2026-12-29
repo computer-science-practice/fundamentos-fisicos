@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- condensador-de-placas
+enunciado:
+  es: Dos placas de $2\ \text{cm}^2$ están a $0{,}1\ \text{mm}$, con aire en medio. ¿Qué capacidad tienen?
+    ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+  en: Two plates of $2\ \text{cm}^2$ are $0{,}1\ \text{mm}$ apart, with air between them. What is their
+    capacitance? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$)
+respuesta: 17,7 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+  en: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+explicacion:
+  es: $C = ε_0\,\dfrac{S}{d} = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \dfrac{2 \cdot 10^{-4}\
+    \text{m}^2}{10^{-4}\ \text{m}} = 17{,}7\ \text{pF}$ ([[condensador-de-placas|condensador de placas]]).
+  en: $C = ε_0\,\dfrac{S}{d} = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \dfrac{2 \cdot 10^{-4}\
+    \text{m}^2}{10^{-4}\ \text{m}} = 17{,}7\ \text{pF}$ ([[condensador-de-placas|parallel-plate capacitor]]).

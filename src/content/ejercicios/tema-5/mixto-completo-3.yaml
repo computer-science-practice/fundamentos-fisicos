@@ -1,0 +1,88 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué carga tiene cada condensador?
+  en: What charge does each capacitor have?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 15 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 8 µF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 3 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_3
+      valor: 9 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $Q_1$
+    en: $Q_1$
+  respuesta: 72 µC
+- nombre:
+    es: $Q_2$
+    en: $Q_2$
+  respuesta: 18 µC
+- nombre:
+    es: $Q_3$
+    en: $Q_3$
+  respuesta: 54 µC
+pistas:
+- es: 'Redúcelos a uno solo: su carga es la de $C_1$.'
+  en: 'Reduce them to a single one: its charge is that of $C_1$.'
+- es: Con ella, calcula la tensión del grupo en paralelo, que es la misma para $C_2$ y $C_3$.
+  en: With it, work out the voltage of the parallel group, which is the same for $C_2$ and $C_3$.
+explicacion:
+  es: 'En paralelo: $3\ \mu \text{F} + 9\ \mu \text{F} = 12\ \mu \text{F}$. En serie con $C_1$: $\dfrac{8\
+    \mu \text{F} \cdot 12\ \mu \text{F}}{8\ \mu \text{F} + 12\ \mu \text{F}} = 4{,}8\ \mu \text{F}$. La
+    carga es $Q_1 = 4{,}8\ \mu \text{F} \cdot 15\ \text{V} = 72\ \mu \text{C}$. El grupo tiene esa misma
+    carga y una tensión de $\dfrac{72\ \mu \text{C}}{12\ \mu \text{F}} = 6\ \text{V}$. Así, $Q_2 = 3\
+    \mu \text{F} \cdot 6\ \text{V} = 18\ \mu \text{C}$ y $Q_3 = 9\ \mu \text{F} \cdot 6\ \text{V} = 54\
+    \mu \text{C}$, que suman $Q_1$ ([[condensadores-en-serie|serie]] y [[condensadores-en-paralelo|paralelo]]).'
+  en: 'In parallel: $3\ \mu \text{F} + 9\ \mu \text{F} = 12\ \mu \text{F}$. In series with $C_1$: $\dfrac{8\
+    \mu \text{F} \cdot 12\ \mu \text{F}}{8\ \mu \text{F} + 12\ \mu \text{F}} = 4{,}8\ \mu \text{F}$. The
+    charge is $Q_1 = 4{,}8\ \mu \text{F} \cdot 15\ \text{V} = 72\ \mu \text{C}$. The group has that same
+    charge and a voltage of $\dfrac{72\ \mu \text{C}}{12\ \mu \text{F}} = 6\ \text{V}$. So $Q_2 = 3\ \mu
+    \text{F} \cdot 6\ \text{V} = 18\ \mu \text{C}$ and $Q_3 = 9\ \mu \text{F} \cdot 6\ \text{V} = 54\
+    \mu \text{C}$, which add up to $Q_1$ ([[condensadores-en-serie|series]] and [[condensadores-en-paralelo|parallel]]).'

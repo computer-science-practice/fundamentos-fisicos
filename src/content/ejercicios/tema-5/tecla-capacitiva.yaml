@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-de-placas
+enunciado:
+  es: Debajo de una tecla hay dos plaquitas a $2\ \text{mm}$ con una capacidad de $0{,}4\ \text{pF}$.
+    Al pulsarla quedan a $0{,}5\ \text{mm}$. ¿Cuánto **sube** la capacidad?
+  en: Under a key there are two small plates $2\ \text{mm}$ apart with a capacitance of $0{,}4\ \text{pF}$.
+    When it is pressed they end up $0{,}5\ \text{mm}$ apart. By how much does the capacitance **rise**?
+respuesta: 1,2 pF
+etiqueta:
+  es: $ΔC =$
+  en: $ΔC =$
+pistas:
+- es: ¿Cuántas veces más cerca están?
+  en: How many times closer are they?
+- es: Piden lo que sube, no el valor final.
+  en: The question is how much it rises, not the final value.
+explicacion:
+  es: 'Están 4 veces más cerca: $4 \cdot 0{,}4\ \text{pF} = 1{,}6\ \text{pF}$. Sube $1{,}6\ \text{pF}
+    - 0{,}4\ \text{pF} = 1{,}2\ \text{pF}$, y el teclado lo mide ([[condensador-de-placas|condensador
+    de placas]]).'
+  en: 'They are 4 times closer: $4 \cdot 0{,}4\ \text{pF} = 1{,}6\ \text{pF}$. It rises by $1{,}6\ \text{pF}
+    - 0{,}4\ \text{pF} = 1{,}2\ \text{pF}$, and the keyboard measures it ([[condensador-de-placas|parallel-plate
+    capacitor]]).'

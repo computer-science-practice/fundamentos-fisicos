@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conductor-en-equilibrio
+enunciado:
+  es: Justo fuera de un conductor en equilibrio, ¿qué dirección tiene el campo?
+  en: Just outside a conductor in equilibrium, what is the direction of the field?
+opciones:
+- texto:
+    es: Cualquiera, según la forma
+    en: Any, depending on the shape
+  porque:
+    es: La forma cambia el valor, pero siempre es perpendicular.
+    en: The shape changes its value, but it is always perpendicular.
+- texto:
+    es: A $45^\circ $ de la superficie
+    en: At $45^\circ $ to the surface
+  porque:
+    es: Tendría una parte a lo largo, que movería las cargas.
+    en: It would have a part along it, which would move the charges.
+- texto:
+    es: Paralela a la superficie
+    en: Parallel to the surface
+  porque:
+    es: Movería las cargas por ella.
+    en: It would move the charges along it.
+- texto:
+    es: Perpendicular a la superficie
+    en: Perpendicular to the surface
+  correcta: true
+  porque:
+    es: La superficie es una equipotencial.
+    en: The surface is an equipotential.
+pistas:
+- es: ¿Qué harían las cargas con un campo a lo largo de la superficie?
+  en: What would the charges do with a field along the surface?
+explicacion:
+  es: Todo el conductor está al mismo potencial, y el campo es perpendicular a las [[conductor-en-equilibrio|equipotenciales]].
+  en: The whole conductor is at the same potential, and the field is perpendicular to [[conductor-en-equilibrio|equipotentials]].

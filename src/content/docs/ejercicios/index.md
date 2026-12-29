@@ -19,3 +19,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 2. [Carga, fuerza y campo eléctrico](tema-2/) · [examen](tema-2/examen/)
 3. [Flujo y ley de Gauss](tema-3/) · [examen](tema-3/examen/)
 4. [Energía y potencial eléctrico](tema-4/) · [examen](tema-4/examen/)
+5. [Conductores, dieléctricos y condensadores](tema-5/) · [examen](tema-5/examen/)

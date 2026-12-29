@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- jaula-de-faraday
+enunciado:
+  es: Cae un rayo sobre un coche de chapa. ¿Por qué los de dentro no lo notan?
+  en: Lightning strikes a metal car. Why do the people inside not feel it?
+opciones:
+- texto:
+    es: 'La carga va por la chapa: dentro no hay campo'
+    en: 'The charge goes along the metal: no field inside'
+  correcta: true
+  porque:
+    es: Es una jaula de Faraday.
+    en: It is a Faraday cage.
+- texto:
+    es: Las ruedas de goma no dejan que llegue al suelo
+    en: The rubber tyres keep it from reaching the ground
+  porque:
+    es: 'Ha cruzado kilómetros de aire: unos centímetros de goma no lo paran.'
+    en: 'It has crossed kilometres of air: a few centimetres of rubber do not stop it.'
+- texto:
+    es: El aire de dentro es conductor
+    en: The air inside is a conductor
+  porque:
+    es: El aire es aislante, y no es lo que protege.
+    en: Air is an insulator, and it is not what protects them.
+- texto:
+    es: La chapa es aislante
+    en: The metal sheet is an insulator
+  porque:
+    es: Es un conductor, y por eso protege.
+    en: It is a conductor, and that is why it protects.
+pistas:
+- es: ¿Qué pasa en el hueco de un conductor?
+  en: What happens in the hollow of a conductor?
+explicacion:
+  es: 'El coche es una [[jaula-de-faraday|jaula de Faraday]]: las cargas se mueven por la chapa y dejan
+    el hueco sin campo.'
+  en: 'The car is a [[jaula-de-faraday|Faraday cage]]: the charges move along the metal and leave the
+    hollow with no field.'

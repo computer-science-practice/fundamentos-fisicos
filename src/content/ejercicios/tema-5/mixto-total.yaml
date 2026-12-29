@@ -1,0 +1,73 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensadores-en-serie
+- condensadores-en-paralelo
+enunciado:
+  es: ¿Qué capacidad tienen los tres juntos?
+  en: What is the capacitance of the three together?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 6 V
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: C_1
+      valor: 20 µF
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C_2
+      valor: 12 µF
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C_3
+      valor: 18 µF
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 12 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: Empieza por los dos que están en paralelo.
+  en: Start with the two in parallel.
+- es: El resultado está en serie con $C_1$.
+  en: The result is in series with $C_1$.
+explicacion:
+  es: '$C_2$ y $C_3$, [[condensadores-en-paralelo|en paralelo]]: $12\ \mu \text{F} + 18\ \mu \text{F}
+    = 30\ \mu \text{F}$. Con $C_1$, [[condensadores-en-serie|en serie]]: $\dfrac{20\ \mu \text{F} \cdot
+    30\ \mu \text{F}}{20\ \mu \text{F} + 30\ \mu \text{F}} = 12\ \mu \text{F}$.'
+  en: '$C_2$ and $C_3$, [[condensadores-en-paralelo|in parallel]]: $12\ \mu \text{F} + 18\ \mu \text{F}
+    = 30\ \mu \text{F}$. With $C_1$, [[condensadores-en-serie|in series]]: $\dfrac{20\ \mu \text{F} \cdot
+    30\ \mu \text{F}}{20\ \mu \text{F} + 30\ \mu \text{F}} = 12\ \mu \text{F}$.'

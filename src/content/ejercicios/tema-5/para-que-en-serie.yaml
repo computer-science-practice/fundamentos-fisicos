@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- condensadores-en-serie
+- dielectrico
+enunciado:
+  es: Se tienen dos condensadores iguales que aguantan $16\ \text{V}$ cada uno y una fuente de $24\ \text{V}$.
+    ¿Qué se consigue poniéndolos en serie?
+  en: There are two equal capacitors that withstand $16\ \text{V}$ each and a $24\ \text{V}$ source. What
+    is gained by placing them in series?
+opciones:
+- texto:
+    es: 'Nada: también se romperían'
+    en: 'Nothing: they would break too'
+  porque:
+    es: Con $12\ \text{V}$ no llegan a $16\ \text{V}$.
+    en: At $12\ \text{V}$ they do not reach $16\ \text{V}$.
+- texto:
+    es: El doble de capacidad
+    en: Twice the capacitance
+  porque:
+    es: Eso es en paralelo.
+    en: That is in parallel.
+- texto:
+    es: Que cada uno tenga solo $12\ \text{V}$
+    en: Each has only $12\ \text{V}$
+  correcta: true
+  porque:
+    es: La tensión se reparte.
+    en: The voltage is shared.
+- texto:
+    es: Que cada uno tenga $24\ \text{V}$
+    en: Each has $24\ \text{V}$
+  porque:
+    es: Eso es en paralelo, y no lo aguantan.
+    en: That is in parallel, and they do not withstand it.
+pistas:
+- es: ¿Qué se suma en serie?
+  en: What adds up in series?
+- es: Al ser iguales, se reparten la tensión a medias.
+  en: Being equal, they share the voltage half and half.
+explicacion:
+  es: $24\ \text{V} / 2 = 12\ \text{V}$ en cada uno, por debajo de $16\ \text{V}$. A cambio, la capacidad
+    es la mitad ([[condensadores-en-serie|en serie]]).
+  en: $24\ \text{V} / 2 = 12\ \text{V}$ in each, below $16\ \text{V}$. In exchange, the capacitance is
+    half ([[condensadores-en-serie|in series]]).

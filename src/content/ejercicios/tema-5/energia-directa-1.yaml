@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-un-condensador
+enunciado:
+  es: ¿Qué energía guarda un condensador de $1\ \text{mF}$ cargado a $10\ \text{V}$?
+  en: How much energy does a $1\ \text{mF}$ capacitor charged to $10\ \text{V}$ store?
+respuesta: 50 mJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: No olvides el $\frac{1}{2}$ ni el cuadrado.
+  en: Do not forget the $\frac{1}{2}$ or the square.
+explicacion:
+  es: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 0{,}001\ \text{F} \cdot (10\ \text{V})^2 = 50\ \text{mJ}$
+    ([[energia-de-un-condensador|energía]]).
+  en: $U = \frac{1}{2}\,C\,V^2 = \frac{1}{2} \cdot 0{,}001\ \text{F} \cdot (10\ \text{V})^2 = 50\ \text{mJ}$
+    ([[energia-de-un-condensador|energy]]).

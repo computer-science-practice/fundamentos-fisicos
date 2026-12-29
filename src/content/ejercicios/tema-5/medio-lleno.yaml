@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dielectrico
+- condensadores-en-paralelo
+enunciado:
+  es: Un dieléctrico de $ε_r = 7$ llena la mitad **izquierda** del hueco de un condensador, de placa a
+    placa; en la otra mitad hay aire. ¿Por cuánto se ha multiplicado la capacidad?
+  en: A dielectric with $ε_r = 7$ fills the **left** half of the gap of a capacitor, from plate to plate;
+    the other half has air. By how much has the capacitance been multiplied?
+respuesta:
+  valor: '4'
+pistas:
+- es: Son dos condensadores, cada uno con la mitad del área.
+  en: They are two capacitors, each with half the area.
+- es: 'Los dos están entre las mismas placas: ¿serie o paralelo?'
+  en: 'Both are between the same plates: series or parallel?'
+explicacion:
+  es: 'Están [[condensadores-en-paralelo|en paralelo]]: $\frac{1}{2} \cdot 7 C_0 + \frac{1}{2} C_0 = 4
+    C_0$. Con el dieléctrico llenando la mitad de la altura estarían en serie, y saldría otra cosa.'
+  en: 'They are [[condensadores-en-paralelo|in parallel]]: $\frac{1}{2} \cdot 7 C_0 + \frac{1}{2} C_0
+    = 4 C_0$. With the dielectric filling half the height they would be in series, and the result would
+    be different.'

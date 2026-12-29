@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- condensador-conectado-o-aislado
+- condensador-de-placas
+enunciado:
+  es: Un condensador de placas a $1\ \text{mm}$ se carga a $24\ \text{V}$ y se **desconecta**. Después
+    las placas se ponen a $0{,}25\ \text{mm}$. ¿Qué tensión tiene ahora?
+  en: A capacitor with plates $1\ \text{mm}$ apart is charged to $24\ \text{V}$ and **disconnected**.
+    Then the plates are set $0{,}25\ \text{mm}$ apart. What is its voltage now?
+respuesta: 6 V
+etiqueta:
+  es: $V' =$
+  en: $V' =$
+pistas:
+- es: La carga no cambia. ¿Qué le pasa a la capacidad?
+  en: The charge does not change. What happens to the capacitance?
+- es: '$V = Q/C$, y $C$ va con $1/d$: la tensión va con $d$.'
+  en: '$V = Q/C$, and $C$ goes with $1/d$: the voltage goes with $d$.'
+explicacion:
+  es: 'Con la misma carga, el campo entre las placas es el mismo, y $V = E\,d$ cambia igual que $d$: $V''
+    = 24\ \text{V} \cdot \dfrac{0{,}25\ \text{mm}}{1\ \text{mm}} = 6\ \text{V}$ ([[condensador-conectado-o-aislado|desconectado]]).'
+  en: 'With the same charge, the field between the plates is the same, and $V = E\,d$ changes as $d$ does:
+    $V'' = 24\ \text{V} \cdot \dfrac{0{,}25\ \text{mm}}{1\ \text{mm}} = 6\ \text{V}$ ([[condensador-conectado-o-aislado|disconnected]]).'
