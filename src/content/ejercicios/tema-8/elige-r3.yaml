@@ -1,0 +1,86 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿Cuánto tiene que valer $R_3$ para que A esté a $10\ \text{V}$?
+  en: What must $R_3$ be for A to be at $10\ \text{V}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 18 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 5 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 15 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 3,33 Ω
+etiqueta:
+  es: $R_3 =$
+  en: $R_3 =$
+pistas:
+- es: Con $V_A$ conocido se saben las corrientes de $R_1$ y $R_2$.
+  en: With $V_A$ known, the currents of $R_1$ and $R_2$ follow.
+- es: Las dos llegan a A y se van por $R_3$.
+  en: Both reach A and leave through $R_3$.
+explicacion:
+  es: 'Llegan $\dfrac{18\ \text{V} - 10\ \text{V}}{4\ \Omega } = 2\ \text{A}$ y $\dfrac{15\ \text{V} -
+    10\ \text{V}}{5\ \Omega } = 1\ \text{A}$, y por $R_3$ bajan $3\ \text{A}$: $R_3 = \dfrac{10\ \text{V}}{3\
+    \text{A}} = 3{,}33\ \Omega $ ([[metodo-de-nudos|método de nudos]]).'
+  en: '$\dfrac{18\ \text{V} - 10\ \text{V}}{4\ \Omega } = 2\ \text{A}$ and $\dfrac{15\ \text{V} - 10\
+    \text{V}}{5\ \Omega } = 1\ \text{A}$ come in, and $3\ \text{A}$ go down $R_3$: $R_3 = \dfrac{10\ \text{V}}{3\
+    \text{A}} = 3{,}33\ \Omega $ ([[metodo-de-nudos|node method]]).'

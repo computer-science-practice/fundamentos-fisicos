@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: Las ecuaciones de un circuito son $4 I_a - I_b = 10$ y $-I_a + 3 I_b = 3$. ¿Cuánto valen $I_a$ e
+    $I_b$, en amperios?
+  en: The equations of a circuit are $4 I_a - I_b = 10$ and $-I_a + 3 I_b = 3$. What are $I_a$ and $I_b$,
+    in amperes?
+respuesta:
+  punto:
+  - '3'
+  - '2'
+pistas:
+- es: Multiplica la segunda por 4 y súmala a la primera.
+  en: Multiply the second one by 4 and add it to the first.
+- es: Queda $11 I_b = 22$.
+  en: That leaves $11 I_b = 22$.
+explicacion:
+  es: Al sumar cuatro veces la segunda, $11 I_b = 22$, así que $I_b = 2$. En la segunda, $I_a = 3 \cdot
+    2 - 3 = 3$ ([[sistema-de-las-mallas|sistema de las mallas]]).
+  en: Adding four times the second one, $11 I_b = 22$, so $I_b = 2$. In the second, $I_a = 3 \cdot 2 -
+    3 = 3$ ([[sistema-de-las-mallas|system of the meshes]]).

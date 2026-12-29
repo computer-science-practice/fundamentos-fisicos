@@ -1,0 +1,87 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+- metodo-de-mallas
+enunciado:
+  es: ¿Cuánto tiene que valer $V_2$ para que por $R_2$ **no pase corriente**?
+  en: What must $V_2$ be so that **no current** flows through $R_2$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 47 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 6 V
+etiqueta:
+  es: $V_2 =$
+  en: $V_2 =$
+pistas:
+- es: Si no pasa corriente por $R_2$, sus dos extremos están al mismo potencial.
+  en: If no current flows through $R_2$, both its ends are at the same potential.
+- es: Entonces $R_1$ y $R_3$ forman un divisor.
+  en: Then $R_1$ and $R_3$ form a divider.
+explicacion:
+  es: 'Sin corriente en $R_2$, $V_A = V_2$, y $R_1$ y $R_3$ quedan en serie: $V_A = 9\ \text{V} \cdot
+    \dfrac{200\ \Omega }{100\ \Omega  + 200\ \Omega } = 6\ \text{V}$. $R_2$ no influye. Con una $V_2$
+    mayor, la segunda pila da corriente; con una menor, la recibe ([[metodo-de-nudos|método de nudos]]).'
+  en: 'With no current in $R_2$, $V_A = V_2$, and $R_1$ and $R_3$ are in series: $V_A = 9\ \text{V} \cdot
+    \dfrac{200\ \Omega }{100\ \Omega  + 200\ \Omega } = 6\ \text{V}$. $R_2$ does not matter. With a larger
+    $V_2$, the second battery gives current; with a smaller one, it takes it ([[metodo-de-nudos|node method]]).'

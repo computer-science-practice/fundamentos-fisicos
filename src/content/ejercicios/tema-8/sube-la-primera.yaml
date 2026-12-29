@@ -1,0 +1,108 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+- comprobar-con-potencias
+enunciado:
+  es: La pila $V_2$ está dando corriente. Se va subiendo $V_1$ poco a poco. ¿Qué le pasa a $V_2$?
+  en: Battery $V_2$ is giving current. $V_1$ is raised little by little. What happens to $V_2$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 5 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+opciones:
+- texto:
+    es: Se cortocircuita
+    en: It is short-circuited
+  porque:
+    es: No hay ningún cable entre sus polos.
+    en: There is no wire between its terminals.
+- texto:
+    es: Da cada vez menos y acaba cargándose
+    en: It gives less and less and ends up charging
+  correcta: true
+  porque:
+    es: $V_A$ sube, y acaba por encima de $V_2$.
+    en: $V_A$ rises, and ends up above $V_2$.
+- texto:
+    es: 'Nada: es una pila ideal'
+    en: 'Nothing: it is an ideal battery'
+  porque:
+    es: Su tensión no cambia, pero su corriente sí.
+    en: Its voltage does not change, but its current does.
+- texto:
+    es: Da cada vez más, para compensar
+    en: It gives more and more, to make up for it
+  porque:
+    es: Con $V_A$ más alto le cuesta más, no menos.
+    en: With a higher $V_A$ it finds it harder, not easier.
+pistas:
+- es: ¿Qué le pasa a $V_A$ al subir $V_1$?
+  en: What happens to $V_A$ as $V_1$ rises?
+- es: La segunda da $\dfrac{V_2 - V_A}{R_2}$.
+  en: The second one gives $\dfrac{V_2 - V_A}{R_2}$.
+explicacion:
+  es: $V_A$ sube con $V_1$. Mientras sea menor que $5\ \text{V}$, la segunda da; cuando lo pasa, la corriente
+    se da la vuelta y la carga ([[metodo-de-nudos|método de nudos]]).
+  en: $V_A$ rises with $V_1$. While it is below $5\ \text{V}$, the second one gives; once it goes above,
+    the current reverses and charges it ([[metodo-de-nudos|node method]]).

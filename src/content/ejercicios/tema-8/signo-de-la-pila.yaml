@@ -1,0 +1,101 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: Las corrientes de malla van como las agujas del reloj. ¿Con qué signo aparece $V_2$ a la derecha
+    del igual en la ecuación de la malla **derecha**?
+  en: The mesh currents go clockwise. With what sign does $V_2$ appear to the right of the equals sign
+    in the equation of the **right** mesh?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+opciones:
+- texto:
+    es: 'Con más: el polo $+$ está arriba'
+    en: 'With a plus: the $+$ terminal is at the top'
+  porque:
+    es: 'Arriba, pero a la derecha: $I_b$ baja por ella.'
+    en: 'At the top, but on the right: $I_b$ goes down through it.'
+- texto:
+    es: 'No aparece: es de la otra malla'
+    en: 'It does not appear: it belongs to the other mesh'
+  porque:
+    es: Está justo en la malla derecha.
+    en: It is precisely in the right mesh.
+- texto:
+    es: 'Con más: toda pila suma'
+    en: 'With a plus: every battery adds'
+  porque:
+    es: Depende de hacia dónde empuje.
+    en: It depends on which way it pushes.
+- texto:
+    es: 'Con menos: empuja en contra de $I_b$'
+    en: 'With a minus: it pushes against $I_b$'
+  correcta: true
+  porque:
+    es: $I_b$ entra por su polo $+$.
+    en: $I_b$ enters through its $+$ terminal.
+pistas:
+- es: ¿Hacia dónde empujaría la corriente esa pila sola?
+  en: Which way would that battery push the current on its own?
+explicacion:
+  es: 'Sola, la pila movería la corriente al revés que las agujas del reloj, contra $I_b$: va con $-$
+    ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: 'On its own, the battery would drive the current anticlockwise, against $I_b$: it takes a $-$ ([[sistema-de-las-mallas|system
+    of the meshes]]).'

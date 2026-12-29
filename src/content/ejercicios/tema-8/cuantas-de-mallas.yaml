@@ -1,0 +1,64 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- mallas-o-nudos
+enunciado:
+  es: ¿Cuántas ecuaciones hacen falta aquí con el método de **mallas**?
+  en: How many equations are needed here with the **mesh** method?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta:
+  valor: '2'
+pistas:
+- es: Cuenta los "ventanales" del dibujo.
+  en: Count the "windows" in the drawing.
+explicacion:
+  es: 'Hay dos mallas y ninguna fuente de corriente: $2$ ecuaciones ([[mallas-o-nudos|mallas o nudos]]).'
+  en: 'There are two meshes and no current source: $2$ equations ([[mallas-o-nudos|meshes or nodes]]).'

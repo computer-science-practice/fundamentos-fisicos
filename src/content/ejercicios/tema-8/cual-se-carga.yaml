@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+- comprobar-con-potencias
+enunciado:
+  es: Dos pilas, de $12\ \text{V}$ y $6\ \text{V}$, están unidas a un nudo A, cada una con su resistencia,
+    y a tierra por el polo $-$. Sale $V_A = 8\ \text{V}$. ¿Cuál se está cargando?
+  en: Two batteries, of $12\ \text{V}$ and $6\ \text{V}$, are joined to a node A, each through its resistor,
+    and to ground at the $-$ terminal. The result is $V_A = 8\ \text{V}$. Which one is charging?
+opciones:
+- texto:
+    es: Ninguna
+    en: Neither
+  porque:
+    es: 'De A a $6\ \text{V}$ hay una bajada: pasa corriente.'
+    en: 'From A to $6\ \text{V}$ there is a fall: current flows.'
+- texto:
+    es: La de $6\ \text{V}$
+    en: The $6\ \text{V}$ one
+  correcta: true
+  porque:
+    es: La corriente va de A, a $8\ \text{V}$, hacia ella.
+    en: The current goes from A, at $8\ \text{V}$, towards it.
+- texto:
+    es: La de $12\ \text{V}$
+    en: The $12\ \text{V}$ one
+  porque:
+    es: 'Está por encima de A: da corriente.'
+    en: 'It is above A: it gives current.'
+- texto:
+    es: Las dos
+    en: Both
+  porque:
+    es: Alguna tiene que dar la energía.
+    en: One of them has to give the energy.
+pistas:
+- es: La corriente de una resistencia va del potencial alto al bajo.
+  en: The current in a resistor goes from high to low potential.
+- es: Compara cada pila con $V_A$.
+  en: Compare each battery with $V_A$.
+explicacion:
+  es: De $12\ \text{V}$ a $8\ \text{V}$ la corriente sale de la primera; de $8\ \text{V}$ a $6\ \text{V}$
+    entra en la segunda por su $+$ ([[comprobar-con-potencias|potencias]]).
+  en: From $12\ \text{V}$ to $8\ \text{V}$ the current leaves the first; from $8\ \text{V}$ to $6\ \text{V}$
+    it enters the second through its $+$ ([[comprobar-con-potencias|powers]]).

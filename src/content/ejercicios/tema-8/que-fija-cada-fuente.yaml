@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuente-de-corriente
+enunciado:
+  es: ¿Qué cambia en una fuente de **corriente** ideal si se duplica la resistencia que tiene conectada?
+  en: What changes in an ideal **current** source if the resistance connected to it doubles?
+opciones:
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: La corriente no cambia, pero la tensión sí.
+    en: The current does not change, but the voltage does.
+- texto:
+    es: Su tensión, que se duplica
+    en: Its voltage, which doubles
+  correcta: true
+  porque:
+    es: $V = I\,R$, con la misma $I$.
+    en: $V = I\,R$, with the same $I$.
+- texto:
+    es: Su corriente, que se duplica
+    en: Its current, which doubles
+  porque:
+    es: Es fija.
+    en: It is fixed.
+- texto:
+    es: Su corriente, que se reduce a la mitad
+    en: Its current, which halves
+  porque:
+    es: Eso pasa con una pila.
+    en: That happens with a battery.
+pistas:
+- es: ¿Qué es lo que mantiene fijo?
+  en: What does it keep fixed?
+explicacion:
+  es: Da siempre la misma corriente, y la tensión se adapta ([[fuente-de-corriente|fuente de corriente]]).
+  en: It always gives the same current, and the voltage adapts ([[fuente-de-corriente|current source]]).

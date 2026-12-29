@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nudo-de-referencia
+enunciado:
+  es: ¿Verdadero o falso? La tierra tiene que ser siempre el nudo unido al polo $-$ de una pila.
+  en: True or false? The ground must always be the node joined to the $-$ terminal of a battery.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: '¿Qué se mide de verdad: potenciales o diferencias?'
+  en: 'What is really measured: potentials or differences?'
+explicacion:
+  es: Se puede elegir cualquier [[nudo-de-referencia|nudo]]. Cambian los potenciales, pero no las diferencias
+    ni las corrientes.
+  en: Any [[nudo-de-referencia|node]] can be chosen. The potentials change, but not the differences or
+    the currents.

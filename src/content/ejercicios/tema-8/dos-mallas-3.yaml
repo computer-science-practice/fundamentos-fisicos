@@ -1,0 +1,92 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+- sistema-de-las-mallas
+enunciado:
+  es: ¿Cuánto valen las corrientes de malla?
+  en: What are the mesh currents?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 24 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 4 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 4 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+casillas:
+- nombre:
+    es: $I_a$
+    en: $I_a$
+  respuesta: 4 A
+- nombre:
+    es: $I_b$
+    en: $I_b$
+  respuesta: 2 A
+pistas:
+- es: En la diagonal, la suma de cada malla; fuera, $-R_3$.
+  en: On the diagonal, the sum of each mesh; off it, $-R_3$.
+- es: $V_1$ empuja a favor de $I_a$, y $V_2$, en contra de $I_b$.
+  en: $V_1$ pushes along $I_a$, and $V_2$, against $I_b$.
+explicacion:
+  es: '$9 I_a - 6 I_b = 24$ y $-6 I_a + 10 I_b = -4$. La solución es $I_a = 4\ \text{A}$ e $I_b = 2\ \text{A}$.
+    Comprobación con la primera: $9\ \Omega \cdot 4\ \text{A} - 6\ \Omega \cdot (2\ \text{A}) = 24\ \text{V}$
+    ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: '$9 I_a - 6 I_b = 24$ and $-6 I_a + 10 I_b = -4$. The solution is $I_a = 4\ \text{A}$ and $I_b =
+    2\ \text{A}$. Check with the first one: $9\ \Omega \cdot 4\ \text{A} - 6\ \Omega \cdot (2\ \text{A})
+    = 24\ \text{V}$ ([[sistema-de-las-mallas|system of the meshes]]).'

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- nudo-de-referencia
+enunciado:
+  es: El nudo A está a $-2\ \text{V}$ y el B, a $6\ \text{V}$. Entre ellos hay una resistencia de $40\
+    \Omega $. ¿Qué corriente va **de A a B**? (Con su signo).
+  en: Node A is at $-2\ \text{V}$ and B, at $6\ \text{V}$. Between them there is a $40\ \Omega $ resistor.
+    What current goes **from A to B**? (With its sign.)
+respuesta: -200 mA
+etiqueta:
+  es: $I_{A \to B} =$
+  en: $I_{A \to B} =$
+pistas:
+- es: Es el potencial del que sale menos el del que llega.
+  en: It is the potential where it leaves minus that where it arrives.
+explicacion:
+  es: $I_{A \to B} = \dfrac{V_A - V_B}{R} = \dfrac{-2\ \text{V} - (6\ \text{V})}{40\ \Omega } = -200\
+    \text{mA}$. El menos dice que en realidad va de B a A. ([[nudo-de-referencia|potencial de un nudo]]).
+  en: $I_{A \to B} = \dfrac{V_A - V_B}{R} = \dfrac{-2\ \text{V} - (6\ \text{V})}{40\ \Omega } = -200\
+    \text{mA}$. The minus says that it really goes from B to A. ([[nudo-de-referencia|node potential]]).

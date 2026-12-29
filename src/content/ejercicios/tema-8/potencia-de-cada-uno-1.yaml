@@ -1,0 +1,95 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- comprobar-con-potencias
+- metodo-de-nudos
+enunciado:
+  es: ¿Qué potencia **da** la pila $V_1$ y cuál gasta $R_3$?
+  en: How much power does battery $V_1$ **give** and how much does $R_3$ use?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 16 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 13 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+casillas:
+- nombre:
+    es: $P_{V_1}$
+    en: $P_{V_1}$
+  respuesta: 40 W
+- nombre:
+    es: $P_{R_3}$
+    en: $P_{R_3}$
+  respuesta: 16 W
+pistas:
+- es: Con un solo nudo desconocido, lo más corto es calcular $V_A$.
+  en: With a single unknown node, the shortest way is to work out $V_A$.
+- es: La pila da $V_1\,I_1$, y $R_3$ gasta $V_A^2/R_3$.
+  en: The battery gives $V_1\,I_1$, and $R_3$ uses $V_A^2/R_3$.
+explicacion:
+  es: Por nudos, $\dfrac{V_A - 20}{2} + \dfrac{V_A}{16} + \dfrac{V_A - 13}{3} = 0$, y $V_A = 16\ \text{V}$.
+    $I_1 = \dfrac{20\ \text{V} - 16\ \text{V}}{2\ \Omega } = 2\ \text{A}$, así que la pila da $20\ \text{V}
+    \cdot 2\ \text{A} = 40\ \text{W}$. $R_3$ gasta $\dfrac{(16\ \text{V})^2}{16\ \Omega } = 16\ \text{W}$
+    ([[comprobar-con-potencias|potencias]]).
+  en: By nodes, $\dfrac{V_A - 20}{2} + \dfrac{V_A}{16} + \dfrac{V_A - 13}{3} = 0$, and $V_A = 16\ \text{V}$.
+    $I_1 = \dfrac{20\ \text{V} - 16\ \text{V}}{2\ \Omega } = 2\ \text{A}$, so the battery gives $20\ \text{V}
+    \cdot 2\ \text{A} = 40\ \text{W}$. $R_3$ uses $\dfrac{(16\ \text{V})^2}{16\ \Omega } = 16\ \text{W}$
+    ([[comprobar-con-potencias|powers]]).

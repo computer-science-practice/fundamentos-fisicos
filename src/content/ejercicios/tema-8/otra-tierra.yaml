@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- nudo-de-referencia
+enunciado:
+  es: Con la tierra en C, los nudos A, B y C están a $9\ \text{V}$, $4\ \text{V}$ y $0\ \text{V}$. Se
+    pasa la tierra a B. ¿A qué potencial quedan A y C?
+  en: With the ground at C, nodes A, B and C are at $9\ \text{V}$, $4\ \text{V}$ and $0\ \text{V}$. The
+    ground is moved to B. What are the potentials of A and C now?
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 5 V
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: -4 V
+pistas:
+- es: A todos se les resta lo mismo.
+  en: The same amount is subtracted from all of them.
+- es: B tiene que quedar a $0\ \text{V}$.
+  en: B must end up at $0\ \text{V}$.
+explicacion:
+  es: 'Se restan $4\ \text{V}$ a todos: $9\ \text{V} - 4\ \text{V} = 5\ \text{V}$ y $0\ \text{V} - 4\
+    \text{V} = -4\ \text{V}$. Entre A y C sigue habiendo $9\ \text{V}$ ([[nudo-de-referencia|nudo de referencia]]).'
+  en: '$4\ \text{V}$ are subtracted from all of them: $9\ \text{V} - 4\ \text{V} = 5\ \text{V}$ and $0\
+    \text{V} - 4\ \text{V} = -4\ \text{V}$. Between A and C there are still $9\ \text{V}$ ([[nudo-de-referencia|reference
+    node]]).'

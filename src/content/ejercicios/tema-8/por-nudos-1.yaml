@@ -1,0 +1,90 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿A qué potencial está A y qué corriente baja por $R_3$?
+  en: What is the potential of A and what current goes down through $R_3$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 14 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 8 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 8 V
+- nombre:
+    es: $I_3$
+    en: $I_3$
+  respuesta: 1 A
+pistas:
+- es: Los otros extremos de $R_1$ y $R_2$ tienen un potencial conocido.
+  en: The other ends of $R_1$ and $R_2$ have a known potential.
+- es: La suma de las tres corrientes que salen de A es cero.
+  en: The sum of the three currents leaving A is zero.
+explicacion:
+  es: $\dfrac{V_A - 14}{3} + \dfrac{V_A}{8} + \dfrac{V_A - 6}{2} = 0$, de donde $V_A = 8\ \text{V}$. Por
+    $R_3$ bajan $\dfrac{8\ \text{V}}{8\ \Omega } = 1\ \text{A}$ ([[metodo-de-nudos|método de nudos]]).
+  en: $\dfrac{V_A - 14}{3} + \dfrac{V_A}{8} + \dfrac{V_A - 6}{2} = 0$, so $V_A = 8\ \text{V}$. $\dfrac{8\
+    \text{V}}{8\ \Omega } = 1\ \text{A}$ go down through $R_3$ ([[metodo-de-nudos|node method]]).

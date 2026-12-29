@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: Un alternador de coche ($14{,}4\ \text{V}$, $0{,}03\ \Omega $) y una batería ($12{,}6\ \text{V}$,
+    $0{,}02\ \Omega $) alimentan juntos unos aparatos, unidos todos al mismo nudo. ¿Cuánta corriente pueden
+    pedir los aparatos, como mucho, sin que la batería se **descargue**?
+  en: A car alternator ($14{,}4\ \text{V}$, $0{,}03\ \Omega $) and a battery ($12{,}6\ \text{V}$, $0{,}02\
+    \Omega $) together feed some devices, all joined to the same node. How much current can the devices
+    take, at most, without the battery **running down**?
+respuesta: 60 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: En el límite, por la batería no pasa corriente.
+  en: At the limit, no current goes through the battery.
+- es: Entonces el nudo está a la tensión de la batería.
+  en: Then the node is at the battery voltage.
+explicacion:
+  es: 'En el límite, la batería ni da ni recibe, así que el nudo está a $12{,}6\ \text{V}$. Toda la corriente
+    sale de la otra fuente: $\dfrac{14{,}4\ \text{V} - 12{,}6\ \text{V}}{0{,}03\ \Omega } = 60\ \text{A}$.
+    Si se pide más, el nudo baja de $12{,}6\ \text{V}$ y la batería empieza a dar ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: 'At the limit, the battery neither gives nor takes, so the node is at $12{,}6\ \text{V}$. All the
+    current comes from the other source: $\dfrac{14{,}4\ \text{V} - 12{,}6\ \text{V}}{0{,}03\ \Omega }
+    = 60\ \text{A}$. If more is asked for, the node falls below $12{,}6\ \text{V}$ and the battery starts
+    giving ([[metodo-de-nudos|node method]]).'

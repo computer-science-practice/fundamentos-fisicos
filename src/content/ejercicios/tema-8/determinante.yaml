@@ -1,0 +1,82 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: ¿Cuánto vale el determinante de la matriz de mallas de este circuito (con las resistencias en ohmios)?
+  en: What is the determinant of the mesh matrix of this circuit (with the resistances in ohms)?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 4 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+respuesta:
+  valor: '11'
+pistas:
+- es: La matriz es $\begin{pmatrix} R_1 + R_3 & -R_3 \\ -R_3 & R_2 + R_3 \end{pmatrix}$.
+  en: The matrix is $\begin{pmatrix} R_1 + R_3 & -R_3 \\ -R_3 & R_2 + R_3 \end{pmatrix}$.
+- es: El producto de la diagonal menos el de fuera.
+  en: The product of the diagonal minus that of the others.
+explicacion:
+  es: '$3 \cdot 5 - (-2) \cdot (-2) = 11$. No es cero, así que hay una solución única: es el denominador
+    en la regla de Cramer ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: '$3 \cdot 5 - (-2) \cdot (-2) = 11$. It is not zero, so there is a unique solution: it is the denominator
+    in Cramer''s rule ([[sistema-de-las-mallas|system of the meshes]]).'

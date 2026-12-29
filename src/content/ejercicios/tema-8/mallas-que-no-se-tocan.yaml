@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: En un circuito de tres mallas en fila, la primera y la tercera no comparten ninguna resistencia.
+    ¿Qué número va en la matriz, en la fila de la primera y la columna de la tercera?
+  en: In a circuit of three meshes in a row, the first and the third share no resistor. What number goes
+    in the matrix, in the row of the first and the column of the third?
+respuesta:
+  valor: '0'
+pistas:
+- es: Ahí va menos la resistencia que comparten.
+  en: Minus the resistance they share goes there.
+- es: ¿Aparece $I_c$ en la ecuación de la primera malla?
+  en: Does $I_c$ appear in the equation of the first mesh?
+explicacion:
+  es: 'No comparten nada, así que $I_c$ no aparece en la ecuación de la primera: $0$ ([[sistema-de-las-mallas|sistema
+    de las mallas]]).'
+  en: 'They share nothing, so $I_c$ does not appear in the equation of the first: $0$ ([[sistema-de-las-mallas|system
+    of the meshes]]).'

@@ -1,0 +1,98 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿A qué potencial está A?
+  en: What is the potential of A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 1.5
+      nombre: R_1
+      valor: 6 Ω
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 1.5
+      nombre: V_1
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 1.5
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 2
+      - 3
+      a:
+      - 2
+      - 1.5
+      nombre: V_2
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 1.5
+      nombre: R_3
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 3
+      a:
+      - 4
+      - 1.5
+      nombre: V_3
+      valor: 8 V
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 3
+      - - 4
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 3
+      tierra: true
+respuesta: 8 V
+etiqueta:
+  es: $V_A =$
+  en: $V_A =$
+pistas:
+- es: Cada rama lleva corriente desde A hacia un punto de potencial conocido.
+  en: Each branch carries current from A to a point of known potential.
+- es: $\dfrac{V_A - 12}{6} + \dfrac{V_A - 6}{3} + \dfrac{V_A - 8}{2} = 0$.
+  en: $\dfrac{V_A - 12}{6} + \dfrac{V_A - 6}{3} + \dfrac{V_A - 8}{2} = 0$.
+explicacion:
+  es: 'Multiplicando por 6: $(V_A - 12) + 2 (V_A - 6) + 3 (V_A - 8) = 0$, es decir, $6 V_A = 48$ y $V_A
+    = 8\ \text{V}$. Por $R_3$ no pasa corriente ([[metodo-de-nudos|método de nudos]]).'
+  en: 'Multiplying by 6: $(V_A - 12) + 2 (V_A - 6) + 3 (V_A - 8) = 0$, that is, $6 V_A = 48$ and $V_A
+    = 8\ \text{V}$. No current goes through $R_3$ ([[metodo-de-nudos|node method]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mallas-o-nudos
+enunciado:
+  es: Una rejilla de resistencias tiene 9 nudos (3 por 3) y 4 mallas, y en serie con una de las resistencias
+    del borde hay una pila. ¿Qué método da menos ecuaciones?
+  en: A grid of resistors has 9 nodes (3 by 3) and 4 meshes, and there is a battery in series with one
+    of the resistors on the edge. Which method gives fewer equations?
+opciones:
+- texto:
+    es: 'Nudos: 3 ecuaciones frente a 4'
+    en: 'Nodes: 3 equations against 4'
+  porque:
+    es: Son nueve menos uno, no tres.
+    en: It is nine minus one, not three.
+- texto:
+    es: 'Nudos: 8 ecuaciones frente a 9'
+    en: 'Nodes: 8 equations against 9'
+  porque:
+    es: Las mallas son cuatro.
+    en: There are four meshes.
+- texto:
+    es: Los dos dan las mismas
+    en: Both give the same number
+  porque:
+    es: Solo a veces.
+    en: Only sometimes.
+- texto:
+    es: 'Mallas: 4 ecuaciones frente a 8'
+    en: 'Meshes: 4 equations against 8'
+  correcta: true
+  porque:
+    es: Ningún nudo tiene el potencial ya conocido.
+    en: No node has its potential already known.
+pistas:
+- es: 'Nudos: todos menos la tierra.'
+  en: 'Nodes: all except the ground.'
+- es: Las incógnitas de mallas son las cuatro corrientes.
+  en: The mesh unknowns are the four currents.
+explicacion:
+  es: 'Por nudos, $9 - 1 = 8$; por mallas, 4 ([[mallas-o-nudos|mallas o nudos]]). En circuitos con miles
+    de nudos, los simuladores usan casi siempre nudos: es más fácil de automatizar.'
+  en: 'By nodes, $9 - 1 = 8$; by meshes, 4 ([[mallas-o-nudos|meshes or nodes]]). In circuits with thousands
+    of nodes, simulators almost always use nodes: it is easier to automate.'

@@ -1,0 +1,114 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿A qué potencial están A y B?
+  en: What are the potentials of A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 10 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+      valor: 4 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+    - en:
+      - 2
+      - 4
+      tierra: true
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 5 V
+- nombre:
+    es: $V_B$
+    en: $V_B$
+  respuesta: 3 V
+pistas:
+- es: 'El nudo de arriba está a $9\ \text{V}$: solo quedan A y B.'
+  en: 'The top node is at $9\ \text{V}$: only A and B are left.'
+- es: 'En A salen tres corrientes: hacia arriba, hacia abajo y hacia B.'
+  en: 'Three currents leave A: upwards, downwards and towards B.'
+explicacion:
+  es: 'En A, $\dfrac{V_A - 9}{4} + \dfrac{V_A}{10} + \dfrac{V_A - V_B}{4} = 0$; en B, $\dfrac{V_B - 9}{6}
+    + \dfrac{V_B}{2} + \dfrac{V_B - V_A}{4} = 0$. La solución es $V_A = 5\ \text{V}$ y $V_B = 3\ \text{V}$.
+    Comprobación en A: llegan $\dfrac{9\ \text{V} - 5\ \text{V}}{4\ \Omega } = 1\ \text{A}$, bajan $\dfrac{5\
+    \text{V}}{10\ \Omega } = 0{,}5\ \text{A}$ y van a B $\dfrac{5\ \text{V} - 3\ \text{V}}{4\ \Omega }
+    = 0{,}5\ \text{A}$ ([[metodo-de-nudos|método de nudos]]).'
+  en: 'At A, $\dfrac{V_A - 9}{4} + \dfrac{V_A}{10} + \dfrac{V_A - V_B}{4} = 0$; at B, $\dfrac{V_B - 9}{6}
+    + \dfrac{V_B}{2} + \dfrac{V_B - V_A}{4} = 0$. The solution is $V_A = 5\ \text{V}$ and $V_B = 3\ \text{V}$.
+    Check at A: $\dfrac{9\ \text{V} - 5\ \text{V}}{4\ \Omega } = 1\ \text{A}$ come in, $\dfrac{5\ \text{V}}{10\
+    \Omega } = 0{,}5\ \text{A}$ go down and $\dfrac{5\ \text{V} - 3\ \text{V}}{4\ \Omega } = 0{,}5\ \text{A}$
+    go to B ([[metodo-de-nudos|node method]]).'

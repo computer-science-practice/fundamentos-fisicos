@@ -1,0 +1,96 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- mallas-o-nudos
+- metodo-de-nudos
+enunciado:
+  es: ¿Cuántas ecuaciones hacen falta aquí por **nudos**?
+  en: How many equations are needed here by **nodes**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+    - en:
+      - 2
+      - 4
+      tierra: true
+respuesta:
+  valor: '2'
+pistas:
+- es: Hay cuatro nudos. Quita la tierra.
+  en: There are four nodes. Leave out the ground.
+- es: El de arriba está unido a tierra por la pila.
+  en: The top one is joined to ground by the battery.
+explicacion:
+  es: 'De los cuatro nudos, uno es la tierra y el de arriba está a $V$: quedan A y B, $2$ ecuaciones ([[mallas-o-nudos|mallas
+    o nudos]]).'
+  en: 'Of the four nodes, one is the ground and the top one is at $V$: A and B are left, $2$ equations
+    ([[mallas-o-nudos|meshes or nodes]]).'

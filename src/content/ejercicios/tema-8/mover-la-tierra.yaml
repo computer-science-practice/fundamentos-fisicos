@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nudo-de-referencia
+enunciado:
+  es: ¿Verdadero o falso? Si se elige otro nudo como tierra, las corrientes del circuito no cambian.
+  en: True or false? If another node is chosen as ground, the currents of the circuit do not change.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Las corrientes dependen de las **diferencias** de potencial.
+  en: Currents depend on potential **differences**.
+explicacion:
+  es: A todos los potenciales se les suma lo mismo, y al restar no se nota ([[nudo-de-referencia|nudo
+    de referencia]]).
+  en: The same amount is added to all potentials, and it is not noticed when subtracting ([[nudo-de-referencia|reference
+    node]]).

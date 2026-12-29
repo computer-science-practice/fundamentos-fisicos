@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: La matriz de un circuito de dos mallas es $\begin{pmatrix} 9 & -4 \\ -4 & 11 \end{pmatrix}$, en
+    ohmios. ¿Cuánto vale la resistencia compartida, y cuánto suman las que están **solo** en la primera
+    malla y **solo** en la segunda?
+  en: The matrix of a two-mesh circuit is $\begin{pmatrix} 9 & -4 \\ -4 & 11 \end{pmatrix}$, in ohms.
+    What is the shared resistance, and what do those **only** in the first mesh and **only** in the second
+    add up to?
+casillas:
+- nombre:
+    es: compartida
+    en: shared
+  respuesta: 4 Ω
+- nombre:
+    es: solo primera
+    en: first only
+  respuesta: 5 Ω
+- nombre:
+    es: solo segunda
+    en: second only
+  respuesta: 7 Ω
+pistas:
+- es: Fuera de la diagonal, menos la compartida.
+  en: Off the diagonal, minus the shared one.
+- es: 'La diagonal incluye la compartida: hay que restarla.'
+  en: 'The diagonal includes the shared one: it must be subtracted.'
+explicacion:
+  es: 'Fuera está $-4$: comparten $4\ \Omega $. En las diagonales, $9\ \Omega  - 4\ \Omega  = 5\ \Omega
+    $ y $11\ \Omega  - 4\ \Omega  = 7\ \Omega $ ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: 'Off it there is $-4$: they share $4\ \Omega $. On the diagonals, $9\ \Omega  - 4\ \Omega  = 5\
+    \Omega $ and $11\ \Omega  - 4\ \Omega  = 7\ \Omega $ ([[sistema-de-las-mallas|system of the meshes]]).'

@@ -1,0 +1,79 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: Al resolver este circuito salen $I_a = 1\ \text{A}$ e $I_b = 4\ \text{A}$. ¿Qué corriente pasa por
+    $R_3$, contada hacia **abajo**?
+  en: Solving this circuit gives $I_a = 1\ \text{A}$ and $I_b = 4\ \text{A}$. What current goes through
+    $R_3$, counted **downwards**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+respuesta: -3 A
+etiqueta:
+  es: $I_3 =$
+  en: $I_3 =$
+pistas:
+- es: ¿Hacia dónde pasa cada corriente de malla por $R_3$?
+  en: Which way does each mesh current go through $R_3$?
+explicacion:
+  es: '$I_a$ baja por $R_3$ e $I_b$ sube: $1\ \text{A} - (4\ \text{A}) = -3\ \text{A}$ ([[metodo-de-mallas|método
+    de mallas]]).'
+  en: '$I_a$ goes down through $R_3$ and $I_b$ goes up: $1\ \text{A} - (4\ \text{A}) = -3\ \text{A}$ ([[metodo-de-mallas|mesh
+    method]]).'

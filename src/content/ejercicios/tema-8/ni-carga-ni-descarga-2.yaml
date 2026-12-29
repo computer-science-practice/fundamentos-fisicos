@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: Un panel solar ($18\ \text{V}$, $1{,}2\ \Omega $) y una batería ($13{,}2\ \text{V}$, $0{,}1\ \Omega
+    $) alimentan juntos unos aparatos, unidos todos al mismo nudo. ¿Cuánta corriente pueden pedir los
+    aparatos, como mucho, sin que la batería se **descargue**?
+  en: A solar panel ($18\ \text{V}$, $1{,}2\ \Omega $) and a battery ($13{,}2\ \text{V}$, $0{,}1\ \Omega
+    $) together feed some devices, all joined to the same node. How much current can the devices take,
+    at most, without the battery **running down**?
+respuesta: 4 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: En el límite, por la batería no pasa corriente.
+  en: At the limit, no current goes through the battery.
+- es: Entonces el nudo está a la tensión de la batería.
+  en: Then the node is at the battery voltage.
+explicacion:
+  es: 'En el límite, la batería ni da ni recibe, así que el nudo está a $13{,}2\ \text{V}$. Toda la corriente
+    sale de la otra fuente: $\dfrac{18\ \text{V} - 13{,}2\ \text{V}}{1{,}2\ \Omega } = 4\ \text{A}$. Si
+    se pide más, el nudo baja de $13{,}2\ \text{V}$ y la batería empieza a dar ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: 'At the limit, the battery neither gives nor takes, so the node is at $13{,}2\ \text{V}$. All the
+    current comes from the other source: $\dfrac{18\ \text{V} - 13{,}2\ \text{V}}{1{,}2\ \Omega } = 4\
+    \text{A}$. If more is asked for, the node falls below $13{,}2\ \text{V}$ and the battery starts giving
+    ([[metodo-de-nudos|node method]]).'

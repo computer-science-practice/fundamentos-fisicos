@@ -1,0 +1,80 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: En el sistema de este circuito, ¿qué número va delante de $I_a$ en la ecuación de la malla **izquierda**?
+  en: In the system of this circuit, what number goes in front of $I_a$ in the equation of the **left**
+    mesh?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 9 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 3 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+respuesta:
+  valor: '10'
+pistas:
+- es: Suma todas las resistencias de esa malla.
+  en: Add all the resistances in that mesh.
+explicacion:
+  es: 'En la malla izquierda están $R_1$ y $R_3$: $4 + 6 = 10$ ([[sistema-de-las-mallas|sistema de las
+    mallas]]).'
+  en: 'The left mesh has $R_1$ and $R_3$: $4 + 6 = 10$ ([[sistema-de-las-mallas|system of the meshes]]).'

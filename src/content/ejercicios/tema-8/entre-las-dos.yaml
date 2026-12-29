@@ -1,0 +1,34 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿Verdadero o falso? Un nudo A está unido, con resistencias, a tierra, a un punto a $5\ \text{V}$
+    y a otro a $9\ \text{V}$, y a nada más. $V_A$ puede ser de $11\ \text{V}$.
+  en: True or false? A node A is joined, through resistors, to ground, to a point at $5\ \text{V}$ and
+    to another at $9\ \text{V}$, and to nothing else. $V_A$ can be $11\ \text{V}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Si estuviera a $11\ \text{V}$, ¿hacia dónde irían las tres corrientes?
+  en: If it were at $11\ \text{V}$, which way would the three currents go?
+- es: La suma de las que salen tiene que ser cero.
+  en: The sum of those leaving must be zero.
+explicacion:
+  es: A $11\ \text{V}$ las tres saldrían de A, y no entraría ninguna. Sin fuentes de corriente, $V_A$
+    está siempre entre el potencial más bajo y el más alto de sus vecinos ([[metodo-de-nudos|método de
+    nudos]]).
+  en: At $11\ \text{V}$ all three would leave A, and none would come in. With no current sources, $V_A$
+    is always between the lowest and the highest potential of its neighbours ([[metodo-de-nudos|node method]]).

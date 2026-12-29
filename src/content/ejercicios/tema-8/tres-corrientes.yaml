@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: Un circuito de tres mallas en fila cumple $3 I_a - I_b = 5$, $-I_a + 4 I_b - 2 I_c = 0$ y $-2 I_b
+    + 5 I_c = 11$ (en voltios y ohmios). ¿Cuánto valen $I_a$, $I_b$ e $I_c$?
+  en: A circuit of three meshes in a row satisfies $3 I_a - I_b = 5$, $-I_a + 4 I_b - 2 I_c = 0$ and $-2
+    I_b + 5 I_c = 11$ (in volts and ohms). What are $I_a$, $I_b$ and $I_c$?
+casillas:
+- nombre:
+    es: $I_a$
+    en: $I_a$
+  respuesta: 2,372 A
+- nombre:
+    es: $I_b$
+    en: $I_b$
+  respuesta: 2,116 A
+- nombre:
+    es: $I_c$
+    en: $I_c$
+  respuesta: 3,047 A
+pistas:
+- es: Despeja $I_a$ de la primera e $I_c$ de la tercera, las dos en función de $I_b$.
+  en: Solve the first for $I_a$ and the third for $I_c$, both in terms of $I_b$.
+- es: 'Sustituye en la segunda: queda una sola incógnita.'
+  en: 'Substitute into the second: a single unknown is left.'
+explicacion:
+  es: '$I_a = \dfrac{5 + I_b}{3}$ e $I_c = \dfrac{11 + 2 I_b}{5}$. En la segunda, por 15: $60 I_b - 25
+    - 5 I_b - 66 - 12 I_b = 0$, así que $43 I_b = 91$ e $I_b = 2{,}116\ \text{A}$. De ahí, $I_a = 2{,}372\
+    \text{A}$ e $I_c = 3{,}047\ \text{A}$ ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: '$I_a = \dfrac{5 + I_b}{3}$ and $I_c = \dfrac{11 + 2 I_b}{5}$. In the second, times 15: $60 I_b
+    - 25 - 5 I_b - 66 - 12 I_b = 0$, so $43 I_b = 91$ and $I_b = 2{,}116\ \text{A}$. Hence $I_a = 2{,}372\
+    \text{A}$ and $I_c = 3{,}047\ \text{A}$ ([[sistema-de-las-mallas|system of the meshes]]).'

@@ -1,0 +1,72 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: ¿A qué potencial está el nudo A?
+  en: What is the potential of node A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 10 mA
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 1 kΩ
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+      valor: 1,5 kΩ
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 6 V
+etiqueta:
+  es: $V_A =$
+  en: $V_A =$
+pistas:
+- es: Lo que llega de la fuente se va por las dos resistencias.
+  en: What comes from the source leaves through the two resistors.
+explicacion:
+  es: '$10\ \text{mA} = \dfrac{V_A}{1\ \text{k}\Omega } + \dfrac{V_A}{1{,}5\ \text{k}\Omega }$, que es
+    lo mismo que juntarlas en paralelo: $V_A = 10\ \text{mA} \cdot 600\ \Omega  = 6\ \text{V}$ ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: '$10\ \text{mA} = \dfrac{V_A}{1\ \text{k}\Omega } + \dfrac{V_A}{1{,}5\ \text{k}\Omega }$, which
+    is the same as combining them in parallel: $V_A = 10\ \text{mA} \cdot 600\ \Omega  = 6\ \text{V}$
+    ([[metodo-de-nudos|node method]]).'

@@ -1,0 +1,106 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: 'Para el nudo A alguien escribe: "(1) $\dfrac{V_A - 10}{2} + \dfrac{V_A}{4} - 4 = 0$. (2) De ahí,
+    $V_A = 12\ \text{V}$. (3) Por $R_1$ va $1\ \text{A}$ hacia A". ¿Dónde está el fallo?'
+  en: 'For node A someone writes: "(1) $\dfrac{V_A - 10}{2} + \dfrac{V_A}{4} - 4 = 0$. (2) Hence $V_A
+    = 12\ \text{V}$. (3) $1\ \text{A}$ goes through $R_1$ towards A". Where is the mistake?'
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 4 Ω
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 4 A
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+opciones:
+- texto:
+    es: 'En (1): $R_3$ no cuenta'
+    en: 'In (1): $R_3$ does not count'
+  porque:
+    es: Está unida a A y a tierra.
+    en: It is joined to A and to ground.
+- texto:
+    es: 'En (2): no puede pasar de $10\ \text{V}$'
+    en: 'In (2): it cannot exceed $10\ \text{V}$'
+  porque:
+    es: Con una fuente de corriente sí puede.
+    en: With a current source it can.
+- texto:
+    es: 'En (3): va $1\ \text{A}$ hacia la pila'
+    en: 'In (3): the $1\ \text{A}$ goes towards the battery'
+  correcta: true
+  porque:
+    es: A está a más potencial que la pila.
+    en: A is at a higher potential than the battery.
+- texto:
+    es: 'En (1): la fuente va con $+4$'
+    en: 'In (1): the source should be $+4$'
+  porque:
+    es: 'Su corriente llega a A: va con menos.'
+    en: 'Its current reaches A: it takes a minus.'
+pistas:
+- es: Compara $V_A$ con la tensión de la pila.
+  en: Compare $V_A$ with the battery voltage.
+- es: La corriente de una resistencia va del potencial alto al bajo.
+  en: The current in a resistor goes from high to low potential.
+explicacion:
+  es: 'Sale $\dfrac{12\ \text{V} - 10\ \text{V}}{2\ \Omega } = 1\ \text{A}$ de A hacia la pila, que se
+    carga. Cuadra: entran $4\ \text{A}$ y salen $1\ \text{A}$ y $\dfrac{12\ \text{V}}{4\ \Omega } = 3\
+    \text{A}$ ([[metodo-de-nudos|método de nudos]]).'
+  en: '$\dfrac{12\ \text{V} - 10\ \text{V}}{2\ \Omega } = 1\ \text{A}$ leaves A towards the battery, which
+    charges. It matches: $4\ \text{A}$ come in, and $1\ \text{A}$ and $\dfrac{12\ \text{V}}{4\ \Omega
+    } = 3\ \text{A}$ go out ([[metodo-de-nudos|node method]]).'

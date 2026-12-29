@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nudo-de-referencia
+enunciado:
+  es: Dos nudos están los dos a $7\ \text{V}$, y entre ellos hay una resistencia de $1\ \Omega $. ¿Qué
+    corriente pasa por ella?
+  en: Two nodes are both at $7\ \text{V}$, and there is a $1\ \Omega $ resistor between them. What current
+    goes through it?
+opciones:
+- texto:
+    es: Una de $14\ \text{A}$
+    en: One of $14\ \text{A}$
+  porque:
+    es: Los potenciales se restan.
+    en: The potentials are subtracted.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: Entre sus extremos no hay tensión.
+    en: There is no voltage between its ends.
+- texto:
+    es: Una de $7\ \text{A}$
+    en: One of $7\ \text{A}$
+  porque:
+    es: Cuenta la diferencia de potencial, no el potencial.
+    en: The potential difference counts, not the potential.
+- texto:
+    es: Depende de dónde esté la tierra
+    en: It depends on where the ground is
+  porque:
+    es: La diferencia es cero con cualquier tierra.
+    en: The difference is zero with any ground.
+pistas:
+- es: $I = \dfrac{V_A - V_B}{R}$.
+  en: $I = \dfrac{V_A - V_B}{R}$.
+explicacion:
+  es: $\dfrac{7\ \text{V} - 7\ \text{V}}{1\ \Omega } = 0\ \text{A}$ ([[nudo-de-referencia|potencial de
+    un nudo]]).
+  en: $\dfrac{7\ \text{V} - 7\ \text{V}}{1\ \Omega } = 0\ \text{A}$ ([[nudo-de-referencia|node potential]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿Verdadero o falso? En el método de nudos se escribe la ley de **mallas** de Kirchhoff.
+  en: True or false? In the node method Kirchhoff's **voltage** law is written.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se suma en cada nudo?
+  en: What is added at each node?
+explicacion:
+  es: 'Se escribe la de **nudos**: la suma de las corrientes que salen de cada nudo es cero. La de mallas
+    se cumple sola al usar potenciales ([[metodo-de-nudos|método de nudos]]).'
+  en: 'The **current** law is written: the sum of the currents leaving each node is zero. The voltage
+    law is satisfied by itself when using potentials ([[metodo-de-nudos|node method]]).'

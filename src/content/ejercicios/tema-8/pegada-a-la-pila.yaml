@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+- ley-de-mallas
+enunciado:
+  es: Se añade una resistencia directamente entre los polos de una pila **ideal** de un circuito. ¿Qué
+    cambia?
+  en: A resistor is added directly across the terminals of an **ideal** battery in a circuit. What changes?
+opciones:
+- texto:
+    es: Solo la corriente que da esa pila
+    en: Only the current that battery gives
+  correcta: true
+  porque:
+    es: Los potenciales siguen igual.
+    en: The potentials stay the same.
+- texto:
+    es: Las corrientes de todas las ramas
+    en: The currents of all the branches
+  porque:
+    es: Tienen las mismas tensiones que antes.
+    en: They have the same voltages as before.
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: Por la nueva pasa corriente, y la da la pila.
+    en: Current goes through the new one, and the battery gives it.
+- texto:
+    es: Los potenciales de todos los nudos
+    en: The potentials of all the nodes
+  porque:
+    es: La pila mantiene la misma tensión.
+    en: The battery keeps the same voltage.
+pistas:
+- es: ¿Cambia la tensión entre los polos de la pila?
+  en: Does the voltage between the terminals of the battery change?
+- es: Si los potenciales no cambian, ¿cambian las corrientes de las demás?
+  en: If the potentials do not change, do the other currents?
+explicacion:
+  es: 'Una pila ideal fija la tensión entre sus polos: nadie más nota la nueva, y la pila da más corriente
+    ([[metodo-de-nudos|método de nudos]]).'
+  en: 'An ideal battery fixes the voltage between its terminals: nothing else notices the new one, and
+    the battery gives more current ([[metodo-de-nudos|node method]]).'

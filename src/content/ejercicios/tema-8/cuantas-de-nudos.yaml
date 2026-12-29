@@ -1,0 +1,74 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- mallas-o-nudos
+enunciado:
+  es: ¿Cuántas ecuaciones hacen falta aquí con el método de **nudos**?
+  en: How many equations are needed here with the **node** method?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta:
+  valor: '1'
+pistas:
+- es: Quita la tierra y los puntos que ya conocen su potencial por una pila.
+  en: Leave out the ground and the points whose potential is already known from a battery.
+explicacion:
+  es: 'Solo no se conoce el potencial de A: $1$ ecuación ([[mallas-o-nudos|mallas o nudos]]).'
+  en: 'Only the potential of A is unknown: $1$ equation ([[mallas-o-nudos|meshes or nodes]]).'

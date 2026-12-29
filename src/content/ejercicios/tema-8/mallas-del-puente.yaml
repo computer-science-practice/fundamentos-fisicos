@@ -1,0 +1,92 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- mallas-o-nudos
+- metodo-de-mallas
+enunciado:
+  es: ¿Cuántas ecuaciones hacen falta aquí por **mallas**?
+  en: How many equations are needed here by **meshes**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+respuesta:
+  valor: '3'
+pistas:
+- es: Cuenta los caminos cerrados que no tienen otro dentro.
+  en: Count the closed paths with no other one inside.
+- es: La pila hace una malla con $R_1$ y $R_2$. $R_5$ parte la otra en dos.
+  en: The battery makes a mesh with $R_1$ and $R_2$. $R_5$ splits the other in two.
+explicacion:
+  es: 'Son tres: la de la pila con $R_1$ y $R_2$, la de encima de $R_5$ y la de debajo ([[mallas-o-nudos|mallas
+    o nudos]]).'
+  en: 'There are three: that of the battery with $R_1$ and $R_2$, the one above $R_5$ and the one below
+    ([[mallas-o-nudos|meshes or nodes]]).'

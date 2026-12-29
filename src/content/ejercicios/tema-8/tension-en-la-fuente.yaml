@@ -1,0 +1,59 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fuente-de-corriente
+- ley-de-mallas
+enunciado:
+  es: ¿Qué tensión hay entre los terminales de la fuente de corriente? (Positiva si el de arriba está
+    a más potencial).
+  en: What is the voltage between the terminals of the current source? (Positive if the top one is at
+    a higher potential.)
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 500 mA
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 12 Ω
+    - tipo: bateria
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 0
+      nombre: V
+      valor: 9 V
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 15 V
+pistas:
+- es: 'La corriente ya se conoce: es la de la fuente.'
+  en: 'The current is already known: it is that of the source.'
+- es: 'Da la vuelta: la tensión de la fuente tiene que vencer a la resistencia y a la pila.'
+  en: 'Go round: the voltage of the source must overcome the resistor and the battery.'
+explicacion:
+  es: La corriente es $0{,}5\ \text{A}$, y en la resistencia se bajan $0{,}5\ \text{A} \cdot 12\ \Omega  =
+    6\ \text{V}$. La fuente tiene que subir $6\ \text{V} + 9\ \text{V} = 15\ \text{V}$ ([[fuente-de-corriente|fuente
+    de corriente]]). Así funciona un cargador de corriente fija.
+  en: The current is $0{,}5\ \text{A}$, and the resistor drops $0{,}5\ \text{A} \cdot 12\ \Omega  = 6\
+    \text{V}$. The source has to rise $6\ \text{V} + 9\ \text{V} = 15\ \text{V}$ ([[fuente-de-corriente|current
+    source]]). That is how a fixed-current charger works.

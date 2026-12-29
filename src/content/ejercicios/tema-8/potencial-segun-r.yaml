@@ -1,0 +1,85 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿Cuánto vale $V_A$, en voltios, en función de $x$, la resistencia $R_3$ en ohmios?
+  en: What is $V_A$, in volts, in terms of $x$, the resistance $R_3$ in ohms?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta:
+  valor: 48x/(5x + 6)
+variables:
+- x
+pistas:
+- es: $\dfrac{V_A - 12}{2} + \dfrac{V_A}{x} + \dfrac{V_A - 6}{3} = 0$.
+  en: $\dfrac{V_A - 12}{2} + \dfrac{V_A}{x} + \dfrac{V_A - 6}{3} = 0$.
+- es: Multiplica todo por $6x$.
+  en: Multiply everything by $6x$.
+explicacion:
+  es: 'Por $6x$: $3x (V_A - 12) + 6 V_A + 2x (V_A - 6) = 0$, así que $V_A\,(5x + 6) = 48x$ y $V_A = \dfrac{48x}{5x
+    + 6}$. Con $x$ enorme sale $9{,}6$: lo que habría sin $R_3$ ([[metodo-de-nudos|método de nudos]]).'
+  en: 'Times $6x$: $3x (V_A - 12) + 6 V_A + 2x (V_A - 6) = 0$, so $V_A\,(5x + 6) = 48x$ and $V_A = \dfrac{48x}{5x
+    + 6}$. With a huge $x$ it tends to $9{,}6$: what there would be without $R_3$ ([[metodo-de-nudos|node
+    method]]).'

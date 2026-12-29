@@ -1,0 +1,105 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿A qué potencial está A y qué corriente **recibe** la pila $V_3$?
+  en: What is the potential of A and what current does battery $V_3$ **take in**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 1.5
+      nombre: R_1
+      valor: 1 Ω
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 1.5
+      nombre: V_1
+      valor: 15 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 1.5
+      nombre: R_2
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 2
+      - 3
+      a:
+      - 2
+      - 1.5
+      nombre: V_2
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 1.5
+      nombre: R_3
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 3
+      a:
+      - 4
+      - 1.5
+      nombre: V_3
+      valor: 8 V
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 3
+      - - 4
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 3
+      tierra: true
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 12 V
+- nombre:
+    es: $I_3$
+    en: $I_3$
+  respuesta: 2 A
+pistas:
+- es: Solo hay un nudo desconocido.
+  en: There is a single unknown node.
+- es: La corriente que recibe la tercera es la que baja por $R_3$.
+  en: The current the third one takes in is the one going down $R_3$.
+explicacion:
+  es: '$\dfrac{V_A - 15}{1} + \dfrac{V_A - 10}{2} + \dfrac{V_A - 8}{2} = 0$ da $V_A = 12\ \text{V}$. Por
+    $R_3$ bajan $\dfrac{12\ \text{V} - 8\ \text{V}}{2\ \Omega } = 2\ \text{A}$, que entran por el $+$
+    de la tercera: se está cargando ([[metodo-de-nudos|método de nudos]]).'
+  en: '$\dfrac{V_A - 15}{1} + \dfrac{V_A - 10}{2} + \dfrac{V_A - 8}{2} = 0$ gives $V_A = 12\ \text{V}$.
+    $\dfrac{12\ \text{V} - 8\ \text{V}}{2\ \Omega } = 2\ \text{A}$ go down $R_3$, entering the third one
+    through its $+$: it is charging ([[metodo-de-nudos|node method]]).'

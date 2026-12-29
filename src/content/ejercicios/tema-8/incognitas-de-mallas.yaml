@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: ¿Cuáles son las incógnitas en el método de mallas?
+  en: What are the unknowns in the mesh method?
+opciones:
+- texto:
+    es: La tensión de cada pila
+    en: The voltage of each battery
+  porque:
+    es: Son datos.
+    en: Those are given.
+- texto:
+    es: La corriente de cada rama
+    en: The current of each branch
+  porque:
+    es: Serían más ecuaciones de las necesarias.
+    en: That would be more equations than needed.
+- texto:
+    es: Una corriente por cada malla
+    en: One current per mesh
+  correcta: true
+  porque:
+    es: Con ellas se calculan las de las ramas.
+    en: The branch currents are worked out from them.
+- texto:
+    es: El potencial de cada nudo
+    en: The potential of each node
+  porque:
+    es: Esas son las del método de nudos.
+    en: Those are the ones in the node method.
+pistas:
+- es: El nombre del método lo dice.
+  en: The name of the method says it.
+explicacion:
+  es: Se escribe la ley de mallas en cada malla, con una corriente que da vueltas por ella ([[metodo-de-mallas|método
+    de mallas]]).
+  en: The voltage law is written for each mesh, with a current going round it ([[metodo-de-mallas|mesh
+    method]]).

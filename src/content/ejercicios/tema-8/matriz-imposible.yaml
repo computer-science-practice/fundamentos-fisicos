@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: Solo con pilas y resistencias, ¿cuál de estas matrices **no** puede ser la de un circuito de dos
+    mallas?
+  en: With only batteries and resistors, which of these matrices **cannot** be that of a two-mesh circuit?
+opciones:
+- texto:
+    es: La de $\begin{pmatrix} 6 & -6 \\ -6 & 10 \end{pmatrix}$
+    en: That of $\begin{pmatrix} 6 & -6 \\ -6 & 10 \end{pmatrix}$
+  porque:
+    es: La primera solo tiene la compartida.
+    en: The first one only has the shared one.
+- texto:
+    es: La de $\begin{pmatrix} 7 & -2 \\ -2 & 3 \end{pmatrix}$
+    en: That of $\begin{pmatrix} 7 & -2 \\ -2 & 3 \end{pmatrix}$
+  porque:
+    es: Comparten 2, y quedan 5 y 1.
+    en: They share 2, leaving 5 and 1.
+- texto:
+    es: La de $\begin{pmatrix} 5 & -6 \\ -6 & 9 \end{pmatrix}$
+    en: That of $\begin{pmatrix} 5 & -6 \\ -6 & 9 \end{pmatrix}$
+  correcta: true
+  porque:
+    es: La primera malla no puede sumar menos que lo que comparte.
+    en: The first mesh cannot add up to less than what it shares.
+- texto:
+    es: La de $\begin{pmatrix} 4 & 0 \\ 0 & 8 \end{pmatrix}$
+    en: That of $\begin{pmatrix} 4 & 0 \\ 0 & 8 \end{pmatrix}$
+  porque:
+    es: No comparten ninguna resistencia.
+    en: They share no resistor.
+pistas:
+- es: La diagonal suma todas las resistencias de la malla, también la compartida.
+  en: The diagonal adds all the resistances of the mesh, including the shared one.
+- es: ¿Puede faltar resistencia en la diagonal?
+  en: Can resistance be missing on the diagonal?
+explicacion:
+  es: 'En la diagonal está la compartida más las propias: no puede ser menor que la compartida ([[sistema-de-las-mallas|sistema
+    de las mallas]]).'
+  en: 'The diagonal has the shared one plus its own: it cannot be smaller than the shared one ([[sistema-de-las-mallas|system
+    of the meshes]]).'

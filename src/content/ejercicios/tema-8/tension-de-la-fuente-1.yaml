@@ -1,0 +1,50 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuente-de-corriente
+enunciado:
+  es: ¿Qué tensión hay en la resistencia?
+  en: What is the voltage across the resistor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 500 mA
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 24 Ω
+      tension: V
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 12 V
+etiqueta:
+  es: $V =$
+  en: $V =$
+pistas:
+- es: La fuente fija la corriente; la tensión sale de la ley de Ohm.
+  en: The source fixes the current; the voltage comes from Ohm's law.
+explicacion:
+  es: $V = I_s\,R = 500\ \text{mA} \cdot 24\ \Omega  = 12\ \text{V}$ ([[fuente-de-corriente|fuente de
+    corriente]]).
+  en: $V = I_s\,R = 500\ \text{mA} \cdot 24\ \Omega  = 12\ \text{V}$ ([[fuente-de-corriente|current source]]).

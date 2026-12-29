@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- metodo-de-mallas
+- resistencia-interna
+enunciado:
+  es: Una batería de coche de $12{,}4\ \text{V}$ y $0{,}05\ \Omega $ se carga con $8\ \text{A}$. El cable
+    y el cargador suman $0{,}15\ \Omega $. ¿Qué fuerza electromotriz tiene que tener el cargador?
+  en: A car battery of $12{,}4\ \text{V}$ and $0{,}05\ \Omega $ is charged with $8\ \text{A}$. The cable
+    and the charger add up to $0{,}15\ \Omega $. What electromotive force must the charger have?
+respuesta: 14 V
+pistas:
+- es: 'Las dos fuentes están enfrentadas: gana la del cargador.'
+  en: 'The two sources face each other: the charger wins.'
+- es: $V - 12{,}4\ \text{V} = I\,(R + r)$.
+  en: $V - 12{,}4\ \text{V} = I\,(R + r)$.
+explicacion:
+  es: $V = 12{,}4\ \text{V} + 8\ \text{A} \cdot (0{,}05\ \Omega  + 0{,}15\ \Omega ) = 14\ \text{V}$ ([[ley-de-mallas|ley
+    de mallas]]).
+  en: $V = 12{,}4\ \text{V} + 8\ \text{A} \cdot (0{,}05\ \Omega  + 0{,}15\ \Omega ) = 14\ \text{V}$ ([[ley-de-mallas|voltage
+    law]]).

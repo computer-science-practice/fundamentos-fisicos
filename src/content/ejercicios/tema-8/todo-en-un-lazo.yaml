@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- mallas-o-nudos
+enunciado:
+  es: Un circuito tiene tres pilas y cuatro resistencias, todo en un solo lazo. ¿Qué método conviene?
+  en: A circuit has three batteries and four resistors, all in a single loop. Which method is best?
+opciones:
+- texto:
+    es: 'Ninguno: hay demasiadas pilas'
+    en: 'Neither: there are too many batteries'
+  porque:
+    es: En un lazo, las pilas se suman con su signo.
+    en: In a loop, batteries are added with their signs.
+- texto:
+    es: Mallas, con una sola ecuación
+    en: Meshes, with a single equation
+  correcta: true
+  porque:
+    es: Hay una malla y una corriente.
+    en: There is one mesh and one current.
+- texto:
+    es: Mallas, con tres ecuaciones
+    en: Meshes, with three equations
+  porque:
+    es: Las pilas no añaden mallas.
+    en: Batteries do not add meshes.
+- texto:
+    es: Nudos, con una sola ecuación
+    en: Nodes, with a single equation
+  porque:
+    es: Habría que hallar varios potenciales.
+    en: Several potentials would have to be found.
+pistas:
+- es: ¿Cuántas mallas hay?
+  en: How many meshes are there?
+- es: Por todas las piezas pasa la misma corriente.
+  en: The same current goes through every part.
+explicacion:
+  es: Con un solo lazo, la suma de las pilas (con signo) entre la suma de las resistencias ([[mallas-o-nudos|mallas
+    o nudos]]).
+  en: With a single loop, the sum of the batteries (with signs) over the sum of the resistances ([[mallas-o-nudos|meshes
+    or nodes]]).

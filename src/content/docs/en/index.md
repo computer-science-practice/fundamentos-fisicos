@@ -46,7 +46,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 6. [Current, resistance, Ohm's law and power](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. [Kirchhoff's laws and combining resistors](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
-8. Meshes and nodes
+8. [Meshes and nodes](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. Superposition, Thévenin and Norton
 
 ### Magnetism

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: Entre dos nudos desconocidos, A y B, hay solo una pila de $5\ \text{V}$, con el $+$ en A. ¿Qué se
+    sabe?
+  en: Between two unknown nodes, A and B, there is only a $5\ \text{V}$ battery, with the $+$ at A. What
+    is known?
+opciones:
+- texto:
+    es: Que la corriente es $\frac{V_A - V_B}{R}$
+    en: That the current is $\frac{V_A - V_B}{R}$
+  porque:
+    es: En esa rama no hay resistencia.
+    en: There is no resistance in that branch.
+- texto:
+    es: Que $V_A - V_B = 5\ \text{V}$
+    en: That $V_A - V_B = 5\ \text{V}$
+  correcta: true
+  porque:
+    es: Sustituye a una de las ecuaciones.
+    en: It replaces one of the equations.
+- texto:
+    es: Que $V_A = 5\ \text{V}$
+    en: That $V_A = 5\ \text{V}$
+  porque:
+    es: Solo si B estuviera a tierra.
+    en: Only if B were at ground.
+- texto:
+    es: Que la corriente entre ellos es cero
+    en: That the current between them is zero
+  porque:
+    es: Por la pila puede pasar cualquier corriente.
+    en: Any current can go through the battery.
+pistas:
+- es: Una pila fija una **diferencia** de potencial.
+  en: A battery fixes a potential **difference**.
+- es: ¿Se puede saber su corriente con la ley de Ohm?
+  en: Can its current be known from Ohm's law?
+explicacion:
+  es: La pila da la relación $V_A - V_B = 5\ \text{V}$. Su corriente se halla después, con lo que falta
+    en un nudo ([[metodo-de-nudos|método de nudos]]).
+  en: The battery gives the relation $V_A - V_B = 5\ \text{V}$. Its current is found afterwards, from
+    what is missing at a node ([[metodo-de-nudos|node method]]).

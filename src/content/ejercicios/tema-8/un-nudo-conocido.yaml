@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- metodo-de-nudos
+- nudo-de-referencia
+enunciado:
+  es: Una pila de $6\ \text{V}$ tiene el polo $+$ unido a **tierra**. ¿A qué potencial está el nudo del
+    polo $-$?
+  en: A $6\ \text{V}$ battery has its $+$ terminal joined to **ground**. What is the potential of the
+    node at the $-$ terminal?
+respuesta: -6 V
+pistas:
+- es: El polo $+$ está $6\ \text{V}$ por encima del $-$.
+  en: The $+$ terminal is $6\ \text{V}$ above the $-$.
+explicacion:
+  es: '$0\ \text{V} - 6\ \text{V} = -6\ \text{V}$: ese nudo ya se conoce, y no necesita ecuación ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: '$0\ \text{V} - 6\ \text{V} = -6\ \text{V}$: that node is already known, and needs no equation ([[metodo-de-nudos|node
+    method]]).'

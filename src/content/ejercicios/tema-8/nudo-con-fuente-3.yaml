@@ -1,0 +1,85 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: ¿A qué potencial está el nudo A?
+  en: What is the potential of node A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 3 kΩ
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 3 mA
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 6 V
+etiqueta:
+  es: $V_A =$
+  en: $V_A =$
+pistas:
+- es: 'La corriente de la fuente **llega** a A: entra en la suma con un menos.'
+  en: 'The current of the source **reaches** A: it goes into the sum with a minus sign.'
+- es: $\dfrac{V_A - V_1}{R_1} + \dfrac{V_A}{R_3} - I_s = 0$.
+  en: $\dfrac{V_A - V_1}{R_1} + \dfrac{V_A}{R_3} - I_s = 0$.
+explicacion:
+  es: A A llegan $\dfrac{5\ \text{V}}{1000\ \Omega } + 3\ \text{mA} = 8\ \text{mA}$ si se pasa $V_A$ al
+    otro lado, donde queda $V_A \left(\dfrac{1}{1000\ \Omega } + \dfrac{1}{3000\ \Omega }\right)$. Así,
+    $V_A = 8\ \text{mA} \cdot \dfrac{1000\ \Omega \cdot 3000\ \Omega }{1000\ \Omega  + 3000\ \Omega }
+    = 6\ \text{V}$ ([[metodo-de-nudos|método de nudos]]).
+  en: Moving $V_A$ to the other side leaves $\dfrac{5\ \text{V}}{1000\ \Omega } + 3\ \text{mA} = 8\ \text{mA}$
+    on one side and $V_A \left(\dfrac{1}{1000\ \Omega } + \dfrac{1}{3000\ \Omega }\right)$ on the other.
+    So $V_A = 8\ \text{mA} \cdot \dfrac{1000\ \Omega \cdot 3000\ \Omega }{1000\ \Omega  + 3000\ \Omega
+    } = 6\ \text{V}$ ([[metodo-de-nudos|node method]]).

@@ -1,0 +1,94 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+- fuente-de-corriente
+enunciado:
+  es: La fuente de corriente está en la malla de la derecha. ¿Qué corriente pasa por $R_1$ (hacia la derecha)
+    y por $R_3$ (hacia abajo)?
+  en: The current source is in the right mesh. What current goes through $R_1$ (to the right) and through
+    $R_3$ (downwards)?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 1 A
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 1,4 A
+- nombre:
+    es: $I_3$
+    en: $I_3$
+  respuesta: 2,4 A
+pistas:
+- es: 'La fuente empuja al revés que $I_b$: ya se conoce, $I_b = -I_s$.'
+  en: 'The source pushes opposite to $I_b$: it is already known, $I_b = -I_s$.'
+- es: Solo queda la ecuación de la malla izquierda.
+  en: Only the equation of the left mesh is left.
+explicacion:
+  es: $I_b = -1\ \text{A}$. En la malla izquierda, $10 I_a - 6 I_b = 20$, así que $I_a = \dfrac{20\ \text{V}
+    - 6\ \Omega \cdot 1\ \text{A}}{10\ \Omega } = 1{,}4\ \text{A}$. Por $R_3$ pasan $I_a - I_b = 1{,}4\
+    \text{A} + 1\ \text{A} = 2{,}4\ \text{A}$. $R_2$ no influye ([[metodo-de-mallas|método de mallas]]).
+  en: $I_b = -1\ \text{A}$. In the left mesh, $10 I_a - 6 I_b = 20$, so $I_a = \dfrac{20\ \text{V} - 6\
+    \Omega \cdot 1\ \text{A}}{10\ \Omega } = 1{,}4\ \text{A}$. $I_a - I_b = 1{,}4\ \text{A} + 1\ \text{A}
+    = 2{,}4\ \text{A}$ go through $R_3$. $R_2$ does not matter ([[metodo-de-mallas|mesh method]]).

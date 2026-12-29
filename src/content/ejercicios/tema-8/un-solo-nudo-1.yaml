@@ -1,0 +1,70 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: ¿A qué potencial está el nudo A?
+  en: What is the potential of node A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 3 A
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+      valor: 12 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 12 V
+etiqueta:
+  es: $V_A =$
+  en: $V_A =$
+pistas:
+- es: Lo que llega de la fuente se va por las dos resistencias.
+  en: What comes from the source leaves through the two resistors.
+explicacion:
+  es: '$3\ \text{A} = \dfrac{V_A}{6\ \Omega } + \dfrac{V_A}{12\ \Omega }$, que es lo mismo que juntarlas
+    en paralelo: $V_A = 3\ \text{A} \cdot 4\ \Omega  = 12\ \text{V}$ ([[metodo-de-nudos|método de nudos]]).'
+  en: '$3\ \text{A} = \dfrac{V_A}{6\ \Omega } + \dfrac{V_A}{12\ \Omega }$, which is the same as combining
+    them in parallel: $V_A = 3\ \text{A} \cdot 4\ \Omega  = 12\ \text{V}$ ([[metodo-de-nudos|node method]]).'

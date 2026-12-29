@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuente-de-corriente
+- comprobar-con-potencias
+enunciado:
+  es: ¿Puede una fuente de **corriente** estar recibiendo energía en vez de darla?
+  en: Can a **current** source be taking energy instead of giving it?
+opciones:
+- texto:
+    es: 'No: su tensión es siempre cero'
+    en: 'No: its voltage is always zero'
+  porque:
+    es: Es la que haga falta.
+    en: It is whatever it takes.
+- texto:
+    es: Sí, pero solo si su corriente cambia de sentido
+    en: Yes, but only if its current reverses
+  porque:
+    es: Su corriente es fija; lo que cambia es la tensión.
+    en: Its current is fixed; what changes is the voltage.
+- texto:
+    es: 'No: una fuente siempre da energía'
+    en: 'No: a source always gives energy'
+  porque:
+    es: Tampoco es cierto en las pilas.
+    en: It is not true of batteries either.
+- texto:
+    es: Sí, si el resto la obliga a tener la tensión al revés
+    en: Yes, if the rest forces its voltage to be reversed
+  correcta: true
+  porque:
+    es: La corriente entraría por su terminal de más potencial.
+    en: The current would enter through its higher-potential terminal.
+pistas:
+- es: Mira el signo de $V\,I$.
+  en: Look at the sign of $V\,I$.
+- es: La corriente no puede cambiar. ¿Y la tensión?
+  en: The current cannot change. What about the voltage?
+explicacion:
+  es: 'Si la corriente entra por el terminal de más potencial, recibe $V\,I$. Es lo que pasa con el consumo
+    del móvil del temario: una fuente que saca corriente del nudo ([[comprobar-con-potencias|potencias]]).'
+  en: 'If the current enters through the higher-potential terminal, it takes $V\,I$. That is what happens
+    with the phone consumption in the notes: a source drawing current from the node ([[comprobar-con-potencias|powers]]).'

@@ -23,7 +23,7 @@ Explicación completa de cada tema de la asignatura.
 
 6. [Corriente, resistencia, ley de Ohm y potencia](tema-6/)
 7. [Leyes de Kirchhoff y asociación de resistencias](tema-7/)
-8. Mallas y nudos
+8. [Mallas y nudos](tema-8/)
 9. Superposición, Thévenin y Norton
 
 ## Magnetismo

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: ¿Verdadero o falso? Dos mallas comparten una resistencia, y sus corrientes de malla, las dos como
+    las agujas del reloj, son iguales. Por la compartida no pasa corriente.
+  en: True or false? Two meshes share a resistor, and their mesh currents, both clockwise, are equal.
+    No current flows through the shared one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: En la rama compartida, ¿se suman o se restan?
+  en: In the shared branch, are they added or subtracted?
+explicacion:
+  es: 'Pasa $I_a - I_b = 0$: van en sentidos contrarios y se anulan ([[metodo-de-mallas|método de mallas]]).'
+  en: '$I_a - I_b = 0$ goes through it: they go in opposite directions and cancel out ([[metodo-de-mallas|mesh
+    method]]).'

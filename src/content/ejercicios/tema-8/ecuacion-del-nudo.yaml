@@ -1,0 +1,98 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿Cuál es la ecuación del nudo A?
+  en: Which is the equation of node A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+opciones:
+- texto:
+    es: La de $\frac{V_A - V_1}{R_1} + \frac{V_A}{R_3} = I_s$
+    en: That of $\frac{V_A - V_1}{R_1} + \frac{V_A}{R_3} = I_s$
+  correcta: true
+  porque:
+    es: Lo que sale por las resistencias es lo que mete la fuente.
+    en: What leaves through the resistors is what the source feeds in.
+- texto:
+    es: La de $\frac{V_A}{R_1} + \frac{V_A}{R_3} = I_s$
+    en: That of $\frac{V_A}{R_1} + \frac{V_A}{R_3} = I_s$
+  porque:
+    es: El otro extremo de $R_1$ no está a tierra.
+    en: The other end of $R_1$ is not at ground.
+- texto:
+    es: La de $\frac{V_A - V_1}{R_1} + \frac{V_A}{R_3} = -I_s$
+    en: That of $\frac{V_A - V_1}{R_1} + \frac{V_A}{R_3} = -I_s$
+  porque:
+    es: Así la fuente sacaría corriente de A.
+    en: Then the source would draw current from A.
+- texto:
+    es: La de $\frac{V_1 - V_A}{R_1} + \frac{V_A}{R_3} = I_s$
+    en: That of $\frac{V_1 - V_A}{R_1} + \frac{V_A}{R_3} = I_s$
+  porque:
+    es: Mezcla una corriente que entra con otra que sale.
+    en: It mixes a current coming in with one going out.
+pistas:
+- es: La flecha de la fuente apunta hacia A.
+  en: The arrow of the source points to A.
+- es: Escribe todas las corrientes de las resistencias como si salieran.
+  en: Write all the resistor currents as if they were leaving.
+explicacion:
+  es: Salen $\dfrac{V_A - V_1}{R_1}$ y $\dfrac{V_A}{R_3}$, y entra $I_s$ ([[metodo-de-nudos|método de
+    nudos]]).
+  en: $\dfrac{V_A - V_1}{R_1}$ and $\dfrac{V_A}{R_3}$ leave, and $I_s$ comes in ([[metodo-de-nudos|node
+    method]]).

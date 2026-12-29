@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: En un circuito con dos mallas sale $I_b = -0{,}2\ \text{A}$. ¿Qué hay que hacer?
+  en: In a circuit with two meshes the result is $I_b = -0{,}2\ \text{A}$. What should be done?
+opciones:
+- texto:
+    es: Repetir el problema con otra flecha
+    en: Redo the problem with another arrow
+  porque:
+    es: Saldría lo mismo con el signo cambiado.
+    en: The result would be the same with the sign changed.
+- texto:
+    es: 'Nada: va al revés de como se dibujó'
+    en: 'Nothing: it goes opposite to the way it was drawn'
+  correcta: true
+  porque:
+    es: Y se sigue usando con su signo.
+    en: And it is still used with its sign.
+- texto:
+    es: 'Revisar las pilas: es imposible'
+    en: 'Check the batteries: it is impossible'
+  porque:
+    es: Es un resultado normal.
+    en: It is a normal result.
+- texto:
+    es: Quitarle el signo y seguir
+    en: Drop the sign and go on
+  porque:
+    es: Las demás corrientes saldrían mal.
+    en: The other currents would be wrong.
+pistas:
+- es: ¿Qué quería decir una corriente negativa en el tema 7?
+  en: What did a negative current mean in topic 7?
+explicacion:
+  es: 'El signo ya dice el sentido. En la rama compartida se usa tal cual: $I_a - (-0{,}2\ \text{A})$
+    ([[metodo-de-mallas|método de mallas]]).'
+  en: 'The sign already tells the direction. In the shared branch it is used as it is: $I_a - (-0{,}2\
+    \text{A})$ ([[metodo-de-mallas|mesh method]]).'

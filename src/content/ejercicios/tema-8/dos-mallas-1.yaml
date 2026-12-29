@@ -1,0 +1,92 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+- sistema-de-las-mallas
+enunciado:
+  es: ¿Cuánto valen las corrientes de malla?
+  en: What are the mesh currents?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 11 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+casillas:
+- nombre:
+    es: $I_a$
+    en: $I_a$
+  respuesta: 3 A
+- nombre:
+    es: $I_b$
+    en: $I_b$
+  respuesta: 1 A
+pistas:
+- es: En la diagonal, la suma de cada malla; fuera, $-R_3$.
+  en: On the diagonal, the sum of each mesh; off it, $-R_3$.
+- es: $V_1$ empuja a favor de $I_a$, y $V_2$, en contra de $I_b$.
+  en: $V_1$ pushes along $I_a$, and $V_2$, against $I_b$.
+explicacion:
+  es: '$5 I_a - 4 I_b = 11$ y $-4 I_a + 6 I_b = -6$. La solución es $I_a = 3\ \text{A}$ e $I_b = 1\ \text{A}$.
+    Comprobación con la primera: $5\ \Omega \cdot 3\ \text{A} - 4\ \Omega \cdot (1\ \text{A}) = 11\ \text{V}$
+    ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: '$5 I_a - 4 I_b = 11$ and $-4 I_a + 6 I_b = -6$. The solution is $I_a = 3\ \text{A}$ and $I_b =
+    1\ \text{A}$. Check with the first one: $5\ \Omega \cdot 3\ \text{A} - 4\ \Omega \cdot (1\ \text{A})
+    = 11\ \text{V}$ ([[sistema-de-las-mallas|system of the meshes]]).'

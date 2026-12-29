@@ -1,0 +1,84 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: Fíjate en la polaridad de $V_2$. ¿Qué corriente pasa por $R_1$ y por $R_2$, las dos contadas hacia
+    la **derecha**?
+  en: Look at the polarity of $V_2$. What current goes through $R_1$ and through $R_2$, both counted to
+    the **right**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 5 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 5 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 10 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: V_2
+      valor: 10 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 1 A
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 1 A
+pistas:
+- es: 'El $+$ de $V_2$ está abajo: empuja en el sentido de las agujas del reloj.'
+  en: 'The $+$ of $V_2$ is at the bottom: it pushes clockwise.'
+- es: En la segunda ecuación, $V_2$ va con $+$.
+  en: In the second equation, $V_2$ takes a $+$.
+explicacion:
+  es: '$10 I_a - 5 I_b = 5$ y $-5 I_a + 15 I_b = 10$. Sale $I_1 = I_a = 1\ \text{A}$ e $I_2 = I_b = 1\
+    \text{A}$. Comprobación con la segunda: $-5\ \Omega \cdot 1\ \text{A} + 15\ \Omega \cdot 1\ \text{A}
+    = 10\ \text{V}$ ([[metodo-de-mallas|método de mallas]]).'
+  en: '$10 I_a - 5 I_b = 5$ and $-5 I_a + 15 I_b = 10$. The result is $I_1 = I_a = 1\ \text{A}$ and $I_2
+    = I_b = 1\ \text{A}$. Check with the second one: $-5\ \Omega \cdot 1\ \text{A} + 15\ \Omega \cdot
+    1\ \text{A} = 10\ \text{V}$ ([[metodo-de-mallas|mesh method]]).'

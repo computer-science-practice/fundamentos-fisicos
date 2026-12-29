@@ -1,0 +1,114 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: ¿A qué potencial están A y B?
+  en: What are the potentials of A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 14 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+      valor: 1 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+    - en:
+      - 2
+      - 4
+      tierra: true
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 12 V
+- nombre:
+    es: $V_B$
+    en: $V_B$
+  respuesta: 14 V
+pistas:
+- es: 'El nudo de arriba está a $20\ \text{V}$: solo quedan A y B.'
+  en: 'The top node is at $20\ \text{V}$: only A and B are left.'
+- es: 'En A salen tres corrientes: hacia arriba, hacia abajo y hacia B.'
+  en: 'Three currents leave A: upwards, downwards and towards B.'
+explicacion:
+  es: 'En A, $\dfrac{V_A - 20}{4} + \dfrac{V_A}{3} + \dfrac{V_A - V_B}{1} = 0$; en B, $\dfrac{V_B - 20}{2}
+    + \dfrac{V_B}{14} + \dfrac{V_B - V_A}{1} = 0$. La solución es $V_A = 12\ \text{V}$ y $V_B = 14\ \text{V}$.
+    Comprobación en A: llegan $\dfrac{20\ \text{V} - 12\ \text{V}}{4\ \Omega } = 2\ \text{A}$, bajan $\dfrac{12\
+    \text{V}}{3\ \Omega } = 4\ \text{A}$ y van a B $\dfrac{12\ \text{V} - 14\ \text{V}}{1\ \Omega } =
+    -2\ \text{A}$ ([[metodo-de-nudos|método de nudos]]).'
+  en: 'At A, $\dfrac{V_A - 20}{4} + \dfrac{V_A}{3} + \dfrac{V_A - V_B}{1} = 0$; at B, $\dfrac{V_B - 20}{2}
+    + \dfrac{V_B}{14} + \dfrac{V_B - V_A}{1} = 0$. The solution is $V_A = 12\ \text{V}$ and $V_B = 14\
+    \text{V}$. Check at A: $\dfrac{20\ \text{V} - 12\ \text{V}}{4\ \Omega } = 2\ \text{A}$ come in, $\dfrac{12\
+    \text{V}}{3\ \Omega } = 4\ \text{A}$ go down and $\dfrac{12\ \text{V} - 14\ \text{V}}{1\ \Omega }
+    = -2\ \text{A}$ go to B ([[metodo-de-nudos|node method]]).'

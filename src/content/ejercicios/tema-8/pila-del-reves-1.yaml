@@ -1,0 +1,84 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: Fíjate en la polaridad de $V_2$. ¿Qué corriente pasa por $R_1$ y por $R_2$, las dos contadas hacia
+    la **derecha**?
+  en: Look at the polarity of $V_2$. What current goes through $R_1$ and through $R_2$, both counted to
+    the **right**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 2 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 1 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: V_2
+      valor: 8 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 3 A
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 4 A
+pistas:
+- es: 'El $+$ de $V_2$ está abajo: empuja en el sentido de las agujas del reloj.'
+  en: 'The $+$ of $V_2$ is at the bottom: it pushes clockwise.'
+- es: En la segunda ecuación, $V_2$ va con $+$.
+  en: In the second equation, $V_2$ takes a $+$.
+explicacion:
+  es: '$6 I_a - 4 I_b = 2$ y $-4 I_a + 5 I_b = 8$. Sale $I_1 = I_a = 3\ \text{A}$ e $I_2 = I_b = 4\ \text{A}$.
+    Comprobación con la segunda: $-4\ \Omega \cdot 3\ \text{A} + 5\ \Omega \cdot 4\ \text{A} = 8\ \text{V}$
+    ([[metodo-de-mallas|método de mallas]]).'
+  en: '$6 I_a - 4 I_b = 2$ and $-4 I_a + 5 I_b = 8$. The result is $I_1 = I_a = 3\ \text{A}$ and $I_2
+    = I_b = 4\ \text{A}$. Check with the second one: $-4\ \Omega \cdot 3\ \text{A} + 5\ \Omega \cdot 4\
+    \text{A} = 8\ \text{V}$ ([[metodo-de-mallas|mesh method]]).'

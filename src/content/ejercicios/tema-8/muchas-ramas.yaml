@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- mallas-o-nudos
+enunciado:
+  es: Cinco ramas, cada una con una pila y una resistencia, van de un mismo nudo A a tierra. ¿Qué método
+    conviene?
+  en: Five branches, each with a battery and a resistor, go from the same node A to ground. Which method
+    is best?
+opciones:
+- texto:
+    es: 'Nudos: una ecuación en vez de cuatro'
+    en: 'Nodes: one equation instead of four'
+  correcta: true
+  porque:
+    es: Solo se desconoce el potencial de A.
+    en: Only the potential of A is unknown.
+- texto:
+    es: 'Mallas: hay cinco pilas'
+    en: 'Meshes: there are five batteries'
+  porque:
+    es: Con pilas a tierra, los nudos salen muy bien.
+    en: With batteries to ground, nodes work very well.
+- texto:
+    es: 'Mallas: cuatro ecuaciones en vez de cinco'
+    en: 'Meshes: four equations instead of five'
+  porque:
+    es: Por nudos basta con una.
+    en: One is enough by nodes.
+- texto:
+    es: 'Da igual: siempre salen las mismas'
+    en: 'Either: they are always the same number'
+  porque:
+    es: El número depende del método.
+    en: The number depends on the method.
+pistas:
+- es: ¿Cuántos nudos con potencial desconocido hay?
+  en: How many nodes have an unknown potential?
+- es: Cinco ramas entre dos nudos hacen cuatro mallas.
+  en: Five branches between two nodes make four meshes.
+explicacion:
+  es: Hay cuatro mallas, pero un solo nudo desconocido ([[mallas-o-nudos|mallas o nudos]]).
+  en: There are four meshes, but a single unknown node ([[mallas-o-nudos|meshes or nodes]]).

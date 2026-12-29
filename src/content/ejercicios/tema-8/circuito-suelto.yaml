@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- nudo-de-referencia
+- ley-de-nudos
+enunciado:
+  es: Dos circuitos con pilas propias se unen con **un solo** cable. ¿Qué corriente pasa por él?
+  en: Two circuits with their own batteries are joined by **a single** wire. What current goes through
+    it?
+opciones:
+- texto:
+    es: 'Muchísima: es un cortocircuito'
+    en: 'A huge one: it is a short circuit'
+  porque:
+    es: El cable no cierra ningún camino.
+    en: The wire closes no path.
+- texto:
+    es: Depende de cuál tenga más tensión
+    en: It depends on which has more voltage
+  porque:
+    es: Sus tensiones no se pueden comparar hasta unirlos.
+    en: Their voltages cannot be compared until they are joined.
+- texto:
+    es: La diferencia de sus tensiones entre la resistencia
+    en: The difference of their voltages over the resistance
+  porque:
+    es: Hace falta un camino cerrado.
+    en: A closed path is needed.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: Lo que pase por él no tendría por dónde volver.
+    en: Whatever went through it would have no way back.
+pistas:
+- es: Rodea uno de los dos circuitos con una línea y aplica la ley de nudos.
+  en: Draw a line round one of the circuits and apply the current law.
+- es: ¿Cuántos cables cruzan esa línea?
+  en: How many wires cross that line?
+explicacion:
+  es: Lo que entra en un circuito entero tiene que ser lo que sale. Con un solo cable, eso solo se cumple
+    con cero. El cable únicamente hace que compartan un potencial ([[nudo-de-referencia|tierra]] común).
+  en: What goes into a whole circuit must equal what comes out. With a single wire, that only holds with
+    zero. The wire only makes them share a potential (a common [[nudo-de-referencia|ground]]).

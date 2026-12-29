@@ -25,3 +25,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 
 6. [Corriente, resistencia, ley de Ohm y potencia](tema-6/) · [examen](tema-6/examen/)
 7. [Leyes de Kirchhoff y asociación de resistencias](tema-7/) · [examen](tema-7/examen/)
+8. [Mallas y nudos](tema-8/) · [examen](tema-8/examen/)

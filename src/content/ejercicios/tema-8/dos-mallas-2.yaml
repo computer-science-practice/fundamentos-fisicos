@@ -1,0 +1,92 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- metodo-de-mallas
+- sistema-de-las-mallas
+enunciado:
+  es: ¿Cuánto valen las corrientes de malla?
+  en: What are the mesh currents?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 40 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 5 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 10 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 32 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+casillas:
+- nombre:
+    es: $I_a$
+    en: $I_a$
+  respuesta: 2 A
+- nombre:
+    es: $I_b$
+    en: $I_b$
+  respuesta: -1 A
+pistas:
+- es: En la diagonal, la suma de cada malla; fuera, $-R_3$.
+  en: On the diagonal, the sum of each mesh; off it, $-R_3$.
+- es: $V_1$ empuja a favor de $I_a$, y $V_2$, en contra de $I_b$.
+  en: $V_1$ pushes along $I_a$, and $V_2$, against $I_b$.
+explicacion:
+  es: '$15 I_a - 10 I_b = 40$ y $-10 I_a + 12 I_b = -32$. La solución es $I_a = 2\ \text{A}$ e $I_b =
+    -1\ \text{A}$. Comprobación con la primera: $15\ \Omega \cdot 2\ \text{A} - 10\ \Omega \cdot (-1\
+    \text{A}) = 40\ \text{V}$ ([[sistema-de-las-mallas|sistema de las mallas]]).'
+  en: '$15 I_a - 10 I_b = 40$ and $-10 I_a + 12 I_b = -32$. The solution is $I_a = 2\ \text{A}$ and $I_b
+    = -1\ \text{A}$. Check with the first one: $15\ \Omega \cdot 2\ \text{A} - 10\ \Omega \cdot (-1\ \text{A})
+    = 40\ \text{V}$ ([[sistema-de-las-mallas|system of the meshes]]).'

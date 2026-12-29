@@ -1,0 +1,85 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: ¿A qué potencial está el nudo A?
+  en: What is the potential of node A?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 2 A
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 7,5 V
+etiqueta:
+  es: $V_A =$
+  en: $V_A =$
+pistas:
+- es: 'La corriente de la fuente **llega** a A: entra en la suma con un menos.'
+  en: 'The current of the source **reaches** A: it goes into the sum with a minus sign.'
+- es: $\dfrac{V_A - V_1}{R_1} + \dfrac{V_A}{R_3} - I_s = 0$.
+  en: $\dfrac{V_A - V_1}{R_1} + \dfrac{V_A}{R_3} - I_s = 0$.
+explicacion:
+  es: A A llegan $\dfrac{6\ \text{V}}{2\ \Omega } + 2\ \text{A} = 5\ \text{A}$ si se pasa $V_A$ al otro
+    lado, donde queda $V_A \left(\dfrac{1}{2\ \Omega } + \dfrac{1}{6\ \Omega }\right)$. Así, $V_A = 5\
+    \text{A} \cdot \dfrac{2\ \Omega \cdot 6\ \Omega }{2\ \Omega  + 6\ \Omega } = 7{,}5\ \text{V}$ ([[metodo-de-nudos|método
+    de nudos]]).
+  en: Moving $V_A$ to the other side leaves $\dfrac{6\ \text{V}}{2\ \Omega } + 2\ \text{A} = 5\ \text{A}$
+    on one side and $V_A \left(\dfrac{1}{2\ \Omega } + \dfrac{1}{6\ \Omega }\right)$ on the other. So
+    $V_A = 5\ \text{A} \cdot \dfrac{2\ \Omega \cdot 6\ \Omega }{2\ \Omega  + 6\ \Omega } = 7{,}5\ \text{V}$
+    ([[metodo-de-nudos|node method]]).

@@ -1,0 +1,108 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+- fuente-de-corriente
+enunciado:
+  es: ¿A qué potencial están A y B?
+  en: What are the potentials of A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_1
+      valor: 4 mA
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 2 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 3 kΩ
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 1 kΩ
+    - tipo: fuente-corriente
+      de:
+      - 6
+      - 2
+      a:
+      - 6
+      - 0
+      nombre: I_2
+      valor: 2 mA
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 4
+        - 0
+      - - 6
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 4
+      - 0
+      nombre: B
+      lado: n
+    - en:
+      - 3
+      - 2
+      tierra: true
+casillas:
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 6 V
+- nombre:
+    es: $V_B$
+    en: $V_B$
+  respuesta: 3 V
+pistas:
+- es: En cada nudo entra la corriente de una fuente y salen dos por resistencias.
+  en: At each node the current of a source comes in and two leave through resistors.
+- es: Por $R_2$, de A a B, va $\dfrac{V_A - V_B}{R_2}$.
+  en: Through $R_2$, from A to B, goes $\dfrac{V_A - V_B}{R_2}$.
+explicacion:
+  es: 'En A, $\dfrac{V_A}{2000} + \dfrac{V_A - V_B}{3000} = 0{,}004$; en B, $\dfrac{V_B}{1000} + \dfrac{V_B
+    - V_A}{3000} = 0{,}002$. Sale $V_A = 6\ \text{V}$ y $V_B = 3\ \text{V}$. Comprobación en A: $\dfrac{6\
+    \text{V}}{2000\ \Omega } + \dfrac{6\ \text{V} - 3\ \text{V}}{3000\ \Omega } = 4\ \text{mA}$ ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: 'At A, $\dfrac{V_A}{2000} + \dfrac{V_A - V_B}{3000} = 0{,}004$; at B, $\dfrac{V_B}{1000} + \dfrac{V_B
+    - V_A}{3000} = 0{,}002$. The result is $V_A = 6\ \text{V}$ and $V_B = 3\ \text{V}$. Check at A: $\dfrac{6\
+    \text{V}}{2000\ \Omega } + \dfrac{6\ \text{V} - 3\ \text{V}}{3000\ \Omega } = 4\ \text{mA}$ ([[metodo-de-nudos|node
+    method]]).'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuente-de-corriente
+enunciado:
+  es: Se cambia una resistencia que está **en serie** con una fuente de corriente ideal. ¿Qué cambia en
+    el circuito?
+  en: A resistor **in series** with an ideal current source is changed. What changes in the circuit?
+opciones:
+- texto:
+    es: Los potenciales de los demás nudos
+    en: The potentials of the other nodes
+  porque:
+    es: Al resto le llega la misma corriente.
+    en: The rest receives the same current.
+- texto:
+    es: Solo la tensión de la fuente
+    en: Only the voltage of the source
+  correcta: true
+  porque:
+    es: La corriente de esa rama la fija la fuente.
+    en: The source fixes the current of that branch.
+- texto:
+    es: La corriente de esa rama
+    en: The current of that branch
+  porque:
+    es: Una fuente ideal no la deja cambiar.
+    en: An ideal source does not let it change.
+- texto:
+    es: Todo
+    en: Everything
+  porque:
+    es: Fuera de esa rama nada lo nota.
+    en: Nothing outside that branch notices.
+pistas:
+- es: ¿Qué corriente recibe el resto del circuito, antes y después?
+  en: What current does the rest of the circuit receive, before and after?
+- es: La fuente pone la tensión que haga falta.
+  en: The source sets whatever voltage it takes.
+explicacion:
+  es: El resto del circuito recibe la misma corriente. Solo cambia $I\,R$ en esa resistencia, y la [[fuente-de-corriente|fuente]]
+    lo compensa con su tensión.
+  en: The rest of the circuit receives the same current. Only $I\,R$ in that resistor changes, and the
+    [[fuente-de-corriente|source]] makes up for it with its voltage.

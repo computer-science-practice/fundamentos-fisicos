@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- metodo-de-mallas
+- resistencia-interna
+enunciado:
+  es: 'Dos baterías se ponen en paralelo **sin nada más conectado**: una de $12{,}6\ \text{V}$ y $0{,}02\
+    \Omega $, y otra de $11{,}4\ \text{V}$ y $0{,}04\ \Omega $. ¿Qué corriente pasa de una a otra?'
+  en: 'Two batteries are placed in parallel **with nothing else connected**: one of $12{,}6\ \text{V}$
+    and $0{,}02\ \Omega $, and another of $11{,}4\ \text{V}$ and $0{,}04\ \Omega $. What current flows
+    from one to the other?'
+respuesta: 20 A
+pistas:
+- es: Con las dos solas queda un lazo cerrado.
+  en: The two alone make a closed loop.
+- es: 'Están enfrentadas: las tensiones se restan y las resistencias se suman.'
+  en: 'They face each other: the voltages are subtracted and the resistances add up.'
+explicacion:
+  es: '$I = \dfrac{12{,}6\ \text{V} - 11{,}4\ \text{V}}{0{,}02\ \Omega  + 0{,}04\ \Omega } = 20\ \text{A}$.
+    Se calientan sin hacer nada útil: por eso no se mezclan pilas nuevas y gastadas ([[ley-de-mallas|ley
+    de mallas]]).'
+  en: '$I = \dfrac{12{,}6\ \text{V} - 11{,}4\ \text{V}}{0{,}02\ \Omega  + 0{,}04\ \Omega } = 20\ \text{A}$.
+    They heat up without doing anything useful: that is why new and used batteries are not mixed ([[ley-de-mallas|voltage
+    law]]).'

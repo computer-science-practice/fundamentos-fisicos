@@ -1,0 +1,101 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: ¿Cuál es la ecuación de la malla **izquierda**?
+  en: Which is the equation of the **left** mesh?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+opciones:
+- texto:
+    es: La de $V_1 = R_1 I_a + R_3 (I_a - I_b)$
+    en: That of $V_1 = R_1 I_a + R_3 (I_a - I_b)$
+  correcta: true
+  porque:
+    es: En $R_3$ cuenta la diferencia.
+    en: In $R_3$ the difference counts.
+- texto:
+    es: La de $V_1 - V_2 = R_1 I_a + R_2 I_b$
+    en: That of $V_1 - V_2 = R_1 I_a + R_2 I_b$
+  porque:
+    es: Es cierta, pero es la vuelta por fuera.
+    en: It is true, but it is the outer loop.
+- texto:
+    es: La de $V_1 = R_1 I_a + R_3 (I_a + I_b)$
+    en: That of $V_1 = R_1 I_a + R_3 (I_a + I_b)$
+  porque:
+    es: Por $R_3$ van en sentidos contrarios.
+    en: They go through $R_3$ in opposite directions.
+- texto:
+    es: La de $V_1 = R_1 I_a + R_3 I_a$
+    en: That of $V_1 = R_1 I_a + R_3 I_a$
+  porque:
+    es: Falta $I_b$, que también pasa por $R_3$.
+    en: $I_b$ is missing, and it also goes through $R_3$.
+pistas:
+- es: ¿Qué corrientes pasan por $R_3$ y hacia dónde?
+  en: Which currents go through $R_3$ and which way?
+- es: $I_a$ baja por $R_3$ e $I_b$ sube.
+  en: $I_a$ goes down through $R_3$ and $I_b$ goes up.
+explicacion:
+  es: La pila sube $V_1$; se baja $R_1 I_a$ en $R_1$ y $R_3 (I_a - I_b)$ en $R_3$ ([[metodo-de-mallas|método
+    de mallas]]).
+  en: The battery rises by $V_1$; it falls by $R_1 I_a$ in $R_1$ and by $R_3 (I_a - I_b)$ in $R_3$ ([[metodo-de-mallas|mesh
+    method]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-mallas
+- fuente-de-corriente
+enunciado:
+  es: Una fuente de corriente de $2\ \text{A}$ hacia **abajo** está en la rama que comparten dos mallas,
+    con $I_a$ a la izquierda e $I_b$ a la derecha, las dos como las agujas del reloj. ¿Cómo se plantea?
+  en: A $2\ \text{A}$ current source pointing **down** is in the branch shared by two meshes, with $I_a$
+    on the left and $I_b$ on the right, both clockwise. How is it set up?
+opciones:
+- texto:
+    es: Con $I_a - I_b = 2\ \text{A}$ y la ecuación de la vuelta por fuera
+    en: With $I_a - I_b = 2\ \text{A}$ and the equation of the outer loop
+  correcta: true
+  porque:
+    es: Se evita pasar por la fuente, cuya tensión no se conoce.
+    en: It avoids going through the source, whose voltage is unknown.
+- texto:
+    es: Con $I_a = I_b = 2\ \text{A}$, porque la fuente está en las dos
+    en: With $I_a = I_b = 2\ \text{A}$, because the source is in both
+  porque:
+    es: Entonces por ella no pasaría nada.
+    en: Then nothing would go through it.
+- texto:
+    es: 'No se puede: hay que quitar la fuente y resolver sin ella'
+    en: 'It cannot be done: remove the source and solve without it'
+  porque:
+    es: Sin ella es otro circuito.
+    en: Without it, it is another circuit.
+- texto:
+    es: Con las dos ecuaciones de siempre y $0\ \text{V}$ en la fuente
+    en: With the usual two equations and $0\ \text{V}$ in the source
+  porque:
+    es: 'Su tensión no es cero: hay que hallarla.'
+    en: 'Its voltage is not zero: it must be found.'
+pistas:
+- es: ¿Qué corriente pasa por la rama compartida?
+  en: What current goes through the shared branch?
+- es: '¿Qué tensión tiene la fuente? No se sabe: busca una vuelta que no pase por ella.'
+  en: 'What voltage does the source have? It is unknown: look for a loop that does not go through it.'
+explicacion:
+  es: Por la rama baja $I_a - I_b$, que es lo que da la [[fuente-de-corriente|fuente]]. La otra ecuación
+    es la ley de mallas en el camino de fuera.
+  en: $I_a - I_b$ goes down the branch, which is what the [[fuente-de-corriente|source]] gives. The other
+    equation is the voltage law on the outer path.

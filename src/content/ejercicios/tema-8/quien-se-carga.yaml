@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comprobar-con-potencias
+enunciado:
+  es: A una pila de $9\ \text{V}$ le entran $0{,}5\ \text{A}$ por el polo $+$. ¿Qué hace?
+  en: $0{,}5\ \text{A}$ enter a $9\ \text{V}$ battery through its $+$ terminal. What does it do?
+opciones:
+- texto:
+    es: Ni da ni recibe
+    en: It neither gives nor takes
+  porque:
+    es: 'Pasa corriente y tiene tensión: hay potencia.'
+    en: 'Current flows and it has a voltage: there is power.'
+- texto:
+    es: 'Recibe $4{,}5\ \text{W}$: se carga'
+    en: 'It takes $4{,}5\ \text{W}$: it charges'
+  correcta: true
+  porque:
+    es: La corriente cae de $+$ a $-$ dentro de ella.
+    en: The current falls from $+$ to $-$ inside it.
+- texto:
+    es: Se cortocircuita
+    en: It is short-circuited
+  porque:
+    es: No hay ningún cable entre sus polos.
+    en: There is no wire between its terminals.
+- texto:
+    es: Da $4{,}5\ \text{W}$
+    en: It gives $4{,}5\ \text{W}$
+  porque:
+    es: Daría si la corriente saliera por el $+$.
+    en: It would give if the current left through the $+$.
+pistas:
+- es: Cuando una pila funciona normal, ¿por dónde sale la corriente?
+  en: When a battery works normally, where does the current leave?
+explicacion:
+  es: 'Al dar energía, la corriente sale por el $+$. Si entra, la recibe: $9\ \text{V} \cdot 0{,}5\ \text{A}
+    = 4{,}5\ \text{W}$ ([[comprobar-con-potencias|potencias]]).'
+  en: 'When giving energy, the current leaves through the $+$. If it enters, it takes it: $9\ \text{V}
+    \cdot 0{,}5\ \text{A} = 4{,}5\ \text{W}$ ([[comprobar-con-potencias|powers]]).'

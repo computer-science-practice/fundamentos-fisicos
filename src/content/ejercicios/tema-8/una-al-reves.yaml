@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: En un circuito de dos mallas se dibuja $I_a$ como las agujas del reloj e $I_b$ al revés. ¿Qué cambia
+    en la matriz?
+  en: In a two-mesh circuit $I_a$ is drawn clockwise and $I_b$ anticlockwise. What changes in the matrix?
+opciones:
+- texto:
+    es: La matriz deja de ser simétrica
+    en: The matrix is no longer symmetric
+  porque:
+    es: Los dos de fuera cambian a la vez.
+    en: Both off-diagonal ones change together.
+- texto:
+    es: Los números de fuera de la diagonal pasan a ser positivos
+    en: The off-diagonal numbers become positive
+  correcta: true
+  porque:
+    es: Las dos corrientes bajan juntas por la resistencia compartida.
+    en: Both currents go down the shared resistor together.
+- texto:
+    es: Los números de la diagonal pasan a ser negativos
+    en: The diagonal numbers become negative
+  porque:
+    es: La suma de una malla siempre es positiva.
+    en: The sum of a mesh is always positive.
+- texto:
+    es: 'No cambia nada: solo cambia el dibujo'
+    en: 'Nothing changes: only the drawing does'
+  porque:
+    es: En la resistencia compartida ahora se suman.
+    en: In the shared resistor they now add up.
+pistas:
+- es: ¿Hacia dónde pasa cada una por la compartida?
+  en: Which way does each go through the shared one?
+- es: Ahora la corriente de esa rama es $I_a + I_b$.
+  en: Now the current of that branch is $I_a + I_b$.
+explicacion:
+  es: En la rama compartida pasan $I_a + I_b$, y el término es $+R_3$. La solución es la misma, con $I_b$
+    cambiada de signo ([[sistema-de-las-mallas|sistema de las mallas]]).
+  en: $I_a + I_b$ go through the shared branch, and the term is $+R_3$. The solution is the same, with
+    $I_b$ changing sign ([[sistema-de-las-mallas|system of the meshes]]).

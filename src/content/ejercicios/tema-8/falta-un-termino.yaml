@@ -1,0 +1,47 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: 'De un nudo A salen tres resistencias: $R_1$ va a un punto a $10\ \text{V}$; $R_2$, a otro a $4\
+    \text{V}$; y $R_3$, a tierra. Alguien escribe $\dfrac{V_A - 10}{R_1} + \dfrac{V_A - 4}{R_2} = 0$.
+    ¿Qué falla?'
+  en: 'Three resistors leave a node A: $R_1$ goes to a point at $10\ \text{V}$; $R_2$, to another at $4\
+    \text{V}$; and $R_3$, to ground. Someone writes $\dfrac{V_A - 10}{R_1} + \dfrac{V_A - 4}{R_2} = 0$.
+    What is wrong?'
+opciones:
+- texto:
+    es: 'Nada: a tierra no va corriente'
+    en: 'Nothing: no current goes to ground'
+  porque:
+    es: Va si $V_A$ no es cero.
+    en: It does if $V_A$ is not zero.
+- texto:
+    es: 'Los signos: tendría que ser $10 - V_A$ en la primera'
+    en: 'The signs: it should be $10 - V_A$ in the first'
+  porque:
+    es: Así se mezclarían entradas y salidas.
+    en: That would mix currents in and out.
+- texto:
+    es: Falta $V_A/R_3$
+    en: $V_A/R_3$ is missing
+  correcta: true
+  porque:
+    es: Por la rama que va a tierra también pasa corriente.
+    en: Current also flows along the branch to ground.
+- texto:
+    es: Falta un $10 - 4$
+    en: A $10 - 4$ is missing
+  porque:
+    es: Cada corriente ya tiene su diferencia.
+    en: Each current already has its difference.
+pistas:
+- es: Cuenta las ramas y cuenta los términos.
+  en: Count the branches and count the terms.
+- es: La corriente hacia tierra es $\dfrac{V_A - 0}{R_3}$.
+  en: The current to ground is $\dfrac{V_A - 0}{R_3}$.
+explicacion:
+  es: 'Un término por rama: $\dfrac{V_A - 10}{R_1} + \dfrac{V_A - 4}{R_2} + \dfrac{V_A}{R_3} = 0$ ([[metodo-de-nudos|método
+    de nudos]]).'
+  en: 'One term per branch: $\dfrac{V_A - 10}{R_1} + \dfrac{V_A - 4}{R_2} + \dfrac{V_A}{R_3} = 0$ ([[metodo-de-nudos|node
+    method]]).'

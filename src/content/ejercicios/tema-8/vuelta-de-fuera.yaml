@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: En un circuito de dos mallas ya están escritas las dos ecuaciones. ¿Qué añade la de la vuelta por
+    **fuera**?
+  en: In a two-mesh circuit both equations are already written. What does that of the **outer** loop add?
+opciones:
+- texto:
+    es: Hace falta para hallar la rama compartida
+    en: It is needed to find the shared branch
+  porque:
+    es: Esa sale de $I_a - I_b$.
+    en: That comes from $I_a - I_b$.
+- texto:
+    es: Corrige los errores de las otras
+    en: It corrects the mistakes in the others
+  porque:
+    es: Si hay un error, lo arrastra.
+    en: If there is a mistake, it carries it along.
+- texto:
+    es: Da la potencia total
+    en: It gives the total power
+  porque:
+    es: Es una ecuación de tensiones.
+    en: It is an equation of voltages.
+- texto:
+    es: 'Nada: es la suma de las otras dos'
+    en: 'Nothing: it is the sum of the other two'
+  correcta: true
+  porque:
+    es: La rama compartida se anula al sumar.
+    en: The shared branch cancels out when adding.
+pistas:
+- es: Suma las dos ecuaciones y mira qué pasa con $R_3$.
+  en: Add the two equations and see what happens to $R_3$.
+- es: $R_3 (I_a - I_b) + R_3 (I_b - I_a) = 0$.
+  en: $R_3 (I_a - I_b) + R_3 (I_b - I_a) = 0$.
+explicacion:
+  es: Al sumar queda $V_1 - V_2 = R_1 I_a + R_2 I_b$, justo la de fuera. Es cierta, pero no dice nada
+    nuevo ([[metodo-de-mallas|método de mallas]]).
+  en: Adding them gives $V_1 - V_2 = R_1 I_a + R_2 I_b$, exactly the outer one. It is true, but it says
+    nothing new ([[metodo-de-mallas|mesh method]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuente-de-corriente
+- potencia-electrica
+enunciado:
+  es: Una fuente de corriente de $250\ \text{mA}$ tiene $12\ \text{V}$ entre sus terminales, con el $+$
+    en el que sale la corriente. ¿Qué potencia da?
+  en: A $250\ \text{mA}$ current source has $12\ \text{V}$ across its terminals, with the $+$ at the one
+    where the current leaves. What power does it give?
+respuesta: 3 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: $P = V\,I$ vale para cualquier pieza.
+  en: $P = V\,I$ holds for any part.
+explicacion:
+  es: $P = V\,I = 12\ \text{V} \cdot 0{,}25\ \text{A} = 3\ \text{W}$ ([[potencia-electrica|potencia]]).
+  en: $P = V\,I = 12\ \text{V} \cdot 0{,}25\ \text{A} = 3\ \text{W}$ ([[potencia-electrica|power]]).

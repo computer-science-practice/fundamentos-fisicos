@@ -1,0 +1,85 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- comprobar-con-potencias
+- fuente-de-corriente
+enunciado:
+  es: ¿Qué potencia **da** la fuente de corriente?
+  en: How much power does the current source **give**?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 12 Ω
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 2 A
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+respuesta: 30 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: Hace falta su tensión, que es $V_A$.
+  en: Its voltage is needed, and it is $V_A$.
+- es: $\dfrac{V_A - 12}{4} + \dfrac{V_A}{12} = 2$.
+  en: $\dfrac{V_A - 12}{4} + \dfrac{V_A}{12} = 2$.
+explicacion:
+  es: 'Por 12: $3 V_A - 36 + V_A = 24$, así que $V_A = 15\ \text{V}$. La fuente da $15\ \text{V} \cdot
+    2\ \text{A} = 30\ \text{W}$. Comprobación: $R_3$ gasta $\dfrac{(15\ \text{V})^2}{12\ \Omega } = 18{,}75\
+    \text{W}$, $R_1$ gasta $\dfrac{(3\ \text{V})^2}{4\ \Omega } = 2{,}25\ \text{W}$ y la pila recibe $12\
+    \text{V} \cdot 0{,}75\ \text{A} = 9\ \text{W}$, que suman $30\ \text{W}$ ([[comprobar-con-potencias|potencias]]).'
+  en: 'Times 12: $3 V_A - 36 + V_A = 24$, so $V_A = 15\ \text{V}$. The source gives $15\ \text{V} \cdot
+    2\ \text{A} = 30\ \text{W}$. Check: $R_3$ uses $\dfrac{(15\ \text{V})^2}{12\ \Omega } = 18{,}75\ \text{W}$,
+    $R_1$ uses $\dfrac{(3\ \text{V})^2}{4\ \Omega } = 2{,}25\ \text{W}$ and the battery takes $12\ \text{V}
+    \cdot 0{,}75\ \text{A} = 9\ \text{W}$, which add up to $30\ \text{W}$ ([[comprobar-con-potencias|powers]]).'

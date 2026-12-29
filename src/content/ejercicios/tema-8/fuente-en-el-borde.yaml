@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-mallas
+- fuente-de-corriente
+enunciado:
+  es: En una malla hay una fuente de corriente de $2\ \text{A}$ que no comparte con ninguna otra. ¿Qué
+    pasa con esa corriente de malla?
+  en: A mesh has a $2\ \text{A}$ current source that it shares with no other. What about that mesh current?
+opciones:
+- texto:
+    es: 'Ya se conoce: son $2\ \text{A}$, con su signo'
+    en: 'It is already known: $2\ \text{A}$, with its sign'
+  correcta: true
+  porque:
+    es: Por la fuente solo pasa esa corriente de malla.
+    en: Only that mesh current goes through the source.
+- texto:
+    es: Hay que calcularla con la ley de mallas
+    en: It must be worked out with the voltage law
+  porque:
+    es: La fuente la fija.
+    en: The source fixes it.
+- texto:
+    es: Depende de las resistencias
+    en: It depends on the resistances
+  porque:
+    es: De ellas depende la tensión.
+    en: The voltage depends on them.
+- texto:
+    es: Vale cero
+    en: It is zero
+  porque:
+    es: La fuente empuja $2\ \text{A}$.
+    en: The source pushes $2\ \text{A}$.
+pistas:
+- es: ¿Qué corriente pasa por la fuente?
+  en: What current goes through the source?
+explicacion:
+  es: 'Por esa rama solo pasa la corriente de esa malla, y la [[fuente-de-corriente|fuente]] la fija:
+    sobra una ecuación.'
+  en: 'Only the current of that mesh goes through that branch, and the [[fuente-de-corriente|source]]
+    fixes it: one equation is not needed.'

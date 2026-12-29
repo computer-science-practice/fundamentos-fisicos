@@ -1,0 +1,108 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-mallas
+enunciado:
+  es: 'Para este circuito alguien escribe: "(1) $7 I_a - 5 I_b = 20$. (2) $-5 I_a + 8 I_b = 6$. (3) Por
+    $R_3$ pasa $I_a - I_b$". ¿Dónde está el fallo?'
+  en: 'For this circuit someone writes: "(1) $7 I_a - 5 I_b = 20$. (2) $-5 I_a + 8 I_b = 6$. (3) $I_a
+    - I_b$ goes through $R_3$". Where is the mistake?'
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 5 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+opciones:
+- texto:
+    es: 'En (2): tiene que ser $-6$'
+    en: 'In (2): it should be $-6$'
+  correcta: true
+  porque:
+    es: $V_2$ empuja en contra de $I_b$.
+    en: $V_2$ pushes against $I_b$.
+- texto:
+    es: 'En (3): pasa $I_a + I_b$'
+    en: 'In (3): $I_a + I_b$ goes through it'
+  porque:
+    es: Van en sentidos contrarios.
+    en: They go in opposite directions.
+- texto:
+    es: 'En (2): delante de $I_b$ va un 3'
+    en: 'In (2): there should be a 3 in front of $I_b$'
+  porque:
+    es: La malla derecha tiene $3 + 5 = 8$.
+    en: The right mesh has $3 + 5 = 8$.
+- texto:
+    es: 'En (1): tiene que ser $-20$'
+    en: 'In (1): it should be $-20$'
+  porque:
+    es: $V_1$ empuja a favor de $I_a$.
+    en: $V_1$ pushes along $I_a$.
+pistas:
+- es: Repasa los signos de las pilas.
+  en: Check the signs of the batteries.
+- es: ¿$I_b$ entra en $V_2$ por el $+$ o por el $-$?
+  en: Does $I_b$ enter $V_2$ through the $+$ or the $-$?
+explicacion:
+  es: '$I_b$ baja por la derecha y entra por el $+$ de $V_2$: es una bajada, y a la derecha del igual
+    queda $-6$ ([[metodo-de-mallas|método de mallas]]).'
+  en: '$I_b$ goes down on the right and enters $V_2$ through the $+$: it is a fall, and $-6$ is left to
+    the right of the equals sign ([[metodo-de-mallas|mesh method]]).'

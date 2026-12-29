@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-nudos
+enunciado:
+  es: Con dos nudos desconocidos, el sistema es $\begin{pmatrix} G_{AA} & G_{AB} \\ G_{BA} & G_{BB} \end{pmatrix}
+    \begin{pmatrix} V_A \\ V_B \end{pmatrix} = \dots$ ¿Qué vale $G_{AB}$ si entre A y B hay una resistencia
+    $R$?
+  en: With two unknown nodes, the system is $\begin{pmatrix} G_{AA} & G_{AB} \\ G_{BA} & G_{BB} \end{pmatrix}
+    \begin{pmatrix} V_A \\ V_B \end{pmatrix} = \dots$ What is $G_{AB}$ if there is a resistor $R$ between
+    A and B?
+opciones:
+- texto:
+    es: Vale $1/R$
+    en: It is $1/R$
+  porque:
+    es: $V_B$ aparece restando.
+    en: $V_B$ appears subtracted.
+- texto:
+    es: Vale $-R$
+    en: It is $-R$
+  porque:
+    es: Eso es en el sistema de las mallas.
+    en: That is in the mesh system.
+- texto:
+    es: Vale $0$
+    en: It is $0$
+  porque:
+    es: Sería cero si no hubiera nada entre ellos.
+    en: It would be zero if there were nothing between them.
+- texto:
+    es: Vale $-1/R$
+    en: It is $-1/R$
+  correcta: true
+  porque:
+    es: Sale de $\frac{V_A - V_B}{R}$.
+    en: It comes from $\frac{V_A - V_B}{R}$.
+pistas:
+- es: Escribe la corriente que va de A a B.
+  en: Write the current going from A to B.
+- es: ¿Qué número multiplica a $V_B$ en la ecuación de A?
+  en: What number multiplies $V_B$ in the equation of A?
+explicacion:
+  es: 'En la ecuación de A está $\dfrac{V_A - V_B}{R}$: $V_B$ va multiplicado por $-\dfrac{1}{R}$. En
+    la diagonal, la suma de los $\dfrac{1}{R}$ de todas las que tocan A ([[metodo-de-nudos|método de nudos]]).'
+  en: 'The equation of A has $\dfrac{V_A - V_B}{R}$: $V_B$ is multiplied by $-\dfrac{1}{R}$. On the diagonal,
+    the sum of the $\dfrac{1}{R}$ of all those touching A ([[metodo-de-nudos|node method]]).'

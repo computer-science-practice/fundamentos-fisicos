@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- comprobar-con-potencias
+enunciado:
+  es: En un circuito con dos pilas, una da $20\ \text{W}$ y las resistencias gastan, entre todas, $17\
+    \text{W}$. ¿Cuánta potencia **recibe** la otra pila?
+  en: In a circuit with two batteries, one gives $20\ \text{W}$ and the resistors use $17\ \text{W}$ altogether.
+    How much power does the other battery **take**?
+respuesta: 3 W
+pistas:
+- es: Lo que se da tiene que ser igual a lo que se gasta y se recibe.
+  en: What is given must equal what is used and taken.
+explicacion:
+  es: '$20\ \text{W} - 17\ \text{W} = 3\ \text{W}$: la otra se está cargando ([[comprobar-con-potencias|comprobar
+    con las potencias]]).'
+  en: '$20\ \text{W} - 17\ \text{W} = 3\ \text{W}$: the other one is charging ([[comprobar-con-potencias|checking
+    with powers]]).'

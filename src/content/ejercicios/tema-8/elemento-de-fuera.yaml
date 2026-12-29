@@ -1,0 +1,81 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sistema-de-las-mallas
+enunciado:
+  es: En el sistema de este circuito, ¿qué número va delante de $I_b$ en la ecuación de la malla **izquierda**?
+  en: In the system of this circuit, what number goes in front of $I_b$ in the equation of the **left**
+    mesh?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 8 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 5 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    mallas:
+    - en:
+      - 1
+      - 1.25
+      nombre: I_a
+    - en:
+      - 3
+      - 1.25
+      nombre: I_b
+respuesta:
+  valor: '-8'
+pistas:
+- es: ¿Qué resistencia comparten las dos mallas?
+  en: Which resistor do the two meshes share?
+explicacion:
+  es: 'Comparten $R_3$, y las dos corrientes pasan por ella en sentidos contrarios: $-8$ ([[sistema-de-las-mallas|sistema
+    de las mallas]]).'
+  en: 'They share $R_3$, and the two currents go through it in opposite directions: $-8$ ([[sistema-de-las-mallas|system
+    of the meshes]]).'
