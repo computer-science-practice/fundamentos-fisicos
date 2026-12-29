@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-una-espira
+- corriente-electrica
+enunciado:
+  es: En un modelo sencillo del átomo de hidrógeno, un electrón ($1{,}6 \cdot 10^{-19}\ \text{C}$) da
+    vueltas a $2{,}2 \cdot 10^6\ \text{m}/\text{s}$ en un círculo de $5{,}3 \cdot 10^{-11}\ \text{m}$
+    de radio. ¿Qué campo crea en el centro? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: In a simple model of the hydrogen atom, an electron ($1{,}6 \cdot 10^{-19}\ \text{C}$) goes round
+    at $2{,}2 \cdot 10^6\ \text{m}/\text{s}$ in a circle of $5{,}3 \cdot 10^{-11}\ \text{m}$ radius. What
+    field does it create at the centre? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 12,5 T
+tolerancia: 0.02
+pistas:
+- es: ¿Qué corriente es una carga que pasa una vez en cada vuelta? $I = \dfrac{|q|}{T}$.
+  en: What current is a charge passing once per turn? $I = \dfrac{|q|}{T}$.
+- es: $T = \dfrac{2\pi\,r}{v}$, y después $B = \dfrac{μ_0\,I}{2\,r}$.
+  en: $T = \dfrac{2\pi\,r}{v}$, and then $B = \dfrac{μ_0\,I}{2\,r}$.
+explicacion:
+  es: '$T = \dfrac{2\pi \cdot 5{,}3 \cdot 10^{-11}\ \text{m}}{2{,}2 \cdot 10^6\ \text{m}/\text{s}} = 1{,}51
+    \cdot 10^{-16}\ \text{s}$, así que $I = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C}}{1{,}51 \cdot 10^{-16}\
+    \text{s}} = 1{,}06\ \text{mA}$. $B = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot
+    1{,}06\ \text{mA}}{2 \cdot 5{,}3 \cdot 10^{-11}\ \text{m}} \approx 12{,}5\ \text{T}$: enorme, por
+    lo pequeño del círculo ([[campo-de-una-espira|campo de una espira]]).'
+  en: '$T = \dfrac{2\pi \cdot 5{,}3 \cdot 10^{-11}\ \text{m}}{2{,}2 \cdot 10^6\ \text{m}/\text{s}} = 1{,}51
+    \cdot 10^{-16}\ \text{s}$, so $I = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C}}{1{,}51 \cdot 10^{-16}\ \text{s}}
+    = 1{,}06\ \text{mA}$. $B = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}06\
+    \text{mA}}{2 \cdot 5{,}3 \cdot 10^{-11}\ \text{m}} \approx 12{,}5\ \text{T}$: huge, because the circle
+    is so small ([[campo-de-una-espira|field of a loop]]).'

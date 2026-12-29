@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+- campo-magnetico
+enunciado:
+  es: Un solenoide con corriente se comporta por fuera como un imán de barra. ¿Cuál es su polo **norte**?
+  en: A solenoid carrying a current behaves from outside like a bar magnet. Which is its **north** pole?
+opciones:
+- texto:
+    es: El extremo por el que entra la corriente
+    en: The end where the current comes in
+  porque:
+    es: Depende de hacia dónde esté enrollado.
+    en: It depends on which way it is wound.
+- texto:
+    es: El extremo por el que sale el campo
+    en: The end where the field comes out
+  correcta: true
+  porque:
+    es: Las líneas salen por el norte.
+    en: The lines come out of the north.
+- texto:
+    es: 'No tiene polos: su campo está encerrado'
+    en: 'It has none: its field is enclosed'
+  porque:
+    es: Eso es el toroide.
+    en: That is the toroid.
+- texto:
+    es: El extremo por el que entra el campo
+    en: The end where the field goes in
+  porque:
+    es: Ese es el sur.
+    en: That is the south.
+pistas:
+- es: ¿Por dónde salen las líneas de un imán?
+  en: Where do the lines of a magnet come out?
+- es: Con los dedos en la corriente, el pulgar señala el norte.
+  en: With your fingers along the current, your thumb points to the north.
+explicacion:
+  es: Las líneas salen por el norte, y ese sentido lo da la mano derecha ([[campo-de-un-solenoide|campo
+    de un solenoide]]).
+  en: The lines come out of the north, and the right hand gives that direction ([[campo-de-un-solenoide|field
+    of a solenoid]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-toroide
+enunciado:
+  es: Un toroide tiene $1000$ vueltas con $0{,}1\ \text{A}$. ¿Qué campo hay dentro, a $2\ \text{cm}$ del
+    centro de la rosquilla? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A toroid has $1000$ turns carrying $0{,}1\ \text{A}$. What is the field inside, at $2\ \text{cm}$
+    from the centre of the doughnut? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 1 mT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: $B = \dfrac{μ_0\,N\,I}{2\pi\,r}$.
+  en: $B = \dfrac{μ_0\,N\,I}{2\pi\,r}$.
+explicacion:
+  es: $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000 \cdot 0{,}1\ \text{A}}{0{,}02\
+    \text{m}} = 1\ \text{mT}$ ([[campo-de-un-toroide|campo de un toroide]]).
+  en: $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000 \cdot 0{,}1\ \text{A}}{0{,}02\
+    \text{m}} = 1\ \text{mT}$ ([[campo-de-un-toroide|field of a toroid]]).

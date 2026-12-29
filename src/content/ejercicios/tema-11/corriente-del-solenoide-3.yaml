@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: ¿Qué corriente hace falta en un solenoide de $150$ vueltas y $12\ \text{cm}$ para tener dentro $500\
+    \mu \text{T}$? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: What current does a solenoid of $150$ turns and $12\ \text{cm}$ need to have $500\ \mu \text{T}$
+    inside? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 318 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Primero, las vueltas por metro.
+  en: First, the turns per metre.
+- es: $I = \dfrac{B}{μ_0\,N/L}$.
+  en: $I = \dfrac{B}{μ_0\,N/L}$.
+explicacion:
+  es: $\dfrac{N}{L} = 1250\ \text{m}^{-1}$, así que $I = \dfrac{500\ \mu \text{T}}{4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A} \cdot 1250\ \text{m}^{-1}} = 318\ \text{mA}$ ([[campo-de-un-solenoide|campo
+    de un solenoide]]).
+  en: $\dfrac{N}{L} = 1250\ \text{m}^{-1}$, so $I = \dfrac{500\ \mu \text{T}}{4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot 1250\ \text{m}^{-1}} = 318\ \text{mA}$ ([[campo-de-un-solenoide|field of a
+    solenoid]]).

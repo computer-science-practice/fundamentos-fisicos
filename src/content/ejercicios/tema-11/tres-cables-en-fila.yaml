@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Tres cables paralelos en fila, separados lo mismo, llevan la **misma** corriente en el mismo sentido.
+    ¿Qué fuerza nota el de en medio?
+  en: Three parallel wires in a row, equally spaced, carry the **same** current in the same direction.
+    What force does the middle one feel?
+opciones:
+- texto:
+    es: Ninguna en total
+    en: None in total
+  correcta: true
+  porque:
+    es: Los dos vecinos tiran igual hacia lados contrarios.
+    en: Its two neighbours pull equally in opposite directions.
+- texto:
+    es: La misma que los de los extremos
+    en: The same as those at the ends
+  porque:
+    es: Los de los extremos notan dos tirones hacia dentro.
+    en: Those at the ends feel two inward pulls.
+- texto:
+    es: El doble que con un solo vecino
+    en: Twice that with a single neighbour
+  porque:
+    es: Se restan, no se suman.
+    en: They subtract, they do not add.
+- texto:
+    es: Una hacia fuera de la fila
+    en: One out of the row
+  porque:
+    es: Las dos fuerzas están en la fila.
+    en: Both forces are along the row.
+pistas:
+- es: ¿Hacia dónde tira cada vecino?
+  en: Which way does each neighbour pull?
+- es: Las distancias y las corrientes son iguales.
+  en: The distances and the currents are equal.
+explicacion:
+  es: Dos atracciones iguales y contrarias se anulan ([[fuerza-entre-cables|fuerza entre cables]]).
+  en: Two equal and opposite attractions cancel out ([[fuerza-entre-cables|force between wires]]).

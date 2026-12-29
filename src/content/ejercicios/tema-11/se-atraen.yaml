@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: ¿Verdadero o falso? Dos cables paralelos con corrientes en el **mismo sentido** se repelen, como
+    las cargas iguales.
+  en: True or false? Two parallel wires with currents in the **same direction** repel, like equal charges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Halla el campo de uno en el otro y la fuerza $I\,\vec L \times \vec B$.
+  en: Find the field of one at the other and the force $I\,\vec L \times \vec B$.
+explicacion:
+  es: Se **atraen**. Es al revés que con las cargas ([[fuerza-entre-cables|fuerza entre cables]]).
+  en: They **attract**. It is the opposite of charges ([[fuerza-entre-cables|force between wires]]).

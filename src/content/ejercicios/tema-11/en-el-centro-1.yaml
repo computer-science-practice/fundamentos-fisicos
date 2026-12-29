@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-una-espira
+enunciado:
+  es: Una bobina plana de $1$ vuelta y $10\ \text{cm}$ de radio lleva $5\ \text{A}$. ¿Qué campo hay en
+    su centro? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A flat coil of $1$ turn and $10\ \text{cm}$ radius carries $5\ \text{A}$. What is the field at its
+    centre? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 31,4 µT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: '$B = \dfrac{μ_0\,N\,I}{2\,R}$: aquí no hay $\pi$ abajo.'
+  en: '$B = \dfrac{μ_0\,N\,I}{2\,R}$: there is no $\pi$ below here.'
+explicacion:
+  es: $B = \dfrac{μ_0\,N\,I}{2\,R} = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot
+    1 \cdot 5\ \text{A}}{2 \cdot 0{,}1\ \text{m}} = 31{,}4\ \mu \text{T}$ ([[campo-de-una-espira|campo
+    de una espira]]).
+  en: $B = \dfrac{μ_0\,N\,I}{2\,R} = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot
+    1 \cdot 5\ \text{A}}{2 \cdot 0{,}1\ \text{m}} = 31{,}4\ \mu \text{T}$ ([[campo-de-una-espira|field
+    of a loop]]).

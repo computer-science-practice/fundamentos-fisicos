@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-dentro-de-un-cable
+enunciado:
+  es: ¿Cuánto vale el campo que crea un cable grueso justo en su propio **eje**?
+  en: What is the field created by a thick wire right on its own **axis**?
+opciones:
+- texto:
+    es: El mismo que en la superficie
+    en: The same as at the surface
+  porque:
+    es: Dentro va creciendo desde el eje.
+    en: Inside it grows from the axis.
+- texto:
+    es: El máximo de todos
+    en: The largest of all
+  porque:
+    es: El máximo está en la superficie.
+    en: The largest is at the surface.
+- texto:
+    es: Infinito, porque $r = 0$
+    en: Infinite, because $r = 0$
+  porque:
+    es: La fórmula $1/r$ solo vale fuera.
+    en: The $1/r$ formula only holds outside.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Un círculo de radio cero no encierra corriente.
+    en: A circle of zero radius encloses no current.
+pistas:
+- es: ¿Cuánta corriente encierra un círculo muy pequeño?
+  en: How much current does a very small circle enclose?
+explicacion:
+  es: 'Dentro, $B$ es proporcional a $r$: en el eje, cero ([[campo-dentro-de-un-cable|dentro de un cable]]).'
+  en: 'Inside, $B$ is proportional to $r$: on the axis, zero ([[campo-dentro-de-un-cable|inside a wire]]).'

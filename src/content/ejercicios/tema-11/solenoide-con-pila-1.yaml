@@ -1,0 +1,41 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- campo-de-un-solenoide
+- resistividad
+enunciado:
+  es: Un solenoide de $500$ vueltas, $1\ \text{cm}$ de radio y $10\ \text{cm}$ de largo está hecho con
+    hilo de cobre de $0{,}2\ \text{mm}^2$ ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$). Se conecta
+    a $6\ \text{V}$. ¿Qué corriente pasa, y qué campo hay dentro? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$).
+  en: A solenoid of $500$ turns, $1\ \text{cm}$ radius and $10\ \text{cm}$ long is made of copper wire
+    of $0{,}2\ \text{mm}^2$ ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$). It is connected to $6\
+    \text{V}$. What current flows, and what is the field inside? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 2,25 A
+  tolerancia: 0.02
+- nombre:
+    es: $B$
+    en: $B$
+  respuesta: 14,1 mT
+  tolerancia: 0.02
+pistas:
+- es: El hilo mide $N$ veces $2\pi\,R$. Con eso, su resistencia.
+  en: The wire is $N$ times $2\pi\,R$ long. That gives its resistance.
+- es: $B = μ_0\,\dfrac{N}{L}\,I$.
+  en: $B = μ_0\,\dfrac{N}{L}\,I$.
+explicacion:
+  es: 'Hay $500 \cdot 2\pi \cdot 1\ \text{cm} = 31{,}4\ \text{m}$ de hilo: $\dfrac{1{,}7 \cdot 10^{-8}\
+    \Omega \cdot \text{m} \cdot 31{,}4\ \text{m}}{0{,}2\ \text{mm}^2} = 2{,}67\ \Omega $, e $I = \dfrac{6\
+    \text{V}}{2{,}67\ \Omega } = 2{,}25\ \text{A}$. Dentro, $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 5000\ \text{m}^{-1} \cdot 2{,}25\ \text{A} = 14{,}1\ \text{mT}$. Con la misma pila y el mismo
+    largo, poner más vueltas no lo cambia: sube la resistencia ([[campo-de-un-solenoide|campo de un solenoide]]).'
+  en: 'There are $500 \cdot 2\pi \cdot 1\ \text{cm} = 31{,}4\ \text{m}$ of wire: $\dfrac{1{,}7 \cdot 10^{-8}\
+    \Omega \cdot \text{m} \cdot 31{,}4\ \text{m}}{0{,}2\ \text{mm}^2} = 2{,}67\ \Omega $, and $I = \dfrac{6\
+    \text{V}}{2{,}67\ \Omega } = 2{,}25\ \text{A}$. Inside, $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 5000\ \text{m}^{-1} \cdot 2{,}25\ \text{A} = 14{,}1\ \text{mT}$. With the same battery and length,
+    more turns do not change it: the resistance goes up ([[campo-de-un-solenoide|field of a solenoid]]).'

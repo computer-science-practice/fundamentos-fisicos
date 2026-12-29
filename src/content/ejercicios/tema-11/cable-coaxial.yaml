@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-ampere
+enunciado:
+  es: Un cable coaxial lleva la corriente por el centro y la **misma** de vuelta por la malla que lo rodea.
+    ¿Qué campo hay fuera del cable?
+  en: A coaxial cable carries the current along its centre and the **same** current back along the braid
+    around it. What field is there outside the cable?
+opciones:
+- texto:
+    es: El mismo que entre el centro y la malla
+    en: The same as between the centre and the braid
+  porque:
+    es: Entre los dos solo se encierra una corriente.
+    en: Between the two, only one current is enclosed.
+- texto:
+    es: El de un cable recto con corriente $I$
+    en: That of a straight wire carrying $I$
+  porque:
+    es: Falta la corriente de vuelta.
+    en: The return current is missing.
+- texto:
+    es: El doble que con un solo cable
+    en: Twice that of a single wire
+  porque:
+    es: Las dos se restan, no se suman.
+    en: The two subtract, they do not add.
+- texto:
+    es: Ninguno
+    en: None
+  correcta: true
+  porque:
+    es: Un círculo por fuera encierra $I - I = 0$, y por simetría $B$ es cero.
+    en: A circle outside encloses $I - I = 0$, and by symmetry $B$ is zero.
+pistas:
+- es: Dibuja un círculo que rodee todo el cable.
+  en: Draw a circle round the whole cable.
+- es: ¿Cuánta corriente neta lo atraviesa?
+  en: How much net current goes through it?
+explicacion:
+  es: Aquí hay simetría circular, así que $B \cdot 2\pi\,r = 0$ sí da $B = 0$. Por eso no molesta a los
+    cables de al lado ([[ley-de-ampere|ley de Ampère]]).
+  en: Here there is circular symmetry, so $B \cdot 2\pi\,r = 0$ does give $B = 0$. That is why it does
+    not disturb nearby cables ([[ley-de-ampere|Ampère's law]]).

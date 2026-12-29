@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-ampere
+enunciado:
+  es: 'Un camino cerrado se recorre en sentido contrario a las agujas del reloj y rodea tres cables: $3\
+    \text{A}$ que salen, $7\ \text{A}$ que entran, $2\ \text{A}$ que salen. ¿Cuánto vale $\oint \vec B
+    \cdot d\vec l$? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$; las corrientes que salen
+    del papel son positivas).'
+  en: 'A closed path is followed anticlockwise and goes round three wires: $3\ \text{A}$ going out, $7\
+    \text{A}$ going in, $2\ \text{A}$ going out. What is $\oint \vec B \cdot d\vec l$? ($μ_0 = 4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A}$; currents out of the page are positive.)'
+respuesta: -2,51·10^-6 T·m
+pistas:
+- es: Suma las corrientes con su signo.
+  en: Add the currents with their signs.
+- es: Multiplica por $μ_0$.
+  en: Multiply by $μ_0$.
+explicacion:
+  es: $I_{\text{dentro}} = -2\ \text{A}$, y $\oint \vec B \cdot d\vec l = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot (-2\ \text{A}) = -2{,}51 \cdot 10^{-6}\ \text{T}\cdot \text{m}$ ([[ley-de-ampere|ley
+    de Ampère]]).
+  en: $I_{\text{inside}} = -2\ \text{A}$, and $\oint \vec B \cdot d\vec l = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot (-2\ \text{A}) = -2{,}51 \cdot 10^{-6}\ \text{T}\cdot \text{m}$ ([[ley-de-ampere|Ampère's
+    law]]).

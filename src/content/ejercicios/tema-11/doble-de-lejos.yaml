@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: A $3\ \text{cm}$ de un cable recto hay $80\ \mu \text{T}$. ¿Cuánto hay a $6\ \text{cm}$?
+  en: At $3\ \text{cm}$ from a straight wire there are $80\ \mu \text{T}$. How much is there at $6\ \text{cm}$?
+respuesta: 40 µT
+pistas:
+- es: El campo baja con la distancia, no con su cuadrado.
+  en: The field falls with distance, not with its square.
+explicacion:
+  es: '$B$ es proporcional a $\dfrac{1}{r}$: al doble de distancia, la mitad, $40\ \mu \text{T}$ ([[campo-de-un-cable-recto|campo
+    de un cable]]).'
+  en: '$B$ is proportional to $\dfrac{1}{r}$: at twice the distance, half, $40\ \mu \text{T}$ ([[campo-de-un-cable-recto|field
+    of a wire]]).'

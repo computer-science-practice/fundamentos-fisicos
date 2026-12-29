@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-biot-savart
+- ley-de-ampere
+enunciado:
+  es: ¿Cuándo conviene la ley de Ampère y cuándo la de Biot y Savart para **calcular** un campo?
+  en: When is Ampère's law better, and when Biot-Savart's, for **working out** a field?
+opciones:
+- texto:
+    es: Ampère, para imanes, y Biot y Savart, para cables
+    en: Ampère, for magnets, and Biot-Savart, for wires
+  porque:
+    es: Las dos son para corrientes.
+    en: Both are for currents.
+- texto:
+    es: 'Da igual: siempre cuestan lo mismo'
+    en: 'Either: they always take the same effort'
+  porque:
+    es: En un trozo corto de cable, Ampère no ayuda.
+    en: For a short piece of wire, Ampère does not help.
+- texto:
+    es: Ampère, si no hay simetría; si no, Biot y Savart
+    en: Ampère, if there is no symmetry; otherwise, Biot-Savart
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Ampère, si hay simetría; si no, Biot y Savart
+    en: Ampère, if there is symmetry; otherwise, Biot-Savart
+  correcta: true
+  porque:
+    es: Sin simetría no se puede sacar $B$ de la suma.
+    en: Without symmetry $B$ cannot be taken out of the sum.
+pistas:
+- es: Es la misma relación que entre Gauss y Coulomb.
+  en: It is the same relation as between Gauss and Coulomb.
+- es: ¿Qué hace falta para sacar $B$ de la integral?
+  en: What is needed to take $B$ out of the integral?
+explicacion:
+  es: La de Ampère es siempre cierta, pero solo da el campo si $B$ vale lo mismo en todo el camino ([[ley-de-biot-savart|ley
+    de Biot y Savart]]).
+  en: Ampère's law is always true, but it only gives the field if $B$ is the same all along the path ([[ley-de-biot-savart|Biot-Savart
+    law]]).

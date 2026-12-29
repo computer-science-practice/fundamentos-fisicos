@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fuerza-entre-cables
+- suma-de-vectores
+enunciado:
+  es: Tres cables paralelos pasan por los vértices de un triángulo equilátero de $5\ \text{cm}$ de lado,
+    con $10\ \text{A}$ cada uno en el mismo sentido. ¿Qué fuerza por metro nota cada uno? ($μ_0 = 4\pi
+    \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: Three parallel wires pass through the corners of an equilateral triangle of side $5\ \text{cm}$,
+    carrying $10\ \text{A}$ each in the same direction. What force per metre does each one feel? ($μ_0
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 0,693 mN/m
+tolerancia: 0.02
+pistas:
+- es: Cada vecino tira con $\dfrac{μ_0\,I^2}{2\pi\,d}$.
+  en: Each neighbour pulls with $\dfrac{μ_0\,I^2}{2\pi\,d}$.
+- es: 'Los dos tirones forman $60^\circ $: la suma es $2\,F \cos 30^\circ $.'
+  en: 'The two pulls are at $60^\circ $: the sum is $2\,F \cos 30^\circ $.'
+explicacion:
+  es: 'Cada vecino: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot (10\ \text{A})^2}{0{,}05\
+    \text{m}} = 0{,}4\ \text{mN}/\text{m}$. Los dos, a $60^\circ $: $2 \cdot 0{,}4\ \text{mN}/\text{m}
+    \cdot \cos 30^\circ  = 0{,}693\ \text{mN}/\text{m}$, hacia el centro del triángulo ([[fuerza-entre-cables|fuerza
+    entre cables]]).'
+  en: 'Each neighbour: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot (10\ \text{A})^2}{0{,}05\
+    \text{m}} = 0{,}4\ \text{mN}/\text{m}$. Both, at $60^\circ $: $2 \cdot 0{,}4\ \text{mN}/\text{m} \cdot
+    \cos 30^\circ  = 0{,}693\ \text{mN}/\text{m}$, towards the centre of the triangle ([[fuerza-entre-cables|force
+    between wires]]).'

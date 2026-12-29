@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Dos cables paralelos llevan $1\ \text{A}$ y $10\ \text{A}$. ¿Cuál nota más fuerza por metro?
+  en: Two parallel wires carry $1\ \text{A}$ and $10\ \text{A}$. Which one feels more force per metre?
+opciones:
+- texto:
+    es: El de $10\ \text{A}$, por llevar más corriente
+    en: The $10\ \text{A}$ one, for carrying more current
+  porque:
+    es: Pero está en un campo más débil.
+    en: But it is in a weaker field.
+- texto:
+    es: 'Ninguno: hacen falta corrientes iguales'
+    en: 'Neither: equal currents are needed'
+  porque:
+    es: Cualquier pareja de corrientes sirve.
+    en: Any pair of currents will do.
+- texto:
+    es: El de $1\ \text{A}$, por estar en más campo
+    en: The $1\ \text{A}$ one, for being in a stronger field
+  porque:
+    es: Pero lleva menos corriente.
+    en: But it carries less current.
+- texto:
+    es: Los dos la misma
+    en: Both the same
+  correcta: true
+  porque:
+    es: Es la misma pareja de fuerzas.
+    en: It is the same pair of forces.
+pistas:
+- es: En la fórmula salen las dos corrientes multiplicadas.
+  en: The formula has the two currents multiplied.
+explicacion:
+  es: $I_1\,I_2$ es igual visto desde los dos lados ([[fuerza-entre-cables|fuerza entre cables]]).
+  en: $I_1\,I_2$ is the same seen from both sides ([[fuerza-entre-cables|force between wires]]).

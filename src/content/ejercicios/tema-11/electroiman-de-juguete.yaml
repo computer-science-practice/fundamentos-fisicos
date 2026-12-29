@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: Quieres más campo dentro de un solenoide sin cambiar la corriente. ¿Qué haces?
+  en: You want more field inside a solenoid without changing the current. What do you do?
+opciones:
+- texto:
+    es: Lo estiras para que el campo salga mejor
+    en: Stretch it so that the field comes out better
+  porque:
+    es: Bajan las vueltas por metro.
+    en: The turns per metre go down.
+- texto:
+    es: Lo haces más estrecho, con las mismas vueltas y largo
+    en: Make it narrower, with the same turns and length
+  porque:
+    es: El radio no cuenta.
+    en: The radius does not matter.
+- texto:
+    es: Añades vueltas al final, alargándolo
+    en: Add turns at the end, making it longer
+  porque:
+    es: Las vueltas por metro no cambian.
+    en: The turns per metre do not change.
+- texto:
+    es: Aprietas las vueltas para que ocupe menos
+    en: Squeeze the turns so that it takes up less
+  correcta: true
+  porque:
+    es: Suben las vueltas por metro.
+    en: The turns per metre go up.
+pistas:
+- es: $B = μ_0\,\dfrac{N}{L}\,I$.
+  en: $B = μ_0\,\dfrac{N}{L}\,I$.
+- es: ¿Qué cambia $N/L$?
+  en: What changes $N/L$?
+explicacion:
+  es: Con $L$ menor, $\dfrac{N}{L}$ sube. También sirve enrollar otra capa encima ([[campo-de-un-solenoide|campo
+    de un solenoide]]).
+  en: With a smaller $L$, $\dfrac{N}{L}$ rises. Winding another layer on top also works ([[campo-de-un-solenoide|field
+    of a solenoid]]).

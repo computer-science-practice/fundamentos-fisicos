@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-ampere
+enunciado:
+  es: Un camino cerrado rodea un cable de $4\ \text{A}$, y otro de $9\ \text{A}$ queda fuera. ¿Qué corriente
+    se pone en la ley de Ampère?
+  en: A closed path goes round a wire carrying $4\ \text{A}$, and another one carrying $9\ \text{A}$ is
+    outside. What current goes into Ampère's law?
+respuesta: 4 A
+pistas:
+- es: Solo cuentan las que atraviesan el camino.
+  en: Only those going through the path count.
+explicacion:
+  es: 'La de fuera no atraviesa el camino: $I_{\text{dentro}} = 4\ \text{A}$ ([[ley-de-ampere|ley de Ampère]]).'
+  en: 'The one outside does not go through the path: $I_{\text{inside}} = 4\ \text{A}$ ([[ley-de-ampere|Ampère''s
+    law]]).'

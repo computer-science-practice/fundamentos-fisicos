@@ -1,0 +1,62 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-una-espira
+enunciado:
+  es: En esta espira, la corriente va en el sentido de las agujas del reloj. ¿Hacia dónde va el campo
+    en el centro?
+  en: In this loop, the current goes clockwise. Which way does the field at the centre point?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una espira circular con la corriente en el sentido de las agujas del reloj|A circular
+      loop with a clockwise current
+    x:
+    - -2
+    - 2
+    y:
+    - -1.6
+    - 1.6
+    circulos:
+    - centro:
+      - 0
+      - 0
+      radio: 1.3
+      sentido: horario
+      clase: cable
+    puntos:
+    - en:
+      - 0
+      - 0
+opciones:
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: El campo es perpendicular a la espira.
+    en: The field is perpendicular to the loop.
+- texto:
+    es: Entra en el papel
+    en: Into the page
+  correcta: true
+  porque:
+    es: Los dedos siguen la corriente y el pulgar entra.
+    en: The fingers follow the current and the thumb goes in.
+- texto:
+    es: Sale del papel
+    en: Out of the page
+  porque:
+    es: Eso con la corriente al revés.
+    en: That is with the current reversed.
+- texto:
+    es: No hay campo en el centro
+    en: There is no field at the centre
+  porque:
+    es: Todos los trozos empujan hacia el mismo lado.
+    en: All the bits push the same way.
+pistas:
+- es: Cierra los dedos de la mano derecha con la corriente.
+  en: Close the fingers of your right hand with the current.
+explicacion:
+  es: El pulgar señala hacia dentro del papel ([[campo-de-una-espira|campo de una espira]]).
+  en: The thumb points into the page ([[campo-de-una-espira|field of a loop]]).

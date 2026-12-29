@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-ampere
+- campo-dentro-de-un-cable
+enunciado:
+  es: Un cable coaxial tiene un núcleo de $1\ \text{mm}$ de radio con $5\ \text{A}$ y, a $5\ \text{mm}$
+    del eje, una malla muy fina con $5\ \text{A}$ de **vuelta**. ¿Qué campo hay a $0{,}5\ \text{mm}$,
+    a $2\ \text{mm}$ y a $6\ \text{mm}$ del eje? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A coaxial cable has a core of $1\ \text{mm}$ radius carrying $5\ \text{A}$ and, at $5\ \text{mm}$
+    from the axis, a very thin braid carrying $5\ \text{A}$ **back**. What is the field at $0{,}5\ \text{mm}$,
+    $2\ \text{mm}$ and $6\ \text{mm}$ from the axis? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: a $0{,}5\ \text{mm}$
+    en: at $0{,}5\ \text{mm}$
+  respuesta: 500 µT
+- nombre:
+    es: a $2\ \text{mm}$
+    en: at $2\ \text{mm}$
+  respuesta: 500 µT
+- nombre:
+    es: a $6\ \text{mm}$
+    en: at $6\ \text{mm}$
+  respuesta: 0 T
+pistas:
+- es: 'Un círculo en cada zona: ¿cuánta corriente encierra?'
+  en: 'One circle in each zone: how much current does it enclose?'
+- es: Dentro del núcleo, $I\,\dfrac{r^2}{a^2}$; entre los dos, $I$; fuera, la diferencia.
+  en: Inside the core, $I\,\dfrac{r^2}{a^2}$; between the two, $I$; outside, the difference.
+explicacion:
+  es: 'Dentro del núcleo se encierran $5\ \text{A} \cdot \dfrac{(0{,}5\ \text{mm})^2}{(1\ \text{mm})^2}
+    = 1{,}25\ \text{A}$, y $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}25\
+    \text{A}}{0{,}5\ \text{mm}} = 500\ \mu \text{T}$. Entre los dos, $5\ \text{A}$: $500\ \mu \text{T}$.
+    Fuera, $5\ \text{A} - 5\ \text{A} = 0\ \text{A}$: $0\ \text{T}$ ([[ley-de-ampere|ley de Ampère]]).'
+  en: 'Inside the core, $5\ \text{A} \cdot \dfrac{(0{,}5\ \text{mm})^2}{(1\ \text{mm})^2} = 1{,}25\ \text{A}$
+    are enclosed, and $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}25\ \text{A}}{0{,}5\
+    \text{mm}} = 500\ \mu \text{T}$. Between the two, $5\ \text{A}$: $500\ \mu \text{T}$. Outside, $5\
+    \text{A} - 5\ \text{A} = 0\ \text{A}$: $0\ \text{T}$ ([[ley-de-ampere|Ampère''s law]]).'

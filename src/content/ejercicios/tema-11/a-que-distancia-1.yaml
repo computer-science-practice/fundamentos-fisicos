@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: ¿A qué distancia de un cable recto con $10\ \text{A}$ el campo vale $50\ \mu \text{T}$? ($μ_0 =
+    4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: How far from a straight wire carrying $10\ \text{A}$ is the field $50\ \mu \text{T}$? ($μ_0 = 4\pi
+    \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 4 cm
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Despeja $r$ en $B = \dfrac{μ_0\,I}{2\pi\,r}$.
+  en: Solve $B = \dfrac{μ_0\,I}{2\pi\,r}$ for $r$.
+explicacion:
+  es: $r = \dfrac{μ_0\,I}{2\pi\,B} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 10\
+    \text{A}}{50\ \mu \text{T}} = 4\ \text{cm}$ ([[campo-de-un-cable-recto|campo de un cable]]).
+  en: $r = \dfrac{μ_0\,I}{2\pi\,B} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 10\
+    \text{A}}{50\ \mu \text{T}} = 4\ \text{cm}$ ([[campo-de-un-cable-recto|field of a wire]]).

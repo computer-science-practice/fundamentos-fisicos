@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- campo-de-un-solenoide
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Dentro de un solenoide con $800$ vueltas por metro y $0{,}5\ \text{A}$, un electrón ($9{,}11 \cdot
+    10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) va a $10^{6}\ \text{m}/\text{s}$ perpendicular
+    al eje. ¿Qué campo hay, y qué radio tiene su círculo? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: Inside a solenoid with $800$ turns per metre and $0{,}5\ \text{A}$, an electron ($9{,}11 \cdot 10^{-31}\
+    \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) moves at $10^{6}\ \text{m}/\text{s}$ perpendicular to
+    the axis. What is the field, and what is the radius of its circle? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: $B$
+    en: $B$
+  respuesta: 503 µT
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 11,3 mm
+  tolerancia: 0.02
+pistas:
+- es: $B = μ_0\,\dfrac{N}{L}\,I$, y las vueltas por metro ya están.
+  en: $B = μ_0\,\dfrac{N}{L}\,I$, and the turns per metre are given.
+- es: $r = \dfrac{m\,v}{|q|\,B}$.
+  en: $r = \dfrac{m\,v}{|q|\,B}$.
+explicacion:
+  es: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 800\ \text{m}^{-1} \cdot 0{,}5\ \text{A}
+    = 503\ \mu \text{T}$, y $r = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^{6}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 503\ \mu \text{T}} = 11{,}3\ \text{mm}$ ([[campo-de-un-solenoide|campo
+    de un solenoide]]).
+  en: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 800\ \text{m}^{-1} \cdot 0{,}5\ \text{A}
+    = 503\ \mu \text{T}$, and $r = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^{6}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 503\ \mu \text{T}} = 11{,}3\ \text{mm}$ ([[campo-de-un-solenoide|field
+    of a solenoid]]).

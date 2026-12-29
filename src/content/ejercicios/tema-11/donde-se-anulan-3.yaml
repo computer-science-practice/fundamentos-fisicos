@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Dos cables paralelos separados $30\ \text{cm}$ llevan $9\ \text{A}$ y $6\ \text{A}$ en el mismo
+    sentido. ¿A qué distancia del de $9\ \text{A}$ es cero el campo?
+  en: Two parallel wires $30\ \text{cm}$ apart carry $9\ \text{A}$ and $6\ \text{A}$ in the same direction.
+    How far from the $9\ \text{A}$ one is the field zero?
+respuesta: 18 cm
+pistas:
+- es: Con el mismo sentido, los campos se restan entre los dos cables.
+  en: In the same direction, the fields subtract between the two wires.
+- es: $\dfrac{9}{x} = \dfrac{6}{30 - x}$.
+  en: $\dfrac{9}{x} = \dfrac{6}{30 - x}$.
+explicacion:
+  es: De $9\,(30 - x) = 6\,x$ sale $x = 18\ \text{cm}$, entre los dos ([[campo-de-un-cable-recto|campo
+    de un cable]]).
+  en: From $9\,(30 - x) = 6\,x$, $x = 18\ \text{cm}$, between the two ([[campo-de-un-cable-recto|field
+    of a wire]]).

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Dos cables paralelos separados $2\ \text{mm}$ llevan $3\ \text{A}$ y $8\ \text{A}$. ¿Con qué fuerza
+    por metro se empujan? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: Two parallel wires $2\ \text{mm}$ apart carry $3\ \text{A}$ and $8\ \text{A}$. With what force per
+    metre do they push or pull each other? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 2,4 mN/m
+pistas:
+- es: $\dfrac{F}{L} = \dfrac{μ_0\,I_1\,I_2}{2\pi\,d}$.
+  en: $\dfrac{F}{L} = \dfrac{μ_0\,I_1\,I_2}{2\pi\,d}$.
+explicacion:
+  es: $\dfrac{F}{L} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 3\ \text{A} \cdot
+    8\ \text{A}}{0{,}002\ \text{m}} = 2{,}4\ \text{mN}/\text{m}$ ([[fuerza-entre-cables|fuerza entre cables]]).
+  en: $\dfrac{F}{L} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 3\ \text{A} \cdot
+    8\ \text{A}}{0{,}002\ \text{m}} = 2{,}4\ \text{mN}/\text{m}$ ([[fuerza-entre-cables|force between
+    wires]]).

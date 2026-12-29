@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Un cable doble lleva $1{,}5\ \text{A}$ de ida y los mismos de vuelta, por dos hilos separados $1\
+    \text{mm}$. ¿Qué campo hay a $3\ \text{cm}$ del hilo más cercano, en la misma recta que los dos? ($μ_0
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A two-wire cable carries $1{,}5\ \text{A}$ there and the same back, along two wires $1\ \text{mm}$
+    apart. What is the field at $3\ \text{cm}$ from the nearer wire, in line with both? ($μ_0 = 4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 0,323 µT
+tolerancia: 0.03
+pistas:
+- es: Los dos campos van en sentidos contrarios.
+  en: The two fields point opposite ways.
+- es: El otro hilo está a $3\ \text{cm} + 1\ \text{mm}$.
+  en: The other wire is at $3\ \text{cm} + 1\ \text{mm}$.
+explicacion:
+  es: '$\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}5\ \text{A}}{3\ \text{cm}} -
+    \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}5\ \text{A}}{3{,}1\ \text{cm}} =
+    10\ \mu \text{T} - 9{,}6774\ \mu \text{T} \approx 0{,}323\ \mu \text{T}$. Un solo hilo daría $10\
+    \mu \text{T}$: juntar la ida y la vuelta casi borra el campo ([[campo-de-un-cable-recto|campo de un
+    cable]]).'
+  en: '$\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}5\ \text{A}}{3\ \text{cm}} -
+    \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1{,}5\ \text{A}}{3{,}1\ \text{cm}} =
+    10\ \mu \text{T} - 9{,}6774\ \mu \text{T} \approx 0{,}323\ \mu \text{T}$. A single wire would give
+    $10\ \mu \text{T}$: putting the two wires together almost wipes out the field ([[campo-de-un-cable-recto|field
+    of a wire]]).'

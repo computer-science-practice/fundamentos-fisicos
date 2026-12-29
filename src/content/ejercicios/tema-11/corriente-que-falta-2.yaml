@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Dos cables paralelos de $3\ \text{m}$, separados $5\ \text{cm}$, se atraen con $360\ \text{mN}$.
+    Por uno pasan $50\ \text{A}$. ¿Cuánto pasa por el otro? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$).
+  en: Two parallel wires of $3\ \text{m}$, $5\ \text{cm}$ apart, attract each other with $360\ \text{mN}$.
+    One carries $50\ \text{A}$. How much does the other carry? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+respuesta: 600 A
+etiqueta:
+  es: $I_2 =$
+  en: $I_2 =$
+pistas:
+- es: Primero, la fuerza por metro.
+  en: First, the force per metre.
+- es: 'O bien: halla el campo del primero y usa $F = I_2\,L\,B$.'
+  en: 'Or: find the field of the first and use $F = I_2\,L\,B$.'
+explicacion:
+  es: El primero crea $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 50\ \text{A}}{0{,}05\
+    \text{m}} = 200\ \mu \text{T}$. De $F = I_2\,L\,B$, $I_2 = \dfrac{360\ \text{mN}}{3\ \text{m} \cdot
+    200\ \mu \text{T}} = 600\ \text{A}$, en el mismo sentido, porque se atraen ([[fuerza-entre-cables|fuerza
+    entre cables]]).
+  en: The first one creates $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 50\ \text{A}}{0{,}05\
+    \text{m}} = 200\ \mu \text{T}$. From $F = I_2\,L\,B$, $I_2 = \dfrac{360\ \text{mN}}{3\ \text{m} \cdot
+    200\ \mu \text{T}} = 600\ \text{A}$, in the same direction, because they attract ([[fuerza-entre-cables|force
+    between wires]]).

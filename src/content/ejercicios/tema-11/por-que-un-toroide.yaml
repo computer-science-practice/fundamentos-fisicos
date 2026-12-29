@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-un-toroide
+enunciado:
+  es: ¿Qué ventaja tiene un toroide frente a un solenoide normal?
+  en: What advantage does a toroid have over an ordinary solenoid?
+opciones:
+- texto:
+    es: No necesita corriente
+    en: It needs no current
+  porque:
+    es: Sin corriente no hay campo.
+    en: With no current there is no field.
+- texto:
+    es: Su campo es igual en todos los puntos
+    en: Its field is the same at all points
+  porque:
+    es: Es algo mayor cerca del centro.
+    en: It is a bit larger near the centre.
+- texto:
+    es: Su campo no sale fuera
+    en: Its field does not leak out
+  correcta: true
+  porque:
+    es: No molesta a las piezas de al lado.
+    en: It does not disturb the parts next to it.
+- texto:
+    es: Sirve como imán con dos polos
+    en: It works as a magnet with two poles
+  porque:
+    es: Al no salir el campo, no tiene polos.
+    en: Since the field does not come out, it has no poles.
+pistas:
+- es: ¿Dónde están las líneas de campo?
+  en: Where are the field lines?
+explicacion:
+  es: Las líneas dan la vuelta por dentro de la rosquilla ([[campo-de-un-toroide|campo de un toroide]]).
+  en: The lines go round inside the doughnut ([[campo-de-un-toroide|field of a toroid]]).

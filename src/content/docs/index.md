@@ -52,7 +52,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Magnetismo
 
 10. [Campo magnético y fuerza magnética](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
-11. El campo que crea una corriente: ley de Ampère
+11. [El campo que crea una corriente: ley de Ampère](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
 12. Inducción: ley de Faraday-Lenz
 13. Bobinas, transformadores y materiales magnéticos
 

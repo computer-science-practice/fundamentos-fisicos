@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-ampere
+enunciado:
+  es: Un camino cerrado no encierra ninguna corriente. ¿Qué se puede asegurar?
+  en: A closed path encloses no current. What can be said for certain?
+opciones:
+- texto:
+    es: Que $\oint \vec B \cdot d\vec l = 0$, y nada más
+    en: That $\oint \vec B \cdot d\vec l = 0$, and nothing else
+  correcta: true
+  porque:
+    es: Puede haber campo por corrientes de fuera.
+    en: There may be a field from currents outside.
+- texto:
+    es: Que el campo es perpendicular al camino
+    en: That the field is perpendicular to the path
+  porque:
+    es: Podría ser, pero no hace falta.
+    en: It could be, but it need not.
+- texto:
+    es: Que el campo es cero en todo el camino
+    en: That the field is zero all along the path
+  porque:
+    es: Unos tramos pueden sumar y otros restar.
+    en: Some stretches may add and others subtract.
+- texto:
+    es: Que no hay ninguna corriente cerca
+    en: That there is no current nearby
+  porque:
+    es: Solo que ninguna lo atraviesa.
+    en: Only that none goes through it.
+pistas:
+- es: Piensa en un camino al lado de un cable, sin rodearlo.
+  en: Think of a path beside a wire, without going round it.
+- es: La ley habla de la suma, no de cada punto.
+  en: The law is about the sum, not about each point.
+explicacion:
+  es: La suma es cero, pero el campo de una corriente de fuera sigue ahí ([[ley-de-ampere|ley de Ampère]]).
+  en: The sum is zero, but the field of a current outside is still there ([[ley-de-ampere|Ampère's law]]).

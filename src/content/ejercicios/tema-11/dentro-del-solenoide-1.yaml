@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: Un solenoide de $500$ vueltas y $25\ \text{cm}$ de largo lleva $1\ \text{A}$. ¿Qué campo hay dentro?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A solenoid of $500$ turns and $25\ \text{cm}$ long carries $1\ \text{A}$. What is the field inside?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 2,51 mT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: Hacen falta las vueltas **por metro**.
+  en: You need the turns **per metre**.
+explicacion:
+  es: $\dfrac{N}{L} = \dfrac{500}{0{,}25\ \text{m}} = 2000\ \text{m}^{-1}$, y $B = μ_0\,\dfrac{N}{L}\,I
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 1\ \text{A}
+    = 2{,}51\ \text{mT}$ ([[campo-de-un-solenoide|campo de un solenoide]]).
+  en: $\dfrac{N}{L} = \dfrac{500}{0{,}25\ \text{m}} = 2000\ \text{m}^{-1}$, and $B = μ_0\,\dfrac{N}{L}\,I
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 1\ \text{A}
+    = 2{,}51\ \text{mT}$ ([[campo-de-un-solenoide|field of a solenoid]]).

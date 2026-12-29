@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- campo-dentro-de-un-cable
+enunciado:
+  es: Un cable de $2\ \text{mm}$ de radio lleva $8\ \text{A}$, repartidos por igual. ¿Qué campo hay a
+    $1{,}5\ \text{mm}$ y a $4\ \text{mm}$ de su eje? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A wire of $2\ \text{mm}$ radius carries $8\ \text{A}$, evenly spread. What is the field at $1{,}5\
+    \text{mm}$ and at $4\ \text{mm}$ from its axis? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: a $1{,}5\ \text{mm}$
+    en: at $1{,}5\ \text{mm}$
+  respuesta: 600 µT
+- nombre:
+    es: a $4\ \text{mm}$
+    en: at $4\ \text{mm}$
+  respuesta: 400 µT
+pistas:
+- es: Uno está dentro y el otro, fuera.
+  en: One is inside and the other, outside.
+- es: 'Dentro, solo cuenta la corriente del círculo: $I\,\dfrac{r^2}{R^2}$.'
+  en: 'Inside, only the current in the circle counts: $I\,\dfrac{r^2}{R^2}$.'
+explicacion:
+  es: 'Dentro: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 8\ \text{A} \cdot 1{,}5\
+    \text{mm}}{(2\ \text{mm})^2} = 600\ \mu \text{T}$. Fuera cuenta toda: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot 8\ \text{A}}{4\ \text{mm}} = 400\ \mu \text{T}$ ([[campo-dentro-de-un-cable|dentro
+    de un cable]]).'
+  en: 'Inside: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 8\ \text{A} \cdot 1{,}5\
+    \text{mm}}{(2\ \text{mm})^2} = 600\ \mu \text{T}$. Outside all of it counts: $\dfrac{2 \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A} \cdot 8\ \text{A}}{4\ \text{mm}} = 400\ \mu \text{T}$ ([[campo-dentro-de-un-cable|inside
+    a wire]]).'

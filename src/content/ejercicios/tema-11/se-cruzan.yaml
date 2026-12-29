@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Dos cables largos se cruzan en ángulo recto, sin tocarse, casi en el mismo plano. Uno va hacia la
+    derecha con $6\ \text{A}$ y el otro, hacia arriba con $6\ \text{A}$. ¿Dónde se **anulan** sus campos?
+  en: Two long wires cross at right angles, without touching, almost in the same plane. One goes to the
+    right with $6\ \text{A}$ and the other goes up with $6\ \text{A}$. Where do their fields **cancel
+    out**?
+opciones:
+- texto:
+    es: En la diagonal de arriba a la derecha y abajo a la izquierda
+    en: On the diagonal from top right to bottom left
+  correcta: true
+  porque:
+    es: Ahí uno sale y el otro entra, a la misma distancia.
+    en: There one comes out and the other goes in, at the same distance.
+- texto:
+    es: En ningún punto, por ser perpendiculares
+    en: Nowhere, for being perpendicular
+  porque:
+    es: 'Los dos campos son perpendiculares al plano: se pueden anular.'
+    en: 'Both fields are perpendicular to the plane: they can cancel.'
+- texto:
+    es: En todos los puntos del plano, por ser iguales
+    en: At all points of the plane, for being equal
+  porque:
+    es: Depende de las distancias y los sentidos.
+    en: It depends on the distances and the directions.
+- texto:
+    es: En la diagonal de arriba a la izquierda y abajo a la derecha
+    en: On the diagonal from top left to bottom right
+  porque:
+    es: Ahí los dos van hacia el mismo lado.
+    en: There both point the same way.
+pistas:
+- es: Encima del horizontal, su campo sale; a la derecha del vertical, el suyo entra.
+  en: Above the horizontal one, its field comes out; to the right of the vertical one, its field goes
+    in.
+- es: Con corrientes iguales, hace falta la misma distancia a los dos.
+  en: With equal currents, the distance to both must be the same.
+explicacion:
+  es: Arriba a la derecha, el del horizontal sale y el del vertical entra; abajo a la izquierda, al revés.
+    Con la misma distancia a los dos se anulan ([[campo-de-un-cable-recto|campo de un cable]]).
+  en: At the top right, that of the horizontal one comes out and that of the vertical one goes in; at
+    the bottom left, the opposite. At the same distance from both they cancel ([[campo-de-un-cable-recto|field
+    of a wire]]).

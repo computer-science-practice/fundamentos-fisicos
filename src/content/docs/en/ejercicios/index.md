@@ -31,3 +31,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Magnetism
 
 10. [Magnetic field and magnetic force](tema-10/) · [exam](tema-10/examen/)
+11. [The field created by a current: Ampère's law](tema-11/) · [exam](tema-11/examen/)

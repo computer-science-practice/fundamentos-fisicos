@@ -1,0 +1,73 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+- suma-de-vectores
+enunciado:
+  es: Un cable en el origen saca del papel $6\ \text{A}$, y otro en $(3; 0) cm$ saca $8\ \text{A}$. ¿Cuánto
+    mide el campo en el punto $P(0; 4) cm$? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A wire at the origin brings $6\ \text{A}$ out of the page, and another at $(3; 0) cm$ brings $8\
+    \text{A}$ out. What is the size of the field at the point $P(0; 4) cm$? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$.)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Dos cables vistos de punta, uno en el origen y otro a su derecha, y un punto P encima
+      del primero|Two wires seen end-on, one at the origin and the other to its right, and a point P above
+      the first
+    x:
+    - -1.2
+    - 3.4
+    y:
+    - -0.8
+    - 2.9
+    hilos:
+    - en:
+      - 0
+      - 0
+      sentido: sale
+      nombre: I_1
+      lado: o
+    - en:
+      - 2.2
+      - 0
+      sentido: sale
+      nombre: I_2
+      lado: e
+    puntos:
+    - en:
+      - 0
+      - 2.2
+      nombre: P
+    segmentos:
+    - de:
+      - 0
+      - 0.15
+      a:
+      - 0
+      - 2.2
+    - de:
+      - 2.1
+      - 0.1
+      a:
+      - 0
+      - 2.2
+respuesta: 58,8 µT
+etiqueta:
+  es: $B =$
+  en: $B =$
+tolerancia: 0.02
+pistas:
+- es: Cada campo es perpendicular a la línea que va de su cable a P.
+  en: Each field is perpendicular to the line from its wire to P.
+- es: El segundo está a $5\ \text{cm}$. Separa su campo en componentes.
+  en: The second one is at $5\ \text{cm}$. Split its field into components.
+explicacion:
+  es: '$B_1 = 30\ \mu \text{T}$, hacia la izquierda. $B_2 = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 8\ \text{A}}{5\ \text{cm}} = 32\ \mu \text{T}$, perpendicular a la línea que lo une con P: sus
+    componentes son $(-25{,}6; -19{,}2) µT$. La suma, $(-55{,}6; -19{,}2) µT$, mide $58{,}8\ \mu \text{T}$
+    ([[campo-de-un-cable-recto|campo de un cable]]).'
+  en: '$B_1 = 30\ \mu \text{T}$, to the left. $B_2 = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 8\ \text{A}}{5\ \text{cm}} = 32\ \mu \text{T}$, perpendicular to the line joining it to P: its
+    components are $(-25{,}6; -19{,}2) µT$. The sum, $(-55{,}6; -19{,}2) µT$, measures $58{,}8\ \mu \text{T}$
+    ([[campo-de-un-cable-recto|field of a wire]]).'

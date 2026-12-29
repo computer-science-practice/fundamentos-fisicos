@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-dentro-de-un-cable
+enunciado:
+  es: Para una corriente dada, ¿dónde es **máximo** el campo de un cable grueso?
+  en: For a given current, where is the field of a thick wire **largest**?
+opciones:
+- texto:
+    es: En su eje
+    en: On its axis
+  porque:
+    es: Ahí es cero.
+    en: It is zero there.
+- texto:
+    es: En su superficie
+    en: At its surface
+  correcta: true
+  porque:
+    es: Dentro crece y fuera baja.
+    en: It grows inside and falls outside.
+- texto:
+    es: Muy lejos del cable
+    en: Very far from the wire
+  porque:
+    es: Lejos tiende a cero.
+    en: Far away it tends to zero.
+- texto:
+    es: A mitad de camino entre el eje y la superficie
+    en: Halfway between the axis and the surface
+  porque:
+    es: Ahí es la mitad del máximo.
+    en: It is half the maximum there.
+pistas:
+- es: Mira la gráfica de $B$ según $r$.
+  en: Look at the graph of $B$ against $r$.
+explicacion:
+  es: Las dos partes se juntan en la superficie, que es el punto más alto ([[campo-dentro-de-un-cable|dentro
+    de un cable]]).
+  en: The two parts meet at the surface, which is the highest point ([[campo-dentro-de-un-cable|inside
+    a wire]]).

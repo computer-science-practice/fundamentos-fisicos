@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: ¿Qué campo hay a $4\ \text{cm}$ de un cable recto y largo con $5\ \text{A}$? ($μ_0 = 4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: What field is there at $4\ \text{cm}$ from a long straight wire carrying $5\ \text{A}$? ($μ_0 =
+    4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 25 µT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: $\dfrac{μ_0}{2\pi} = 2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.
+  en: $\dfrac{μ_0}{2\pi} = 2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.
+explicacion:
+  es: $B = \dfrac{μ_0\,I}{2\pi\,r} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 5\
+    \text{A}}{0{,}04\ \text{m}} = 25\ \mu \text{T}$ ([[campo-de-un-cable-recto|campo de un cable]]).
+  en: $B = \dfrac{μ_0\,I}{2\pi\,r} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 5\
+    \text{A}}{0{,}04\ \text{m}} = 25\ \mu \text{T}$ ([[campo-de-un-cable-recto|field of a wire]]).

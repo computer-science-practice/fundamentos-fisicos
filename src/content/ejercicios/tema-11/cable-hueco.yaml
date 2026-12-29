@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-dentro-de-un-cable
+- ley-de-ampere
+enunciado:
+  es: Un tubo de cobre lleva $24\ \text{A}$, repartidos por igual entre su radio interior, $3\ \text{mm}$,
+    y el exterior, $5\ \text{mm}$. ¿Qué campo hay a $4\ \text{mm}$ del eje? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$).
+  en: A copper tube carries $24\ \text{A}$, evenly spread between its inner radius, $3\ \text{mm}$, and
+    its outer one, $5\ \text{mm}$. What is the field at $4\ \text{mm}$ from the axis? ($μ_0 = 4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 0,525 mT
+tolerancia: 0.02
+pistas:
+- es: ¿Qué parte del área de cobre encierra el círculo de $4\ \text{mm}$?
+  en: What part of the copper area does the $4\ \text{mm}$ circle enclose?
+- es: $I_{\text{dentro}} = I\,\dfrac{r^2 - a^2}{c^2 - a^2}$, con $a$ y $c$ los dos radios.
+  en: $I_{\text{inside}} = I\,\dfrac{r^2 - a^2}{c^2 - a^2}$, with $a$ and $c$ the two radii.
+explicacion:
+  es: Se encierran $24\ \text{A} \cdot \dfrac{16 - 9}{25 - 9} = 10{,}5\ \text{A}$, y $B = \dfrac{2 \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 10{,}5\ \text{A}}{4\ \text{mm}} = 0{,}525\ \text{mT}$.
+    En el hueco no habría campo ([[campo-dentro-de-un-cable|dentro de un cable]]).
+  en: $24\ \text{A} \cdot \dfrac{16 - 9}{25 - 9} = 10{,}5\ \text{A}$ are enclosed, and $B = \dfrac{2 \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 10{,}5\ \text{A}}{4\ \text{mm}} = 0{,}525\ \text{mT}$.
+    In the hollow there would be no field ([[campo-dentro-de-un-cable|inside a wire]]).

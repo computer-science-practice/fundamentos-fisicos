@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuerza-entre-cables
+- campo-de-un-solenoide
+enunciado:
+  es: ¿Qué hacen entre sí dos vueltas vecinas de un solenoide con corriente?
+  en: What do two neighbouring turns of a solenoid carrying a current do to each other?
+opciones:
+- texto:
+    es: Se atraen y se repelen por turnos
+    en: They attract and repel in turns
+  porque:
+    es: La corriente no cambia de sentido.
+    en: The current does not reverse.
+- texto:
+    es: 'Se repelen: el solenoide tiende a estirarse'
+    en: 'They repel: the solenoid tends to stretch'
+  porque:
+    es: Eso con corrientes contrarias.
+    en: That is with opposite currents.
+- texto:
+    es: 'Nada: forman parte del mismo hilo'
+    en: 'Nothing: they are part of the same wire'
+  porque:
+    es: Cada vuelta está en el campo de la otra.
+    en: Each turn is in the field of the other.
+- texto:
+    es: 'Se atraen: el solenoide tiende a encogerse'
+    en: 'They attract: the solenoid tends to shrink'
+  correcta: true
+  porque:
+    es: Sus corrientes van en el mismo sentido.
+    en: Their currents go the same way.
+pistas:
+- es: Son casi dos cables paralelos.
+  en: They are almost two parallel wires.
+- es: ¿Hacia dónde va la corriente en cada una?
+  en: Which way does the current go in each one?
+explicacion:
+  es: Corrientes paralelas del mismo sentido se atraen ([[fuerza-entre-cables|fuerza entre cables]]).
+  en: Parallel currents in the same direction attract ([[fuerza-entre-cables|force between wires]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Dos cables paralelos separados $9\ \text{cm}$ llevan $2\ \text{A}$ y $5\ \text{A}$ en sentidos contrarios.
+    ¿A qué distancia del de $2\ \text{A}$ es cero el campo?
+  en: Two parallel wires $9\ \text{cm}$ apart carry $2\ \text{A}$ and $5\ \text{A}$ in opposite directions.
+    How far from the $2\ \text{A}$ one is the field zero?
+respuesta: 6 cm
+pistas:
+- es: 'Con sentidos contrarios, entre los cables se suman: busca fuera, del lado del más débil.'
+  en: 'In opposite directions, they add between the wires: look outside, on the side of the weaker one.'
+- es: $\dfrac{2}{x} = \dfrac{5}{9 + x}$.
+  en: $\dfrac{2}{x} = \dfrac{5}{9 + x}$.
+explicacion:
+  es: De $2\,(9 + x) = 5\,x$ sale $x = 6\ \text{cm}$, por fuera, al otro lado del más débil ([[campo-de-un-cable-recto|campo
+    de un cable]]).
+  en: From $2\,(9 + x) = 5\,x$, $x = 6\ \text{cm}$, outside, on the far side of the weaker one ([[campo-de-un-cable-recto|field
+    of a wire]]).

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-biot-savart
+enunciado:
+  es: ¿Verdadero o falso? Un trocito de cable recto con corriente crea campo en los puntos de su **misma
+    recta**.
+  en: True or false? A little bit of straight wire carrying a current creates a field at points on its
+    **own line**.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué ángulo hay entre $d\vec l$ y $\hat r$?
+  en: What is the angle between $d\vec l$ and $\hat r$?
+explicacion:
+  es: Ahí $d\vec l$ y $\hat r$ son paralelos, y su producto vectorial es cero ([[ley-de-biot-savart|ley
+    de Biot y Savart]]).
+  en: There $d\vec l$ and $\hat r$ are parallel, and their cross product is zero ([[ley-de-biot-savart|Biot-Savart
+    law]]).

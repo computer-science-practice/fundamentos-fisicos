@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Una brújula apunta al norte por el campo horizontal de la Tierra, de $20\ \mu \text{T}$. Un cable
+    crea en ella un campo de $20\ \mu \text{T}$ hacia el **este**. ¿Cuántos grados gira la aguja?
+  en: A compass points north because of the Earth's horizontal field, $20\ \mu \text{T}$. A wire creates
+    a field of $20\ \mu \text{T}$ to the **east** at it. By how many degrees does the needle turn?
+respuesta: 45°
+pistas:
+- es: La aguja sigue al campo **total**.
+  en: The needle follows the **total** field.
+- es: $\operatorname{tg} α = \dfrac{B_{\text{cable}}}{B_{\text{Tierra}}}$.
+  en: $\operatorname{tg} α = \dfrac{B_{\text{wire}}}{B_{\text{Earth}}}$.
+explicacion:
+  es: 'La suma va a medio camino entre el norte y el este: $\operatorname{tg} α = \dfrac{20\ \mu \text{T}}{20\
+    \mu \text{T}} = 1$, y $α = 45^\circ $ ([[campo-de-un-cable-recto|campo de un cable]]).'
+  en: 'The sum points halfway between north and east: $\operatorname{tg} α = \dfrac{20\ \mu \text{T}}{20\
+    \mu \text{T}} = 1$, and $α = 45^\circ $ ([[campo-de-un-cable-recto|field of a wire]]).'

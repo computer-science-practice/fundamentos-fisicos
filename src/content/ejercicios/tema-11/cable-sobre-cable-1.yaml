@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Un cable largo fijo lleva $100\ \text{A}$. Encima, paralelo, hay otro que pesa $20\ \text{g}/\text{m}$
+    y lleva $60\ \text{A}$ en sentido contrario. ¿A qué altura se queda flotando? ($g = 9{,}8\ \text{m}/\text{s}^2$,
+    $μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A long fixed wire carries $100\ \text{A}$. Above it, parallel, there is another one of $20\ \text{g}/\text{m}$
+    carrying $60\ \text{A}$ the opposite way. At what height does it float? ($g = 9{,}8\ \text{m}/\text{s}^2$,
+    $μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 6,12 mm
+tolerancia: 0.02
+pistas:
+- es: 'Se repelen: la fuerza por metro tiene que ser igual al peso por metro.'
+  en: 'They repel: the force per metre must equal the weight per metre.'
+- es: $\dfrac{μ_0\,I_1\,I_2}{2\pi\,d} = \dfrac{m}{L}\,g$.
+  en: $\dfrac{μ_0\,I_1\,I_2}{2\pi\,d} = \dfrac{m}{L}\,g$.
+explicacion:
+  es: 'Cada metro pesa $0{,}02\ \text{kg}/\text{m} \cdot 9{,}8\ \text{m}/\text{s}^2 = 0{,}196\ \text{N}/\text{m}$.
+    $d = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 100\ \text{A} \cdot 60\ \text{A}}{0{,}196\
+    \text{N}/\text{m}} = 6{,}12\ \text{mm}$. Si sube un poco, la fuerza baja y vuelve: es estable en altura
+    ([[fuerza-entre-cables|fuerza entre cables]]).'
+  en: 'Each metre weighs $0{,}02\ \text{kg}/\text{m} \cdot 9{,}8\ \text{m}/\text{s}^2 = 0{,}196\ \text{N}/\text{m}$.
+    $d = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 100\ \text{A} \cdot 60\ \text{A}}{0{,}196\
+    \text{N}/\text{m}} = 6{,}12\ \text{mm}$. If it rises a bit, the force drops and it comes back: its
+    height is stable ([[fuerza-entre-cables|force between wires]]).'

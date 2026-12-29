@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Dos cables paralelos separados $20\ \text{cm}$ llevan $4\ \text{A}$ y $12\ \text{A}$ en el mismo
+    sentido. ¿A qué distancia del de $4\ \text{A}$ es cero el campo?
+  en: Two parallel wires $20\ \text{cm}$ apart carry $4\ \text{A}$ and $12\ \text{A}$ in the same direction.
+    How far from the $4\ \text{A}$ one is the field zero?
+respuesta: 5 cm
+pistas:
+- es: Con el mismo sentido, los campos se restan entre los dos cables.
+  en: In the same direction, the fields subtract between the two wires.
+- es: $\dfrac{4}{x} = \dfrac{12}{20 - x}$.
+  en: $\dfrac{4}{x} = \dfrac{12}{20 - x}$.
+explicacion:
+  es: De $4\,(20 - x) = 12\,x$ sale $x = 5\ \text{cm}$, entre los dos ([[campo-de-un-cable-recto|campo
+    de un cable]]).
+  en: From $4\,(20 - x) = 12\,x$, $x = 5\ \text{cm}$, between the two ([[campo-de-un-cable-recto|field
+    of a wire]]).

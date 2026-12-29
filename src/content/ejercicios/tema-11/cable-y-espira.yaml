@@ -1,0 +1,65 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-una-espira
+- campo-de-un-cable-recto
+enunciado:
+  es: Un cable largo con $6\ \text{A}$ hace una espira de $3\ \text{cm}$ de radio y sigue recto por la
+    misma línea, tangente a ella. En el centro, el campo de la parte recta y el de la espira van hacia
+    el **mismo** lado. ¿Cuánto vale el campo ahí? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A long wire carrying $6\ \text{A}$ makes a loop of $3\ \text{cm}$ radius and goes on straight along
+    the same line, tangent to it. At the centre, the field of the straight part and that of the loop point
+    the **same** way. What is the field there? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Un cable horizontal que hace una espira por encima de la línea y sigue recto|A horizontal
+      wire that makes a loop above the line and goes on straight
+    x:
+    - -2.8
+    - 2.8
+    y:
+    - -0.5
+    - 2.6
+    segmentos:
+    - de:
+      - -2.6
+      - 0
+      a:
+      - 2.6
+      - 0
+      clase: cable
+    circulos:
+    - centro:
+      - 0
+      - 1.1
+      radio: 1.1
+      sentido: antihorario
+      clase: cable
+    puntos:
+    - en:
+      - 0
+      - 1.1
+      nombre: P
+      lado: n
+    textos:
+    - en:
+      - -2.1
+      - 0.3
+      texto: I
+respuesta: 166 µT
+tolerancia: 0.02
+pistas:
+- es: Son un cable recto a una distancia $R$ y una espira de radio $R$.
+  en: They are a straight wire at a distance $R$ and a loop of radius $R$.
+- es: $B = \dfrac{μ_0\,I}{2\pi\,R} + \dfrac{μ_0\,I}{2\,R}$.
+  en: $B = \dfrac{μ_0\,I}{2\pi\,R} + \dfrac{μ_0\,I}{2\,R}$.
+explicacion:
+  es: El recto da $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}03\
+    \text{m}} = 40\ \mu \text{T}$, y la espira, $\dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 6\ \text{A}}{2 \cdot 0{,}03\ \text{m}} = 126\ \mu \text{T}$. En total, $166\ \mu \text{T}$ ([[campo-de-una-espira|campo
+    de una espira]]).
+  en: The straight part gives $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}03\
+    \text{m}} = 40\ \mu \text{T}$, and the loop, $\dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 6\ \text{A}}{2 \cdot 0{,}03\ \text{m}} = 126\ \mu \text{T}$. In total, $166\ \mu \text{T}$ ([[campo-de-una-espira|field
+    of a loop]]).

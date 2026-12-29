@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-una-espira
+enunciado:
+  es: Dos espiras en el mismo plano y con el mismo centro tienen $4\ \text{cm}$ y $6\ \text{cm}$ de radio.
+    Por la pequeña pasan $2\ \text{A}$. ¿Cuánto tiene que pasar por la grande, en sentido contrario, para
+    que el campo del centro sea cero?
+  en: Two loops in the same plane and with the same centre have radii of $4\ \text{cm}$ and $6\ \text{cm}$.
+    The small one carries $2\ \text{A}$. How much must the large one carry, the opposite way, for the
+    field at the centre to be zero?
+respuesta: 3 A
+pistas:
+- es: Los dos campos tienen que ser iguales.
+  en: The two fields must be equal.
+- es: $\dfrac{I_1}{R_1} = \dfrac{I_2}{R_2}$.
+  en: $\dfrac{I_1}{R_1} = \dfrac{I_2}{R_2}$.
+explicacion:
+  es: '$\dfrac{I_1}{R_1} = \dfrac{I_2}{R_2}$: $I_2 = 2\ \text{A} \cdot \dfrac{6\ \text{cm}}{4\ \text{cm}}
+    = 3\ \text{A}$ ([[campo-de-una-espira|campo de una espira]]).'
+  en: '$\dfrac{I_1}{R_1} = \dfrac{I_2}{R_2}$: $I_2 = 2\ \text{A} \cdot \dfrac{6\ \text{cm}}{4\ \text{cm}}
+    = 3\ \text{A}$ ([[campo-de-una-espira|field of a loop]]).'

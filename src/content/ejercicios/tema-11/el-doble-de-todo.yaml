@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: Un solenoide se cambia por otro con el doble de vueltas, el doble de largo y el doble de corriente.
+    ¿Por cuánto se multiplica el campo de dentro?
+  en: A solenoid is replaced by one with twice the turns, twice the length and twice the current. By how
+    much is the field inside multiplied?
+respuesta:
+  valor: '2'
+pistas:
+- es: ¿Cambian las vueltas por metro?
+  en: Do the turns per metre change?
+- es: $B = μ_0\,\dfrac{N}{L}\,I$.
+  en: $B = μ_0\,\dfrac{N}{L}\,I$.
+explicacion:
+  es: '$\dfrac{N}{L}$ no cambia, y la corriente se duplica: el campo, por $2$ ([[campo-de-un-solenoide|campo
+    de un solenoide]]).'
+  en: '$\dfrac{N}{L}$ does not change, and the current doubles: the field, times $2$ ([[campo-de-un-solenoide|field
+    of a solenoid]]).'

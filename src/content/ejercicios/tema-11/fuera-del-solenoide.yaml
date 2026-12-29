@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: ¿Cómo es el campo de un solenoide largo?
+  en: What is the field of a long solenoid like?
+opciones:
+- texto:
+    es: Igual dentro que fuera, por simetría
+    en: The same inside and outside, by symmetry
+  porque:
+    es: Dentro se suman; fuera se restan.
+    en: Inside they add up; outside they subtract.
+- texto:
+    es: Uniforme fuera y casi cero dentro
+    en: Uniform outside and almost zero inside
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: Más fuerte junto al hilo que en el eje
+    en: Stronger next to the wire than on the axis
+  porque:
+    es: Dentro vale lo mismo en todas partes.
+    en: Inside it is the same everywhere.
+- texto:
+    es: Uniforme dentro y casi cero fuera
+    en: Uniform inside and almost zero outside
+  correcta: true
+  porque:
+    es: Fuera, los campos de las vueltas se compensan.
+    en: Outside, the fields of the turns cancel out.
+pistas:
+- es: ¿Dónde empujan todas las vueltas hacia el mismo lado?
+  en: Where do all the turns push the same way?
+explicacion:
+  es: Dentro todas las vueltas suman, y queda un campo igual en todas partes ([[campo-de-un-solenoide|campo
+    de un solenoide]]).
+  en: Inside all the turns add up, leaving the same field everywhere ([[campo-de-un-solenoide|field of
+    a solenoid]]).

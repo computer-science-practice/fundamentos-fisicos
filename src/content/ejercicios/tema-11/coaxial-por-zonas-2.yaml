@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-ampere
+- campo-dentro-de-un-cable
+enunciado:
+  es: Un cable coaxial tiene un núcleo de $2\ \text{mm}$ de radio con $4\ \text{A}$ y, a $5\ \text{mm}$
+    del eje, una malla muy fina con $3\ \text{A}$ de **vuelta**. ¿Qué campo hay a $1\ \text{mm}$, a $3\
+    \text{mm}$ y a $10\ \text{mm}$ del eje? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A coaxial cable has a core of $2\ \text{mm}$ radius carrying $4\ \text{A}$ and, at $5\ \text{mm}$
+    from the axis, a very thin braid carrying $3\ \text{A}$ **back**. What is the field at $1\ \text{mm}$,
+    $3\ \text{mm}$ and $10\ \text{mm}$ from the axis? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: a $1\ \text{mm}$
+    en: at $1\ \text{mm}$
+  respuesta: 200 µT
+- nombre:
+    es: a $3\ \text{mm}$
+    en: at $3\ \text{mm}$
+  respuesta: 267 µT
+- nombre:
+    es: a $10\ \text{mm}$
+    en: at $10\ \text{mm}$
+  respuesta: 20 µT
+pistas:
+- es: 'Un círculo en cada zona: ¿cuánta corriente encierra?'
+  en: 'One circle in each zone: how much current does it enclose?'
+- es: Dentro del núcleo, $I\,\dfrac{r^2}{a^2}$; entre los dos, $I$; fuera, la diferencia.
+  en: Inside the core, $I\,\dfrac{r^2}{a^2}$; between the two, $I$; outside, the difference.
+explicacion:
+  es: 'Dentro del núcleo se encierran $4\ \text{A} \cdot \dfrac{(1\ \text{mm})^2}{(2\ \text{mm})^2} =
+    1\ \text{A}$, y $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1\ \text{A}}{1\
+    \text{mm}} = 200\ \mu \text{T}$. Entre los dos, $4\ \text{A}$: $267\ \mu \text{T}$. Fuera, $4\ \text{A}
+    - 3\ \text{A} = 1\ \text{A}$: $20\ \mu \text{T}$ ([[ley-de-ampere|ley de Ampère]]).'
+  en: 'Inside the core, $4\ \text{A} \cdot \dfrac{(1\ \text{mm})^2}{(2\ \text{mm})^2} = 1\ \text{A}$ are
+    enclosed, and $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1\ \text{A}}{1\ \text{mm}}
+    = 200\ \mu \text{T}$. Between the two, $4\ \text{A}$: $267\ \mu \text{T}$. Outside, $4\ \text{A} -
+    3\ \text{A} = 1\ \text{A}$: $20\ \mu \text{T}$ ([[ley-de-ampere|Ampère''s law]]).'

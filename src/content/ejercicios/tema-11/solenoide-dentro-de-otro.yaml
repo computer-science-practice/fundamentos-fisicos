@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: Dentro de un solenoide de $1000$ vueltas por metro con $2\ \text{A}$ se mete otro, más estrecho,
+    de $3000$ vueltas por metro. ¿Qué corriente tiene que llevar el de dentro, en sentido contrario, para
+    que en su interior no haya campo?
+  en: Inside a solenoid of $1000$ turns per metre with $2\ \text{A}$, a narrower one of $3000$ turns per
+    metre is placed. What current must the inner one carry, the opposite way, for there to be no field
+    inside it?
+respuesta: 0,667 A
+tolerancia: 0.02
+pistas:
+- es: Dentro del estrecho se suman los dos campos.
+  en: Inside the narrow one the two fields add.
+- es: $n_1\,I_1 = n_2\,I_2$.
+  en: $n_1\,I_1 = n_2\,I_2$.
+explicacion:
+  es: 'Los radios no cuentan: $I_2 = 2\ \text{A} \cdot \dfrac{1000}{3000} = 0{,}667\ \text{A}$. Entre
+    los dos solenoides sigue el campo del grande ([[campo-de-un-solenoide|campo de un solenoide]]).'
+  en: 'The radii do not matter: $I_2 = 2\ \text{A} \cdot \dfrac{1000}{3000} = 0{,}667\ \text{A}$. Between
+    the two solenoids the field of the large one is still there ([[campo-de-un-solenoide|field of a solenoid]]).'

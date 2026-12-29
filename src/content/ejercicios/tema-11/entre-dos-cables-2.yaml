@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Dos cables paralelos, a $8\ \text{cm}$ uno de otro, llevan $6\ \text{A}$ y $2\ \text{A}$ en sentidos
+    contrarios. ¿Qué campo hay justo **en medio** de los dos? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$).
+  en: Two parallel wires, $8\ \text{cm}$ apart, carry $6\ \text{A}$ and $2\ \text{A}$ in opposite directions.
+    What is the field exactly **halfway** between them? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 40 µT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: Calcula el campo de cada uno a $4\ \text{cm}$.
+  en: Work out the field of each at $4\ \text{cm}$.
+- es: 'Con la mano derecha: en medio, ¿van hacia el mismo lado o hacia lados contrarios?'
+  en: 'With your right hand: halfway, do they point the same way or opposite ways?'
+explicacion:
+  es: 'Los campos son $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}04\
+    \text{m}} = 30\ \mu \text{T}$ y $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\
+    \text{A}}{0{,}04\ \text{m}} = 10\ \mu \text{T}$. En medio, con corrientes contrarias, van hacia el
+    mismo lado y se suman: $40\ \mu \text{T}$ ([[campo-de-un-cable-recto|campo de un cable]]).'
+  en: 'The fields are $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}04\
+    \text{m}} = 30\ \mu \text{T}$ and $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\
+    \text{A}}{0{,}04\ \text{m}} = 10\ \mu \text{T}$. Halfway, with currents in opposite directions, they
+    point the same way and add: $40\ \mu \text{T}$ ([[campo-de-un-cable-recto|field of a wire]]).'

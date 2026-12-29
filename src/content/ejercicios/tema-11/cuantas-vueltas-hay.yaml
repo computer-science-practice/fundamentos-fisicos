@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ley-de-ampere
+- campo-de-un-toroide
+enunciado:
+  es: Alrededor del hueco de un toroide, por dentro del hilo, se mide $\oint \vec B \cdot d\vec l = 7{,}54
+    \cdot 10^{-4}\ \text{T}\cdot \text{m}$ con $2\ \text{A}$ en el hilo. ¿Cuántas vueltas tiene? ($μ_0
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$; redondea a las unidades).
+  en: Around the hole of a toroid, inside the winding, $\oint \vec B \cdot d\vec l = 7{,}54 \cdot 10^{-4}\
+    \text{T}\cdot \text{m}$ is measured with $2\ \text{A}$ in the wire. How many turns does it have? ($μ_0
+    = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$; round to the nearest unit.)
+respuesta:
+  valor: '300'
+pistas:
+- es: El camino encierra cada vuelta una vez.
+  en: The path encloses each turn once.
+- es: $I_{\text{dentro}} = N\,I$.
+  en: $I_{\text{inside}} = N\,I$.
+explicacion:
+  es: $N\,I = \dfrac{7{,}54 \cdot 10^{-4}\ \text{T}\cdot \text{m}}{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}}
+    = 600\ \text{A}$, y con $2\ \text{A}$ en cada vuelta son $300$ ([[ley-de-ampere|ley de Ampère]]).
+  en: $N\,I = \dfrac{7{,}54 \cdot 10^{-4}\ \text{T}\cdot \text{m}}{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}}
+    = 600\ \text{A}$, and with $2\ \text{A}$ in each turn that is $300$ ([[ley-de-ampere|Ampère's law]]).

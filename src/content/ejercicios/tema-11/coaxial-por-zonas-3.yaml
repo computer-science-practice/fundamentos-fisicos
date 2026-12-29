@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-ampere
+- campo-dentro-de-un-cable
+enunciado:
+  es: Un cable coaxial tiene un núcleo de $1{,}5\ \text{mm}$ de radio con $10\ \text{A}$ y, a $5\ \text{mm}$
+    del eje, una malla muy fina con $2\ \text{A}$ de **vuelta**. ¿Qué campo hay a $1\ \text{mm}$, a $4\
+    \text{mm}$ y a $8\ \text{mm}$ del eje? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A coaxial cable has a core of $1{,}5\ \text{mm}$ radius carrying $10\ \text{A}$ and, at $5\ \text{mm}$
+    from the axis, a very thin braid carrying $2\ \text{A}$ **back**. What is the field at $1\ \text{mm}$,
+    $4\ \text{mm}$ and $8\ \text{mm}$ from the axis? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: a $1\ \text{mm}$
+    en: at $1\ \text{mm}$
+  respuesta: 889 µT
+- nombre:
+    es: a $4\ \text{mm}$
+    en: at $4\ \text{mm}$
+  respuesta: 500 µT
+- nombre:
+    es: a $8\ \text{mm}$
+    en: at $8\ \text{mm}$
+  respuesta: 200 µT
+pistas:
+- es: 'Un círculo en cada zona: ¿cuánta corriente encierra?'
+  en: 'One circle in each zone: how much current does it enclose?'
+- es: Dentro del núcleo, $I\,\dfrac{r^2}{a^2}$; entre los dos, $I$; fuera, la diferencia.
+  en: Inside the core, $I\,\dfrac{r^2}{a^2}$; between the two, $I$; outside, the difference.
+explicacion:
+  es: 'Dentro del núcleo se encierran $10\ \text{A} \cdot \dfrac{(1\ \text{mm})^2}{(1{,}5\ \text{mm})^2}
+    = 4{,}44\ \text{A}$, y $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 4{,}44\
+    \text{A}}{1\ \text{mm}} = 889\ \mu \text{T}$. Entre los dos, $10\ \text{A}$: $500\ \mu \text{T}$.
+    Fuera, $10\ \text{A} - 2\ \text{A} = 8\ \text{A}$: $200\ \mu \text{T}$ ([[ley-de-ampere|ley de Ampère]]).'
+  en: 'Inside the core, $10\ \text{A} \cdot \dfrac{(1\ \text{mm})^2}{(1{,}5\ \text{mm})^2} = 4{,}44\ \text{A}$
+    are enclosed, and $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 4{,}44\ \text{A}}{1\
+    \text{mm}} = 889\ \mu \text{T}$. Between the two, $10\ \text{A}$: $500\ \mu \text{T}$. Outside, $10\
+    \text{A} - 2\ \text{A} = 8\ \text{A}$: $200\ \mu \text{T}$ ([[ley-de-ampere|Ampère''s law]]).'

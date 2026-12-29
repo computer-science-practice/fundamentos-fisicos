@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: Un solenoide está hecho con hilo de $0{,}2\ \text{mm}$ de grosor, con las vueltas pegadas unas a
+    otras en una sola capa. Lleva $0{,}1\ \text{A}$. ¿Qué campo hay dentro? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$).
+  en: A solenoid is made of wire $0{,}2\ \text{mm}$ thick, with the turns touching each other in a single
+    layer. It carries $0{,}1\ \text{A}$. What is the field inside? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+respuesta: 628 µT
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: ¿Cuántas vueltas caben en un metro?
+  en: How many turns fit in a metre?
+- es: Cada vuelta ocupa $0{,}2\ \text{mm}$.
+  en: Each turn takes up $0{,}2\ \text{mm}$.
+explicacion:
+  es: En un metro caben $\dfrac{1}{0{,}2\ \text{mm}} = 5000\ \text{m}^{-1}$, y $B = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A} \cdot 5000\ \text{m}^{-1} \cdot 0{,}1\ \text{A} = 628\ \mu \text{T}$,
+    sea cual sea el largo ([[campo-de-un-solenoide|campo de un solenoide]]).
+  en: $\dfrac{1}{0{,}2\ \text{mm}} = 5000\ \text{m}^{-1}$ fit in a metre, and $B = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A} \cdot 5000\ \text{m}^{-1} \cdot 0{,}1\ \text{A} = 628\ \mu \text{T}$,
+    whatever the length ([[campo-de-un-solenoide|field of a solenoid]]).

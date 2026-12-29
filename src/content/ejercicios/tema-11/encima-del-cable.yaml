@@ -1,0 +1,65 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: La corriente de este cable **sale** del papel. ¿Hacia dónde va el campo en P, justo encima?
+  en: The current in this wire comes **out** of the page. Which way does the field point at P, just above
+    it?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Un cable visto de punta, con la corriente que sale del papel, y un punto P encima|A wire
+      seen end-on, with the current coming out of the page, and a point P above it
+    x:
+    - -1.6
+    - 1.6
+    y:
+    - -0.8
+    - 1.9
+    hilos:
+    - en:
+      - 0
+      - 0
+      sentido: sale
+      nombre: I
+      lado: s
+    puntos:
+    - en:
+      - 0
+      - 1.3
+      nombre: P
+opciones:
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  porque:
+    es: Eso sería con la corriente hacia dentro.
+    en: That would be with the current going in.
+- texto:
+    es: Hacia la izquierda
+    en: To the left
+  correcta: true
+  porque:
+    es: El campo gira en sentido contrario a las agujas del reloj.
+    en: The field goes round anticlockwise.
+- texto:
+    es: Fuera del papel
+    en: Out of the page
+  porque:
+    es: Es perpendicular a la corriente.
+    en: It is perpendicular to the current.
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: El campo da vueltas, no sale del cable.
+    en: The field goes round, it does not come out of the wire.
+pistas:
+- es: Pon el pulgar de la mano derecha hacia ti.
+  en: Point your right thumb towards you.
+explicacion:
+  es: 'Con el pulgar hacia fuera del papel, los dedos se cierran en sentido contrario a las agujas: arriba
+    van hacia la izquierda ([[campo-de-un-cable-recto|campo de un cable]]).'
+  en: 'With the thumb out of the page, the fingers close anticlockwise: at the top they go to the left
+    ([[campo-de-un-cable-recto|field of a wire]]).'

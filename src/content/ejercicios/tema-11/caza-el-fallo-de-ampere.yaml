@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-ampere
+enunciado:
+  es: 'Alguien quiere el campo en el centro de una espira circular y escribe: "(1) Elijo un camino circular
+    pequeño que rodea el hilo. (2) Encierra la corriente $I$. (3) Entonces $\oint \vec B \cdot d\vec l
+    = μ_0\,I$. (4) Como $B$ es igual en todo el camino, $B = \dfrac{μ_0\,I}{2\pi\,r}$ también en el centro".
+    ¿Dónde está el fallo?'
+  en: 'Someone wants the field at the centre of a circular loop and writes: "(1) I choose a small circular
+    path around the wire. (2) It encloses the current $I$. (3) So $\oint \vec B \cdot d\vec l = μ_0\,I$.
+    (4) Since $B$ is the same all along the path, $B = \dfrac{μ_0\,I}{2\pi\,r}$ at the centre too". Where
+    is the mistake?'
+opciones:
+- texto:
+    es: 'En (4): lejos del hilo, el campo no es igual en todo el camino'
+    en: 'In (4): far from the wire, the field is not the same along the path'
+  correcta: true
+  porque:
+    es: Falta la simetría que tiene un cable recto.
+    en: The symmetry of a straight wire is missing.
+- texto:
+    es: 'En (3): la ley no vale para espiras'
+    en: 'In (3): the law does not hold for loops'
+  porque:
+    es: Vale siempre. Lo que falla es sacar $B$ de ella.
+    en: It always holds. What fails is getting $B$ out of it.
+- texto:
+    es: 'En (1): el camino tiene que ser la propia espira'
+    en: 'In (1): the path must be the loop itself'
+  porque:
+    es: Se puede elegir cualquier camino cerrado.
+    en: Any closed path can be chosen.
+- texto:
+    es: 'En (2): la espira tiene dos lados, y encierra $2\,I$'
+    en: 'In (2): the loop has two sides, and it encloses $2\,I$'
+  porque:
+    es: El camino solo rodea el hilo una vez.
+    en: The path goes round the wire only once.
+pistas:
+- es: La ley de Ampère es siempre cierta. ¿Y lo que se saca de ella?
+  en: Ampère's law is always true. And what is taken from it?
+- es: Dentro y fuera de la espira, ¿vale lo mismo el campo?
+  en: Is the field the same inside and outside the loop?
+explicacion:
+  es: 'Junto a una espira, el campo es mayor por dentro que por fuera: $B$ no sale de la integral, y hay
+    que usar Biot y Savart ([[ley-de-ampere|ley de Ampère]]).'
+  en: 'Next to a loop, the field is larger inside than outside: $B$ does not come out of the integral,
+    and Biot-Savart must be used ([[ley-de-ampere|Ampère''s law]]).'

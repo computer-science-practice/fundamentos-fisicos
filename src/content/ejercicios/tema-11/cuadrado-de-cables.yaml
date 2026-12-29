@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: Cuatro cables paralelos pasan por los vértices de un cuadrado con la **misma** corriente en el mismo
+    sentido. ¿Qué campo hay en el centro del cuadrado?
+  en: Four parallel wires pass through the corners of a square with the **same** current in the same direction.
+    What is the field at the centre of the square?
+opciones:
+- texto:
+    es: El doble del de uno solo
+    en: Twice that of a single one
+  porque:
+    es: Eso saldría con uno solo al revés.
+    en: That would be with just one of them reversed.
+- texto:
+    es: 'Cero: se anulan'
+    en: 'Zero: they cancel'
+  correcta: true
+  porque:
+    es: Los de una diagonal dan campos iguales y contrarios.
+    en: Those on a diagonal give equal and opposite fields.
+- texto:
+    es: Uno que sale del papel
+    en: One coming out of the page
+  porque:
+    es: Los campos son perpendiculares a los cables.
+    en: The fields are perpendicular to the wires.
+- texto:
+    es: Cuatro veces el de uno solo
+    en: Four times that of a single one
+  porque:
+    es: No van todos hacia el mismo lado.
+    en: They do not all point the same way.
+pistas:
+- es: Mira primero dos cables de una misma diagonal.
+  en: First look at two wires on the same diagonal.
+- es: El centro está justo en medio de los dos.
+  en: The centre is exactly halfway between them.
+explicacion:
+  es: Justo en medio de dos corrientes iguales y del mismo sentido, los campos se anulan; y así con las
+    dos diagonales ([[campo-de-un-cable-recto|campo de un cable]]).
+  en: Exactly halfway between two equal currents in the same direction, the fields cancel; and so for
+    both diagonals ([[campo-de-un-cable-recto|field of a wire]]).

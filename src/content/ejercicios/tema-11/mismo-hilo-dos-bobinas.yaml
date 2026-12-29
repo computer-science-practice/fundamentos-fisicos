@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- campo-de-una-espira
+enunciado:
+  es: Con un mismo trozo de hilo se hace una espira de una vuelta, o una bobina plana de dos vueltas más
+    pequeñas. Con la misma corriente, ¿por cuánto se multiplica el campo del centro al pasar de una vuelta
+    a dos?
+  en: The same piece of wire is made into a one-turn loop, or into a flat coil of two smaller turns. With
+    the same current, by how much is the field at the centre multiplied when going from one turn to two?
+respuesta:
+  valor: '4'
+pistas:
+- es: El radio pasa a ser la mitad.
+  en: The radius becomes half.
+- es: '$B = \dfrac{μ_0\,N\,I}{2\,R}$: cambian $N$ y $R$.'
+  en: '$B = \dfrac{μ_0\,N\,I}{2\,R}$: both $N$ and $R$ change.'
+explicacion:
+  es: 'Se duplica $N$ y se parte por dos $R$: el campo se multiplica por $2 \cdot 2 = 4$ ([[campo-de-una-espira|campo
+    de una espira]]).'
+  en: '$N$ doubles and $R$ halves: the field is multiplied by $2 \cdot 2 = 4$ ([[campo-de-una-espira|field
+    of a loop]]).'

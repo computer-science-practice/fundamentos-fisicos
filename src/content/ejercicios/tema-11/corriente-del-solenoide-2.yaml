@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: ¿Qué corriente hace falta en un solenoide de $1000$ vueltas y $10\ \text{cm}$ para tener dentro
+    $10\ \text{mT}$? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: What current does a solenoid of $1000$ turns and $10\ \text{cm}$ need to have $10\ \text{mT}$ inside?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 796 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Primero, las vueltas por metro.
+  en: First, the turns per metre.
+- es: $I = \dfrac{B}{μ_0\,N/L}$.
+  en: $I = \dfrac{B}{μ_0\,N/L}$.
+explicacion:
+  es: $\dfrac{N}{L} = 10000\ \text{m}^{-1}$, así que $I = \dfrac{10\ \text{mT}}{4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot 10000\ \text{m}^{-1}} = 796\ \text{mA}$ ([[campo-de-un-solenoide|campo de
+    un solenoide]]).
+  en: $\dfrac{N}{L} = 10000\ \text{m}^{-1}$, so $I = \dfrac{10\ \text{mT}}{4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A} \cdot 10000\ \text{m}^{-1}} = 796\ \text{mA}$ ([[campo-de-un-solenoide|field of
+    a solenoid]]).

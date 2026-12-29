@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fuerza-entre-cables
+enunciado:
+  es: Dos cables paralelos de $0{,}5\ \text{m}$, separados $4\ \text{mm}$, se atraen con $6\ \text{mN}$.
+    Por uno pasan $6\ \text{A}$. ¿Cuánto pasa por el otro? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: Two parallel wires of $0{,}5\ \text{m}$, $4\ \text{mm}$ apart, attract each other with $6\ \text{mN}$.
+    One carries $6\ \text{A}$. How much does the other carry? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+respuesta: 40 A
+etiqueta:
+  es: $I_2 =$
+  en: $I_2 =$
+pistas:
+- es: Primero, la fuerza por metro.
+  en: First, the force per metre.
+- es: 'O bien: halla el campo del primero y usa $F = I_2\,L\,B$.'
+  en: 'Or: find the field of the first and use $F = I_2\,L\,B$.'
+explicacion:
+  es: El primero crea $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}004\
+    \text{m}} = 300\ \mu \text{T}$. De $F = I_2\,L\,B$, $I_2 = \dfrac{6\ \text{mN}}{0{,}5\ \text{m} \cdot
+    300\ \mu \text{T}} = 40\ \text{A}$, en el mismo sentido, porque se atraen ([[fuerza-entre-cables|fuerza
+    entre cables]]).
+  en: The first one creates $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 6\ \text{A}}{0{,}004\
+    \text{m}} = 300\ \mu \text{T}$. From $F = I_2\,L\,B$, $I_2 = \dfrac{6\ \text{mN}}{0{,}5\ \text{m}
+    \cdot 300\ \mu \text{T}} = 40\ \text{A}$, in the same direction, because they attract ([[fuerza-entre-cables|force
+    between wires]]).

@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fuerza-entre-cables
+- momento-sobre-una-espira
+enunciado:
+  es: 'Un cable largo lleva $50\ \text{A}$. En su mismo plano hay una espira rectangular con $2\ \text{A}$:
+    dos lados de $20\ \text{cm}$ son paralelos al cable, a $1\ \text{cm}$ y a $4\ \text{cm}$ de él. En
+    el lado cercano, las dos corrientes van en el mismo sentido. ¿Con qué fuerza total es atraída la espira?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).'
+  en: 'A long wire carries $50\ \text{A}$. In its plane there is a rectangular loop carrying $2\ \text{A}$:
+    two sides of $20\ \text{cm}$ are parallel to the wire, at $1\ \text{cm}$ and $4\ \text{cm}$ from it.
+    On the near side, both currents go the same way. What total force attracts the loop? ($μ_0 = 4\pi
+    \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)'
+respuesta: 300 µN
+tolerancia: 0.02
+pistas:
+- es: El lado cercano es atraído y el lejano, repelido, con menos fuerza.
+  en: The near side is attracted and the far one repelled, with less force.
+- es: Los otros dos lados notan fuerzas iguales y contrarias.
+  en: The other two sides feel equal and opposite forces.
+explicacion:
+  es: 'Lado cercano: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 50\ \text{A} \cdot
+    2\ \text{A} \cdot 20\ \text{cm}}{1\ \text{cm}} = 400\ \mu \text{N}$ hacia el cable. Lejano: a $4\
+    \text{cm}$, $100\ \mu \text{N}$ hacia fuera. Los otros dos se anulan. Total: $300\ \mu \text{N}$ hacia
+    el cable. El campo no es uniforme, y por eso no sale cero ([[fuerza-entre-cables|fuerza entre cables]]).'
+  en: 'Near side: $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 50\ \text{A} \cdot 2\
+    \text{A} \cdot 20\ \text{cm}}{1\ \text{cm}} = 400\ \mu \text{N}$ towards the wire. Far side: at $4\
+    \text{cm}$, $100\ \mu \text{N}$ away from it. The other two cancel. Total: $300\ \mu \text{N}$ towards
+    the wire. The field is not uniform, and that is why it is not zero ([[fuerza-entre-cables|force between
+    wires]]).'

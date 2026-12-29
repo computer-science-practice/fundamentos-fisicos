@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-una-espira
+enunciado:
+  es: Con una bobina plana de $15$ vueltas y $5\ \text{cm}$ de radio se quiere anular en su centro el
+    campo de la Tierra, de $50\ \mu \text{T}$. ¿Qué corriente hace falta? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$).
+  en: A flat coil of $15$ turns and $5\ \text{cm}$ radius is to cancel the Earth's field, $50\ \mu \text{T}$,
+    at its centre. What current is needed? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 265 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La bobina tiene que crear $50\ \mu \text{T}$ en sentido contrario.
+  en: The coil must create $50\ \mu \text{T}$ the opposite way.
+- es: Despeja $I$ en $B = \dfrac{μ_0\,N\,I}{2\,R}$.
+  en: Solve $B = \dfrac{μ_0\,N\,I}{2\,R}$ for $I$.
+explicacion:
+  es: $I = \dfrac{2\,R\,B}{μ_0\,N} = \dfrac{2 \cdot 0{,}05\ \text{m} \cdot 50\ \mu \text{T}}{4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 15} = 265\ \text{mA}$, con el eje de la bobina en la
+    dirección del campo ([[campo-de-una-espira|campo de una espira]]).
+  en: $I = \dfrac{2\,R\,B}{μ_0\,N} = \dfrac{2 \cdot 0{,}05\ \text{m} \cdot 50\ \mu \text{T}}{4\pi \cdot
+    10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 15} = 265\ \text{mA}$, with the axis of the coil along
+    the field ([[campo-de-una-espira|field of a loop]]).

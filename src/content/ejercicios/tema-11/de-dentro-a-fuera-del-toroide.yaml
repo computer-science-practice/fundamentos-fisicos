@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-un-toroide
+enunciado:
+  es: En un toroide, el borde interior está a $4\ \text{cm}$ del centro y el exterior, a $6\ \text{cm}$.
+    Junto al borde interior hay $3\ \text{mT}$. ¿Cuánto hay junto al exterior?
+  en: In a toroid, the inner edge is $4\ \text{cm}$ from the centre and the outer one, $6\ \text{cm}$.
+    Next to the inner edge there are $3\ \text{mT}$. How much is there next to the outer one?
+respuesta: 2 mT
+pistas:
+- es: El campo depende de la distancia al centro.
+  en: The field depends on the distance to the centre.
+- es: $B$ es proporcional a $1/r$.
+  en: $B$ is proportional to $1/r$.
+explicacion:
+  es: '$B = \dfrac{μ_0\,N\,I}{2\pi\,r}$ baja con $r$: $3\ \text{mT} \cdot \dfrac{4\ \text{cm}}{6\ \text{cm}}
+    = 2\ \text{mT}$ ([[campo-de-un-toroide|campo de un toroide]]).'
+  en: '$B = \dfrac{μ_0\,N\,I}{2\pi\,r}$ falls with $r$: $3\ \text{mT} \cdot \dfrac{4\ \text{cm}}{6\ \text{cm}}
+    = 2\ \text{mT}$ ([[campo-de-un-toroide|field of a toroid]]).'

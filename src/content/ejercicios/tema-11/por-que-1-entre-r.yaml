@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-cable-recto
+- ley-de-ampere
+enunciado:
+  es: ¿Por qué el campo de un cable recto baja como $1/r$?
+  en: Why does the field of a straight wire fall as $1/r$?
+opciones:
+- texto:
+    es: La misma suma se reparte en un círculo cada vez más largo
+    en: The same sum is spread over an ever longer circle
+  correcta: true
+  porque:
+    es: $B \cdot 2\pi\,r$ es siempre $μ_0\,I$.
+    en: $B \cdot 2\pi\,r$ is always $μ_0\,I$.
+- texto:
+    es: La corriente va más despacio lejos del cable
+    en: The current goes more slowly far from the wire
+  porque:
+    es: Fuera del cable no hay corriente.
+    en: There is no current outside the wire.
+- texto:
+    es: El aire se va quedando con parte del campo
+    en: The air keeps part of the field
+  porque:
+    es: En el vacío pasa lo mismo.
+    en: The same happens in a vacuum.
+- texto:
+    es: Cuanto más lejos, menos corriente encierra el círculo
+    en: The further away, the less current the circle encloses
+  porque:
+    es: Encierra siempre toda la corriente.
+    en: It always encloses all the current.
+pistas:
+- es: Aplica la ley de Ampère a dos círculos distintos.
+  en: Apply Ampère's law to two different circles.
+- es: El círculo mide $2\pi\,r$.
+  en: The circle is $2\pi\,r$ long.
+explicacion:
+  es: '$B = \dfrac{μ_0\,I}{2\pi\,r}$: mismo total, más camino ([[ley-de-ampere|ley de Ampère]]).'
+  en: '$B = \dfrac{μ_0\,I}{2\pi\,r}$: same total, longer path ([[ley-de-ampere|Ampère''s law]]).'

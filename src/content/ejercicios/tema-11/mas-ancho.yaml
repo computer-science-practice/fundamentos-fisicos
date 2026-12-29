@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-de-un-solenoide
+enunciado:
+  es: ¿Verdadero o falso? Dos solenoides tienen las mismas vueltas por metro y la misma corriente, pero
+    uno es el doble de ancho. Dentro del ancho hay más campo.
+  en: True or false? Two solenoids have the same turns per metre and the same current, but one is twice
+    as wide. There is more field inside the wide one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Sale el radio en la fórmula?
+  en: Does the radius appear in the formula?
+explicacion:
+  es: '$B = μ_0\,\dfrac{N}{L}\,I$ no depende del radio: el campo es el mismo ([[campo-de-un-solenoide|campo
+    de un solenoide]]).'
+  en: '$B = μ_0\,\dfrac{N}{L}\,I$ does not depend on the radius: the field is the same ([[campo-de-un-solenoide|field
+    of a solenoid]]).'

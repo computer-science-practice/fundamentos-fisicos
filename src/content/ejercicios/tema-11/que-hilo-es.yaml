@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: El campo en P, a la **derecha** de un cable visto de punta, va hacia **arriba**. ¿Hacia dónde va
+    la corriente?
+  en: The field at P, to the **right** of a wire seen end-on, points **up**. Which way does the current
+    go?
+opciones:
+- texto:
+    es: Sale del papel
+    en: Out of the page
+  correcta: true
+  porque:
+    es: El campo gira en sentido contrario a las agujas.
+    en: The field goes round anticlockwise.
+- texto:
+    es: Entra en el papel
+    en: Into the page
+  porque:
+    es: Entonces a la derecha iría hacia abajo.
+    en: Then on the right it would point down.
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  porque:
+    es: El cable se ve de punta.
+    en: The wire is seen end-on.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: La mano derecha lo dice.
+    en: The right hand tells you.
+pistas:
+- es: ¿Hacia dónde gira un campo que a la derecha sube?
+  en: Which way does a field going up on the right turn?
+- es: Cierra los dedos así y mira el pulgar.
+  en: Close your fingers that way and look at your thumb.
+explicacion:
+  es: 'Sube por la derecha y baja por la izquierda: gira en sentido contrario a las agujas, y el pulgar
+    sale del papel ([[campo-de-un-cable-recto|campo de un cable]]).'
+  en: 'It goes up on the right and down on the left: anticlockwise, and the thumb comes out of the page
+    ([[campo-de-un-cable-recto|field of a wire]]).'

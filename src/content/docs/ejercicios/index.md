@@ -31,3 +31,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Magnetismo
 
 10. [Campo magnético y fuerza magnética](tema-10/) · [examen](tema-10/examen/)
+11. [El campo que crea una corriente: ley de Ampère](tema-11/) · [examen](tema-11/examen/)

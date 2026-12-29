@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-un-cable-recto
+enunciado:
+  es: ¿A qué distancia de un cable recto con $100\ \text{A}$ el campo vale $1\ \mu \text{T}$? ($μ_0 =
+    4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: How far from a straight wire carrying $100\ \text{A}$ is the field $1\ \mu \text{T}$? ($μ_0 = 4\pi
+    \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 20 m
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Despeja $r$ en $B = \dfrac{μ_0\,I}{2\pi\,r}$.
+  en: Solve $B = \dfrac{μ_0\,I}{2\pi\,r}$ for $r$.
+explicacion:
+  es: $r = \dfrac{μ_0\,I}{2\pi\,B} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 100\
+    \text{A}}{1\ \mu \text{T}} = 20\ \text{m}$ ([[campo-de-un-cable-recto|campo de un cable]]).
+  en: $r = \dfrac{μ_0\,I}{2\pi\,B} = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 100\
+    \text{A}}{1\ \mu \text{T}} = 20\ \text{m}$ ([[campo-de-un-cable-recto|field of a wire]]).
