@@ -1,0 +1,52 @@
+tipo: campo
+descripcion: Una carga positiva gira en una circunferencia en un campo que entra en el papel. La velocidad
+  es tangente y la fuerza apunta al centro|A positive charge goes round a circle in a field going into
+  the page. The velocity is tangent and the force points to the centre
+x:
+- -2.6
+- 2.6
+y:
+- -2.3
+- 2.3
+uniforme:
+  sentido: entra
+  region:
+  - -2.4
+  - -2.1
+  - 2.4
+  - 2.1
+  separacion: 0.8
+  nombre: B
+  rotulo:
+  - 2.8
+  - 1.8
+circulos:
+- centro:
+  - 0
+  - 0
+  radio: 1.6
+  sentido: antihorario
+  clase: trayectoria
+cargas:
+- en:
+  - 0
+  - -1.6
+  q: 1
+vectores:
+- en:
+  - 0.25
+  - -1.6
+  v:
+  - 1.4
+  - 0
+  nombre: v
+  color: b
+  lado: s
+- en:
+  - 0
+  - -1.35
+  v:
+  - 0
+  - 1.1
+  nombre: F
+  lado: o

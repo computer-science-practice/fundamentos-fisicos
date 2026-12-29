@@ -1,0 +1,61 @@
+tipo: campo
+descripcion: Una espira vista de canto, con la corriente que sale por arriba y entra por abajo, en un
+  campo horizontal hacia la derecha. Las fuerzas de los dos lados son contrarias y la hacen girar|A loop
+  seen edge-on, with the current coming out at the top and going in at the bottom, in a horizontal field
+  to the right. The forces on the two sides are opposite and make it turn
+x:
+- -3.2
+- 3.2
+y:
+- -2
+- 2
+uniforme:
+  angulo: 0
+  region:
+  - -3
+  - -1.8
+  - 3
+  - 1.8
+  separacion: 0.9
+  nombre: B
+  rotulo:
+  - 3.4
+  - 0
+segmentos:
+- de:
+  - 0.7
+  - 1
+  a:
+  - -0.7
+  - -1
+  clase: barra
+hilos:
+- en:
+  - 0.7
+  - 1
+  sentido: sale
+  nombre: I
+  lado: e
+- en:
+  - -0.7
+  - -1
+  sentido: entra
+  nombre: I
+  lado: o
+vectores:
+- en:
+  - 0.7
+  - 1.15
+  v:
+  - 0
+  - 0.8
+  nombre: F
+  lado: e
+- en:
+  - -0.7
+  - -1.15
+  v:
+  - 0
+  - -0.8
+  nombre: F
+  lado: o

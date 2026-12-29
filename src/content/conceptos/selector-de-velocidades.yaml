@@ -1,0 +1,8 @@
+nombre: { es: "Selector de velocidades", en: "Velocity selector" }
+tipo: metodo
+definicion:
+  es: "Con campos eléctrico y magnético cruzados, solo siguen rectas las cargas que van a una velocidad."
+  en: "With crossed electric and magnetic fields, only charges moving at one speed go straight."
+formula: "$v = \\dfrac{E}{B}$"
+alias: { es: ["filtro de velocidades", "campos cruzados"], en: ["velocity filter", "crossed fields"] }
+relacionados: [fuerza-de-lorentz, campo-electrico, efecto-hall]

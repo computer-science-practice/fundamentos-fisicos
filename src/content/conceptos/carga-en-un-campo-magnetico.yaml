@@ -1,0 +1,8 @@
+nombre: { es: "Carga en un campo magnético", en: "Charge in a magnetic field" }
+tipo: regla
+definicion:
+  es: "Si entra perpendicular a un campo uniforme, gira en una circunferencia. El tiempo de cada vuelta no depende de la velocidad."
+  en: "If it enters perpendicular to a uniform field, it goes round in a circle. The time of each turn does not depend on the velocity."
+formula: "$r = \\dfrac{m\\,v}{|q|\\,B}$"
+alias: { es: ["radio de giro", "período", "hélice"], en: ["gyroradius", "period", "helix"] }
+relacionados: [fuerza-de-lorentz, sin-trabajo, selector-de-velocidades]

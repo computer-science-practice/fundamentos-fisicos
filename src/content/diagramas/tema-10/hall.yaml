@@ -1,0 +1,70 @@
+tipo: campo
+descripcion: Una lámina con la corriente hacia la derecha en un campo que entra en el papel. Los electrones,
+  que van hacia la izquierda, se desvían hacia el borde de arriba, que queda negativo|A strip with the
+  current to the right in a field going into the page. The electrons, moving to the left, are pushed to
+  the top edge, which becomes negative
+x:
+- -3.6
+- 3.9
+y:
+- -1.7
+- 1.7
+conductores:
+- de:
+  - -3
+  - -1.1
+  a:
+  - 3
+  - 1.1
+placas:
+- de:
+  - -2.9
+  - 1.25
+  a:
+  - 2.9
+  - 1.25
+  signo: '-'
+- de:
+  - -2.9
+  - -1.25
+  a:
+  - 2.9
+  - -1.25
+  signo: +
+  fuera: -1
+cargas:
+- en:
+  - 0.6
+  - 0
+  q: -1
+vectores:
+- en:
+  - 0.3
+  - 0
+  v:
+  - -1.3
+  - 0
+  nombre: v
+  color: b
+  lado: s
+- en:
+  - 0.6
+  - 0.3
+  v:
+  - 0
+  - 0.7
+  nombre: F
+  lado: e
+hilos:
+- en:
+  - -2.3
+  - 0.4
+  sentido: entra
+  nombre: B
+  lado: s
+- en:
+  - 2.2
+  - 0.4
+  sentido: entra
+  nombre: B
+  lado: s

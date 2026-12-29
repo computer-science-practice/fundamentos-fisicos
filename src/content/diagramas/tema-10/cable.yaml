@@ -1,0 +1,40 @@
+tipo: campo
+descripcion: Un cable horizontal con la corriente hacia la derecha en un campo que entra en el papel.
+  La fuerza va hacia arriba|A horizontal wire with the current to the right in a field going into the
+  page. The force points up
+x:
+- -3.2
+- 3.2
+y:
+- -1.5
+- 1.9
+uniforme:
+  sentido: entra
+  region:
+  - -3
+  - -1.3
+  - 3
+  - 1.7
+  separacion: 0.85
+  nombre: B
+  rotulo:
+  - 3.4
+  - 1.4
+segmentos:
+- de:
+  - -3
+  - 0
+  a:
+  - 3
+  - 0
+  clase: cable
+  corriente: I
+vectores:
+- en:
+  - 0
+  - 0.05
+  v:
+  - 0
+  - 1.3
+  nombre: F
+  lado: e

@@ -1,0 +1,11 @@
+nombre: { es: "Fuerza magnética sobre una carga (Lorentz)", en: "Magnetic force on a charge (Lorentz)" }
+tipo: teorema
+definicion:
+  es: "Una carga que se mueve en un campo magnético nota una fuerza perpendicular a su velocidad y al campo."
+  en: "A charge moving in a magnetic field feels a force perpendicular to its velocity and to the field."
+formula: "$\\vec F = q\\,\\vec v \\times \\vec B$"
+alias: { es: ["fuerza de Lorentz", "fuerza magnética"], en: ["Lorentz force", "magnetic force"] }
+relacionados: [producto-vectorial, regla-de-la-mano-derecha, sin-trabajo, carga-en-un-campo-magnetico]
+errores:
+  - es: "No dar la vuelta al sentido cuando la carga es negativa."
+    en: "Not reversing the sense when the charge is negative."

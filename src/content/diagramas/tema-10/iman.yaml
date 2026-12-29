@@ -1,0 +1,17 @@
+tipo: campo
+descripcion: 'Líneas de campo de un imán: salen del polo norte, se curvan por fuera y entran por el polo
+  sur|Field lines of a magnet: they leave the north pole, bend round outside and enter through the south
+  pole'
+x:
+- -4
+- 4
+y:
+- -2.6
+- 2.6
+imanes:
+- en:
+  - 0
+  - 0
+  largo: 2.4
+  ancho: 0.8
+  lineas: 14

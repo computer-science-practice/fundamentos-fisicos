@@ -1,0 +1,91 @@
+tipo: campo
+descripcion: 'Corte de un altavoz: el polo norte en el centro y el polo sur a los lados. En los huecos,
+  el campo va hacia fuera. A la izquierda la corriente sale del papel y a la derecha entra, y en los dos
+  lados la fuerza va hacia abajo|Section of a loudspeaker: the north pole in the centre and the south
+  pole at the sides. In the gaps, the field points outwards. On the left the current comes out of the
+  page and on the right it goes in, and on both sides the force points down'
+x:
+- -4
+- 4
+y:
+- -1.9
+- 1.7
+conductores:
+- de:
+  - -0.9
+  - -1.2
+  a:
+  - 0.9
+  - 1.2
+  nombre: N
+  rotulo:
+  - 0
+  - 0
+- de:
+  - -3.7
+  - -1.2
+  a:
+  - -2.5
+  - 1.2
+  nombre: S
+  rotulo:
+  - -3.1
+  - 0
+- de:
+  - 2.5
+  - -1.2
+  a:
+  - 3.7
+  - 1.2
+  nombre: S
+  rotulo:
+  - 3.1
+  - 0
+hilos:
+- en:
+  - -1.7
+  - 0.4
+  sentido: sale
+  nombre: I
+  lado: n
+- en:
+  - 1.7
+  - 0.4
+  sentido: entra
+  nombre: I
+  lado: n
+vectores:
+- en:
+  - -1
+  - -0.9
+  v:
+  - -1.4
+  - 0
+  nombre: B
+  color: b
+  lado: s
+- en:
+  - 1
+  - -0.9
+  v:
+  - 1.4
+  - 0
+  nombre: B
+  color: b
+  lado: s
+- en:
+  - -1.7
+  - 0.15
+  v:
+  - 0
+  - -0.8
+  nombre: F
+  lado: o
+- en:
+  - 1.7
+  - 0.15
+  v:
+  - 0
+  - -0.8
+  nombre: F
+  lado: e

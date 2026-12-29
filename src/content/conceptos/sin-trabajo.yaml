@@ -1,0 +1,6 @@
+nombre: { es: "La fuerza magnética no hace trabajo", en: "The magnetic force does no work" }
+tipo: regla
+definicion:
+  es: "Es siempre perpendicular al movimiento: cambia la dirección de la velocidad, pero no su módulo."
+  en: "It is always perpendicular to the motion: it changes the direction of the velocity, but not its magnitude."
+relacionados: [fuerza-de-lorentz, trabajo-del-campo, carga-en-un-campo-magnetico]

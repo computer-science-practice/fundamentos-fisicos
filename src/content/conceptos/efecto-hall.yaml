@@ -1,0 +1,8 @@
+nombre: { es: "Efecto Hall", en: "Hall effect" }
+tipo: teorema
+definicion:
+  es: "En una lámina con corriente dentro de un campo magnético aparece una tensión de borde a borde, proporcional al campo."
+  en: "In a strip carrying a current in a magnetic field, a voltage proportional to the field appears from edge to edge."
+formula: "$V_H = \\dfrac{I\\,B}{n\\,|q|\\,d}$"
+alias: { es: ["tensión Hall", "sensor Hall", "brújula del móvil"], en: ["Hall voltage", "Hall sensor", "phone compass"] }
+relacionados: [fuerza-de-lorentz, selector-de-velocidades, velocidad-de-deriva]

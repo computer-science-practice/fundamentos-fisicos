@@ -1,0 +1,66 @@
+tipo: campo
+descripcion: El campo magnético entra en el papel y la velocidad va hacia la derecha. En la carga positiva
+  la fuerza va hacia arriba y en la negativa, hacia abajo|The magnetic field goes into the page and the
+  velocity points to the right. On the positive charge the force points up and on the negative one, down
+x:
+- -4
+- 4
+y:
+- -1.9
+- 1.9
+uniforme:
+  sentido: entra
+  region:
+  - -3.8
+  - -1.7
+  - 3.8
+  - 1.7
+  separacion: 0.85
+  nombre: B
+  rotulo:
+  - 4.2
+  - 1.4
+cargas:
+- en:
+  - -2.4
+  - 0
+  q: 1
+- en:
+  - 1.2
+  - 0
+  q: -1
+vectores:
+- en:
+  - -2.1
+  - 0
+  v:
+  - 1.4
+  - 0
+  nombre: v
+  color: b
+  lado: s
+- en:
+  - -2.4
+  - 0.3
+  v:
+  - 0
+  - 1.1
+  nombre: F
+  lado: o
+- en:
+  - 1.5
+  - 0
+  v:
+  - 1.4
+  - 0
+  nombre: v
+  color: b
+  lado: n
+- en:
+  - 1.2
+  - -0.3
+  v:
+  - 0
+  - -1.1
+  nombre: F
+  lado: o

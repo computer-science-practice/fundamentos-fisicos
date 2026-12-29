@@ -1,0 +1,11 @@
+nombre: { es: "Giro de una espira", en: "Torque on a loop" }
+tipo: teorema
+definicion:
+  es: "Una espira con corriente gira en un campo hasta que el campo la atraviesa de frente."
+  en: "A loop carrying a current turns in a field until the field goes straight through it."
+formula: "$M = N\\,I\\,A\\,B \\operatorname{sen} θ$"
+alias: { es: ["momento de una fuerza", "motor", "par", "bobina"], en: ["torque", "motor", "coil"] }
+relacionados: [fuerza-sobre-un-cable, vector-superficie]
+errores:
+  - es: "Tomar el ángulo entre el campo y el plano de la espira."
+    en: "Taking the angle between the field and the plane of the loop."

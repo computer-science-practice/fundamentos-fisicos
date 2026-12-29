@@ -1,0 +1,8 @@
+nombre: { es: "Fuerza magnética sobre un cable", en: "Magnetic force on a wire" }
+tipo: teorema
+definicion:
+  es: "Un cable con corriente en un campo magnético nota una fuerza perpendicular a los dos."
+  en: "A wire carrying a current in a magnetic field feels a force perpendicular to both."
+formula: "$\\vec F = I\\,\\vec L \\times \\vec B$"
+alias: { es: ["ley de Laplace", "altavoz"], en: ["Laplace force", "loudspeaker"] }
+relacionados: [fuerza-de-lorentz, momento-sobre-una-espira, corriente-electrica]

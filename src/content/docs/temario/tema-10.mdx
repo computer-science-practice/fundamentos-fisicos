@@ -1,0 +1,184 @@
+---
+title: 'Tema 10. Campo magnético y fuerza magnética'
+description: 'Imanes y campo magnético, fuerza sobre una carga que se mueve, trayectorias circulares, fuerza sobre un cable, giro de una espira y efecto Hall.'
+sidebar:
+  label: '10. Campo magnético y fuerza magnética'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+El altavoz del móvil es un hilo enrollado, un imán y una lámina muy fina. Por el hilo pasa corriente y la lámina se mueve. ¿Qué la empuja, si nada la toca?
+
+Hasta aquí las cargas se empujaban estando quietas. Cuando se **mueven**, aparece otra fuerza: la magnética.
+
+## El campo de un imán
+
+<Explica concepto="campo-magnetico">
+
+Un imán tiene dos **polos**, norte (N) y sur (S). Los iguales se repelen y los distintos se atraen, como las cargas, pero con una diferencia: **no se pueden separar**. Si partes un imán, salen dos imanes, cada uno con su norte y su sur.
+
+El espacio alrededor de un imán tiene un **campo magnético** $\vec B$. Se mide en **teslas** (T), y un tesla es mucho:
+
+| Campo | Valor |
+|---|---|
+| El de la Tierra | unos $50\ \mu \text{T}$ |
+| Un imán de nevera | unos $5\ \text{mT}$ |
+| Junto a un imán pequeño de neodimio | unos $0{,}5\ \text{T}$ |
+| Una máquina de resonancia de un hospital | $1{,}5\ \text{T}$ o $3\ \text{T}$ |
+
+Una brújula es un imán que puede girar: su norte apunta en el sentido de $\vec B$.
+
+</Explica>
+
+<Explica concepto="lineas-de-campo-magnetico">
+
+Las **líneas de campo magnético** se dibujan como las eléctricas: $\vec B$ es tangente a ellas y es mayor donde están más juntas. Por fuera del imán van **del norte al sur**.
+
+<Diagrama nombre="tema-10/iman" />
+
+Dentro del imán siguen, del sur al norte, y se cierran. Las líneas eléctricas empiezan y acaban en cargas; las magnéticas **no empiezan ni acaban** en ningún sitio, porque no hay polos sueltos. Por eso el flujo de $\vec B$ por una superficie cerrada es siempre cero.
+
+</Explica>
+
+## Fuerza sobre una carga
+
+<Explica concepto="fuerza-de-lorentz">
+
+Una carga $q$ que se mueve con velocidad $\vec v$ en un campo $\vec B$ nota una fuerza:
+
+$$
+\vec F = q\,\vec v \times \vec B \qquad F = |q|\,v\,B \operatorname{sen} θ
+$$
+
+- Es **perpendicular** a la velocidad y al campo, con el sentido de la [[regla-de-la-mano-derecha|mano derecha]]. Con carga negativa, al revés.
+- Es **cero** si la carga está quieta o si se mueve en la dirección del campo.
+
+<Diagrama nombre="tema-10/lorentz" />
+
+**Ejemplo.** Un electrón que va a $2 \cdot 10^6\ \text{m}/\text{s}$ perpendicular a un campo de $0{,}05\ \text{T}$ nota $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 2 \cdot 10^6\ \text{m}/\text{s} \cdot 0{,}05\ \text{T} = 1{,}6 \cdot 10^{-14}\ \text{N}$.
+
+Si además hay campo eléctrico, las dos fuerzas se suman: $\vec F = q\,(\vec E + \vec v \times \vec B)$. Es la **fuerza de Lorentz**.
+
+</Explica>
+
+<Explica concepto="sin-trabajo">
+
+Como la fuerza magnética es siempre perpendicular al movimiento, **no hace trabajo**: cambia la dirección de la velocidad, pero nunca su módulo. Un campo magnético desvía una carga, pero no la acelera ni la frena.
+
+</Explica>
+
+<Explica concepto="carga-en-un-campo-magnetico">
+
+Si la carga entra **perpendicular** a un campo uniforme, la fuerza, siempre de lado y siempre igual, la hace girar en una **circunferencia**.
+
+<Diagrama nombre="tema-10/orbita" />
+
+Para girar en un círculo de radio $r$ hace falta una fuerza hacia el centro de $\dfrac{m\,v^2}{r}$, y aquí la pone el campo. Igualando $|q|\,v\,B = \dfrac{m\,v^2}{r}$:
+
+$$
+r = \frac{m\,v}{|q|\,B} \qquad T = \frac{2\pi\,r}{v} = \frac{2\pi\,m}{|q|\,B}
+$$
+
+El **período** $T$, lo que tarda en dar una vuelta, no depende de la velocidad: si va más deprisa, el círculo es mayor.
+
+**Ejemplo.** Un electrón a $2 \cdot 10^6\ \text{m}/\text{s}$ en $1\ \text{mT}$ gira con $r = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 2 \cdot 10^6\ \text{m}/\text{s}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{-3}\ \text{T}} = 1{,}14\ \text{cm}$, y tarda $\dfrac{2\pi \cdot 1{,}14\ \text{cm}}{2 \cdot 10^6\ \text{m}/\text{s}} = 35{,}8\ \text{ns}$ en cada vuelta.
+
+Si la velocidad tiene también una parte en la dirección del campo, esa parte no cambia: la carga avanza mientras gira, y dibuja una **hélice**.
+
+</Explica>
+
+<Explica concepto="selector-de-velocidades">
+
+Con un campo eléctrico y otro magnético cruzados, las dos fuerzas pueden ir en sentidos contrarios. Se anulan cuando $q\,E = q\,v\,B$, es decir, solo para las cargas que van a
+
+$$
+v = \frac{E}{B}
+$$
+
+Esas siguen rectas y las demás se desvían: es un **selector de velocidades**. No depende de la carga ni de la masa. Con $E = 3 \cdot 10^4\ \text{V}/\text{m}$ y $B = 0{,}1\ \text{T}$ pasan las que van a $\dfrac{3 \cdot 10^4\ \text{V}/\text{m}}{0{,}1\ \text{T}} = 3 \cdot 10^5\ \text{m}/\text{s}$.
+
+</Explica>
+
+## Fuerza sobre un cable
+
+<Explica concepto="fuerza-sobre-un-cable">
+
+Una corriente es un montón de cargas en movimiento. La suma de sus fuerzas empuja al cable entero:
+
+$$
+\vec F = I\,\vec L \times \vec B \qquad F = I\,L\,B \operatorname{sen} θ
+$$
+
+$\vec L$ mide lo que el cable y va en el sentido de la corriente. La fuerza es perpendicular al cable y al campo.
+
+<Diagrama nombre="tema-10/cable" />
+
+**Ejemplo.** $20\ \text{cm}$ de cable con $3\ \text{A}$, perpendicular a $0{,}5\ \text{T}$: $F = 3\ \text{A} \cdot 0{,}2\ \text{m} \cdot 0{,}5\ \text{T} = 0{,}3\ \text{N}$.
+
+</Explica>
+
+<Explica concepto="momento-sobre-una-espira">
+
+Una **espira** es una vuelta de cable. En un campo uniforme, sus lados notan fuerzas contrarias: no la mueven de sitio, pero la hacen **girar**. Lo que gira se mide con el **momento** de las fuerzas, en $N \cdot m$. Con $N$ vueltas de área $A$:
+
+$$
+M = N\,I\,A\,B \operatorname{sen} θ
+$$
+
+$θ$ es el ángulo entre $\vec B$ y el [[vector-superficie|vector superficie]] de la espira. El giro es máximo cuando el campo va por el plano de la espira ($θ = 90^\circ $) y cero cuando la atraviesa de frente ($θ = 0^\circ $), que es donde se queda.
+
+<Diagrama nombre="tema-10/espira" />
+
+**Ejemplo.** Una bobina de $50$ vueltas y $4\ \text{cm}^2$ con $0{,}2\ \text{A}$ en $0{,}3\ \text{T}$: como mucho, $M = 50 \cdot 0{,}2\ \text{A} \cdot 4\ \text{cm}^2 \cdot 0{,}3\ \text{T} = 1{,}2\ \text{mN}\cdot \text{m}$.
+
+Un **motor** es esto, con un truco: cuando la espira va a llegar a su sitio, se cambia el sentido de la corriente, y sigue girando. Así vibra el móvil.
+
+</Explica>
+
+## Medir un campo
+
+<Explica concepto="efecto-hall">
+
+Si por una lámina pasa corriente y hay un campo perpendicular a ella, las cargas se desvían hacia un borde. Se acumulan allí hasta que su campo eléctrico frena a las siguientes, y entre los dos bordes queda una tensión, la **tensión Hall**:
+
+$$
+V_H = \frac{I\,B}{n\,|q|\,d}
+$$
+
+$n$ es el número de cargas libres por metro cúbico y $d$, el grosor de la lámina.
+
+<Diagrama nombre="tema-10/hall" />
+
+Sirve para dos cosas:
+
+- **Medir campos.** $V_H$ es proporcional a $B$. La brújula del móvil suele ser un sensor de este tipo, o parecido.
+- **Saber qué cargas se mueven.** El signo de $V_H$ dice si son negativas o positivas. Será importante en los semiconductores (tema 22).
+
+**Ejemplo.** Con $I = 5\ \text{mA}$, el campo de la Tierra ($50\ \mu \text{T}$), $d = 1\ \mu \text{m}$ y $n = 10^{22}\ \text{m}^{-3}$: $V_H = \dfrac{5\ \text{mA} \cdot 50\ \mu \text{T}}{10^{22}\ \text{m}^{-3} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1\ \mu \text{m}} = 156\ \mu \text{V}$. En una lámina de cobre, con $8{,}5$ millones de veces más cargas libres, sería demasiado pequeña para medirla.
+
+</Explica>
+
+## El móvil: cómo suena el altavoz
+
+En el altavoz, el hilo está enrollado en un hueco entre los dos polos de un imán, y pegado a la lámina. Este es el corte:
+
+<Diagrama nombre="tema-10/altavoz" />
+
+El campo es perpendicular al hilo en toda la vuelta, y todas las fuerzas van hacia el mismo lado. Con $40$ vueltas de $5\ \text{mm}$ de radio hay $L = 40 \cdot 2\pi \cdot 5\ \text{mm} = 1{,}26\ \text{m}$ de hilo. Con $50\ \text{mA}$ y $0{,}4\ \text{T}$:
+
+$$
+F = I\,L\,B = 50\ \text{mA} \cdot 1{,}26\ \text{m} \cdot 0{,}4\ \text{T} = 25{,}2\ \text{mN}
+$$
+
+Parece poco, pero la lámina y el hilo pesan muy poco: si son $0{,}05\ \text{g}$, la aceleración es $\dfrac{25{,}2\ \text{mN}}{0{,}05\ \text{g}} = 504\ \text{m}/\text{s}^2$, unas cincuenta veces la de la gravedad. Al cambiar el sentido de la corriente, la fuerza cambia también. Con una corriente que va y viene $440$ veces por segundo, la lámina empuja el aire $440$ veces por segundo: suena un la.
+
+(Los números son inventados, pero de ese tamaño).
+
+## Para practicar
+
+- Un protón y un electrón entran con la misma velocidad en el mismo campo. ¿Quién hace el círculo mayor, y hacia dónde gira cada uno?
+- ¿Hacia dónde va la fuerza si en el dibujo del cable se cambia el sentido de la corriente **y** el del campo?
+- ¿Por qué un campo magnético no puede parar una carga?
+- ¿Con qué ángulo entre un cable y el campo queda la fuerza en la mitad de la máxima?

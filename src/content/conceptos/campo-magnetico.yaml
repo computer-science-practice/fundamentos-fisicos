@@ -1,0 +1,10 @@
+nombre: { es: "Campo magnético", en: "Magnetic field" }
+tipo: definicion
+definicion:
+  es: "Lo que crean a su alrededor los imanes y las corrientes, y que empuja a las cargas que se mueven. Se mide en teslas."
+  en: "What magnets and currents create around them, and which pushes moving charges. It is measured in teslas."
+alias: { es: ["tesla", "polo norte", "polo sur", "imán"], en: ["tesla", "north pole", "south pole", "magnet"] }
+relacionados: [lineas-de-campo-magnetico, fuerza-de-lorentz, campo-electrico]
+errores:
+  - es: "Pensar que se puede aislar un polo: al partir un imán salen dos imanes."
+    en: "Thinking a pole can be isolated: breaking a magnet gives two magnets."

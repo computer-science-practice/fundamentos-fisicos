@@ -1,0 +1,184 @@
+---
+title: 'Topic 10. Magnetic field and magnetic force'
+description: 'Magnets and the magnetic field, the force on a moving charge, circular paths, the force on a wire, the turning of a loop and the Hall effect.'
+sidebar:
+  label: '10. Magnetic field and magnetic force'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+The phone's speaker is a coiled wire, a magnet and a very thin sheet. Current goes through the wire and the sheet moves. What pushes it, if nothing touches it?
+
+So far charges pushed each other while at rest. When they **move**, another force appears: the magnetic one.
+
+## The field of a magnet
+
+<Explica concepto="campo-magnetico">
+
+A magnet has two **poles**, north (N) and south (S). Like poles repel and unlike poles attract, as charges do, but with one difference: they **cannot be separated**. If you break a magnet, you get two magnets, each with its own north and south.
+
+The space around a magnet has a **magnetic field** $\vec B$. It is measured in **teslas** (T), and a tesla is a lot:
+
+| Field | Value |
+|---|---|
+| The Earth's | about $50\ \mu \text{T}$ |
+| A fridge magnet | about $5\ \text{mT}$ |
+| Next to a small neodymium magnet | about $0{,}5\ \text{T}$ |
+| A hospital MRI scanner | $1{,}5\ \text{T}$ or $3\ \text{T}$ |
+
+A compass is a magnet that can turn: its north points in the direction of $\vec B$.
+
+</Explica>
+
+<Explica concepto="lineas-de-campo-magnetico">
+
+**Magnetic field lines** are drawn like electric ones: $\vec B$ is tangent to them and is larger where they are closer together. Outside the magnet they go **from north to south**.
+
+<Diagrama nombre="tema-10/iman" />
+
+Inside the magnet they go on, from south to north, and close up. Electric lines start and end at charges; magnetic ones **do not start or end** anywhere, because there are no isolated poles. That is why the flux of $\vec B$ through a closed surface is always zero.
+
+</Explica>
+
+## The force on a charge
+
+<Explica concepto="fuerza-de-lorentz">
+
+A charge $q$ moving with velocity $\vec v$ in a field $\vec B$ feels a force:
+
+$$
+\vec F = q\,\vec v \times \vec B \qquad F = |q|\,v\,B \operatorname{sen} θ
+$$
+
+- It is **perpendicular** to the velocity and to the field, with the sense of the [[regla-de-la-mano-derecha|right hand]]. For a negative charge, the opposite.
+- It is **zero** if the charge is at rest or moves along the direction of the field.
+
+<Diagrama nombre="tema-10/lorentz" />
+
+**Example.** An electron moving at $2·10^6 m/s$ perpendicular to a $0,05 T$ field feels $F = 1,6·10⁻¹⁹ C · 2·10^6 m/s · 0,05 T = 1,6·10⁻¹⁴ N$.
+
+If there is also an electric field, the two forces add up: $\vec F = q\,(\vec E + \vec v \times \vec B)$. This is the **Lorentz force**.
+
+</Explica>
+
+<Explica concepto="sin-trabajo">
+
+Since the magnetic force is always perpendicular to the motion, **it does no work**: it changes the direction of the velocity, but never its magnitude. A magnetic field deflects a charge, but does not speed it up or slow it down.
+
+</Explica>
+
+<Explica concepto="carga-en-un-campo-magnetico">
+
+If the charge enters **perpendicular** to a uniform field, the force, always sideways and always the same size, makes it go round in a **circle**.
+
+<Diagrama nombre="tema-10/orbita" />
+
+To go round a circle of radius $r$, a force of $\dfrac{m\,v^2}{r}$ towards the centre is needed, and here the field supplies it. Setting $|q|\,v\,B = \dfrac{m\,v^2}{r}$:
+
+$$
+r = \frac{m\,v}{|q|\,B} \qquad T = \frac{2\pi\,r}{v} = \frac{2\pi\,m}{|q|\,B}
+$$
+
+The **period** $T$, the time taken to go round once, does not depend on the velocity: if it goes faster, the circle is larger.
+
+**Example.** An electron at $2 \cdot 10^6\ \text{m}/\text{s}$ in $1\ \text{mT}$ goes round with $r = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 2 \cdot 10^6\ \text{m}/\text{s}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{-3}\ \text{T}} = 1{,}14\ \text{cm}$, and takes $\dfrac{2\pi \cdot 1{,}14\ \text{cm}}{2 \cdot 10^6\ \text{m}/\text{s}} = 35{,}8\ \text{ns}$ for each turn.
+
+If the velocity also has a part along the field, that part does not change: the charge moves forward while it turns, and traces a **helix**.
+
+</Explica>
+
+<Explica concepto="selector-de-velocidades">
+
+With crossed electric and magnetic fields, the two forces can point in opposite directions. They cancel out when $q\,E = q\,v\,B$, that is, only for charges moving at
+
+$$
+v = \frac{E}{B}
+$$
+
+Those go straight and the others are deflected: it is a **velocity selector**. It does not depend on the charge or the mass. With $E = 3·10^4 V/m$ and $B = 0,1 T$, those moving at $\dfrac{3·10^4 V/m}{0,1 T} = 3·10^5 m/s$ get through.
+
+</Explica>
+
+## The force on a wire
+
+<Explica concepto="fuerza-sobre-un-cable">
+
+A current is a lot of moving charges. The sum of their forces pushes the whole wire:
+
+$$
+\vec F = I\,\vec L \times \vec B \qquad F = I\,L\,B \operatorname{sen} θ
+$$
+
+$\vec L$ is as long as the wire and points in the direction of the current. The force is perpendicular to the wire and to the field.
+
+<Diagrama nombre="tema-10/cable" />
+
+**Example.** $20\ \text{cm}$ of wire with $3\ \text{A}$, perpendicular to $0{,}5\ \text{T}$: $F = 3\ \text{A} \cdot 0{,}2\ \text{m} \cdot 0{,}5\ \text{T} = 0{,}3\ \text{N}$.
+
+</Explica>
+
+<Explica concepto="momento-sobre-una-espira">
+
+A **loop** is one turn of wire. In a uniform field its sides feel opposite forces: they do not move it from its place, but they make it **turn**. The turning effect is measured by the **torque** of the forces, in $N \cdot m$. With $N$ turns of area $A$:
+
+$$
+M = N\,I\,A\,B \operatorname{sen} θ
+$$
+
+$θ$ is the angle between $\vec B$ and the [[vector-superficie|area vector]] of the loop. The turning effect is largest when the field lies in the plane of the loop ($θ = 90°$) and zero when it goes straight through it ($θ = 0°$), which is where it settles.
+
+<Diagrama nombre="tema-10/espira" />
+
+**Example.** A coil of $50$ turns and $4 cm^2$ with $0,2 A$ in $0,3 T$: at most, $M = 50 · 0,2 A · 4 cm^2 · 0,3 T = 1,2 mN·m$.
+
+A **motor** is this, with a trick: when the loop is about to settle, the current is reversed, and it keeps turning. That is how the phone vibrates.
+
+</Explica>
+
+## Measuring a field
+
+<Explica concepto="efecto-hall">
+
+If current flows through a strip and there is a field perpendicular to it, the charges are pushed to one edge. They pile up there until their electric field stops the next ones, and a voltage is left between the two edges, the **Hall voltage**:
+
+$$
+V_H = \frac{I\,B}{n\,|q|\,d}
+$$
+
+$n$ is the number of free charges per cubic metre and $d$, the thickness of the strip.
+
+<Diagrama nombre="tema-10/hall" />
+
+It is useful for two things:
+
+- **Measuring fields.** $V_H$ is proportional to $B$. The phone's compass is usually a sensor of this kind, or similar.
+- **Finding out which charges move.** The sign of $V_H$ says whether they are negative or positive. It will matter in semiconductors (topic 22).
+
+**Example.** With $I = 5\ \text{mA}$, the Earth's field ($50\ \mu \text{T}$), $d = 1\ \mu \text{m}$ and $n = 10^{22}\ \text{m}^{-3}$: $V_H = \dfrac{5\ \text{mA} \cdot 50\ \mu \text{T}}{10^{22}\ \text{m}^{-3} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1\ \mu \text{m}} = 156\ \mu \text{V}$. In a copper strip, with $8{,}5$ million times more free charges, it would be too small to measure.
+
+</Explica>
+
+## The phone: how the speaker sounds
+
+In the speaker, the wire is coiled in a gap between the two poles of a magnet, and glued to the sheet. This is the section:
+
+<Diagrama nombre="tema-10/altavoz" />
+
+The field is perpendicular to the wire all the way round, and all the forces point the same way. With $40$ turns of $5\ \text{mm}$ radius there are $L = 40 \cdot 2\pi \cdot 5\ \text{mm} = 1{,}26\ \text{m}$ of wire. With $50\ \text{mA}$ and $0{,}4\ \text{T}$:
+
+$$
+F = I\,L\,B = 50\ \text{mA} \cdot 1{,}26\ \text{m} \cdot 0{,}4\ \text{T} = 25{,}2\ \text{mN}
+$$
+
+It looks small, but the sheet and the wire are very light: if they are $0,05 g$, the acceleration is $\dfrac{25,2 mN}{0,05 g} = 504 m/s^2$, about fifty times that of gravity. When the current is reversed, so is the force. With a current that goes back and forth $440$ times a second, the sheet pushes the air $440$ times a second: it plays an A.
+
+(The numbers are made up, but of that size.)
+
+## Practice
+
+- A proton and an electron enter the same field at the same speed. Which one makes the larger circle, and which way does each turn?
+- Which way does the force point if in the drawing of the wire both the current **and** the field are reversed?
+- Why can a magnetic field not stop a charge?
+- At what angle between a wire and the field is the force half its maximum?

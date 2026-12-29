@@ -1,0 +1,9 @@
+nombre: { es: "Líneas de campo magnético", en: "Magnetic field lines" }
+tipo: definicion
+definicion:
+  es: "Líneas tangentes al campo, siempre cerradas. Por fuera del imán van del norte al sur."
+  en: "Lines tangent to the field, always closed. Outside the magnet they go from north to south."
+relacionados: [campo-magnetico, lineas-de-campo, flujo-en-una-superficie-cerrada]
+errores:
+  - es: "Hacerlas acabar en el polo sur: siguen por dentro del imán."
+    en: "Making them end at the south pole: they go on inside the magnet."
