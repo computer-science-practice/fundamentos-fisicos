@@ -1,0 +1,7 @@
+nombre: { es: "Energía de una bobina", en: "Energy of a coil" }
+tipo: ley
+definicion:
+  es: "La energía que guarda el campo magnético de una bobina con corriente."
+  en: "The energy stored in the magnetic field of a coil carrying a current."
+formula: "$U = \\dfrac{1}{2}\\,L\\,I^2$"
+relacionados: [autoinduccion, energia-de-un-condensador]

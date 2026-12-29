@@ -1,0 +1,11 @@
+nombre: { es: "Corrientes de un transformador", en: "Currents of a transformer" }
+tipo: ley
+definicion:
+  es: "En un transformador ideal, la potencia que entra es la que sale: donde hay más tensión hay menos corriente."
+  en: "In an ideal transformer, the power going in is the power coming out: where there is more voltage there is less current."
+formula: "$\\dfrac{I_1}{I_2} = \\dfrac{N_2}{N_1}$"
+alias: { es: ["alta tensión", "transformador ideal"], en: ["high voltage", "ideal transformer"] }
+relacionados: [transformador, potencia-electrica, efecto-joule]
+errores:
+  - es: "Usar la misma relación que en las tensiones: es la inversa."
+    en: "Using the same ratio as for the voltages: it is the inverse."

@@ -1,0 +1,11 @@
+nombre: { es: "Materiales magnéticos", en: "Magnetic materials" }
+tipo: definicion
+definicion:
+  es: "Según cómo cambian el campo: diamagnéticos y paramagnéticos, casi nada; ferromagnéticos, miles de veces."
+  en: "According to how they change the field: diamagnetic and paramagnetic, hardly at all; ferromagnetic, thousands of times."
+formula: "$B = μ_r\\,μ_0\\,\\dfrac{N}{l}\\,I$"
+alias: { es: ["permeabilidad relativa", "ferromagnético", "paramagnético", "diamagnético", "dominio", "ferrita"], en: ["relative permeability", "ferromagnetic", "paramagnetic", "diamagnetic", "domain", "ferrite"] }
+relacionados: [histeresis, campo-de-un-solenoide, lineas-de-campo-magnetico]
+errores:
+  - es: "Creer que todos los metales se pegan a un imán."
+    en: "Believing that all metals stick to a magnet."

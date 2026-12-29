@@ -1,0 +1,203 @@
+---
+title: 'Tema 13. Bobinas, transformadores y materiales magnéticos'
+description: 'Autoinducción, inductancia de un solenoide, energía de una bobina, inductancia mutua, transformadores, materiales magnéticos e histéresis.'
+sidebar:
+  label: '13. Bobinas, transformadores y materiales magnéticos'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El enchufe da $230\ \text{V}$ y el móvil se carga con unos pocos voltios. El cargador hace ese cambio sin gastar casi nada, y cabe en la palma de la mano. ¿Cómo baja la tensión, y por qué los cargadores de hace treinta años pesaban medio kilo?
+
+Todo sale de la ley de Faraday, aplicada a una bobina y a su **propio** campo.
+
+## Una bobina se resiste a los cambios
+
+<Explica concepto="autoinduccion">
+
+La corriente de una bobina crea un campo que atraviesa sus propias vueltas. Si la corriente cambia, ese flujo cambia, y la bobina se induce una tensión **a sí misma**: es la **autoinducción**.
+
+El flujo total es proporcional a la corriente. La constante es la **inductancia** $L$, que se mide en **henrios** (H):
+
+$$
+L = \frac{N\,Φ}{I} \qquad V_L = L\,\frac{dI}{dt}
+$$
+
+$V_L$ es la tensión entre los extremos de la bobina, con el + por donde entra la corriente. Por la ley de Lenz, siempre va **en contra del cambio** de la corriente:
+
+- si la corriente sube, la bobina la frena, como una resistencia;
+- si baja, la empuja, como una pila;
+- si no cambia, $V_L = 0$: una bobina con corriente **constante** es un simple cable.
+
+**Ejemplo.** Una bobina de $20\ \text{mH}$ en la que la corriente sube de $0$ a $3\ \text{A}$ en $10\ \text{ms}$, a ritmo constante: $V_L = 20\ \text{mH} \cdot \dfrac{3\ \text{A}}{10\ \text{ms}} = 6\ \text{V}$.
+
+</Explica>
+
+La corriente de una bobina **no puede dar saltos**: un salto pediría una tensión infinita. Por eso, al abrir de golpe un circuito con una bobina, salta una chispa en el interruptor. Con $20\ \text{mH}$ y $3\ \text{A}$ que se cortan en $10\ \mu \text{s}$, salen $6000\ \text{V}$.
+
+<Explica concepto="inductancia-de-un-solenoide">
+
+Para un solenoide largo de $N$ vueltas, longitud $l$ y sección $A$, el campo es $μ_0\,\dfrac{N}{l}\,I$, y de ahí sale
+
+$$
+L = \frac{μ_0\,N^2\,A}{l}
+$$
+
+Las vueltas van **al cuadrado**: con el doble de vueltas hay el doble de campo, y lo notan el doble de vueltas. Solo depende de la forma, no de la corriente.
+
+**Ejemplo.** $500$ vueltas, $10\ \text{cm}$ de largo y $4\ \text{cm}^2$: $L = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 500^2 \cdot 4\ \text{cm}^2}{10\ \text{cm}} = 1{,}26\ \text{mH}$.
+
+</Explica>
+
+Dos bobinas alejadas entre sí se asocian como las resistencias: en serie, $L_1 + L_2$; en paralelo, $\dfrac{L_1\,L_2}{L_1 + L_2}$.
+
+<Explica concepto="energia-de-una-bobina">
+
+Para que suba la corriente hay que vencer esa tensión, y el trabajo que cuesta se queda guardado en el campo magnético:
+
+$$
+U = \frac{1}{2}\,L\,I^2
+$$
+
+Se parece a la de un [[energia-de-un-condensador|condensador]], $\dfrac{1}{2}\,C\,V^2$. El condensador guarda energía con la **tensión**, en un campo eléctrico; la bobina, con la **corriente**, en uno magnético. Cuando la corriente baja, la devuelve.
+
+**Ejemplo.** $20\ \text{mH}$ con $3\ \text{A}$: $U = \dfrac{1}{2} \cdot 20\ \text{mH} \cdot (3\ \text{A})^2 = 90\ \text{mJ}$.
+
+</Explica>
+
+## Dos bobinas
+
+<Explica concepto="inductancia-mutua">
+
+Si el campo de una bobina atraviesa **otra**, al cambiar la corriente de la primera aparece una tensión en la segunda. Se mide con la **inductancia mutua** $M$, también en henrios:
+
+$$
+M = \frac{N_2\,Φ_2}{I_1} \qquad |ε_2| = M\,\frac{|ΔI_1|}{Δt}
+$$
+
+$Φ_2$ es el flujo que llega a cada vuelta de la segunda. $M$ sale igual si se cambian los papeles de las dos bobinas. Es mayor cuanto más cerca están y mejor alineadas.
+
+**Ejemplo.** Con $M = 5\ \text{mH}$, si la corriente de la primera baja $2\ \text{A}$ en $4\ \text{ms}$, en la segunda aparecen $5\ \text{mH} \cdot \dfrac{2\ \text{A}}{4\ \text{ms}} = 2{,}5\ \text{V}$.
+
+</Explica>
+
+<Explica concepto="transformador">
+
+Un **transformador** son dos bobinas enrolladas en el mismo núcleo de hierro. El hierro guía el campo, y las dos tienen **el mismo flujo** en cada vuelta. Si cambia, cada vuelta da la misma tensión, y gana la bobina que tiene más:
+
+$$
+\frac{V_1}{V_2} = \frac{N_1}{N_2}
+$$
+
+La bobina que se conecta a la fuente es el **primario**; la otra, el **secundario**.
+
+<Diagrama nombre="tema-13/transformador" />
+
+Solo funciona si el flujo **cambia**. Con una pila, el secundario da tensión un instante, al conectarla y al desconectarla, y nada más.
+
+**Ejemplo.** De $230\ \text{V}$ a $11{,}5\ \text{V}$ hace falta $\dfrac{N_1}{N_2} = \dfrac{230\ \text{V}}{11{,}5\ \text{V}} = 20$: por ejemplo, $1000$ vueltas y $50$.
+
+</Explica>
+
+El enchufe da una tensión alterna, y $230\ \text{V}$ es una forma de resumirla en un número (tema 17). La relación entre $V_1$ y $V_2$ vale si las dos se miden igual.
+
+<Explica concepto="corrientes-de-un-transformador">
+
+Un transformador no crea energía. En uno **ideal**, sin pérdidas, la potencia que entra es la que sale, $V_1\,I_1 = V_2\,I_2$, y las corrientes van **al revés** que las tensiones:
+
+$$
+\frac{I_1}{I_2} = \frac{N_2}{N_1}
+$$
+
+**Ejemplo.** El de antes, con $2\ \text{A}$ en el secundario: del enchufe salen $I_1 = 2\ \text{A} \cdot \dfrac{50}{1000} = 0{,}1\ \text{A}$. A cada lado hay $230\ \text{V} \cdot 0{,}1\ \text{A} = 11{,}5\ \text{V} \cdot 2\ \text{A} = 23\ \text{W}$.
+
+Los reales pierden algo: el hilo se calienta por el [[efecto-joule|efecto Joule]] y el hierro, por las [[corrientes-de-foucault|corrientes de Foucault]] y la histéresis.
+
+</Explica>
+
+Por esto la electricidad viaja en **alta tensión**. Para llevar $10\ \text{kW}$ por una línea de $1\ \Omega $:
+
+| Tensión | Corriente | Se pierde en la línea |
+|---|---|---|
+| $230\ \text{V}$ | $43{,}5\ \text{A}$ | $1{,}89\ \text{kW}$ |
+| $23\ \text{kV}$ | $0{,}435\ \text{A}$ | $0{,}189\ \text{W}$ |
+
+Cien veces más tensión son cien veces menos corriente y **diez mil** veces menos pérdidas. Un transformador la sube a la salida de la central y otros la bajan antes de llegar a casa.
+
+## Materiales magnéticos
+
+<Explica concepto="materiales-magneticos">
+
+Un material dentro de una bobina cambia el campo. Lo multiplica por su **permeabilidad relativa** $μ_r$:
+
+$$
+B = μ_r\,μ_0\,\frac{N}{l}\,I
+$$
+
+| Tipo | $μ_r$ | Ejemplos | Qué hace cerca de un imán |
+|---|---|---|---|
+| **diamagnético** | un poco menos de $1$ | agua, cobre | lo repele, muy poco |
+| **paramagnético** | un poco más de $1$ | aluminio, oxígeno | lo atrae, muy poco |
+| **ferromagnético** | cientos o miles | hierro, níquel, ferrita | lo atrae mucho |
+
+Cada electrón es un imán diminuto. En casi todos los materiales apuntan sin orden y se anulan. En el hierro, los vecinos se alinean solos y forman zonas, los **dominios**. Un campo exterior hace crecer los dominios que van con él, y el hierro lo refuerza muchísimo.
+
+La inductancia también se multiplica por $μ_r$. Para aprovecharlo entero, el núcleo tiene que ser cerrado, como en un transformador; si las líneas salen al aire, se gana mucho menos.
+
+**Ejemplo.** Un toroide de $1\ \text{mH}$ sin núcleo, con uno de ferrita de $μ_r = 2000$, pasa a $2\ \text{H}$.
+
+</Explica>
+
+<Explica concepto="histeresis">
+
+Cuando ya están alineados todos los dominios, no se puede reforzar más: el hierro se **satura**, alrededor de $2\ \text{T}$. Y al quitar la corriente no se desordenan del todo. El campo depende de lo que ha pasado **antes**: es la **histéresis**.
+
+<Grafica
+	descripcion="Ciclo de histéresis: el campo de un núcleo de hierro según la corriente. Al bajar la corriente a cero queda un campo de 0,9 teslas, y hace falta una corriente de menos 0,8 amperios para anularlo"
+	x={[-3, 3]} y={[-1.6, 1.6]} paso={[1, 0.5]} alto={260}
+	ejes={['I (A)', 'B (T)']}
+	curvas={[
+		{ f: '1.2*tanh(1.2*(x+0.8))', desde: -3, hasta: 3 },
+		{ f: '1.2*tanh(1.2*(x-0.8))', desde: -3, hasta: 3 },
+	]}
+	puntos={[{ x: 0, y: 0.893, etiqueta: 'R', lado: 'no' }, { x: -0.8, y: 0, etiqueta: 'C', lado: 'no' }]}
+/>
+
+Al subir la corriente se va por la curva de la derecha; al bajarla, por la de la izquierda.
+
+- En el punto $R$ ya no hay corriente, pero queda un **campo remanente**, aquí de $0{,}9\ \text{T}$. Así se hace un imán.
+- En el punto $C$, una corriente contraria lo ha borrado; aquí, de $0{,}8\ \text{A}$.
+
+El área de dentro es la energía que se pierde en calor en cada ciclo. De ahí salen dos tipos de material:
+
+- **blandos**, con un ciclo estrecho: para transformadores, que lo recorren sin parar;
+- **duros**, con un ciclo ancho: para imanes, y para guardar datos. Un disco duro magnético guarda cada bit en una zona imantada en un sentido o en el contrario.
+
+</Explica>
+
+## El móvil: un cargador pequeño
+
+¿Cuántas vueltas necesita el primario? Lo dice la ley de Faraday. Mientras el campo sube de cero a su máximo, en un cuarto de ciclo, la tensión media es $V = N\,A\,\dfrac{B}{Δt}$. Para unos $200\ \text{V}$ de media:
+
+| | Cargador antiguo | Cargador actual |
+|---|---|---|
+| Repeticiones por segundo | $50$ | $100000$ |
+| Un cuarto de ciclo | $5\ \text{ms}$ | $2{,}5\ \mu \text{s}$ |
+| Núcleo | hierro, $5\ \text{cm}^2$, $1\ \text{T}$ | ferrita, $0{,}5\ \text{cm}^2$, $0{,}2\ \text{T}$ |
+| Vueltas | $\dfrac{200\ \text{V} \cdot 5\ \text{ms}}{5\ \text{cm}^2 \cdot 1\ \text{T}} = 2000$ | $\dfrac{200\ \text{V} \cdot 2{,}5\ \mu \text{s}}{0{,}5\ \text{cm}^2 \cdot 0{,}2\ \text{T}} = 50$ |
+
+El truco es ir **más deprisa**. Un cargador actual convierte la tensión del enchufe en continua con unos diodos (tema 23), y un transistor (tema 24) la corta y la conecta unas cien mil veces por segundo. Como el flujo cambia mucho más rápido, sobran casi todo el hierro y casi todo el cobre. Con $50$ vueltas en el primario, $2$ en el secundario dan $200\ \text{V} \cdot \dfrac{2}{50} = 8\ \text{V}$.
+
+El núcleo es de **ferrita**, un material cerámico que apenas conduce: a esa velocidad, en el hierro habría demasiadas corrientes de Foucault.
+
+(Los números son inventados, pero de ese tamaño, y un cargador real lleva más piezas).
+
+## Para practicar
+
+- ¿Qué tensión hay en una bobina ideal por la que pasan $5\ \text{A}$ constantes?
+- Si doblas las vueltas de un solenoide sin alargarlo, ¿qué pasa con su inductancia?
+- ¿Por qué no se puede bajar la tensión de una batería con un transformador?
+- ¿Qué material elegirías para un imán de nevera, uno blando o uno duro?

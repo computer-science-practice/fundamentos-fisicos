@@ -1,0 +1,11 @@
+nombre: { es: "Autoinducción", en: "Self-induction" }
+tipo: ley
+definicion:
+  es: "Una bobina crea en sí misma una tensión que se opone al cambio de su corriente. La constante es la inductancia, en henrios."
+  en: "A coil creates in itself a voltage that opposes the change in its current. The constant is the inductance, in henries."
+formula: "$V_L = L\\,\\dfrac{dI}{dt}$"
+alias: { es: ["inductancia", "henrio", "bobina", "inductor"], en: ["inductance", "henry", "coil", "inductor"] }
+relacionados: [ley-de-faraday, ley-de-lenz, energia-de-una-bobina, inductancia-de-un-solenoide]
+errores:
+  - es: "Creer que una corriente grande y constante da tensión en la bobina."
+    en: "Believing that a large constant current gives a voltage across the coil."

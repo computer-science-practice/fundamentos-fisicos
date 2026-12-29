@@ -1,0 +1,10 @@
+nombre: { es: "Inductancia de un solenoide", en: "Inductance of a solenoid" }
+tipo: ley
+definicion:
+  es: "Depende solo de la forma, y crece con el cuadrado de las vueltas."
+  en: "It only depends on the shape, and grows with the square of the turns."
+formula: "$L = \\dfrac{μ_0\\,N^2\\,A}{l}$"
+relacionados: [autoinduccion, campo-de-un-solenoide, materiales-magneticos]
+errores:
+  - es: "Olvidar que las vueltas van al cuadrado."
+    en: "Forgetting that the turns are squared."

@@ -1,0 +1,203 @@
+---
+title: 'Topic 13. Inductors, transformers and magnetic materials'
+description: 'Self-induction, inductance of a solenoid, energy of a coil, mutual inductance, transformers, magnetic materials and hysteresis.'
+sidebar:
+  label: '13. Inductors, transformers and magnetic materials'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The socket gives $230\ \text{V}$ and the phone charges at a few volts. The charger makes that change wasting almost nothing, and fits in the palm of your hand. How does it lower the voltage, and why did chargers thirty years ago weigh half a kilo?
+
+It all comes from Faraday's law, applied to a coil and its **own** field.
+
+## A coil resists changes
+
+<Explica concepto="autoinduccion">
+
+The current in a coil creates a field that goes through its own turns. If the current changes, that flux changes, and the coil induces a voltage **in itself**: this is **self-induction**.
+
+The total flux is proportional to the current. The constant is the **inductance** $L$, measured in **henries** (H):
+
+$$
+L = \frac{N\,Φ}{I} \qquad V_L = L\,\frac{dI}{dt}
+$$
+
+$V_L$ is the voltage between the ends of the coil, with the + where the current goes in. By Lenz's law, it always goes **against the change** in the current:
+
+- if the current rises, the coil holds it back, like a resistor;
+- if it falls, the coil pushes it, like a battery;
+- if it does not change, $V_L = 0$: a coil with a **constant** current is just a wire.
+
+**Example.** A coil of $20 mH$ in which the current rises from $0$ to $3 A$ in $10 ms$, at a steady rate: $V_L = 20 mH · \dfrac{3 A}{10 ms} = 6 V$.
+
+</Explica>
+
+The current in a coil **cannot jump**: a jump would need an infinite voltage. That is why, when a circuit with a coil is suddenly opened, a spark jumps in the switch. With $20 mH$ and $3 A$ cut off in $10 µs$, $6000 V$ appear.
+
+<Explica concepto="inductancia-de-un-solenoide">
+
+For a long solenoid with $N$ turns, length $l$ and cross-section $A$, the field is $μ_0\,\dfrac{N}{l}\,I$, and from there
+
+$$
+L = \frac{μ_0\,N^2\,A}{l}
+$$
+
+The turns are **squared**: with twice the turns there is twice the field, and twice as many turns feel it. It only depends on the shape, not on the current.
+
+**Example.** $500$ turns, $10\ \text{cm}$ long and $4\ \text{cm}^2$: $L = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 500^2 \cdot 4\ \text{cm}^2}{10\ \text{cm}} = 1{,}26\ \text{mH}$.
+
+</Explica>
+
+Two coils far from each other combine like resistors: in series, $L_1 + L_2$; in parallel, $\dfrac{L_1\,L_2}{L_1 + L_2}$.
+
+<Explica concepto="energia-de-una-bobina">
+
+For the current to rise that voltage has to be overcome, and the work it takes is stored in the magnetic field:
+
+$$
+U = \frac{1}{2}\,L\,I^2
+$$
+
+It looks like that of a [[energia-de-un-condensador|capacitor]], $\dfrac{1}{2}\,C\,V^2$. The capacitor stores energy with the **voltage**, in an electric field; the coil, with the **current**, in a magnetic one. When the current falls, it gives it back.
+
+**Example.** $20 mH$ with $3 A$: $U = \dfrac{1}{2} · 20 mH · (3 A)^2 = 90 mJ$.
+
+</Explica>
+
+## Two coils
+
+<Explica concepto="inductancia-mutua">
+
+If the field of one coil goes through **another**, when the current in the first changes a voltage appears in the second. It is measured by the **mutual inductance** $M$, also in henries:
+
+$$
+M = \frac{N_2\,Φ_2}{I_1} \qquad |ε_2| = M\,\frac{|ΔI_1|}{Δt}
+$$
+
+$Φ_2$ is the flux that reaches each turn of the second. $M$ comes out the same if the two coils swap roles. It is larger the closer they are and the better aligned.
+
+**Example.** With $M = 5\ \text{mH}$, if the current in the first falls by $2\ \text{A}$ in $4\ \text{ms}$, $5\ \text{mH} \cdot \dfrac{2\ \text{A}}{4\ \text{ms}} = 2{,}5\ \text{V}$ appear in the second.
+
+</Explica>
+
+<Explica concepto="transformador">
+
+A **transformer** is two coils wound on the same iron core. The iron guides the field, and both have **the same flux** in each turn. If it changes, each turn gives the same voltage, and the coil with more turns wins:
+
+$$
+\frac{V_1}{V_2} = \frac{N_1}{N_2}
+$$
+
+The coil connected to the source is the **primary**; the other one, the **secondary**.
+
+<Diagrama nombre="tema-13/transformador" />
+
+It only works if the flux **changes**. With a battery, the secondary gives a voltage for an instant, when it is connected and when it is disconnected, and nothing else.
+
+**Example.** To go from $230 V$ to $11,5 V$, $\dfrac{N_1}{N_2} = \dfrac{230 V}{11,5 V} = 20$ is needed: for example, $1000$ turns and $50$.
+
+</Explica>
+
+The socket gives an alternating voltage, and $230 V$ is a way of summing it up in one number (topic 17). The relation between $V_1$ and $V_2$ holds if both are measured in the same way.
+
+<Explica concepto="corrientes-de-un-transformador">
+
+A transformer does not create energy. In an **ideal** one, with no losses, the power going in is the power coming out, $V_1\,I_1 = V_2\,I_2$, and the currents go **the opposite way** to the voltages:
+
+$$
+\frac{I_1}{I_2} = \frac{N_2}{N_1}
+$$
+
+**Example.** The one above, with $2\ \text{A}$ in the secondary: the socket supplies $I_1 = 2\ \text{A} \cdot \dfrac{50}{1000} = 0{,}1\ \text{A}$. On each side there are $230\ \text{V} \cdot 0{,}1\ \text{A} = 11{,}5\ \text{V} \cdot 2\ \text{A} = 23\ \text{W}$.
+
+Real ones lose something: the wire heats up by the [[efecto-joule|Joule effect]] and the iron, by [[corrientes-de-foucault|eddy currents]] and hysteresis.
+
+</Explica>
+
+This is why electricity travels at **high voltage**. To carry $10\ \text{kW}$ along a line of $1\ \Omega $:
+
+| Voltage | Current | Lost in the line |
+|---|---|---|
+| $230\ \text{V}$ | $43{,}5\ \text{A}$ | $1{,}89\ \text{kW}$ |
+| $23\ \text{kV}$ | $0{,}435\ \text{A}$ | $0{,}189\ \text{W}$ |
+
+A hundred times more voltage means a hundred times less current and **ten thousand** times less loss. One transformer raises it as it leaves the power station and others lower it before it reaches home.
+
+## Magnetic materials
+
+<Explica concepto="materiales-magneticos">
+
+A material inside a coil changes the field. It multiplies it by its **relative permeability** $μ_r$:
+
+$$
+B = μ_r\,μ_0\,\frac{N}{l}\,I
+$$
+
+| Type | $μ_r$ | Examples | What it does near a magnet |
+|---|---|---|---|
+| **diamagnetic** | slightly less than $1$ | water, copper | is repelled, very little |
+| **paramagnetic** | slightly more than $1$ | aluminium, oxygen | is attracted, very little |
+| **ferromagnetic** | hundreds or thousands | iron, nickel, ferrite | is strongly attracted |
+
+Each electron is a tiny magnet. In almost all materials they point in no order and cancel out. In iron, neighbours line up on their own and form regions, the **domains**. An outside field makes the domains that point along it grow, and the iron reinforces it enormously.
+
+The inductance is also multiplied by $μ_r$. To get the full benefit, the core must be closed, as in a transformer; if the lines go out into the air, much less is gained.
+
+**Example.** A toroid of $1 mH$ with no core becomes $2 H$ with a ferrite one of $μ_r = 2000$.
+
+</Explica>
+
+<Explica concepto="histeresis">
+
+Once all the domains are aligned, there is nothing left to reinforce: the iron **saturates**, at around $2 T$. And when the current is removed they do not become fully disordered. The field depends on what happened **before**: this is **hysteresis**.
+
+<Grafica
+	descripcion="Hysteresis loop: the field of an iron core against the current. When the current falls to zero a field of 0.9 teslas is left, and a current of minus 0.8 amperes is needed to cancel it"
+	x={[-3, 3]} y={[-1.6, 1.6]} paso={[1, 0.5]} alto={260}
+	ejes={['I (A)', 'B (T)']}
+	curvas={[
+		{ f: '1.2*tanh(1.2*(x+0.8))', desde: -3, hasta: 3 },
+		{ f: '1.2*tanh(1.2*(x-0.8))', desde: -3, hasta: 3 },
+	]}
+	puntos={[{ x: 0, y: 0.893, etiqueta: 'R', lado: 'no' }, { x: -0.8, y: 0, etiqueta: 'C', lado: 'no' }]}
+/>
+
+As the current rises, the right-hand curve is followed; as it falls, the left-hand one.
+
+- At point $R$ there is no current left, but a **remanent field** remains, here of $0,9 T$. This is how a magnet is made.
+- At point $C$, an opposite current has erased it; here, of $0,8 A$.
+
+The area inside is the energy lost as heat in each cycle. Two kinds of material come from this:
+
+- **soft**, with a narrow loop: for transformers, which go round it all the time;
+- **hard**, with a wide loop: for magnets, and for storing data. A magnetic hard disk stores each bit in a region magnetised one way or the other.
+
+</Explica>
+
+## The phone: a small charger
+
+How many turns does the primary need? Faraday's law tells us. While the field rises from zero to its maximum, in a quarter of a cycle, the average voltage is $V = N\,A\,\dfrac{B}{Δt}$. For about $200 V$ on average:
+
+| | Old charger | Modern charger |
+|---|---|---|
+| Repetitions per second | $50$ | $100000$ |
+| A quarter of a cycle | $5 ms$ | $2,5 µs$ |
+| Core | iron, $5 cm^2$, $1 T$ | ferrite, $0,5 cm^2$, $0,2 T$ |
+| Turns | $\dfrac{200 V · 5 ms}{5 cm^2 · 1 T} = 2000$ | $\dfrac{200 V · 2,5 µs}{0,5 cm^2 · 0,2 T} = 50$ |
+
+The trick is to go **faster**. A modern charger turns the voltage of the socket into direct voltage with some diodes (topic 23), and a transistor (topic 24) cuts and connects it about a hundred thousand times a second. As the flux changes much faster, almost all the iron and almost all the copper can go. With $50$ turns in the primary, $2$ in the secondary give $200 V · \dfrac{2}{50} = 8 V$.
+
+The core is made of **ferrite**, a ceramic material that hardly conducts: at that speed, iron would have too many eddy currents.
+
+(The numbers are made up, but of that size, and a real charger has more parts.)
+
+## Practice
+
+- What is the voltage across an ideal coil carrying a constant $5 A$?
+- If you double the turns of a solenoid without making it longer, what happens to its inductance?
+- Why can't a transformer lower the voltage of a battery?
+- Which material would you choose for a fridge magnet, a soft one or a hard one?

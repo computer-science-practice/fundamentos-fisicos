@@ -1,0 +1,7 @@
+nombre: { es: "Histéresis", en: "Hysteresis" }
+tipo: definicion
+definicion:
+  es: "El campo de un material ferromagnético depende también de los campos anteriores: guarda parte al quitar la corriente."
+  en: "The field of a ferromagnetic material also depends on earlier fields: it keeps part of it when the current is removed."
+alias: { es: ["campo remanente", "saturación", "material blando", "material duro", "disco duro"], en: ["remanent field", "saturation", "soft material", "hard material", "hard disk"] }
+relacionados: [materiales-magneticos, transformador]

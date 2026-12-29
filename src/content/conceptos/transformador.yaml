@@ -1,0 +1,11 @@
+nombre: { es: "Transformador", en: "Transformer" }
+tipo: definicion
+definicion:
+  es: "Dos bobinas en el mismo núcleo que cambian una tensión alterna por otra, según sus vueltas."
+  en: "Two coils on the same core that change one alternating voltage into another, according to their turns."
+formula: "$\\dfrac{V_1}{V_2} = \\dfrac{N_1}{N_2}$"
+alias: { es: ["primario", "secundario", "relación de transformación"], en: ["primary", "secondary", "turns ratio"] }
+relacionados: [corrientes-de-un-transformador, inductancia-mutua, ley-de-faraday]
+errores:
+  - es: "Conectarlo a una tensión continua."
+    en: "Connecting it to a direct voltage."

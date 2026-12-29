@@ -1,0 +1,8 @@
+nombre: { es: "Inductancia mutua", en: "Mutual inductance" }
+tipo: definicion
+definicion:
+  es: "Cuánta tensión aparece en una bobina cuando cambia la corriente de otra."
+  en: "How much voltage appears in a coil when the current in another one changes."
+formula: "$|ε_2| = M\\,\\dfrac{|ΔI_1|}{Δt}$"
+alias: { es: ["bobinas acopladas"], en: ["coupled coils"] }
+relacionados: [autoinduccion, ley-de-faraday, transformador]
