@@ -1,0 +1,84 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- energia-de-una-bobina
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: El circuito lleva mucho rato conectado. ¿Qué corriente pasa por la bobina, cuál por $R_2$ y cuánta
+    energía guarda la bobina?
+  en: The circuit has been connected for a long time. What current goes through the coil, what through
+    $R_2$, and how much energy does the coil store?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 6 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 200 mH
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: bobina
+    en: coil
+  respuesta: 3 A
+- nombre:
+    es: $R_2$
+    en: $R_2$
+  respuesta: 0 A
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 900 mJ
+pistas:
+- es: Con todo en calma, la bobina es un cable.
+  en: Once everything has settled, the coil is a wire.
+- es: Ese cable está en paralelo con $R_2$. ¿Por dónde va la corriente?
+  en: That wire is in parallel with $R_2$. Which way does the current go?
+explicacion:
+  es: 'La bobina cortocircuita a $R_2$: por $R_2$ no pasa nada, e $I = \dfrac{12\ \text{V}}{4\ \Omega
+    } = 3\ \text{A}$. $U = \dfrac{1}{2} \cdot 200\ \text{mH} \cdot (3\ \text{A})^2 = 900\ \text{mJ}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).'
+  en: 'The coil short-circuits $R_2$: nothing goes through $R_2$, and $I = \dfrac{12\ \text{V}}{4\ \Omega
+    } = 3\ \text{A}$. $U = \dfrac{1}{2} \cdot 200\ \text{mH} \cdot (3\ \text{A})^2 = 900\ \text{mJ}$ ([[energia-de-una-bobina|energy
+    of a coil]]).'

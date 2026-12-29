@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- inductancia-mutua
+- campo-de-un-solenoide
+enunciado:
+  es: Alrededor de un solenoide de $1000$ vueltas por metro y $6\ \text{cm}^2$ hay otra bobina de $200$
+    vueltas. ¿Cuál es su inductancia mutua? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: Around a solenoid of $1000$ turns per metre and $6\ \text{cm}^2$ there is another coil of $200$
+    turns. What is their mutual inductance? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 151 µH
+etiqueta:
+  es: $M =$
+  en: $M =$
+tolerancia: 0.02
+pistas:
+- es: ¿Qué flujo crea $1\ \text{A}$ en cada vuelta de la otra bobina?
+  en: What flux does $1\ \text{A}$ create in each turn of the other coil?
+- es: $M = \dfrac{N_2\,Φ_2}{I_1}$, con $Φ_2 = μ_0\,\dfrac{N_1}{l}\,I_1\,A$.
+  en: $M = \dfrac{N_2\,Φ_2}{I_1}$, with $Φ_2 = μ_0\,\dfrac{N_1}{l}\,I_1\,A$.
+explicacion:
+  es: $M = 200 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000\ \text{m}^{-1} \cdot
+    6\ \text{cm}^2 = 151\ \mu \text{H}$ ([[inductancia-mutua|inductancia mutua]]).
+  en: $M = 200 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000\ \text{m}^{-1} \cdot
+    6\ \text{cm}^2 = 151\ \mu \text{H}$ ([[inductancia-mutua|mutual inductance]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Una bobina de $10\ \text{mH}$ y $4\ \Omega $ lleva mucho rato conectada a $12\ \text{V}$. Se corta
+    la corriente en $5\ \mu \text{s}$. ¿Qué tensión media aparece por la inductancia, sin contar el signo?
+  en: A coil of $10\ \text{mH}$ and $4\ \Omega $ has been connected to $12\ \text{V}$ for a long time.
+    The current is cut off in $5\ \mu \text{s}$. What average voltage appears because of the inductance,
+    leaving out the sign?
+respuesta: 6 kV
+pistas:
+- es: 'Primero, la corriente que llevaba: la bobina ya era un cable de $4\ \Omega $.'
+  en: 'First, the current it was carrying: the coil was already a wire of $4\ \Omega $.'
+- es: $|V_L| = L\,\dfrac{|ΔI|}{Δt}$.
+  en: $|V_L| = L\,\dfrac{|ΔI|}{Δt}$.
+explicacion:
+  es: 'Llevaba $\dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$. $|V_L| = 10\ \text{mH} \cdot \dfrac{3\
+    \text{A}}{5\ \mu \text{s}} = 6\ \text{kV}$, mucho más que la fuente: salta una chispa ([[autoinduccion|autoinducción]]).'
+  en: 'It carried $\dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$. $|V_L| = 10\ \text{mH} \cdot \dfrac{3\
+    \text{A}}{5\ \mu \text{s}} = 6\ \text{kV}$, far more than the source: a spark jumps ([[autoinduccion|self-induction]]).'

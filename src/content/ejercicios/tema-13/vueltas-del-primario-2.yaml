@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformador
+- ley-de-faraday
+enunciado:
+  es: El campo de un núcleo de $0{,}4\ \text{cm}^2$ sube de cero a $0{,}2\ \text{T}$ en un cuarto de ciclo,
+    $60000$ veces por segundo se repite el ciclo entero, y en ese cuarto la tensión media del primario
+    es de $160\ \text{V}$. ¿Cuántas vueltas tiene el primario? (Redondea hacia arriba).
+  en: The field in a core of $0{,}4\ \text{cm}^2$ rises from zero to $0{,}2\ \text{T}$ in a quarter of
+    a cycle, the whole cycle repeats $60000$ times a second, and in that quarter the average voltage of
+    the primary is $160\ \text{V}$. How many turns does the primary have? (Round up.)
+respuesta:
+  valor: '84'
+pistas:
+- es: Un cuarto de ciclo dura $\dfrac{1}{4\,f}$.
+  en: A quarter of a cycle lasts $\dfrac{1}{4\,f}$.
+- es: 'Faraday: $V = N\,\dfrac{B\,A}{Δt}$.'
+  en: 'Faraday: $V = N\,\dfrac{B\,A}{Δt}$.'
+explicacion:
+  es: $Δt = \dfrac{1}{4 \cdot 60000\ \text{Hz}} = 4{,}167\ \mu \text{s}$. $N = \dfrac{V\,Δt}{B\,A} = \dfrac{160\
+    \text{V} \cdot 4{,}167\ \mu \text{s}}{0{,}2\ \text{T} \cdot 0{,}4\ \text{cm}^2} = 83{,}33$, así que
+    $84$ ([[transformador|transformador]]).
+  en: $Δt = \dfrac{1}{4 \cdot 60000\ \text{Hz}} = 4{,}167\ \mu \text{s}$. $N = \dfrac{V\,Δt}{B\,A} = \dfrac{160\
+    \text{V} \cdot 4{,}167\ \mu \text{s}}{0{,}2\ \text{T} \cdot 0{,}4\ \text{cm}^2} = 83{,}33$, so $84$
+    ([[transformador|transformer]]).

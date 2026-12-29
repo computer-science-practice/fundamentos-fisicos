@@ -1,0 +1,70 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Esta es la corriente de una bobina de $20\ \text{mH}$. ¿Qué tensión $V_L$ hay en cada tramo, **con
+    su signo**?
+  en: This is the current in a coil of $20\ \text{mH}$. What is the voltage $V_L$ on each stretch, **with
+    its sign**?
+figura:
+  grafica:
+    descripcion: 'Corriente según el tiempo: de 0 a 3 amperios entre 0 y 2 milisegundos, de 3 a 3 entre
+      2 y 6, y de 3 a 0 entre 6 y 7.|Current against time: from 0 to 3 amperes between 0 and 2 milliseconds,
+      from 3 to 3 between 2 and 6, and from 3 to 0 between 6 and 7.'
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 7
+    paso:
+    - 1
+    - 1
+    ejes:
+    - t (ms)
+    - I (A)
+    segmentos:
+    - desde:
+      - 0
+      - 0
+      hasta:
+      - 2
+      - 3
+    - desde:
+      - 2
+      - 3
+      hasta:
+      - 6
+      - 3
+    - desde:
+      - 6
+      - 3
+      hasta:
+      - 7
+      - 0
+casillas:
+- nombre:
+    es: de $0\ \text{ms}$ a $2\ \text{ms}$
+    en: from $0\ \text{ms}$ to $2\ \text{ms}$
+  respuesta: 30 V
+- nombre:
+    es: de $2\ \text{ms}$ a $6\ \text{ms}$
+    en: from $2\ \text{ms}$ to $6\ \text{ms}$
+  respuesta: 0 V
+- nombre:
+    es: de $6\ \text{ms}$ a $7\ \text{ms}$
+    en: from $6\ \text{ms}$ to $7\ \text{ms}$
+  respuesta: -60 V
+pistas:
+- es: $V_L$ es $L$ por la pendiente de la corriente.
+  en: $V_L$ is $L$ times the slope of the current.
+- es: Si la corriente no cambia, cero; si baja, negativa.
+  en: If the current does not change, zero; if it falls, negative.
+explicacion:
+  es: '$V_L = L\,\dfrac{ΔI}{Δt}$: $20\ \text{mH} \cdot \dfrac{3\ \text{A}}{2\ \text{ms}} = 30\ \text{V}$,
+    $20\ \text{mH} \cdot \dfrac{0\ \text{A}}{4\ \text{ms}} = 0\ \text{V}$ y $20\ \text{mH} \cdot \dfrac{-3\
+    \text{A}}{1\ \text{ms}} = -60\ \text{V}$ ([[autoinduccion|autoinducción]]).'
+  en: '$V_L = L\,\dfrac{ΔI}{Δt}$: $20\ \text{mH} \cdot \dfrac{3\ \text{A}}{2\ \text{ms}} = 30\ \text{V}$,
+    $20\ \text{mH} \cdot \dfrac{0\ \text{A}}{4\ \text{ms}} = 0\ \text{V}$ and $20\ \text{mH} \cdot \dfrac{-3\
+    \text{A}}{1\ \text{ms}} = -60\ \text{V}$ ([[autoinduccion|self-induction]]).'

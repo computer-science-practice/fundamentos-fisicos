@@ -1,0 +1,65 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- transformador
+enunciado:
+  es: El primario de un transformador ideal tiene $2000$ vueltas y está a $400\ \text{V}$; el secundario
+    tiene $75$. ¿Qué tensión da el secundario?
+  en: The primary of an ideal transformer has $2000$ turns and is at $400\ \text{V}$; the secondary has
+    $75$. What voltage does the secondary give?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 400 V
+    - tipo: transformador
+      en:
+      - 2
+      - 0
+      vueltas:
+      - '2000'
+      - '75'
+    - tipo: resistencia
+      de:
+      - 5
+      - 0
+      a:
+      - 5
+      - 2
+      nombre: R
+      tension: V_2
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 2
+        - 2
+    - - - 3
+        - 0
+      - - 5
+        - 0
+    - - - 3
+        - 2
+      - - 5
+        - 2
+respuesta: 15 V
+etiqueta:
+  es: $V_2 =$
+  en: $V_2 =$
+pistas:
+- es: Cada vuelta da la misma tensión en las dos bobinas.
+  en: Each turn gives the same voltage in both coils.
+explicacion:
+  es: $V_2 = V_1\,\dfrac{N_2}{N_1} = 400\ \text{V} \cdot \dfrac{75}{2000} = 15\ \text{V}$ ([[transformador|transformador]]).
+  en: $V_2 = V_1\,\dfrac{N_2}{N_1} = 400\ \text{V} \cdot \dfrac{75}{2000} = 15\ \text{V}$ ([[transformador|transformer]]).

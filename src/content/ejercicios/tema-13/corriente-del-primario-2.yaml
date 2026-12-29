@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: Un transformador ideal pasa de $230\ \text{V}$ a $1150\ \text{V}$. Si el secundario da $0{,}4\ \text{A}$,
+    ¿qué corriente entra en el primario?
+  en: An ideal transformer goes from $230\ \text{V}$ to $1150\ \text{V}$. If the secondary supplies $0{,}4\
+    \text{A}$, what current goes into the primary?
+respuesta: 2 A
+etiqueta:
+  es: $I_1 =$
+  en: $I_1 =$
+pistas:
+- es: La potencia que entra es la que sale.
+  en: The power going in is the power coming out.
+explicacion:
+  es: $I_1 = \dfrac{V_2\,I_2}{V_1} = \dfrac{1150\ \text{V} \cdot 0{,}4\ \text{A}}{230\ \text{V}} = 2\
+    \text{A}$ ([[corrientes-de-un-transformador|corrientes de un transformador]]).
+  en: $I_1 = \dfrac{V_2\,I_2}{V_1} = \dfrac{1150\ \text{V} \cdot 0{,}4\ \text{A}}{230\ \text{V}} = 2\
+    \text{A}$ ([[corrientes-de-un-transformador|currents of a transformer]]).

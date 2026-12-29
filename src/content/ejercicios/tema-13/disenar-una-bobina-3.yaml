@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inductancia-de-un-solenoide
+- materiales-magneticos
+enunciado:
+  es: Quieres una bobina de $500\ \text{mH}$ con forma de tubo de $3\ \text{cm}$ de diámetro y $20\ \text{cm}$
+    de largo, que gracias a un núcleo se comporta como si todo tuviera $μ_r = 800$. ¿Cuántas vueltas hacen
+    falta? (Redondea al número entero más próximo; $μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: You want a coil of $500\ \text{mH}$ shaped like a tube $3\ \text{cm}$ across and $20\ \text{cm}$
+    long, which thanks to a core behaves as if everything had $μ_r = 800$. How many turns are needed?
+    (Round to the nearest whole number; $μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta:
+  valor: '375'
+pistas:
+- es: 'Halla la sección: $\pi\,r^2$, con el radio, no el diámetro.'
+  en: 'Find the cross-section: $\pi\,r^2$, with the radius, not the diameter.'
+- es: 'Despeja: $N = \sqrt{\dfrac{L\,l}{μ_r\,μ_0\,A}}$.'
+  en: 'Solve: $N = \sqrt{\dfrac{L\,l}{μ_r\,μ_0\,A}}$.'
+explicacion:
+  es: $A = \pi \cdot (1{,}5\ \text{cm})^2 = 7{,}07\ \text{cm}^2$, y $N = \sqrt{\dfrac{500\ \text{mH} \cdot
+    20\ \text{cm}}{800 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 7{,}07\ \text{cm}^2}}
+    \approx 375$ ([[inductancia-de-un-solenoide|inductancia de un solenoide]]).
+  en: $A = \pi \cdot (1{,}5\ \text{cm})^2 = 7{,}07\ \text{cm}^2$, and $N = \sqrt{\dfrac{500\ \text{mH}
+    \cdot 20\ \text{cm}}{800 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 7{,}07\ \text{cm}^2}}
+    \approx 375$ ([[inductancia-de-un-solenoide|inductance of a solenoid]]).

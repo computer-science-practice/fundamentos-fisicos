@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- histeresis
+- materiales-magneticos
+enunciado:
+  es: Una bobina con núcleo de hierro da $1\ \text{T}$ con $2\ \text{A}$. ¿Qué campo da con $20\ \text{A}$?
+  en: A coil with an iron core gives $1\ \text{T}$ with $2\ \text{A}$. What field does it give with $20\
+    \text{A}$?
+opciones:
+- texto:
+    es: 'Unos $2\ \text{T}$: el hierro se satura'
+    en: 'About $2\ \text{T}$: the iron saturates'
+  correcta: true
+  porque:
+    es: Ya no quedan dominios por alinear.
+    en: There are no domains left to align.
+- texto:
+    es: $0\ \text{T}$, porque el hierro se desimanta
+    en: $0\ \text{T}$, as the iron loses its magnetism
+  porque:
+    es: No, si la corriente va igual.
+    en: Not if the current goes the same way.
+- texto:
+    es: $10\ \text{T}$, por ser diez veces más corriente
+    en: $10\ \text{T}$, being ten times more current
+  porque:
+    es: Solo si no se saturara.
+    en: Only if it did not saturate.
+- texto:
+    es: $1\ \text{T}$, porque el campo no depende de la corriente
+    en: $1\ \text{T}$, as the field does not depend on the current
+  porque:
+    es: Hasta saturarse, sube.
+    en: Until it saturates, it rises.
+pistas:
+- es: ¿Hasta cuándo puede reforzar el hierro?
+  en: How far can the iron reinforce the field?
+- es: El hierro se satura alrededor de $2\ \text{T}$.
+  en: Iron saturates at around $2\ \text{T}$.
+explicacion:
+  es: Alineados todos los dominios, más corriente apenas añade campo ([[histeresis|histéresis]]).
+  en: Once all the domains are aligned, more current hardly adds any field ([[histeresis|hysteresis]]).

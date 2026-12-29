@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- materiales-magneticos
+enunciado:
+  es: Calientas un imán hasta ponerlo al rojo y deja de atraer. ¿Qué ha pasado?
+  en: You heat a magnet until it is red-hot and it stops attracting. What has happened?
+opciones:
+- texto:
+    es: El calor ha desordenado sus dominios
+    en: Heat has disordered its domains
+  correcta: true
+  porque:
+    es: La agitación vence a la alineación.
+    en: The shaking beats the alignment.
+- texto:
+    es: El hierro se ha convertido en cobre
+    en: The iron has turned into copper
+  porque:
+    es: El material es el mismo.
+    en: The material is the same.
+- texto:
+    es: Se han escapado todos sus electrones
+    en: All its electrons have escaped
+  porque:
+    es: Seguiría teniendo los mismos.
+    en: It would still have the same ones.
+- texto:
+    es: Ha perdido el polo norte y conserva el sur
+    en: It has lost its north pole and keeps the south
+  porque:
+    es: No hay polos sueltos.
+    en: There are no single poles.
+pistas:
+- es: ¿De dónde sale el campo de un imán?
+  en: Where does the field of a magnet come from?
+- es: Los electrones vecinos tienen que apuntar igual.
+  en: Neighbouring electrons must point the same way.
+explicacion:
+  es: Cada electrón sigue siendo un imán diminuto, pero apuntan sin orden y se anulan ([[materiales-magneticos|materiales
+    magnéticos]]).
+  en: Each electron is still a tiny magnet, but they point in no order and cancel out ([[materiales-magneticos|magnetic
+    materials]]).

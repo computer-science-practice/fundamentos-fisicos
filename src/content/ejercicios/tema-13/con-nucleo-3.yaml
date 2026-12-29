@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- materiales-magneticos
+enunciado:
+  es: Un toroide sin núcleo tiene $400\ \mu \text{H}$. Se le pone un núcleo cerrado de $μ_r = 5000$. ¿Cuál
+    es su nueva inductancia?
+  en: A toroid with no core has $400\ \mu \text{H}$. A closed core of $μ_r = 5000$ is added. What is its
+    new inductance?
+respuesta: 2 H
+pistas:
+- es: El campo se multiplica por $μ_r$, y el flujo también.
+  en: The field is multiplied by $μ_r$, and so is the flux.
+explicacion:
+  es: $5000 \cdot 400\ \mu \text{H} = 2\ \text{H}$ ([[materiales-magneticos|materiales magnéticos]]).
+  en: $5000 \cdot 400\ \mu \text{H} = 2\ \text{H}$ ([[materiales-magneticos|magnetic materials]]).

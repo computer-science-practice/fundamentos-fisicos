@@ -33,3 +33,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 10. [Campo magnético y fuerza magnética](tema-10/) · [examen](tema-10/examen/)
 11. [El campo que crea una corriente: ley de Ampère](tema-11/) · [examen](tema-11/examen/)
 12. [Inducción: ley de Faraday-Lenz](tema-12/) · [examen](tema-12/examen/)
+13. [Bobinas, transformadores y materiales magnéticos](tema-13/) · [examen](tema-13/examen/)

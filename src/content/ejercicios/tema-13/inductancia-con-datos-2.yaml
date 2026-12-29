@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- inductancia-de-un-solenoide
+enunciado:
+  es: Un solenoide tiene $1000$ vueltas, $20\ \text{cm}$ de largo y $5\ \text{cm}^2$ de sección. ¿Cuál
+    es su inductancia? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A solenoid has $1000$ turns, is $20\ \text{cm}$ long and has a cross-section of $5\ \text{cm}^2$.
+    What is its inductance? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 3,14 mH
+etiqueta:
+  es: $L =$
+  en: $L =$
+tolerancia: 0.02
+pistas:
+- es: $L = \dfrac{μ_0\,N^2\,A}{l}$.
+  en: $L = \dfrac{μ_0\,N^2\,A}{l}$.
+- es: 'Pasa todo a metros: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.'
+  en: 'Turn everything into metres: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.'
+explicacion:
+  es: $L = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000^2 \cdot 5\ \text{cm}^2}{20\
+    \text{cm}} = 3{,}14\ \text{mH}$ ([[inductancia-de-un-solenoide|inductancia de un solenoide]]).
+  en: $L = \dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000^2 \cdot 5\ \text{cm}^2}{20\
+    \text{cm}} = 3{,}14\ \text{mH}$ ([[inductancia-de-un-solenoide|inductance of a solenoid]]).

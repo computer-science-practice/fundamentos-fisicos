@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- autoinduccion
+- energia-de-una-bobina
+enunciado:
+  es: La corriente de una bobina de $50\ \text{mH}$ es $I(t) = - 10 t^{2} + 40 t$, en amperios, con $t$
+    en segundos. En $t = 1\ \text{s}$, ¿qué tensión hay en la bobina y qué energía guarda?
+  en: The current in a coil of $50\ \text{mH}$ is $I(t) = - 10 t^{2} + 40 t$, in amperes, with $t$ in
+    seconds. At $t = 1\ \text{s}$, what is the voltage across the coil and what energy does it store?
+casillas:
+- nombre:
+    es: $V_L$
+    en: $V_L$
+  respuesta: 1 V
+- nombre:
+    es: $U$
+    en: $U$
+  respuesta: 22,5 J
+pistas:
+- es: '$V_L = L\,\dfrac{dI}{dt}$: deriva antes de sustituir.'
+  en: '$V_L = L\,\dfrac{dI}{dt}$: differentiate before substituting.'
+- es: La energía usa la corriente, no su derivada.
+  en: The energy uses the current, not its derivative.
+explicacion:
+  es: En $t = 1\ \text{s}$, $\dfrac{dI}{dt} = 20\ \text{A}/\text{s}$ y $V_L = 50\ \text{mH} \cdot 20\
+    \text{A}/\text{s} = 1\ \text{V}$. La corriente es $30\ \text{A}$, y $U = \dfrac{1}{2} \cdot 50\ \text{mH}
+    \cdot (30\ \text{A})^2 = 22{,}5\ \text{J}$ ([[autoinduccion|autoinducción]]).
+  en: At $t = 1\ \text{s}$, $\dfrac{dI}{dt} = 20\ \text{A}/\text{s}$ and $V_L = 50\ \text{mH} \cdot 20\
+    \text{A}/\text{s} = 1\ \text{V}$. The current is $30\ \text{A}$, and $U = \dfrac{1}{2} \cdot 50\ \text{mH}
+    \cdot (30\ \text{A})^2 = 22{,}5\ \text{J}$ ([[autoinduccion|self-induction]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformador
+- autoinduccion
+enunciado:
+  es: La bobina de encendido de un coche de gasolina saca miles de voltios de una batería de $12\ \text{V}$
+    **continuos**. ¿Cómo lo consigue?
+  en: The ignition coil of a petrol car gets thousands of volts from a $12\ \text{V}$ **direct** battery.
+    How does it do it?
+opciones:
+- texto:
+    es: Porque la batería da más si se le pide
+    en: Because the battery gives more if asked
+  porque:
+    es: Da siempre unos $12\ \text{V}$.
+    en: It always gives about $12\ \text{V}$.
+- texto:
+    es: Porque el motor en marcha gira la bobina
+    en: Because the running engine turns the coil
+  porque:
+    es: La bobina está quieta.
+    en: The coil does not move.
+- texto:
+    es: Cortando de golpe la corriente del primario
+    en: By suddenly cutting off the primary current
+  correcta: true
+  porque:
+    es: El flujo cambia muy deprisa.
+    en: The flux changes very fast.
+- texto:
+    es: Con muchas vueltas basta, sin cortar nada
+    en: Many turns are enough, with no cutting
+  porque:
+    es: Sin cambio no hay tensión.
+    en: With no change there is no voltage.
+pistas:
+- es: Con corriente constante, el secundario no da nada.
+  en: With a constant current, the secondary gives nothing.
+- es: ¿Qué pasa cuando la corriente baja muy deprisa?
+  en: What happens when the current falls very fast?
+explicacion:
+  es: Al cortar, el flujo se va en microsegundos, y el secundario, con miles de vueltas, da una tensión
+    enorme ([[transformador|transformador]]).
+  en: When it is cut off, the flux goes away in microseconds, and the secondary, with thousands of turns,
+    gives a huge voltage ([[transformador|transformer]]).

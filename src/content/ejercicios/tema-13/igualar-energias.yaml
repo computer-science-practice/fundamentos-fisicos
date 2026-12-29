@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-de-una-bobina
+- energia-de-un-condensador
+enunciado:
+  es: Un condensador de $100\ \mu \text{F}$ está a $20\ \text{V}$. ¿Qué corriente tiene que llevar una
+    bobina de $10\ \text{mH}$ para guardar la misma energía?
+  en: A capacitor of $100\ \mu \text{F}$ is at $20\ \text{V}$. What current must a coil of $10\ \text{mH}$
+    carry to store the same energy?
+respuesta: 2 A
+pistas:
+- es: 'Halla la energía del condensador: $\dfrac{1}{2}\,C\,V^2$.'
+  en: 'Find the energy of the capacitor: $\dfrac{1}{2}\,C\,V^2$.'
+- es: Iguala a $\dfrac{1}{2}\,L\,I^2$ y despeja.
+  en: Set it equal to $\dfrac{1}{2}\,L\,I^2$ and solve.
+explicacion:
+  es: El condensador guarda $\dfrac{1}{2} \cdot 100\ \mu \text{F} \cdot (20\ \text{V})^2 = 20\ \text{mJ}$.
+    $I = \sqrt{\dfrac{2 \cdot 20\ \text{mJ}}{10\ \text{mH}}} = 2\ \text{A}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: The capacitor stores $\dfrac{1}{2} \cdot 100\ \mu \text{F} \cdot (20\ \text{V})^2 = 20\ \text{mJ}$.
+    $I = \sqrt{\dfrac{2 \cdot 20\ \text{mJ}}{10\ \text{mH}}} = 2\ \text{A}$ ([[energia-de-una-bobina|energy
+    of a coil]]).

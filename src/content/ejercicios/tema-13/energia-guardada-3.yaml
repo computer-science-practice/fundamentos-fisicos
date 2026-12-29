@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-una-bobina
+enunciado:
+  es: ¿Cuánta energía guarda una bobina de $30\ \mu \text{H}$ con una corriente de $10\ \text{A}$?
+  en: How much energy does a coil of $30\ \mu \text{H}$ store with a current of $10\ \text{A}$?
+respuesta: 1,5 mJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: $U = \dfrac{1}{2}\,L\,I^2$.
+  en: $U = \dfrac{1}{2}\,L\,I^2$.
+explicacion:
+  es: $U = \dfrac{1}{2} \cdot 30\ \mu \text{H} \cdot (10\ \text{A})^2 = 1{,}5\ \text{mJ}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: $U = \dfrac{1}{2} \cdot 30\ \mu \text{H} \cdot (10\ \text{A})^2 = 1{,}5\ \text{mJ}$ ([[energia-de-una-bobina|energy
+    of a coil]]).

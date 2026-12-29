@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformador
+- corrientes-de-un-transformador
+enunciado:
+  es: Un transformador ideal está enchufado, pero en el secundario no hay nada conectado. ¿Qué hay en
+    el secundario?
+  en: An ideal transformer is plugged in, but nothing is connected to the secondary. What is there in
+    the secondary?
+opciones:
+- texto:
+    es: Ni tensión ni corriente
+    en: Neither voltage nor current
+  porque:
+    es: El flujo sigue cambiando.
+    en: The flux keeps changing.
+- texto:
+    es: Tensión, pero no corriente
+    en: A voltage, but no current
+  correcta: true
+  porque:
+    es: El flujo cambia; falta el camino.
+    en: The flux changes; the path is missing.
+- texto:
+    es: Tensión y corriente
+    en: A voltage and a current
+  porque:
+    es: El circuito está abierto.
+    en: The circuit is open.
+- texto:
+    es: Corriente, pero no tensión
+    en: A current, but no voltage
+  porque:
+    es: Sin camino cerrado no hay corriente.
+    en: With no closed path there is no current.
+pistas:
+- es: El secundario se comporta como una pila sin conectar.
+  en: The secondary behaves like a battery with nothing connected.
+- es: ¿Hay un camino cerrado para las cargas?
+  en: Is there a closed path for the charges?
+explicacion:
+  es: Hay $V_2$, pero $I_2 = 0$. Por eso un cargador enchufado sin móvil gasta muy poco ([[transformador|transformador]]).
+  en: There is $V_2$, but $I_2 = 0$. That is why a charger plugged in with no phone uses very little ([[transformador|transformer]]).

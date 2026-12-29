@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformador
+- ley-de-faraday
+enunciado:
+  es: El campo de un núcleo de $8\ \text{cm}^2$ sube de cero a $1{,}2\ \text{T}$ en un cuarto de ciclo,
+    $50$ veces por segundo se repite el ciclo entero, y en ese cuarto la tensión media del primario es
+    de $200\ \text{V}$. ¿Cuántas vueltas tiene el primario? (Redondea hacia arriba).
+  en: The field in a core of $8\ \text{cm}^2$ rises from zero to $1{,}2\ \text{T}$ in a quarter of a cycle,
+    the whole cycle repeats $50$ times a second, and in that quarter the average voltage of the primary
+    is $200\ \text{V}$. How many turns does the primary have? (Round up.)
+respuesta:
+  valor: '1042'
+pistas:
+- es: Un cuarto de ciclo dura $\dfrac{1}{4\,f}$.
+  en: A quarter of a cycle lasts $\dfrac{1}{4\,f}$.
+- es: 'Faraday: $V = N\,\dfrac{B\,A}{Δt}$.'
+  en: 'Faraday: $V = N\,\dfrac{B\,A}{Δt}$.'
+explicacion:
+  es: $Δt = \dfrac{1}{4 \cdot 50\ \text{Hz}} = 5\ \text{ms}$. $N = \dfrac{V\,Δt}{B\,A} = \dfrac{200\ \text{V}
+    \cdot 5\ \text{ms}}{1{,}2\ \text{T} \cdot 8\ \text{cm}^2} = 1042$, así que $1042$ ([[transformador|transformador]]).
+  en: $Δt = \dfrac{1}{4 \cdot 50\ \text{Hz}} = 5\ \text{ms}$. $N = \dfrac{V\,Δt}{B\,A} = \dfrac{200\ \text{V}
+    \cdot 5\ \text{ms}}{1{,}2\ \text{T} \cdot 8\ \text{cm}^2} = 1042$, so $1042$ ([[transformador|transformer]]).

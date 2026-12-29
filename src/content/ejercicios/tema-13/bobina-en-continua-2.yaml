@@ -1,0 +1,75 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- autoinduccion
+- energia-de-una-bobina
+enunciado:
+  es: El circuito lleva mucho rato conectado. ¿Qué corriente pasa por la bobina y cuánta energía guarda?
+  en: The circuit has been connected for a long time. What current goes through the coil and how much
+    energy does it store?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 200 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 500 mH
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 30 mA
+- nombre:
+    es: $U$
+    en: $U$
+  respuesta: 225 µJ
+pistas:
+- es: Después de mucho rato, la corriente ya no cambia.
+  en: After a long time, the current no longer changes.
+- es: La bobina es entonces un cable.
+  en: The coil is then a wire.
+explicacion:
+  es: Con la bobina como un cable, $I = \dfrac{9\ \text{V}}{100\ \Omega  + 200\ \Omega } = 30\ \text{mA}$,
+    y $U = \dfrac{1}{2} \cdot 500\ \text{mH} \cdot (30\ \text{mA})^2 = 225\ \mu \text{J}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: With the coil as a wire, $I = \dfrac{9\ \text{V}}{100\ \Omega  + 200\ \Omega } = 30\ \text{mA}$,
+    and $U = \dfrac{1}{2} \cdot 500\ \text{mH} \cdot (30\ \text{mA})^2 = 225\ \mu \text{J}$ ([[energia-de-una-bobina|energy
+    of a coil]]).

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: ¿Verdadero o falso? Un transformador ideal que multiplica la tensión por $10$ también multiplica
+    la potencia por $10$.
+  en: True or false? An ideal transformer that multiplies the voltage by $10$ also multiplies the power
+    by $10$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿De dónde saldría esa energía?
+  en: Where would that energy come from?
+explicacion:
+  es: La corriente se divide entre $10$, y el producto $V\,I$ se queda igual ([[corrientes-de-un-transformador|corrientes
+    de un transformador]]).
+  en: The current is divided by $10$, and the product $V\,I$ stays the same ([[corrientes-de-un-transformador|currents
+    of a transformer]]).

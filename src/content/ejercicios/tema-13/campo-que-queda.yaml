@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- histeresis
+enunciado:
+  es: Un trozo de hierro ha estado dentro de una bobina con mucha corriente. Al quitar la corriente, el
+    hierro…
+  en: A piece of iron has been inside a coil with a large current. When the current is removed, the iron…
+opciones:
+- texto:
+    es: se imanta al revés
+    en: becomes magnetised the other way
+  porque:
+    es: Hace falta una corriente contraria.
+    en: An opposite current is needed.
+- texto:
+    es: vuelve justo a como estaba
+    en: goes back exactly to how it was
+  porque:
+    es: Los dominios no se desordenan del todo.
+    en: The domains do not become fully disordered.
+- texto:
+    es: se queda algo imantado
+    en: stays somewhat magnetised
+  correcta: true
+  porque:
+    es: Es el campo remanente.
+    en: That is the remanent field.
+- texto:
+    es: pierde su hierro
+    en: loses its iron
+  porque:
+    es: Imantar no cambia el material.
+    en: Magnetising does not change the material.
+pistas:
+- es: El hierro recuerda lo que ha pasado antes.
+  en: Iron remembers what happened before.
+explicacion:
+  es: 'Es la [[histeresis|histéresis]]: por eso un destornillador que ha tocado un imán levanta tornillos.'
+  en: 'This is [[histeresis|hysteresis]]: that is why a screwdriver that has touched a magnet picks up
+    screws.'

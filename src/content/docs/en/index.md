@@ -54,7 +54,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 10. [Magnetic field and magnetic force](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [The field created by a current: Ampère's law](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
 12. [Induction: the Faraday-Lenz law](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
-13. Inductors, transformers and magnetic materials
+13. [Inductors, transformers and magnetic materials](temario/tema-13/) · [summary](resumen/tema-13/) · [exercises](ejercicios/tema-13/) · [exam](ejercicios/tema-13/examen/)
 
 ### Circuits that change over time
 

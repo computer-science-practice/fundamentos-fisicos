@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- autoinduccion
+- ley-de-mallas
+enunciado:
+  es: Una fuente de $20\ \text{V}$, una resistencia de $4\ \Omega $ y una bobina de $0{,}5\ \text{H}$
+    están en serie. Cuando la corriente va por $2\ \text{A}$, ¿a qué ritmo está subiendo?
+  en: A $20\ \text{V}$ source, a $4\ \Omega $ resistor and a $0{,}5\ \text{H}$ coil are in series. When
+    the current reaches $2\ \text{A}$, how fast is it rising?
+respuesta: 24 A/s
+pistas:
+- es: 'Ley de mallas: a la bobina le toca lo que deja la resistencia.'
+  en: 'Loop rule: the coil gets what the resistor leaves.'
+- es: $\dfrac{dI}{dt} = \dfrac{V_L}{L}$.
+  en: $\dfrac{dI}{dt} = \dfrac{V_L}{L}$.
+explicacion:
+  es: En la resistencia caen $4\ \Omega \cdot 2\ \text{A} = 8\ \text{V}$; a la bobina le quedan $12\ \text{V}$,
+    y $\dfrac{12\ \text{V}}{0{,}5\ \text{H}} = 24\ \text{A}/\text{s}$ ([[autoinduccion|autoinducción]]).
+  en: $4\ \Omega \cdot 2\ \text{A} = 8\ \text{V}$ drop across the resistor; $12\ \text{V}$ are left for
+    the coil, and $\dfrac{12\ \text{V}}{0{,}5\ \text{H}} = 24\ \text{A}/\text{s}$ ([[autoinduccion|self-induction]]).

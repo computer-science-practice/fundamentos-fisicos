@@ -1,0 +1,69 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- corrientes-de-un-transformador
+- transformador
+enunciado:
+  es: El transformador es ideal. ¿Qué resistencia nota la fuente, es decir, cuánto vale $\dfrac{V_1}{I_1}$?
+  en: The transformer is ideal. What resistance does the source see, that is, what is $\dfrac{V_1}{I_1}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 230 V
+    - tipo: transformador
+      en:
+      - 2
+      - 0
+      vueltas:
+      - '500'
+      - '50'
+    - tipo: resistencia
+      de:
+      - 5
+      - 0
+      a:
+      - 5
+      - 2
+      nombre: R
+      tension: V_2
+      valor: 2 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 2
+        - 2
+    - - - 3
+        - 0
+      - - 5
+        - 0
+    - - - 3
+        - 2
+      - - 5
+        - 2
+respuesta: 200 Ω
+tolerancia: 0.02
+pistas:
+- es: Halla $V_2$, $I_2$ e $I_1$, por este orden.
+  en: Find $V_2$, $I_2$ and $I_1$, in that order.
+- es: 'La relación de vueltas sale dos veces: en la tensión y en la corriente.'
+  en: 'The turns ratio appears twice: in the voltage and in the current.'
+explicacion:
+  es: $V_2 = 23\ \text{V}$, $I_2 = \dfrac{23\ \text{V}}{2\ \Omega } = 11{,}5\ \text{A}$ e $I_1 = 11{,}5\
+    \text{A} \cdot \dfrac{50}{500} = 1{,}15\ \text{A}$. $\dfrac{V_1}{I_1} = R\,\left(\dfrac{N_1}{N_2}\right)^2
+    = 200\ \Omega $. No hace falta saber $V_1$ ([[corrientes-de-un-transformador|corrientes de un transformador]]).
+  en: $V_2 = 23\ \text{V}$, $I_2 = \dfrac{23\ \text{V}}{2\ \Omega } = 11{,}5\ \text{A}$ and $I_1 = 11{,}5\
+    \text{A} \cdot \dfrac{50}{500} = 1{,}15\ \text{A}$. $\dfrac{V_1}{I_1} = R\,\left(\dfrac{N_1}{N_2}\right)^2
+    = 200\ \Omega $. $V_1$ is not needed ([[corrientes-de-un-transformador|currents of a transformer]]).

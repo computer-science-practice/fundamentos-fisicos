@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- histeresis
+enunciado:
+  es: ¿Verdadero o falso? Para el núcleo de un transformador conviene un material magnético **duro**.
+  en: True or false? A **hard** magnetic material is best for the core of a transformer.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuántas veces por segundo recorre el ciclo?
+  en: How many times a second does it go round the loop?
+explicacion:
+  es: 'Recorre el ciclo de histéresis sin parar, y cada vuelta gasta su área en calor: conviene un ciclo
+    estrecho, de un material **blando** ([[histeresis|histéresis]]).'
+  en: 'It goes round the hysteresis loop all the time, and each round loses its area as heat: a narrow
+    loop is best, from a **soft** material ([[histeresis|hysteresis]]).'

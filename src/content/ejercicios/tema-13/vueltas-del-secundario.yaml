@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- transformador
+enunciado:
+  es: Un timbre necesita $8\ \text{V}$. El primario tiene $1380$ vueltas y va al enchufe de $230\ \text{V}$.
+    ¿Cuántas vueltas lleva el secundario?
+  en: A doorbell needs $8\ \text{V}$. The primary has $1380$ turns and goes to the $230\ \text{V}$ socket.
+    How many turns does the secondary have?
+respuesta:
+  valor: '48'
+pistas:
+- es: ¿Cuántas vueltas hay por cada voltio?
+  en: How many turns are there for each volt?
+- es: $N_2 = N_1\,\dfrac{V_2}{V_1}$.
+  en: $N_2 = N_1\,\dfrac{V_2}{V_1}$.
+explicacion:
+  es: Hay $\dfrac{1380}{230} = 6$ vueltas por voltio, y $6 \cdot 8 = 48$ ([[transformador|transformador]]).
+  en: There are $\dfrac{1380}{230} = 6$ turns per volt, and $6 \cdot 8 = 48$ ([[transformador|transformer]]).

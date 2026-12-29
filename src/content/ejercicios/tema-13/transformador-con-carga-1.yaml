@@ -1,0 +1,82 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- transformador
+- corrientes-de-un-transformador
+enunciado:
+  es: El transformador es ideal. ¿Qué tensión y qué corriente hay en el secundario, y qué corriente entra
+    en el primario?
+  en: The transformer is ideal. What are the voltage and the current in the secondary, and what current
+    goes into the primary?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 230 V
+    - tipo: transformador
+      en:
+      - 2
+      - 0
+      vueltas:
+      - '920'
+      - '48'
+    - tipo: resistencia
+      de:
+      - 5
+      - 0
+      a:
+      - 5
+      - 2
+      nombre: R
+      tension: V_2
+      valor: 6 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 2
+        - 2
+    - - - 3
+        - 0
+      - - 5
+        - 0
+    - - - 3
+        - 2
+      - - 5
+        - 2
+casillas:
+- nombre:
+    es: $V_2$
+    en: $V_2$
+  respuesta: 12 V
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 2 A
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 104 mA
+pistas:
+- es: Primero la tensión, con las vueltas; después, la ley de Ohm.
+  en: First the voltage, from the turns; then Ohm's law.
+- es: La corriente del primario sale de la potencia, o de $\dfrac{I_1}{I_2} = \dfrac{N_2}{N_1}$.
+  en: The current in the primary comes from the power, or from $\dfrac{I_1}{I_2} = \dfrac{N_2}{N_1}$.
+explicacion:
+  es: $V_2 = 230\ \text{V} \cdot \dfrac{48}{920} = 12\ \text{V}$; $I_2 = \dfrac{12\ \text{V}}{6\ \Omega
+    } = 2\ \text{A}$; $I_1 = 2\ \text{A} \cdot \dfrac{48}{920} = 104\ \text{mA}$ ([[corrientes-de-un-transformador|corrientes
+    de un transformador]]).
+  en: $V_2 = 230\ \text{V} \cdot \dfrac{48}{920} = 12\ \text{V}$; $I_2 = \dfrac{12\ \text{V}}{6\ \Omega
+    } = 2\ \text{A}$; $I_1 = 2\ \text{A} \cdot \dfrac{48}{920} = 104\ \text{mA}$ ([[corrientes-de-un-transformador|currents
+    of a transformer]]).

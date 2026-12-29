@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-una-bobina
+enunciado:
+  es: ¿Cuánta energía guarda una bobina de $5\ \text{mH}$ con una corriente de $200\ \text{mA}$?
+  en: How much energy does a coil of $5\ \text{mH}$ store with a current of $200\ \text{mA}$?
+respuesta: 100 µJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: $U = \dfrac{1}{2}\,L\,I^2$.
+  en: $U = \dfrac{1}{2}\,L\,I^2$.
+explicacion:
+  es: $U = \dfrac{1}{2} \cdot 5\ \text{mH} \cdot (200\ \text{mA})^2 = 100\ \mu \text{J}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: $U = \dfrac{1}{2} \cdot 5\ \text{mH} \cdot (200\ \text{mA})^2 = 100\ \mu \text{J}$ ([[energia-de-una-bobina|energy
+    of a coil]]).

@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- corrientes-de-un-transformador
+- efecto-joule
+enunciado:
+  es: Una línea de $0{,}5\ \Omega $ lleva $20\ \text{kW}$. ¿Cuánta potencia se pierde en el cable si va
+    a $400\ \text{V}$? ¿Y si un transformador la sube a $20\ \text{kV}$?
+  en: A line of $0{,}5\ \Omega $ carries $20\ \text{kW}$. How much power is lost in the wire if it runs
+    at $400\ \text{V}$? And if a transformer raises it to $20\ \text{kV}$?
+casillas:
+- nombre:
+    es: a $400\ \text{V}$
+    en: at $400\ \text{V}$
+  respuesta: 1,25 kW
+- nombre:
+    es: a $20\ \text{kV}$
+    en: at $20\ \text{kV}$
+  respuesta: 500 mW
+pistas:
+- es: 'Primero la corriente: $I = \dfrac{P}{V}$.'
+  en: 'First the current: $I = \dfrac{P}{V}$.'
+- es: Lo que se pierde en el cable es $I^2\,R$.
+  en: What is lost in the wire is $I^2\,R$.
+explicacion:
+  es: 'Pasan $\dfrac{20\ \text{kW}}{400\ \text{V}} = 50\ \text{A}$ y se pierden $(50\ \text{A})^2 \cdot
+    0{,}5\ \Omega  = 1{,}25\ \text{kW}$. Con más tensión pasan $1\ \text{A}$ y se pierden $500\ \text{mW}$:
+    $2500$ veces menos ([[corrientes-de-un-transformador|corrientes de un transformador]]).'
+  en: '$\dfrac{20\ \text{kW}}{400\ \text{V}} = 50\ \text{A}$ flow and $(50\ \text{A})^2 \cdot 0{,}5\ \Omega  =
+    1{,}25\ \text{kW}$ are lost. With more voltage $1\ \text{A}$ flow and $500\ \text{mW}$ are lost: $2500$
+    times less ([[corrientes-de-un-transformador|currents of a transformer]]).'

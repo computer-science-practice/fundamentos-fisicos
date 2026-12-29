@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: En un cargador que baja la tensión, el hilo del secundario es más gordo que el del primario. ¿Por
+    qué?
+  en: In a charger that lowers the voltage, the wire of the secondary is thicker than that of the primary.
+    Why?
+opciones:
+- texto:
+    es: Porque el secundario tiene más vueltas
+    en: Because the secondary has more turns
+  porque:
+    es: 'Tiene menos: baja la tensión.'
+    en: 'It has fewer: it lowers the voltage.'
+- texto:
+    es: Porque por el secundario pasa más corriente
+    en: Because more current flows in the secondary
+  correcta: true
+  porque:
+    es: Menos tensión, más corriente.
+    en: Less voltage, more current.
+- texto:
+    es: Porque el secundario gasta más potencia
+    en: Because the secondary uses more power
+  porque:
+    es: La potencia es la misma en los dos.
+    en: The power is the same in both.
+- texto:
+    es: Porque el hilo gordo crea más campo
+    en: Because thick wire creates more field
+  porque:
+    es: El campo depende de las vueltas y la corriente.
+    en: The field depends on the turns and the current.
+pistas:
+- es: ¿Cuál de las dos corrientes es mayor?
+  en: Which of the two currents is larger?
+- es: Con más corriente se necesita menos resistencia.
+  en: With more current less resistance is needed.
+explicacion:
+  es: $I_2 > I_1$, y un hilo gordo tiene menos resistencia y se calienta menos ([[corrientes-de-un-transformador|corrientes
+    de un transformador]]).
+  en: $I_2 > I_1$, and a thick wire has less resistance and heats up less ([[corrientes-de-un-transformador|currents
+    of a transformer]]).

@@ -1,0 +1,70 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Esta es la corriente de una bobina de $500\ \text{mH}$. ¿Qué tensión $V_L$ hay en cada tramo, **con
+    su signo**?
+  en: This is the current in a coil of $500\ \text{mH}$. What is the voltage $V_L$ on each stretch, **with
+    its sign**?
+figura:
+  grafica:
+    descripcion: 'Corriente según el tiempo: de 4 a 4 amperios entre 0 y 4 milisegundos, de 4 a 2 entre
+      4 y 5, y de 2 a 2 entre 5 y 8.|Current against time: from 4 to 4 amperes between 0 and 4 milliseconds,
+      from 4 to 2 between 4 and 5, and from 2 to 2 between 5 and 8.'
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 7
+    paso:
+    - 1
+    - 1
+    ejes:
+    - t (ms)
+    - I (A)
+    segmentos:
+    - desde:
+      - 0
+      - 4
+      hasta:
+      - 4
+      - 4
+    - desde:
+      - 4
+      - 4
+      hasta:
+      - 5
+      - 2
+    - desde:
+      - 5
+      - 2
+      hasta:
+      - 8
+      - 2
+casillas:
+- nombre:
+    es: de $0\ \text{ms}$ a $4\ \text{ms}$
+    en: from $0\ \text{ms}$ to $4\ \text{ms}$
+  respuesta: 0 V
+- nombre:
+    es: de $4\ \text{ms}$ a $5\ \text{ms}$
+    en: from $4\ \text{ms}$ to $5\ \text{ms}$
+  respuesta: -1 kV
+- nombre:
+    es: de $5\ \text{ms}$ a $8\ \text{ms}$
+    en: from $5\ \text{ms}$ to $8\ \text{ms}$
+  respuesta: 0 V
+pistas:
+- es: $V_L$ es $L$ por la pendiente de la corriente.
+  en: $V_L$ is $L$ times the slope of the current.
+- es: Si la corriente no cambia, cero; si baja, negativa.
+  en: If the current does not change, zero; if it falls, negative.
+explicacion:
+  es: '$V_L = L\,\dfrac{ΔI}{Δt}$: $500\ \text{mH} \cdot \dfrac{0\ \text{A}}{4\ \text{ms}} = 0\ \text{V}$,
+    $500\ \text{mH} \cdot \dfrac{-2\ \text{A}}{1\ \text{ms}} = -1\ \text{kV}$ y $500\ \text{mH} \cdot
+    \dfrac{0\ \text{A}}{3\ \text{ms}} = 0\ \text{V}$ ([[autoinduccion|autoinducción]]).'
+  en: '$V_L = L\,\dfrac{ΔI}{Δt}$: $500\ \text{mH} \cdot \dfrac{0\ \text{A}}{4\ \text{ms}} = 0\ \text{V}$,
+    $500\ \text{mH} \cdot \dfrac{-2\ \text{A}}{1\ \text{ms}} = -1\ \text{kV}$ and $500\ \text{mH} \cdot
+    \dfrac{0\ \text{A}}{3\ \text{ms}} = 0\ \text{V}$ ([[autoinduccion|self-induction]]).'

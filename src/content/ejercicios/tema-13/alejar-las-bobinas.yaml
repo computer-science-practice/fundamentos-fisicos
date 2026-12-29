@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- inductancia-mutua
+enunciado:
+  es: Separas un poco el móvil de su base de carga. ¿Qué pasa con la inductancia mutua de las dos bobinas?
+  en: You move the phone slightly away from its charging base. What happens to the mutual inductance of
+    the two coils?
+opciones:
+- texto:
+    es: 'Baja: llega menos flujo a la segunda'
+    en: 'It falls: less flux reaches the second'
+  correcta: true
+  porque:
+    es: Más líneas se cierran sin atravesarla.
+    en: More lines close without going through it.
+- texto:
+    es: Se hace cero en cuanto no se tocan
+    en: It becomes zero as soon as they do not touch
+  porque:
+    es: Funciona sin contacto.
+    en: It works without contact.
+- texto:
+    es: 'Sube: hay más sitio para el campo'
+    en: 'It rises: there is more room for the field'
+  porque:
+    es: El campo se debilita con la distancia.
+    en: The field weakens with distance.
+- texto:
+    es: 'Sigue igual: solo depende de las vueltas'
+    en: 'It stays the same: it only depends on the turns'
+  porque:
+    es: También depende de cómo están puestas.
+    en: It also depends on how they are placed.
+pistas:
+- es: $M = \dfrac{N_2\,Φ_2}{I_1}$.
+  en: $M = \dfrac{N_2\,Φ_2}{I_1}$.
+- es: ¿Qué le pasa a $Φ_2$?
+  en: What happens to $Φ_2$?
+explicacion:
+  es: 'Con la misma corriente llega menos flujo, y $M$ baja: se carga más despacio ([[inductancia-mutua|inductancia
+    mutua]]).'
+  en: 'With the same current less flux arrives, and $M$ falls: it charges more slowly ([[inductancia-mutua|mutual
+    inductance]]).'

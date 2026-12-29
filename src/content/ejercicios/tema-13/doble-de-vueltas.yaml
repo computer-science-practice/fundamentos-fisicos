@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inductancia-de-un-solenoide
+enunciado:
+  es: Se doblan las vueltas de un solenoide sin cambiar su largo ni su sección. ¿Qué pasa con su inductancia?
+  en: The turns of a solenoid are doubled without changing its length or cross-section. What happens to
+    its inductance?
+opciones:
+- texto:
+    es: Se multiplica por dos
+    en: It is multiplied by two
+  porque:
+    es: El campo se dobla, pero también las vueltas que lo notan.
+    en: The field doubles, but so do the turns that feel it.
+- texto:
+    es: Se multiplica por cuatro
+    en: It is multiplied by four
+  correcta: true
+  porque:
+    es: Van al cuadrado.
+    en: They are squared.
+- texto:
+    es: Se queda exactamente igual
+    en: It stays exactly the same
+  porque:
+    es: La forma ha cambiado.
+    en: The shape has changed.
+- texto:
+    es: Se divide entre dos
+    en: It is divided by two
+  porque:
+    es: Más vueltas dan más inductancia.
+    en: More turns give more inductance.
+pistas:
+- es: $L = \dfrac{μ_0\,N^2\,A}{l}$.
+  en: $L = \dfrac{μ_0\,N^2\,A}{l}$.
+explicacion:
+  es: $2^2 = 4$ ([[inductancia-de-un-solenoide|inductancia de un solenoide]]).
+  en: $2^2 = 4$ ([[inductancia-de-un-solenoide|inductance of a solenoid]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformador
+enunciado:
+  es: ¿Verdadero o falso? Con un transformador de $10$ a $1$ se puede bajar la tensión de una batería
+    de $12\ \text{V}$ a $1{,}2\ \text{V}$.
+  en: True or false? A $10$ to $1$ transformer can lower the voltage of a battery from $12\ \text{V}$
+    to $1{,}2\ \text{V}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué le tiene que pasar al flujo?
+  en: What must happen to the flux?
+explicacion:
+  es: Con una tensión continua el flujo acaba por no cambiar, y el secundario da cero ([[transformador|transformador]]).
+  en: With a direct voltage the flux ends up not changing, and the secondary gives zero ([[transformador|transformer]]).

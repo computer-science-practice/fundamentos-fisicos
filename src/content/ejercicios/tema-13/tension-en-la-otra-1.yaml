@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- inductancia-mutua
+enunciado:
+  es: Dos bobinas tienen una inductancia mutua de $2\ \text{mH}$. La corriente de una cambia $3\ \text{A}$
+    en $10\ \text{ms}$. ¿Qué tensión aparece en la otra, sin contar el signo?
+  en: Two coils have a mutual inductance of $2\ \text{mH}$. The current in one changes by $3\ \text{A}$
+    in $10\ \text{ms}$. What voltage appears in the other, leaving out the sign?
+respuesta: 600 mV
+pistas:
+- es: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+  en: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+explicacion:
+  es: $|ε_2| = 2\ \text{mH} \cdot \dfrac{3\ \text{A}}{10\ \text{ms}} = 600\ \text{mV}$ ([[inductancia-mutua|inductancia
+    mutua]]).
+  en: $|ε_2| = 2\ \text{mH} \cdot \dfrac{3\ \text{A}}{10\ \text{ms}} = 600\ \text{mV}$ ([[inductancia-mutua|mutual
+    inductance]]).

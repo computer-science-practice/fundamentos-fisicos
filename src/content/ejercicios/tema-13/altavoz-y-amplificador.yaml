@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- corrientes-de-un-transformador
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Un amplificador con $800\ \Omega $ de resistencia interna mueve un altavoz de $8\ \Omega $ a través
+    de un transformador ideal. ¿Qué relación $\dfrac{N_1}{N_2}$ le da al altavoz la máxima potencia?
+  en: An amplifier with an internal resistance of $800\ \Omega $ drives an $8\ \Omega $ loudspeaker through
+    an ideal transformer. What ratio $\dfrac{N_1}{N_2}$ gives the loudspeaker the most power?
+respuesta:
+  valor: '10'
+pistas:
+- es: El amplificador tiene que notar una carga igual a su resistencia interna.
+  en: The amplifier must see a load equal to its internal resistance.
+- es: A través del transformador, $R$ se nota como $R\,\left(\dfrac{N_1}{N_2}\right)^2$.
+  en: Through the transformer, $R$ is seen as $R\,\left(\dfrac{N_1}{N_2}\right)^2$.
+explicacion:
+  es: $8\ \Omega \cdot \left(\dfrac{N_1}{N_2}\right)^2 = 800\ \Omega $, así que $\dfrac{N_1}{N_2} = \sqrt{100}
+    = 10$ ([[corrientes-de-un-transformador|corrientes de un transformador]]).
+  en: $8\ \Omega \cdot \left(\dfrac{N_1}{N_2}\right)^2 = 800\ \Omega $, so $\dfrac{N_1}{N_2} = \sqrt{100}
+    = 10$ ([[corrientes-de-un-transformador|currents of a transformer]]).

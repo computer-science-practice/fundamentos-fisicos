@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- autoinduccion
+enunciado:
+  es: Una bobina y una resistencia de $3\ \Omega $ están en serie. Se conectan a $6\ \text{V}$. **Justo**
+    al conectar, ¿qué tensión hay en la bobina?
+  en: A coil and a resistor of $3\ \Omega $ are in series. They are connected to $6\ \text{V}$. **Just**
+    as they are connected, what is the voltage across the coil?
+respuesta: 6 V
+pistas:
+- es: 'La corriente no puede dar saltos: ¿cuánto vale en ese instante?'
+  en: 'The current cannot jump: what is it at that instant?'
+- es: Aplica la ley de mallas con esa corriente.
+  en: Apply the loop rule with that current.
+explicacion:
+  es: La corriente era $0$ y sigue siendo $0$ en ese instante. En la resistencia no cae nada, y los $6\
+    \text{V}$ están en la bobina ([[autoinduccion|autoinducción]]).
+  en: The current was $0$ and is still $0$ at that instant. Nothing drops across the resistor, and all
+    $6\ \text{V}$ are across the coil ([[autoinduccion|self-induction]]).

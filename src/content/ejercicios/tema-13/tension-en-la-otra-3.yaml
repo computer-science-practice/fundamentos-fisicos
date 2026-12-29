@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- inductancia-mutua
+enunciado:
+  es: Dos bobinas tienen una inductancia mutua de $50\ \mu \text{H}$. La corriente de una cambia $10\
+    \text{A}$ en $100\ \mu \text{s}$. ¿Qué tensión aparece en la otra, sin contar el signo?
+  en: Two coils have a mutual inductance of $50\ \mu \text{H}$. The current in one changes by $10\ \text{A}$
+    in $100\ \mu \text{s}$. What voltage appears in the other, leaving out the sign?
+respuesta: 5 V
+pistas:
+- es: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+  en: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+explicacion:
+  es: $|ε_2| = 50\ \mu \text{H} \cdot \dfrac{10\ \text{A}}{100\ \mu \text{s}} = 5\ \text{V}$ ([[inductancia-mutua|inductancia
+    mutua]]).
+  en: $|ε_2| = 50\ \mu \text{H} \cdot \dfrac{10\ \text{A}}{100\ \mu \text{s}} = 5\ \text{V}$ ([[inductancia-mutua|mutual
+    inductance]]).

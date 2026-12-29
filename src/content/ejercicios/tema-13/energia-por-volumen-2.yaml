@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- energia-de-una-bobina
+- inductancia-de-un-solenoide
+enunciado:
+  es: Un solenoide sin núcleo tiene $2000$ vueltas, $50\ \text{cm}$ de largo, $10\ \text{cm}^2$ de sección
+    y lleva $1{,}5\ \text{A}$. ¿Cuánta energía guarda, y cuánta por cada metro cúbico de su interior?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A solenoid with no core has $2000$ turns, is $50\ \text{cm}$ long, has a cross-section of $10\ \text{cm}^2$
+    and carries $1{,}5\ \text{A}$. How much energy does it store, and how much per cubic metre of its
+    inside? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 11,3 mJ
+  tolerancia: 0.02
+- nombre:
+    es: por metro cúbico
+    en: per cubic metre
+  respuesta: 22,6 J/m^3
+  tolerancia: 0.02
+pistas:
+- es: Primero $L$, y con ella $\dfrac{1}{2}\,L\,I^2$.
+  en: First $L$, and with it $\dfrac{1}{2}\,L\,I^2$.
+- es: El volumen es la sección por el largo.
+  en: The volume is the cross-section times the length.
+explicacion:
+  es: $L = 10{,}1\ \text{mH}$ y $U = \dfrac{1}{2}\,L\,I^2 = 11{,}3\ \text{mJ}$. El volumen es $50\ \text{cm}
+    \cdot 10\ \text{cm}^2 = 500\ \text{cm}^3$, y sale $22{,}6\ \text{J}/\text{m}^3$. Es siempre $\dfrac{B^2}{2\,μ_0}$
+    ([[energia-de-una-bobina|energía de una bobina]]).
+  en: $L = 10{,}1\ \text{mH}$ and $U = \dfrac{1}{2}\,L\,I^2 = 11{,}3\ \text{mJ}$. The volume is $50\ \text{cm}
+    \cdot 10\ \text{cm}^2 = 500\ \text{cm}^3$, which gives $22{,}6\ \text{J}/\text{m}^3$. It is always
+    $\dfrac{B^2}{2\,μ_0}$ ([[energia-de-una-bobina|energy of a coil]]).

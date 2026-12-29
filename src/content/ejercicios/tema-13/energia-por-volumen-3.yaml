@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- energia-de-una-bobina
+- inductancia-de-un-solenoide
+enunciado:
+  es: Un solenoide sin núcleo tiene $100$ vueltas, $4\ \text{cm}$ de largo, $1\ \text{cm}^2$ de sección
+    y lleva $0{,}8\ \text{A}$. ¿Cuánta energía guarda, y cuánta por cada metro cúbico de su interior?
+    ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A solenoid with no core has $100$ turns, is $4\ \text{cm}$ long, has a cross-section of $1\ \text{cm}^2$
+    and carries $0{,}8\ \text{A}$. How much energy does it store, and how much per cubic metre of its
+    inside? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 10,1 µJ
+  tolerancia: 0.02
+- nombre:
+    es: por metro cúbico
+    en: per cubic metre
+  respuesta: 2,51 J/m^3
+  tolerancia: 0.02
+pistas:
+- es: Primero $L$, y con ella $\dfrac{1}{2}\,L\,I^2$.
+  en: First $L$, and with it $\dfrac{1}{2}\,L\,I^2$.
+- es: El volumen es la sección por el largo.
+  en: The volume is the cross-section times the length.
+explicacion:
+  es: $L = 31{,}4\ \mu \text{H}$ y $U = \dfrac{1}{2}\,L\,I^2 = 10{,}1\ \mu \text{J}$. El volumen es $4\
+    \text{cm} \cdot 1\ \text{cm}^2 = 4\ \text{cm}^3$, y sale $2{,}51\ \text{J}/\text{m}^3$. Es siempre
+    $\dfrac{B^2}{2\,μ_0}$ ([[energia-de-una-bobina|energía de una bobina]]).
+  en: $L = 31{,}4\ \mu \text{H}$ and $U = \dfrac{1}{2}\,L\,I^2 = 10{,}1\ \mu \text{J}$. The volume is
+    $4\ \text{cm} \cdot 1\ \text{cm}^2 = 4\ \text{cm}^3$, which gives $2{,}51\ \text{J}/\text{m}^3$. It
+    is always $\dfrac{B^2}{2\,μ_0}$ ([[energia-de-una-bobina|energy of a coil]]).

@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- corrientes-de-un-transformador
+- efecto-joule
+enunciado:
+  es: Una línea de $8\ \Omega $ lleva $1\ \text{kW}$. ¿Cuánta potencia se pierde en el cable si va a $100\
+    \text{V}$? ¿Y si un transformador la sube a $2\ \text{kV}$?
+  en: A line of $8\ \Omega $ carries $1\ \text{kW}$. How much power is lost in the wire if it runs at
+    $100\ \text{V}$? And if a transformer raises it to $2\ \text{kV}$?
+casillas:
+- nombre:
+    es: a $100\ \text{V}$
+    en: at $100\ \text{V}$
+  respuesta: 800 W
+- nombre:
+    es: a $2\ \text{kV}$
+    en: at $2\ \text{kV}$
+  respuesta: 2 W
+pistas:
+- es: 'Primero la corriente: $I = \dfrac{P}{V}$.'
+  en: 'First the current: $I = \dfrac{P}{V}$.'
+- es: Lo que se pierde en el cable es $I^2\,R$.
+  en: What is lost in the wire is $I^2\,R$.
+explicacion:
+  es: 'Pasan $\dfrac{1\ \text{kW}}{100\ \text{V}} = 10\ \text{A}$ y se pierden $(10\ \text{A})^2 \cdot
+    8\ \Omega  = 800\ \text{W}$. Con más tensión pasan $500\ \text{mA}$ y se pierden $2\ \text{W}$: $400$
+    veces menos ([[corrientes-de-un-transformador|corrientes de un transformador]]).'
+  en: '$\dfrac{1\ \text{kW}}{100\ \text{V}} = 10\ \text{A}$ flow and $(10\ \text{A})^2 \cdot 8\ \Omega  =
+    800\ \text{W}$ are lost. With more voltage $500\ \text{mA}$ flow and $2\ \text{W}$ are lost: $400$
+    times less ([[corrientes-de-un-transformador|currents of a transformer]]).'

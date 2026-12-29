@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- autoinduccion
+enunciado:
+  es: Dos bobinas alejadas, de $3\ \text{mH}$ y $6\ \text{mH}$, están en serie. ¿A qué bobina equivalen?
+  en: Two coils far apart, of $3\ \text{mH}$ and $6\ \text{mH}$, are in series. What coil are they equivalent
+    to?
+respuesta: 9 mH
+pistas:
+- es: Pasa la misma corriente y las tensiones se suman.
+  en: The same current flows and the voltages add up.
+explicacion:
+  es: $3\ \text{mH} + 6\ \text{mH} = 9\ \text{mH}$, como las resistencias ([[autoinduccion|autoinducción]]).
+  en: $3\ \text{mH} + 6\ \text{mH} = 9\ \text{mH}$, like resistors ([[autoinduccion|self-induction]]).

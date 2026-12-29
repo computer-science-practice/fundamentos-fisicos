@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- transformador
+enunciado:
+  es: Se quiere un transformador para la misma tensión y el mismo campo máximo en el núcleo, pero con
+    una alterna que se repite $1000$ veces más deprisa. ¿Qué se puede hacer?
+  en: A transformer is wanted for the same voltage and the same largest field in the core, but with an
+    alternating voltage that repeats $1000$ times faster. What can be done?
+opciones:
+- texto:
+    es: Poner $1000$ veces más vueltas de hilo
+    en: Use $1000$ times more turns of wire
+  porque:
+    es: Cada vuelta ya da más tensión.
+    en: Each turn already gives more voltage.
+- texto:
+    es: 'Nada: el tamaño solo depende de la potencia'
+    en: 'Nothing: the size only depends on the power'
+  porque:
+    es: Depende también de lo deprisa que cambia.
+    en: It also depends on how fast it changes.
+- texto:
+    es: Quitar el secundario, que ya no hace falta
+    en: Remove the secondary, no longer needed
+  porque:
+    es: Sin él no hay salida.
+    en: Without it there is no output.
+- texto:
+    es: Reducir mucho las vueltas y el núcleo
+    en: Greatly reduce the turns and the core
+  correcta: true
+  porque:
+    es: $N\,A$ puede ser $1000$ veces menor.
+    en: $N\,A$ can be $1000$ times smaller.
+pistas:
+- es: Cada vuelta da $A\,\dfrac{ΔB}{Δt}$.
+  en: Each turn gives $A\,\dfrac{ΔB}{Δt}$.
+- es: Con $Δt$ mil veces menor, ¿cuánto da cada vuelta?
+  en: With $Δt$ a thousand times smaller, how much does each turn give?
+explicacion:
+  es: Con el flujo cambiando $1000$ veces más deprisa, la misma tensión pide $1000$ veces menos $N\,A$.
+    Por eso son pequeños los cargadores de ahora ([[transformador|transformador]]).
+  en: With the flux changing $1000$ times faster, the same voltage needs $1000$ times less $N\,A$. That
+    is why today's chargers are small ([[transformador|transformer]]).

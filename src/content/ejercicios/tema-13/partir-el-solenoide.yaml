@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- inductancia-de-un-solenoide
+enunciado:
+  es: Un solenoide largo de $8\ \text{mH}$ se corta por la mitad. ¿Qué inductancia tiene cada trozo?
+  en: A long solenoid of $8\ \text{mH}$ is cut in half. What inductance does each piece have?
+respuesta: 4 mH
+pistas:
+- es: Cambian las vueltas **y** la longitud.
+  en: The turns **and** the length change.
+- es: $N^2$ se divide entre $4$, y $l$, entre $2$.
+  en: $N^2$ is divided by $4$, and $l$ by $2$.
+explicacion:
+  es: '$\dfrac{(N/2)^2}{l/2}$ es la mitad de $\dfrac{N^2}{l}$: $4\ \text{mH}$. Tiene sentido: dos trozos
+    en serie suman los $8\ \text{mH}$ ([[inductancia-de-un-solenoide|inductancia de un solenoide]]).'
+  en: '$\dfrac{(N/2)^2}{l/2}$ is half of $\dfrac{N^2}{l}$: $4\ \text{mH}$. It makes sense: two pieces
+    in series add up to $8\ \text{mH}$ ([[inductancia-de-un-solenoide|inductance of a solenoid]]).'

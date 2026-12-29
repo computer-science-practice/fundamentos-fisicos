@@ -1,0 +1,70 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Esta es la corriente de una bobina de $3\ \text{mH}$. ¿Qué tensión $V_L$ hay en cada tramo, **con
+    su signo**?
+  en: This is the current in a coil of $3\ \text{mH}$. What is the voltage $V_L$ on each stretch, **with
+    its sign**?
+figura:
+  grafica:
+    descripcion: 'Corriente según el tiempo: de 0 a 2 amperios entre 0 y 1 milisegundos, de 2 a 6 entre
+      1 y 3, y de 6 a 1 entre 3 y 8.|Current against time: from 0 to 2 amperes between 0 and 1 milliseconds,
+      from 2 to 6 between 1 and 3, and from 6 to 1 between 3 and 8.'
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 7
+    paso:
+    - 1
+    - 1
+    ejes:
+    - t (ms)
+    - I (A)
+    segmentos:
+    - desde:
+      - 0
+      - 0
+      hasta:
+      - 1
+      - 2
+    - desde:
+      - 1
+      - 2
+      hasta:
+      - 3
+      - 6
+    - desde:
+      - 3
+      - 6
+      hasta:
+      - 8
+      - 1
+casillas:
+- nombre:
+    es: de $0\ \text{ms}$ a $1\ \text{ms}$
+    en: from $0\ \text{ms}$ to $1\ \text{ms}$
+  respuesta: 6 V
+- nombre:
+    es: de $1\ \text{ms}$ a $3\ \text{ms}$
+    en: from $1\ \text{ms}$ to $3\ \text{ms}$
+  respuesta: 6 V
+- nombre:
+    es: de $3\ \text{ms}$ a $8\ \text{ms}$
+    en: from $3\ \text{ms}$ to $8\ \text{ms}$
+  respuesta: -3 V
+pistas:
+- es: $V_L$ es $L$ por la pendiente de la corriente.
+  en: $V_L$ is $L$ times the slope of the current.
+- es: Si la corriente no cambia, cero; si baja, negativa.
+  en: If the current does not change, zero; if it falls, negative.
+explicacion:
+  es: '$V_L = L\,\dfrac{ΔI}{Δt}$: $3\ \text{mH} \cdot \dfrac{2\ \text{A}}{1\ \text{ms}} = 6\ \text{V}$,
+    $3\ \text{mH} \cdot \dfrac{4\ \text{A}}{2\ \text{ms}} = 6\ \text{V}$ y $3\ \text{mH} \cdot \dfrac{-5\
+    \text{A}}{5\ \text{ms}} = -3\ \text{V}$ ([[autoinduccion|autoinducción]]).'
+  en: '$V_L = L\,\dfrac{ΔI}{Δt}$: $3\ \text{mH} \cdot \dfrac{2\ \text{A}}{1\ \text{ms}} = 6\ \text{V}$,
+    $3\ \text{mH} \cdot \dfrac{4\ \text{A}}{2\ \text{ms}} = 6\ \text{V}$ and $3\ \text{mH} \cdot \dfrac{-5\
+    \text{A}}{5\ \text{ms}} = -3\ \text{V}$ ([[autoinduccion|self-induction]]).'

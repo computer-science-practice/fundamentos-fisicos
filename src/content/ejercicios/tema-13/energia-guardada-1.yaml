@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-de-una-bobina
+enunciado:
+  es: ¿Cuánta energía guarda una bobina de $100\ \text{mH}$ con una corriente de $4\ \text{A}$?
+  en: How much energy does a coil of $100\ \text{mH}$ store with a current of $4\ \text{A}$?
+respuesta: 800 mJ
+etiqueta:
+  es: $U =$
+  en: $U =$
+pistas:
+- es: $U = \dfrac{1}{2}\,L\,I^2$.
+  en: $U = \dfrac{1}{2}\,L\,I^2$.
+explicacion:
+  es: $U = \dfrac{1}{2} \cdot 100\ \text{mH} \cdot (4\ \text{A})^2 = 800\ \text{mJ}$ ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: $U = \dfrac{1}{2} \cdot 100\ \text{mH} \cdot (4\ \text{A})^2 = 800\ \text{mJ}$ ([[energia-de-una-bobina|energy
+    of a coil]]).

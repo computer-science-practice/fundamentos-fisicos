@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: Un transformador real toma $0{,}5\ \text{A}$ a $230\ \text{V}$ y da $9\ \text{A}$ a $12\ \text{V}$.
+    ¿Cuánta potencia se pierde en él?
+  en: A real transformer takes $0{,}5\ \text{A}$ at $230\ \text{V}$ and gives $9\ \text{A}$ at $12\ \text{V}$.
+    How much power is lost in it?
+respuesta: 7 W
+pistas:
+- es: Calcula la potencia que entra y la que sale.
+  en: Work out the power going in and coming out.
+- es: La diferencia se va en calor.
+  en: The difference is lost as heat.
+explicacion:
+  es: 'Entran $230\ \text{V} \cdot 0{,}5\ \text{A} = 115\ \text{W}$ y salen $12\ \text{V} \cdot 9\ \text{A}
+    = 108\ \text{W}$: se pierden $7\ \text{W}$ en el hilo y el hierro ([[corrientes-de-un-transformador|corrientes
+    de un transformador]]).'
+  en: '$230\ \text{V} \cdot 0{,}5\ \text{A} = 115\ \text{W}$ go in and $12\ \text{V} \cdot 9\ \text{A}
+    = 108\ \text{W}$ come out: $7\ \text{W}$ are lost in the wire and the iron ([[corrientes-de-un-transformador|currents
+    of a transformer]]).'

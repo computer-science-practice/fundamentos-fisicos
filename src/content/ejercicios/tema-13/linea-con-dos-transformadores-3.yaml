@@ -1,0 +1,40 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- corrientes-de-un-transformador
+- efecto-joule
+enunciado:
+  es: Una central da $100\ \text{kW}$ a $1000\ \text{V}$. Un transformador ideal multiplica la tensión
+    por $10$, la energía va por una línea de $0{,}8\ \Omega $ en total y otro la divide entre $10$ al
+    llegar. ¿Qué corriente va por la línea, cuánto se pierde en ella y qué tensión llega al final?
+  en: A power station gives $100\ \text{kW}$ at $1000\ \text{V}$. An ideal transformer multiplies the
+    voltage by $10$, the energy goes along a line of $0{,}8\ \Omega $ in total, and another one divides
+    it by $10$ on arrival. What current goes along the line, how much is lost in it, and what voltage
+    arrives at the end?
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 10 A
+- nombre:
+    es: se pierde
+    en: lost
+  respuesta: 80 W
+- nombre:
+    es: tensión final
+    en: final voltage
+  respuesta: 999,2 V
+pistas:
+- es: En la línea, la tensión es $10$ veces mayor, y la corriente, $10$ veces menor.
+  en: In the line, the voltage is $10$ times larger, and the current $10$ times smaller.
+- es: A la tensión de la línea se le resta $I\,R$, y después se divide entre $10$.
+  en: Subtract $I\,R$ from the line voltage, and then divide by $10$.
+explicacion:
+  es: 'La línea va a $10\ \text{kV}$ y lleva $\dfrac{100\ \text{kW}}{10\ \text{kV}} = 10\ \text{A}$. Pierde
+    $(10\ \text{A})^2 \cdot 0{,}8\ \Omega  = 80\ \text{W}$. En ella caen $8\ \text{V}$, que al bajar la
+    tensión se quedan en $800\ \text{mV}$: llegan $999{,}2\ \text{V}$ ([[corrientes-de-un-transformador|corrientes
+    de un transformador]]).'
+  en: 'The line is at $10\ \text{kV}$ and carries $\dfrac{100\ \text{kW}}{10\ \text{kV}} = 10\ \text{A}$.
+    It loses $(10\ \text{A})^2 \cdot 0{,}8\ \Omega  = 80\ \text{W}$. Across it $8\ \text{V}$ drop, which
+    become $800\ \text{mV}$ when the voltage is lowered: $999{,}2\ \text{V}$ arrive ([[corrientes-de-un-transformador|currents
+    of a transformer]]).'

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: Un transformador ideal pasa de $20\ \text{V}$ a $5\ \text{V}$. Si el secundario da $3\ \text{A}$,
+    ¿qué corriente entra en el primario?
+  en: An ideal transformer goes from $20\ \text{V}$ to $5\ \text{V}$. If the secondary supplies $3\ \text{A}$,
+    what current goes into the primary?
+respuesta: 750 mA
+etiqueta:
+  es: $I_1 =$
+  en: $I_1 =$
+pistas:
+- es: La potencia que entra es la que sale.
+  en: The power going in is the power coming out.
+explicacion:
+  es: $I_1 = \dfrac{V_2\,I_2}{V_1} = \dfrac{5\ \text{V} \cdot 3\ \text{A}}{20\ \text{V}} = 750\ \text{mA}$
+    ([[corrientes-de-un-transformador|corrientes de un transformador]]).
+  en: $I_1 = \dfrac{V_2\,I_2}{V_1} = \dfrac{5\ \text{V} \cdot 3\ \text{A}}{20\ \text{V}} = 750\ \text{mA}$
+    ([[corrientes-de-un-transformador|currents of a transformer]]).

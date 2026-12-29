@@ -31,7 +31,7 @@ Versión condensada de cada tema, pensada para repasar.
 10. [Campo magnético y fuerza magnética](tema-10/)
 11. [El campo que crea una corriente: ley de Ampère](tema-11/)
 12. [Inducción: ley de Faraday-Lenz](tema-12/)
-13. Bobinas, transformadores y materiales magnéticos
+13. [Bobinas, transformadores y materiales magnéticos](tema-13/)
 
 ## Circuitos que cambian con el tiempo
 

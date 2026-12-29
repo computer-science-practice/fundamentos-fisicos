@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inductancia-mutua
+enunciado:
+  es: 'Un hilo se enrolla **doblado por la mitad**: la mitad de las vueltas va en un sentido y la otra
+    mitad, pegada, en el contrario. ¿Cuál es su inductancia?'
+  en: 'A wire is wound **folded in half**: half of the turns go one way and the other half, right next
+    to them, the other way. What is its inductance?'
+opciones:
+- texto:
+    es: La mitad que con todas en un sentido
+    en: Half that with all turns one way
+  porque:
+    es: 'No quedan la mitad: se anulan todas.'
+    en: 'Not half remain: they all cancel out.'
+- texto:
+    es: 'La misma: el número de vueltas no cambia'
+    en: 'The same: the number of turns does not change'
+  porque:
+    es: Cuenta el sentido de cada una.
+    en: The direction of each one counts.
+- texto:
+    es: El doble que con todas en un sentido
+    en: Twice that with all turns one way
+  porque:
+    es: Sus flujos se restan.
+    en: Their fluxes subtract.
+- texto:
+    es: 'Casi cero: los campos se anulan'
+    en: 'Almost zero: the fields cancel out'
+  correcta: true
+  porque:
+    es: Por cada vuelta hay otra con la corriente contraria.
+    en: For each turn there is another with the opposite current.
+pistas:
+- es: ¿Qué campo crean dos corrientes contrarias muy juntas?
+  en: What field do two opposite currents very close together create?
+- es: Sin campo no hay flujo.
+  en: With no field there is no flux.
+explicacion:
+  es: El campo total es casi cero, y con él el flujo. Así se hacen las resistencias de hilo que no deben
+    comportarse como bobinas ([[inductancia-mutua|inductancia mutua]]).
+  en: The total field is almost zero, and so is the flux. This is how wire resistors that must not behave
+    like coils are made ([[inductancia-mutua|mutual inductance]]).

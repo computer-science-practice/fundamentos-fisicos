@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-de-una-bobina
+enunciado:
+  es: ¿Dónde está la energía que guarda una bobina?
+  en: Where is the energy stored by a coil?
+opciones:
+- texto:
+    es: En su campo magnético
+    en: In its magnetic field
+  correcta: true
+  porque:
+    es: Desaparece con la corriente que lo crea.
+    en: It goes away with the current that creates it.
+- texto:
+    es: En el calor del hilo
+    en: In the heat of the wire
+  porque:
+    es: El calor se pierde, no se guarda.
+    en: Heat is lost, not stored.
+- texto:
+    es: En su campo eléctrico
+    en: In its electric field
+  porque:
+    es: Eso es en un condensador.
+    en: That is in a capacitor.
+- texto:
+    es: En las cargas del cable
+    en: In the charges of the wire
+  porque:
+    es: El cable sigue neutro.
+    en: The wire stays neutral.
+pistas:
+- es: ¿Qué crea una corriente a su alrededor?
+  en: What does a current create around it?
+explicacion:
+  es: Está en el campo magnético, y se devuelve cuando la corriente baja ([[energia-de-una-bobina|energía
+    de una bobina]]).
+  en: It is in the magnetic field, and is given back when the current falls ([[energia-de-una-bobina|energy
+    of a coil]]).

@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- autoinduccion
+enunciado:
+  es: Por una bobina ideal de $3\ \text{H}$ pasan $10\ \text{A}$ constantes. ¿Qué tensión hay entre sus
+    extremos?
+  en: A constant $10\ \text{A}$ flows through an ideal coil of $3\ \text{H}$. What is the voltage between
+    its ends?
+respuesta: 0 V
+pistas:
+- es: ¿Cuánto cambia la corriente cada segundo?
+  en: How much does the current change each second?
+explicacion:
+  es: 'No cambia: $V_L = 0$. En continua, una bobina ideal es un cable ([[autoinduccion|autoinducción]]).'
+  en: 'It does not change: $V_L = 0$. With direct current, an ideal coil is a wire ([[autoinduccion|self-induction]]).'

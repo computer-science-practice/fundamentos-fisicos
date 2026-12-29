@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Una bobina ideal de $50\ \text{mH}$ lleva $0\ \text{A}$ cuando se le ponen $12\ \text{V}$ constantes.
+    ¿Qué corriente lleva $20\ \text{ms}$ después?
+  en: An ideal coil of $50\ \text{mH}$ carries $0\ \text{A}$ when a constant $12\ \text{V}$ is applied
+    to it. What current does it carry $20\ \text{ms}$ later?
+respuesta: 4,8 A
+pistas:
+- es: '$V_L = L\,\dfrac{ΔI}{Δt}$: despeja cuánto cambia.'
+  en: '$V_L = L\,\dfrac{ΔI}{Δt}$: solve for how much it changes.'
+- es: Suma lo que ya llevaba.
+  en: Add what it was already carrying.
+explicacion:
+  es: $ΔI = \dfrac{V\,Δt}{L} = \dfrac{12\ \text{V} \cdot 20\ \text{ms}}{50\ \text{mH}} = 4{,}8\ \text{A}$,
+    y $0\ \text{A} + 4{,}8\ \text{A} = 4{,}8\ \text{A}$. Sin resistencia, seguiría subiendo siempre ([[autoinduccion|autoinducción]]).
+  en: $ΔI = \dfrac{V\,Δt}{L} = \dfrac{12\ \text{V} \cdot 20\ \text{ms}}{50\ \text{mH}} = 4{,}8\ \text{A}$,
+    and $0\ \text{A} + 4{,}8\ \text{A} = 4{,}8\ \text{A}$. With no resistance, it would keep rising for
+    ever ([[autoinduccion|self-induction]]).

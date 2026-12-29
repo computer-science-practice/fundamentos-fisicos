@@ -31,7 +31,7 @@ A condensed version of each topic, for revision.
 10. [Magnetic field and magnetic force](tema-10/)
 11. [The field created by a current: Ampère's law](tema-11/)
 12. [Induction: the Faraday-Lenz law](tema-12/)
-13. Inductors, transformers and magnetic materials
+13. [Inductors, transformers and magnetic materials](tema-13/)
 
 ## Circuits that change over time
 

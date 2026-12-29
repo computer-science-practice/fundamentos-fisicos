@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- materiales-magneticos
+- campo-de-un-solenoide
+enunciado:
+  es: Una bobina de $200$ vueltas por metro lleva $1\ \text{A}$ y tiene un núcleo de $μ_r = 5000$. ¿Qué
+    campo hay dentro, si el núcleo no está saturado y llena todo el camino? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$).
+  en: A coil of $200$ turns per metre carries $1\ \text{A}$ and has a core of $μ_r = 5000$. What is the
+    field inside, if the core is not saturated and fills the whole path? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+respuesta: 1,26 T
+etiqueta:
+  es: $B =$
+  en: $B =$
+tolerancia: 0.02
+pistas:
+- es: 'Halla primero el campo sin núcleo: $μ_0\,\dfrac{N}{l}\,I$.'
+  en: 'First find the field with no core: $μ_0\,\dfrac{N}{l}\,I$.'
+- es: El núcleo lo multiplica por $μ_r$.
+  en: The core multiplies it by $μ_r$.
+explicacion:
+  es: Sin núcleo, $4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 200\ \text{m}^{-1} \cdot
+    1\ \text{A} = 251\ \mu \text{T}$. Con él, $5000 \cdot 251\ \mu \text{T} = 1{,}26\ \text{T}$ ([[materiales-magneticos|materiales
+    magnéticos]]).
+  en: With no core, $4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 200\ \text{m}^{-1} \cdot
+    1\ \text{A} = 251\ \mu \text{T}$. With it, $5000 \cdot 251\ \mu \text{T} = 1{,}26\ \text{T}$ ([[materiales-magneticos|magnetic
+    materials]]).

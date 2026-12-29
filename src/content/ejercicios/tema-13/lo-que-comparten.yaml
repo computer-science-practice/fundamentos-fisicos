@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformador
+enunciado:
+  es: ¿Qué es igual en las dos bobinas de un transformador ideal?
+  en: What is the same in both coils of an ideal transformer?
+opciones:
+- texto:
+    es: La corriente que pasa por el hilo
+    en: The current through the wire
+  porque:
+    es: Va al revés que las vueltas.
+    en: It goes the opposite way to the turns.
+- texto:
+    es: El flujo que atraviesa cada vuelta
+    en: The flux through each turn
+  correcta: true
+  porque:
+    es: El hierro lo lleva de una a otra.
+    en: The iron carries it from one to the other.
+- texto:
+    es: La tensión entre los extremos
+    en: The voltage between the ends
+  porque:
+    es: Depende de las vueltas.
+    en: It depends on the turns.
+- texto:
+    es: El número de vueltas de hilo
+    en: The number of turns of wire
+  porque:
+    es: Entonces no cambiaría la tensión.
+    en: Then the voltage would not change.
+pistas:
+- es: ¿Para qué sirve el núcleo?
+  en: What is the core for?
+explicacion:
+  es: Con el mismo flujo, cada vuelta da la misma tensión ([[transformador|transformador]]).
+  en: With the same flux, each turn gives the same voltage ([[transformador|transformer]]).

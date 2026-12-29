@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- autoinduccion
+enunciado:
+  es: Un henrio es…
+  en: A henry is…
+opciones:
+- texto:
+    es: un culombio por cada voltio
+    en: a coulomb for each volt
+  porque:
+    es: Eso es un faradio.
+    en: That is a farad.
+- texto:
+    es: un voltio por cada amperio
+    en: a volt for each ampere
+  porque:
+    es: Eso es un ohmio.
+    en: That is an ohm.
+- texto:
+    es: un julio por cada segundo
+    en: a joule for each second
+  porque:
+    es: Eso es un vatio.
+    en: That is a watt.
+- texto:
+    es: un voltio segundo por amperio
+    en: a volt second per ampere
+  correcta: true
+  porque:
+    es: Sale de $V_L = L\,\dfrac{dI}{dt}$.
+    en: It comes from $V_L = L\,\dfrac{dI}{dt}$.
+pistas:
+- es: Despeja $L$ en $V_L = L\,\dfrac{dI}{dt}$.
+  en: Solve $V_L = L\,\dfrac{dI}{dt}$ for $L$.
+explicacion:
+  es: $1\ \text{H} = 1\ \text{V}\cdot \text{s}/\text{A}$ ([[autoinduccion|autoinducción]]).
+  en: $1\ \text{H} = 1\ \text{V}\cdot \text{s}/\text{A}$ ([[autoinduccion|self-induction]]).

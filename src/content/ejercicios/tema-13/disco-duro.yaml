@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- histeresis
+enunciado:
+  es: Un disco duro magnético guarda los datos sin corriente. ¿Qué propiedad aprovecha?
+  en: A magnetic hard disk keeps the data with no power. Which property does it use?
+opciones:
+- texto:
+    es: La inductancia mutua de dos zonas
+    en: The mutual inductance of two regions
+  porque:
+    es: Necesita corrientes que cambien.
+    en: It needs changing currents.
+- texto:
+    es: El campo que queda al quitar la corriente
+    en: The field left when the current is removed
+  correcta: true
+  porque:
+    es: Cada zona recuerda su sentido.
+    en: Each region remembers its direction.
+- texto:
+    es: Las corrientes de Foucault de cada zona
+    en: The eddy currents in each region
+  porque:
+    es: Se acaban en cuanto el flujo deja de cambiar.
+    en: They end as soon as the flux stops changing.
+- texto:
+    es: Las cargas atrapadas en un aislante
+    en: The charges trapped in an insulator
+  porque:
+    es: Así guardan las memorias flash (tema 25).
+    en: That is how flash memory works (topic 25).
+pistas:
+- es: ¿Qué material conserva su imantación?
+  en: Which material keeps its magnetisation?
+- es: El sentido del campo hace de $0$ o de $1$.
+  en: The direction of the field acts as $0$ or $1$.
+explicacion:
+  es: Se usa un material duro, con mucho campo remanente ([[histeresis|histéresis]]).
+  en: A hard material is used, with a large remanent field ([[histeresis|hysteresis]]).

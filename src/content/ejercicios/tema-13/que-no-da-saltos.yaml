@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- autoinduccion
+enunciado:
+  es: ¿Qué **no** puede cambiar de golpe en una bobina?
+  en: What **cannot** change suddenly in a coil?
+opciones:
+- texto:
+    es: Las dos cosas
+    en: Both things
+  porque:
+    es: Solo una de las dos.
+    en: Only one of them.
+- texto:
+    es: La corriente
+    en: The current
+  correcta: true
+  porque:
+    es: Un salto pediría una tensión infinita.
+    en: A jump would need an infinite voltage.
+- texto:
+    es: Ninguna de las dos
+    en: Neither of them
+  porque:
+    es: Mira dónde aparece la derivada.
+    en: See where the derivative appears.
+- texto:
+    es: La tensión
+    en: The voltage
+  porque:
+    es: 'Sí puede: depende de lo deprisa que cambia la corriente.'
+    en: 'It can: it depends on how fast the current changes.'
+pistas:
+- es: $V_L = L\,\dfrac{dI}{dt}$.
+  en: $V_L = L\,\dfrac{dI}{dt}$.
+explicacion:
+  es: 'Un salto de la corriente sería un cambio en tiempo cero ([[autoinduccion|autoinducción]]). En un
+    condensador es al revés: no salta la tensión.'
+  en: 'A jump in the current would be a change in zero time ([[autoinduccion|self-induction]]). In a capacitor
+    it is the other way round: the voltage does not jump.'

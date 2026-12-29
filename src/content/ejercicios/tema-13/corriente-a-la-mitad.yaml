@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- energia-de-una-bobina
+enunciado:
+  es: La corriente de una bobina baja a la **mitad**. ¿Qué parte de su energía ha devuelto?
+  en: The current in a coil falls by **half**. What fraction of its energy has it given back?
+respuesta:
+  valor: 3/4
+pistas:
+- es: La energía va con el cuadrado de la corriente.
+  en: The energy goes with the square of the current.
+- es: Le queda $\left(\dfrac{1}{2}\right)^2$ de la que tenía.
+  en: It keeps $\left(\dfrac{1}{2}\right)^2$ of what it had.
+explicacion:
+  es: Le queda $\dfrac{1}{4}$, así que ha devuelto $\dfrac{3}{4}$ ([[energia-de-una-bobina|energía de
+    una bobina]]).
+  en: It keeps $\dfrac{1}{4}$, so it has given back $\dfrac{3}{4}$ ([[energia-de-una-bobina|energy of
+    a coil]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: 'Un transformador ideal tiene dos secundarios: uno da $5\ \text{V}$ y $3\ \text{A}$, y el otro,
+    $12\ \text{V}$ y $2{,}5\ \text{A}$. El primario está a $225\ \text{V}$. ¿Qué corriente le entra?'
+  en: 'An ideal transformer has two secondaries: one gives $5\ \text{V}$ and $3\ \text{A}$, and the other,
+    $12\ \text{V}$ and $2{,}5\ \text{A}$. The primary is at $225\ \text{V}$. What current goes into it?'
+respuesta: 0,2 A
+pistas:
+- es: La potencia del primario es la suma de las dos.
+  en: The power of the primary is the sum of both.
+- es: Divide entre la tensión del primario.
+  en: Divide by the voltage of the primary.
+explicacion:
+  es: $5\ \text{V} \cdot 3\ \text{A} + 12\ \text{V} \cdot 2{,}5\ \text{A} = 45\ \text{W}$, y $\dfrac{45\
+    \text{W}}{225\ \text{V}} = 0{,}2\ \text{A}$ ([[corrientes-de-un-transformador|corrientes de un transformador]]).
+  en: $5\ \text{V} \cdot 3\ \text{A} + 12\ \text{V} \cdot 2{,}5\ \text{A} = 45\ \text{W}$, and $\dfrac{45\
+    \text{W}}{225\ \text{V}} = 0{,}2\ \text{A}$ ([[corrientes-de-un-transformador|currents of a transformer]]).

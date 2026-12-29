@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: La corriente de una bobina **baja**. ¿Qué hace la bobina con el resto del circuito?
+  en: The current in a coil **falls**. What does the coil do to the rest of the circuit?
+opciones:
+- texto:
+    es: Nada, como un cable
+    en: Nothing, like a wire
+  porque:
+    es: Eso con corriente constante.
+    en: That is with a constant current.
+- texto:
+    es: Lo empuja, como una pila
+    en: It pushes it, like a battery
+  correcta: true
+  porque:
+    es: Intenta que la corriente siga.
+    en: It tries to keep the current going.
+- texto:
+    es: Lo corta, como un interruptor
+    en: It cuts it, like a switch
+  porque:
+    es: La corriente no puede dar saltos.
+    en: The current cannot jump.
+- texto:
+    es: Lo frena, como una resistencia
+    en: It holds it back, like a resistor
+  porque:
+    es: Eso cuando la corriente sube.
+    en: That is when the current rises.
+pistas:
+- es: La tensión va en contra del cambio.
+  en: The voltage goes against the change.
+- es: ¿Está dando energía o tomándola?
+  en: Is it giving energy or taking it?
+explicacion:
+  es: Al bajar la corriente, la bobina devuelve energía ([[autoinduccion|autoinducción]]).
+  en: As the current falls, the coil gives energy back ([[autoinduccion|self-induction]]).

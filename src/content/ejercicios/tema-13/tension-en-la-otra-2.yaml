@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- inductancia-mutua
+enunciado:
+  es: Dos bobinas tienen una inductancia mutua de $400\ \text{mH}$. La corriente de una cambia $50\ \text{mA}$
+    en $20\ \text{ms}$. ¿Qué tensión aparece en la otra, sin contar el signo?
+  en: Two coils have a mutual inductance of $400\ \text{mH}$. The current in one changes by $50\ \text{mA}$
+    in $20\ \text{ms}$. What voltage appears in the other, leaving out the sign?
+respuesta: 1 V
+pistas:
+- es: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+  en: $|ε_2| = M\,\dfrac{|ΔI_1|}{Δt}$.
+explicacion:
+  es: $|ε_2| = 400\ \text{mH} \cdot \dfrac{50\ \text{mA}}{20\ \text{ms}} = 1\ \text{V}$ ([[inductancia-mutua|inductancia
+    mutua]]).
+  en: $|ε_2| = 400\ \text{mH} \cdot \dfrac{50\ \text{mA}}{20\ \text{ms}} = 1\ \text{V}$ ([[inductancia-mutua|mutual
+    inductance]]).

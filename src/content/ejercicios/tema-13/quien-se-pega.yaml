@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- materiales-magneticos
+enunciado:
+  es: ¿Cuál de estos objetos atrae con fuerza un imán?
+  en: Which of these objects does a magnet attract strongly?
+opciones:
+- texto:
+    es: Un anillo de oro
+    en: A gold ring
+  porque:
+    es: 'Es diamagnético: lo repele muy poco.'
+    en: 'It is diamagnetic: it is repelled very slightly.'
+- texto:
+    es: Una lata de aluminio
+    en: An aluminium can
+  porque:
+    es: 'Es paramagnético: la fuerza no se nota.'
+    en: 'It is paramagnetic: the force is not noticeable.'
+- texto:
+    es: Un cable de cobre
+    en: A copper wire
+  porque:
+    es: El cobre es diamagnético.
+    en: Copper is diamagnetic.
+- texto:
+    es: Un clavo de hierro
+    en: An iron nail
+  correcta: true
+  porque:
+    es: Es ferromagnético.
+    en: It is ferromagnetic.
+pistas:
+- es: No todos los metales son ferromagnéticos.
+  en: Not all metals are ferromagnetic.
+explicacion:
+  es: Solo unos pocos materiales, como el hierro o el níquel, refuerzan mucho el campo ([[materiales-magneticos|materiales
+    magnéticos]]).
+  en: Only a few materials, such as iron or nickel, reinforce the field strongly ([[materiales-magneticos|magnetic
+    materials]]).

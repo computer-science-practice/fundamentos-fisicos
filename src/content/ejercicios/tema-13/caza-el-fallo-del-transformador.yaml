@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- corrientes-de-un-transformador
+enunciado:
+  es: 'Alguien escribe: "(1) El transformador pasa de $230\ \text{V}$ a $23\ \text{V}$. (2) Las vueltas
+    están en relación $10$ a $1$. (3) Por el primario entran $0{,}2\ \text{A}$. (4) Así que por el secundario
+    salen $0{,}02\ \text{A}$". ¿Dónde está el fallo?'
+  en: 'Someone writes: "(1) The transformer goes from $230\ \text{V}$ to $23\ \text{V}$. (2) The turns
+    are in a ratio of $10$ to $1$. (3) $0{,}2\ \text{A}$ go into the primary. (4) So $0{,}02\ \text{A}$
+    come out of the secondary". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (3): al primario no le entra corriente'
+    en: 'In (3): no current goes into the primary'
+  porque:
+    es: Le entra si hay algo conectado.
+    en: It does if something is connected.
+- texto:
+    es: 'En (1): no se puede bajar tanto la tensión'
+    en: 'In (1): the voltage cannot fall so much'
+  porque:
+    es: Se puede, con las vueltas adecuadas.
+    en: It can, with the right turns.
+- texto:
+    es: 'En (2): la relación es $1$ a $10$'
+    en: 'In (2): the ratio is $1$ to $10$'
+  porque:
+    es: El primario tiene más vueltas.
+    en: The primary has more turns.
+- texto:
+    es: 'En (4): salen $2\ \text{A}$'
+    en: 'In (4): $2\ \text{A}$ come out'
+  correcta: true
+  porque:
+    es: Las corrientes van al revés.
+    en: The currents go the opposite way.
+pistas:
+- es: Comprueba la potencia a cada lado.
+  en: Check the power on each side.
+- es: $230\ \text{V} \cdot 0{,}2\ \text{A} = 46\ \text{W}$. ¿Y en el secundario?
+  en: $230\ \text{V} \cdot 0{,}2\ \text{A} = 46\ \text{W}$. And in the secondary?
+explicacion:
+  es: 'Entran $230\ \text{V} \cdot 0{,}2\ \text{A} = 46\ \text{W}$, y tienen que salir: $\dfrac{46\ \text{W}}{23\
+    \text{V}} = 2\ \text{A}$ ([[corrientes-de-un-transformador|corrientes de un transformador]]).'
+  en: '$230\ \text{V} \cdot 0{,}2\ \text{A} = 46\ \text{W}$ go in, and must come out: $\dfrac{46\ \text{W}}{23\
+    \text{V}} = 2\ \text{A}$ ([[corrientes-de-un-transformador|currents of a transformer]]).'

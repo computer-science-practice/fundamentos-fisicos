@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- autoinduccion
+enunciado:
+  es: En una bobina de $50\ \text{mH}$, la corriente sube $2\ \text{A}$ en $100\ \text{ms}$, a ritmo constante.
+    ¿Qué tensión hay entre sus extremos?
+  en: In a coil of $50\ \text{mH}$, the current rises by $2\ \text{A}$ in $100\ \text{ms}$, at a steady
+    rate. What is the voltage between its ends?
+respuesta: 1 V
+etiqueta:
+  es: $V_L =$
+  en: $V_L =$
+pistas:
+- es: $V_L = L\,\dfrac{ΔI}{Δt}$.
+  en: $V_L = L\,\dfrac{ΔI}{Δt}$.
+explicacion:
+  es: $V_L = 50\ \text{mH} \cdot \dfrac{2\ \text{A}}{100\ \text{ms}} = 1\ \text{V}$ ([[autoinduccion|autoinducción]]).
+  en: $V_L = 50\ \text{mH} \cdot \dfrac{2\ \text{A}}{100\ \text{ms}} = 1\ \text{V}$ ([[autoinduccion|self-induction]]).

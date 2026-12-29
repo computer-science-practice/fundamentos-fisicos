@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- materiales-magneticos
+- campo-de-un-toroide
+enunciado:
+  es: Un toroide de $500$ vueltas y $25\ \text{cm}$ de longitud media tiene un núcleo de ferrita de $μ_r
+    = 2000$, que se satura a $0{,}4\ \text{T}$. ¿Con qué corriente se satura? ($μ_0 = 4\pi \cdot 10^{-7}\
+    \text{T}\cdot \text{m}/\text{A}$).
+  en: A toroid of $500$ turns and $25\ \text{cm}$ mean length has a ferrite core of $μ_r = 2000$, which
+    saturates at $0{,}4\ \text{T}$. At what current does it saturate? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot
+    \text{m}/\text{A}$.)
+respuesta: 79,6 mA
+tolerancia: 0.02
+pistas:
+- es: $B = μ_r\,μ_0\,\dfrac{N}{l}\,I$.
+  en: $B = μ_r\,μ_0\,\dfrac{N}{l}\,I$.
+- es: Despeja $I$ con $B = 0{,}4\ \text{T}$.
+  en: Solve for $I$ with $B = 0{,}4\ \text{T}$.
+explicacion:
+  es: '$I = \dfrac{0{,}4\ \text{T} \cdot 25\ \text{cm}}{2000 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 500} = 79{,}6\ \text{mA}$: los núcleos se saturan con poca corriente ([[materiales-magneticos|materiales
+    magnéticos]]).'
+  en: '$I = \dfrac{0{,}4\ \text{T} \cdot 25\ \text{cm}}{2000 \cdot 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 500} = 79{,}6\ \text{mA}$: cores saturate with little current ([[materiales-magneticos|magnetic
+    materials]]).'

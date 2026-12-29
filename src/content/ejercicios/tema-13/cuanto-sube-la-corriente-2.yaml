@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Una bobina ideal de $2\ \text{mH}$ lleva $1\ \text{A}$ cuando se le ponen $5\ \text{V}$ constantes.
+    ¿Qué corriente lleva $1\ \text{ms}$ después?
+  en: An ideal coil of $2\ \text{mH}$ carries $1\ \text{A}$ when a constant $5\ \text{V}$ is applied to
+    it. What current does it carry $1\ \text{ms}$ later?
+respuesta: 3,5 A
+pistas:
+- es: '$V_L = L\,\dfrac{ΔI}{Δt}$: despeja cuánto cambia.'
+  en: '$V_L = L\,\dfrac{ΔI}{Δt}$: solve for how much it changes.'
+- es: Suma lo que ya llevaba.
+  en: Add what it was already carrying.
+explicacion:
+  es: $ΔI = \dfrac{V\,Δt}{L} = \dfrac{5\ \text{V} \cdot 1\ \text{ms}}{2\ \text{mH}} = 2{,}5\ \text{A}$,
+    y $1\ \text{A} + 2{,}5\ \text{A} = 3{,}5\ \text{A}$. Sin resistencia, seguiría subiendo siempre ([[autoinduccion|autoinducción]]).
+  en: $ΔI = \dfrac{V\,Δt}{L} = \dfrac{5\ \text{V} \cdot 1\ \text{ms}}{2\ \text{mH}} = 2{,}5\ \text{A}$,
+    and $1\ \text{A} + 2{,}5\ \text{A} = 3{,}5\ \text{A}$. With no resistance, it would keep rising for
+    ever ([[autoinduccion|self-induction]]).

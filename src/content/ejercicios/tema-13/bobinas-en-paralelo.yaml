@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- autoinduccion
+enunciado:
+  es: Dos bobinas alejadas, de $20\ \text{mH}$ y $5\ \text{mH}$, están en paralelo. ¿A qué bobina equivalen?
+  en: Two coils far apart, of $20\ \text{mH}$ and $5\ \text{mH}$, are in parallel. What coil are they
+    equivalent to?
+respuesta: 4 mH
+pistas:
+- es: Tienen la misma tensión, y las corrientes se suman.
+  en: They have the same voltage, and the currents add up.
+- es: 'Como las resistencias: producto entre suma.'
+  en: 'Like resistors: product over sum.'
+explicacion:
+  es: $\dfrac{20\ \text{mH} \cdot 5\ \text{mH}}{20\ \text{mH} + 5\ \text{mH}} = 4\ \text{mH}$ ([[autoinduccion|autoinducción]]).
+  en: $\dfrac{20\ \text{mH} \cdot 5\ \text{mH}}{20\ \text{mH} + 5\ \text{mH}} = 4\ \text{mH}$ ([[autoinduccion|self-induction]]).

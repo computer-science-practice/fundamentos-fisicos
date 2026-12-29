@@ -1,0 +1,91 @@
+tipo: test
+dificultad: media
+conceptos:
+- histeresis
+enunciado:
+  es: Este es el ciclo de dos materiales. ¿Cuál elegirías para un **imán permanente**?
+  en: These are the loops of two materials. Which would you choose for a **permanent magnet**?
+figura:
+  grafica:
+    descripcion: 'Dos ciclos de histéresis: el del material A es estrecho y el del material B es ancho.|Two
+      hysteresis loops: that of material A is narrow and that of material B is wide.'
+    x:
+    - -3
+    - 3
+    y:
+    - -1.6
+    - 1.6
+    paso:
+    - 1
+    - 0.5
+    ejes:
+    - I (A)
+    - B (T)
+    curvas:
+    - f: 1.2*tanh(3*(x+0.12))
+      desde: -3
+      hasta: 3
+      color: 1
+    - f: 1.2*tanh(3*(x-0.12))
+      desde: -3
+      hasta: 3
+      color: 1
+    - f: 1.2*tanh(1.7*(x+1.5))
+      desde: -3
+      hasta: 3
+      color: 2
+      discontinua: true
+    - f: 1.2*tanh(1.7*(x-1.5))
+      desde: -3
+      hasta: 3
+      color: 2
+      discontinua: true
+    puntos:
+    - en:
+      - 0.25
+      - 0.97
+      etiqueta: A
+      lado: ne
+      color: 1
+    - en:
+      - -1.5
+      - 0
+      etiqueta: B
+      lado: 'no'
+      color: 2
+opciones:
+- texto:
+    es: 'Ninguno: con corriente cero no hay campo'
+    en: 'Neither: with zero current there is no field'
+  porque:
+    es: Mira dónde cortan el eje vertical.
+    en: See where they cross the vertical axis.
+- texto:
+    es: 'Cualquiera: llegan al mismo campo máximo'
+    en: 'Either: they reach the same largest field'
+  porque:
+    es: Importa el que queda sin corriente.
+    en: What matters is the field left with no current.
+- texto:
+    es: 'El A: su ciclo es estrecho y gasta poco'
+    en: 'A: its loop is narrow and wastes little'
+  porque:
+    es: 'Es blando: bueno para un transformador.'
+    en: 'It is soft: good for a transformer.'
+- texto:
+    es: 'El B: guarda mucho campo y cuesta borrarlo'
+    en: 'B: it keeps a lot of field and is hard to erase'
+  correcta: true
+  porque:
+    es: Es un material duro.
+    en: It is a hard material.
+pistas:
+- es: Mira el campo que queda en $I = 0$.
+  en: Look at the field left at $I = 0$.
+- es: Mira la corriente contraria que hace falta para borrarlo.
+  en: Look at the opposite current needed to erase it.
+explicacion:
+  es: Con $I = 0$, el B conserva casi todo el campo, y para borrarlo hacen falta $1{,}5\ \text{A}$ en
+    contra; al A le bastan $0{,}12\ \text{A}$ ([[histeresis|histéresis]]).
+  en: At $I = 0$, B keeps almost all the field, and $1{,}5\ \text{A}$ the other way are needed to erase
+    it; $0{,}12\ \text{A}$ are enough for A ([[histeresis|hysteresis]]).
