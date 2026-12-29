@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- indice-de-refraccion
+- longitud-de-onda
+enunciado:
+  es: Una luz de $633\ \text{nm}$ en el vacío entra en un medio con $n = 1{,}5$. ¿Cuánto mide dentro su
+    longitud de onda?
+  en: A light of $633\ \text{nm}$ in a vacuum enters a medium with $n = 1{,}5$. What is its wavelength
+    inside?
+respuesta: 422 nm
+tolerancia: 0.02
+pistas:
+- es: Es la del vacío entre $n$.
+  en: It is that in a vacuum over $n$.
+explicacion:
+  es: $\dfrac{633\ \text{nm}}{1{,}5} = 422\ \text{nm}$ ([[indice-de-refraccion|índice de refracción]]).
+  en: $\dfrac{633\ \text{nm}}{1{,}5} = 422\ \text{nm}$ ([[indice-de-refraccion|refractive index]]).

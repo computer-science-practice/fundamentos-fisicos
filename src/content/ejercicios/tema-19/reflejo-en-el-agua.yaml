@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- luz-reflejada
+enunciado:
+  es: ¿Qué **porcentaje** de la luz que llega de frente al agua ($n = 1{,}33$) desde el aire se refleja?
+  en: What **percentage** of the light arriving head-on at water ($n = 1{,}33$) from air is reflected?
+respuesta: 2,01 %
+tolerancia: 0.03
+pistas:
+- es: $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$.
+  en: $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$.
+explicacion:
+  es: $\left(\dfrac{1 - 1{,}33}{1 + 1{,}33}\right)^2 = 0{,}0201$ ([[luz-reflejada|parte reflejada]]).
+  en: $\left(\dfrac{1 - 1{,}33}{1 + 1{,}33}\right)^2 = 0{,}0201$ ([[luz-reflejada|reflected part]]).

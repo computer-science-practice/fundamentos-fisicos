@@ -45,3 +45,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Waves and light
 
 18. [Waves and the electromagnetic spectrum](tema-18/) · [exam](tema-18/examen/)
+19. [Reflection, refraction and optical fibre](tema-19/) · [exam](tema-19/examen/)

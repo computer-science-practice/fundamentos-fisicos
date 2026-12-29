@@ -1,0 +1,48 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- ley-de-snell
+enunciado:
+  es: La luz cruza dos superficies paralelas. ¿Cuánto valen los ángulos en la segunda y en la tercera
+    capa?
+  en: Light crosses two parallel surfaces. What are the angles in the second and in the third layer?
+figura:
+  diagrama:
+    tipo: rayos
+    medios:
+    - n: 1
+      nombre: aire|air
+    - n: 1.47
+      nombre: aceite|oil
+    - n: 1.33
+      nombre: agua|water
+    angulo: 55
+    angulos:
+    - 55°
+    alto: 90
+    x: 130
+casillas:
+- nombre:
+    es: segunda
+    en: second
+  respuesta: 33,9°
+  tolerancia: 0.02
+- nombre:
+    es: tercera
+    en: third
+  respuesta: 38°
+  tolerancia: 0.02
+pistas:
+- es: Aplica la ley de Snell en cada superficie.
+  en: Apply Snell's law at each surface.
+- es: Como son paralelas, el ángulo con el que sale de una es el que llega a la otra.
+  en: As they are parallel, the angle leaving one is the one reaching the other.
+explicacion:
+  es: '$\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 55^\circ }{1{,}47}$ da $33{,}9^\circ
+    $. El producto $n \operatorname{sen} θ$ no cambia de capa en capa, así que $\operatorname{sen} θ_3
+    = \dfrac{1 \cdot \operatorname{sen} 55^\circ }{1{,}33}$ da $38^\circ $: la capa de en medio no influye
+    ([[ley-de-snell|ley de Snell]]).'
+  en: '$\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 55^\circ }{1{,}47}$ gives $33{,}9^\circ
+    $. The product $n \operatorname{sen} θ$ does not change from layer to layer, so $\operatorname{sen}
+    θ_3 = \dfrac{1 \cdot \operatorname{sen} 55^\circ }{1{,}33}$ gives $38^\circ $: the middle layer has
+    no influence ([[ley-de-snell|Snell''s law]]).'

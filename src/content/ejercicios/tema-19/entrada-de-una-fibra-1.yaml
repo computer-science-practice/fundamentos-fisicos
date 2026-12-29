@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- apertura-numerica
+- reflexion-total
+enunciado:
+  es: Una fibra tiene $n_1 = 1{,}5$ y $n_2 = 1{,}48$. ¿Cuál es el ángulo límite en la pared del núcleo,
+    y con qué ángulo máximo respecto al eje puede entrar la luz desde el aire?
+  en: A fibre has $n_1 = 1{,}5$ and $n_2 = 1{,}48$. What is the critical angle at the wall of the core,
+    and at what largest angle to the axis can light enter from air?
+casillas:
+- nombre:
+    es: límite
+    en: critical
+  respuesta: 80,6°
+  tolerancia: 0.01
+- nombre:
+    es: entrada
+    en: entry
+  respuesta: 14,1°
+  tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+  en: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+- es: $\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}$.
+  en: $\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}$.
+explicacion:
+  es: '$\operatorname{sen} θ_L = \dfrac{1{,}48}{1{,}5} = 0{,}9867$: $80{,}6^\circ $. Y $\sqrt{1{,}5^2
+    - 1{,}48^2} = 0{,}2441$: $14{,}1^\circ $ ([[apertura-numerica|apertura numérica]]).'
+  en: '$\operatorname{sen} θ_L = \dfrac{1{,}48}{1{,}5} = 0{,}9867$: $80{,}6^\circ $. And $\sqrt{1{,}5^2
+    - 1{,}48^2} = 0{,}2441$: $14{,}1^\circ $ ([[apertura-numerica|numerical aperture]]).'

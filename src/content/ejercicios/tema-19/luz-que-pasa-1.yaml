@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- luz-reflejada
+enunciado:
+  es: La luz llega de frente a 2 superficies seguidas de aire y vidrio ($n = 1{,}5$). ¿Qué **porcentaje**
+    las atraviesa? No cuentes la luz que rebota más de una vez.
+  en: Light arrives head-on at 2 surfaces in a row of air and glass ($n = 1{,}5$). What **percentage**
+    gets through? Do not count light that bounces more than once.
+respuesta: 92,2 %
+tolerancia: 0.01
+pistas:
+- es: En cada una se refleja $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$.
+  en: At each one, $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$ is reflected.
+- es: De cada superficie pasa $1 - R$, y eso se multiplica.
+  en: $1 - R$ gets through each surface, and that is multiplied.
+explicacion:
+  es: $R = \left(\dfrac{1 - 1{,}5}{1 + 1{,}5}\right)^2 = 0{,}04$ y pasa $0{,}96^2 = 0{,}922$ ([[luz-reflejada|parte
+    reflejada]]).
+  en: $R = \left(\dfrac{1 - 1{,}5}{1 + 1{,}5}\right)^2 = 0{,}04$ and $0{,}96^2 = 0{,}922$ gets through
+    ([[luz-reflejada|reflected part]]).

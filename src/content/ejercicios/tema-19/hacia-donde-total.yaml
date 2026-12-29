@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reflexion-total
+enunciado:
+  es: La reflexión total puede darse cuando la luz va…
+  en: Total internal reflection can happen when light goes…
+opciones:
+- texto:
+    es: del aire al vidrio
+    en: from air to glass
+  porque:
+    es: Ahí siempre entra luz.
+    en: There light always gets in.
+- texto:
+    es: del agua al vidrio
+    en: from water to glass
+  porque:
+    es: El vidrio tiene más índice.
+    en: Glass has a higher index.
+- texto:
+    es: del vidrio al aire
+    en: from glass to air
+  correcta: true
+  porque:
+    es: Hacia un índice menor.
+    en: Towards a lower index.
+- texto:
+    es: del aire al agua
+    en: from air to water
+  porque:
+    es: Ahí siempre entra luz.
+    en: There light always gets in.
+pistas:
+- es: Hace falta $n_1 > n_2$.
+  en: $n_1 > n_2$ is needed.
+explicacion:
+  es: Solo hacia un medio de índice menor ([[reflexion-total|reflexión total]]).
+  en: Only towards a medium of lower index ([[reflexion-total|total internal reflection]]).

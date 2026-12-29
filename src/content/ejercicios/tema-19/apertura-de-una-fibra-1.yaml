@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- apertura-numerica
+enunciado:
+  es: Una fibra tiene un núcleo de índice $1{,}5$ y un revestimiento de índice $1{,}45$. ¿Cuál es su apertura
+    numérica?
+  en: A fibre has a core of index $1{,}5$ and a cladding of index $1{,}45$. What is its numerical aperture?
+respuesta: 0,384
+tolerancia: 0.02
+pistas:
+- es: $\sqrt{n_1^2 - n_2^2}$.
+  en: $\sqrt{n_1^2 - n_2^2}$.
+explicacion:
+  es: $\sqrt{1{,}5^2 - 1{,}45^2} = 0{,}384$ ([[apertura-numerica|apertura numérica]]).
+  en: $\sqrt{1{,}5^2 - 1{,}45^2} = 0{,}384$ ([[apertura-numerica|numerical aperture]]).

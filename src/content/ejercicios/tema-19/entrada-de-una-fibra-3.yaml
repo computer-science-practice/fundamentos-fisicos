@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- apertura-numerica
+- reflexion-total
+enunciado:
+  es: Una fibra tiene $n_1 = 1{,}46$ y $n_2 = 1{,}44$. ¿Cuál es el ángulo límite en la pared del núcleo,
+    y con qué ángulo máximo respecto al eje puede entrar la luz desde el aire?
+  en: A fibre has $n_1 = 1{,}46$ and $n_2 = 1{,}44$. What is the critical angle at the wall of the core,
+    and at what largest angle to the axis can light enter from air?
+casillas:
+- nombre:
+    es: límite
+    en: critical
+  respuesta: 80,5°
+  tolerancia: 0.01
+- nombre:
+    es: entrada
+    en: entry
+  respuesta: 13,9°
+  tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+  en: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+- es: $\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}$.
+  en: $\operatorname{sen} θ = \sqrt{n_1^2 - n_2^2}$.
+explicacion:
+  es: '$\operatorname{sen} θ_L = \dfrac{1{,}44}{1{,}46} = 0{,}9863$: $80{,}5^\circ $. Y $\sqrt{1{,}46^2
+    - 1{,}44^2} = 0{,}2408$: $13{,}9^\circ $ ([[apertura-numerica|apertura numérica]]).'
+  en: '$\operatorname{sen} θ_L = \dfrac{1{,}44}{1{,}46} = 0{,}9863$: $80{,}5^\circ $. And $\sqrt{1{,}46^2
+    - 1{,}44^2} = 0{,}2408$: $13{,}9^\circ $ ([[apertura-numerica|numerical aperture]]).'

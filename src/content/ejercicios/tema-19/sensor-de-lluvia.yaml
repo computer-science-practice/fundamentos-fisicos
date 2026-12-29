@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reflexion-total
+enunciado:
+  es: El sensor de lluvia de un coche manda luz por dentro del parabrisas ($n = 1{,}5$) con $50^\circ
+    $. Con el cristal seco se refleja del todo. ¿Y si hay una gota de agua ($n = 1{,}33$)?
+  en: The rain sensor of a car sends light inside the windscreen ($n = 1{,}5$) at $50^\circ $. With dry
+    glass it is totally reflected. What if there is a drop of water ($n = 1{,}33$)?
+opciones:
+- texto:
+    es: Sale por la gota sin torcerse
+    en: It leaves through the drop without bending
+  porque:
+    es: Los índices son distintos.
+    en: The indices are different.
+- texto:
+    es: Se refleja del todo igual
+    en: It is totally reflected all the same
+  porque:
+    es: $50^\circ $ ya no llega al límite.
+    en: $50^\circ $ no longer reaches the critical angle.
+- texto:
+    es: Sale por la gota con unos $43^\circ $
+    en: It leaves through the drop at about $43^\circ $
+  porque:
+    es: Se aleja de la normal.
+    en: It bends away from the normal.
+- texto:
+    es: Sale por la gota con unos $60^\circ $
+    en: It leaves through the drop at about $60^\circ $
+  correcta: true
+  porque:
+    es: El límite sube a $62{,}5^\circ $.
+    en: The critical angle rises to $62{,}5^\circ $.
+pistas:
+- es: 'Calcula el ángulo límite con agua: $\dfrac{1{,}33}{1{,}5}$.'
+  en: 'Work out the critical angle with water: $\dfrac{1{,}33}{1{,}5}$.'
+- es: $\dfrac{1{,}5 \cdot \operatorname{sen} 50^\circ }{1{,}33}$.
+  en: $\dfrac{1{,}5 \cdot \operatorname{sen} 50^\circ }{1{,}33}$.
+explicacion:
+  es: Seco, $41{,}8^\circ $; con agua, $62{,}5^\circ $. La luz se escapa por la gota, al sensor le llega
+    menos y pone en marcha el limpiaparabrisas ([[reflexion-total|reflexión total]]).
+  en: Dry, $41{,}8^\circ $; with water, $62{,}5^\circ $. Light escapes through the drop, the sensor gets
+    less and starts the wipers ([[reflexion-total|total internal reflection]]).

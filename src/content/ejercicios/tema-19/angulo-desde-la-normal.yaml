@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- rayo-de-luz
+enunciado:
+  es: Un rayo llega a un cristal formando $25^\circ $ con la **superficie**. ¿Cuál es su ángulo de incidencia?
+  en: A ray reaches a pane of glass at $25^\circ $ to the **surface**. What is its angle of incidence?
+respuesta: 65°
+pistas:
+- es: Se mide desde la normal.
+  en: It is measured from the normal.
+explicacion:
+  es: $90^\circ  - 25^\circ  = 65^\circ $ ([[rayo-de-luz|rayo]]).
+  en: $90^\circ  - 25^\circ  = 65^\circ $ ([[rayo-de-luz|ray]]).

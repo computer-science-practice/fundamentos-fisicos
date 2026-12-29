@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- dispersion-de-la-luz
+- indice-de-refraccion
+enunciado:
+  es: En una fibra **monomodo** de $100\ \text{km}$, el color más rápido de un destello tiene $n = 1{,}46800$
+    y el más lento, $n = 1{,}46803$. ¿Cuánto se ensancha el destello? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: In a $100\ \text{km}$ **single-mode** fibre, the fastest colour of a flash has $n = 1{,}46800$ and
+    the slowest, $n = 1{,}46803$. How much is the flash broadened? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 10 ns
+tolerancia: 0.02
+pistas:
+- es: Cada color tarda $\dfrac{n\,L}{c}$.
+  en: Each colour takes $\dfrac{n\,L}{c}$.
+- es: Resta los índices antes de multiplicar.
+  en: Subtract the indices before multiplying.
+explicacion:
+  es: $\dfrac{0{,}00003 \cdot 100\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} = 10\ \text{ns}$. Aunque
+    haya un solo camino, la dispersión pone un límite. Por eso se usan láseres, que dan casi un solo color
+    ([[dispersion-de-la-luz|dispersión]]).
+  en: $\dfrac{0{,}00003 \cdot 100\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} = 10\ \text{ns}$. Even
+    with a single path, dispersion sets a limit. That is why lasers are used, which give almost a single
+    colour ([[dispersion-de-la-luz|dispersion]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-snell
+enunciado:
+  es: La luz entra con $50^\circ $ en el cristal de una ventana, de caras paralelas, y sale por el otro
+    lado al aire. ¿Con qué ángulo sale?
+  en: Light enters a window pane with parallel faces at $50^\circ $ and leaves into air on the other side.
+    At what angle does it leave?
+respuesta: 50°
+pistas:
+- es: El producto $n \operatorname{sen} θ$ es el mismo en las tres capas.
+  en: The product $n \operatorname{sen} θ$ is the same in all three layers.
+- es: Al salir vuelve a estar en el aire.
+  en: On leaving it is back in air.
+explicacion:
+  es: 'Sale paralela a como entró, solo un poco desplazada: por eso una ventana no deforma lo que se ve
+    ([[ley-de-snell|ley de Snell]]).'
+  en: 'It leaves parallel to how it entered, just slightly shifted: that is why a window does not distort
+    the view ([[ley-de-snell|Snell''s law]]).'

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- indice-de-refraccion
+- longitud-de-onda
+enunciado:
+  es: ¿Cuántas longitudes de onda más caben en $3\ \mu \text{m}$ de vidrio ($n = 1{,}5$) que en $3\ \mu
+    \text{m}$ de aire, con luz de $600\ \text{nm}$?
+  en: How many more wavelengths fit in $3\ \mu \text{m}$ of glass ($n = 1{,}5$) than in $3\ \mu \text{m}$
+    of air, for light of $600\ \text{nm}$?
+respuesta: 2,5
+pistas:
+- es: En aire caben $\dfrac{3\ \mu \text{m}}{600\ \text{nm}}$.
+  en: In air $\dfrac{3\ \mu \text{m}}{600\ \text{nm}}$ fit.
+- es: En el vidrio, la longitud de onda es $\dfrac{600\ \text{nm}}{1{,}5} = 400\ \text{nm}$.
+  en: In glass, the wavelength is $\dfrac{600\ \text{nm}}{1{,}5} = 400\ \text{nm}$.
+explicacion:
+  es: '$\dfrac{3\ \mu \text{m}}{400\ \text{nm}} = 7{,}5$ frente a $\dfrac{3\ \mu \text{m}}{600\ \text{nm}}
+    = 5$: $2{,}5$ más. Esa media vuelta de más es la clave del tema 20 ([[indice-de-refraccion|índice
+    de refracción]]).'
+  en: '$\dfrac{3\ \mu \text{m}}{400\ \text{nm}} = 7{,}5$ against $\dfrac{3\ \mu \text{m}}{600\ \text{nm}}
+    = 5$: $2{,}5$ more. That extra half is the key to topic 20 ([[indice-de-refraccion|refractive index]]).'

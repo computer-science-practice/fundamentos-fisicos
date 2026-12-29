@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reflexion-total
+enunciado:
+  es: ¿Cuál es el ángulo límite para la luz que va del diamante ($n = 2{,}42$) al aire ($n = 1$)?
+  en: What is the critical angle for light going from diamond ($n = 2{,}42$) to air ($n = 1$)?
+respuesta: 24,4°
+etiqueta:
+  es: $θ_L =$
+  en: $θ_L =$
+tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+  en: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+explicacion:
+  es: $\operatorname{sen} θ_L = \dfrac{1}{2{,}42} = 0{,}4132$, y $θ_L = 24{,}4^\circ $ ([[reflexion-total|reflexión
+    total]]).
+  en: $\operatorname{sen} θ_L = \dfrac{1}{2{,}42} = 0{,}4132$, and $θ_L = 24{,}4^\circ $ ([[reflexion-total|total
+    internal reflection]]).

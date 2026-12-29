@@ -1,0 +1,45 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- ley-de-snell
+enunciado:
+  es: Un rayo pasa del aire a un material desconocido. Con los ángulos del dibujo, ¿cuál es su índice
+    y a qué velocidad va la luz dentro? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A ray goes from air into an unknown material. With the angles in the drawing, what is its index
+    and how fast does light go inside? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+figura:
+  diagrama:
+    tipo: rayos
+    medios:
+    - n: 1
+      nombre: aire|air
+      sinIndice: true
+    - n: 1.5061759587535093
+      sinIndice: true
+    angulo: 45
+    angulos:
+    - 45°
+    - 28°
+casillas:
+- nombre:
+    es: $n$
+    en: $n$
+  respuesta: 1,51
+  tolerancia: 0.02
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 1,99·10^8 m/s
+  tolerancia: 0.02
+pistas:
+- es: $1 \cdot \operatorname{sen} θ_1 = n \operatorname{sen} θ_2$.
+  en: $1 \cdot \operatorname{sen} θ_1 = n \operatorname{sen} θ_2$.
+- es: $v = \dfrac{c}{n}$.
+  en: $v = \dfrac{c}{n}$.
+explicacion:
+  es: $n = \dfrac{\operatorname{sen} 45^\circ }{\operatorname{sen} 28^\circ } = 1{,}51$ y $v = \dfrac{3
+    \cdot 10^8\ \text{m}/\text{s}}{1{,}506} = 1{,}99 \cdot 10^{8}\ \text{m}/\text{s}$ ([[ley-de-snell|ley
+    de Snell]]).
+  en: $n = \dfrac{\operatorname{sen} 45^\circ }{\operatorname{sen} 28^\circ } = 1{,}51$ and $v = \dfrac{3
+    \cdot 10^8\ \text{m}/\text{s}}{1{,}506} = 1{,}99 \cdot 10^{8}\ \text{m}/\text{s}$ ([[ley-de-snell|Snell's
+    law]]).

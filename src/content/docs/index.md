@@ -66,7 +66,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Ondas y luz
 
 18. [Ondas y espectro electromagnético](temario/tema-18/) · [resumen](resumen/tema-18/) · [ejercicios](ejercicios/tema-18/) · [examen](ejercicios/tema-18/examen/)
-19. Reflexión, refracción y fibra óptica
+19. [Reflexión, refracción y fibra óptica](temario/tema-19/) · [resumen](resumen/tema-19/) · [ejercicios](ejercicios/tema-19/) · [examen](ejercicios/tema-19/examen/)
 20. Interferencia y difracción
 21. Fotones, emisión de luz y láser
 

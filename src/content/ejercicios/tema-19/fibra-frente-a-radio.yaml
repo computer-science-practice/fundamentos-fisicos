@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- indice-de-refraccion
+- onda-electromagnetica
+enunciado:
+  es: Entre dos ciudades a $1200\ \text{km}$ se puede ir por fibra ($n = 1{,}47$, con un camino un $20$ %
+    más largo que la línea recta) o por antenas de microondas en línea recta. ¿Cuántos milisegundos gana
+    la radio? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: Between two cities $1200\ \text{km}$ apart one can go by fibre ($n = 1{,}47$, with a path $20$%
+    longer than the straight line) or by microwave antennas in a straight line. By how many milliseconds
+    does radio win? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 3,06 ms
+tolerancia: 0.02
+pistas:
+- es: 'Tiempo por fibra: $1440\ \text{km}$ a $\dfrac{c}{n}$.'
+  en: 'Time by fibre: $1440\ \text{km}$ at $\dfrac{c}{n}$.'
+- es: 'Tiempo por radio: $1200\ \text{km}$ a $c$.'
+  en: 'Time by radio: $1200\ \text{km}$ at $c$.'
+explicacion:
+  es: '$\dfrac{1440\ \text{km} \cdot 1{,}47}{3 \cdot 10^8\ \text{m}/\text{s}} = 7{,}056\ \text{ms}$ frente
+    a $\dfrac{1200\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} = 4\ \text{ms}$: $3{,}06\ \text{ms}$.
+    Hay empresas de bolsa que ponen antenas solo por eso ([[indice-de-refraccion|índice de refracción]]).'
+  en: '$\dfrac{1440\ \text{km} \cdot 1{,}47}{3 \cdot 10^8\ \text{m}/\text{s}} = 7{,}056\ \text{ms}$ against
+    $\dfrac{1200\ \text{km}}{3 \cdot 10^8\ \text{m}/\text{s}} = 4\ \text{ms}$: $3{,}06\ \text{ms}$. Some
+    trading firms put up antennas just for that ([[indice-de-refraccion|refractive index]]).'

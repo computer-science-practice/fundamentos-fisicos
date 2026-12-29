@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Una fibra pierde $0{,}2$ dB por kilómetro. ¿Cuántos **decibelios** se pierden en $50\ \text{km}$?
+    Escribe solo el número, en positivo.
+  en: A fibre loses $0{,}2$ dB per kilometre. How many **decibels** are lost over $50\ \text{km}$? Write
+    only the number, as a positive one.
+respuesta: '10'
+pistas:
+- es: Los decibelios se suman kilómetro a kilómetro.
+  en: Decibels add up kilometre by kilometre.
+explicacion:
+  es: $0{,}2 \cdot 50 = 10$ ([[atenuacion-de-la-fibra|atenuación]]).
+  en: $0{,}2 \cdot 50 = 10$ ([[atenuacion-de-la-fibra|attenuation]]).

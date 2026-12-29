@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-la-reflexion
+enunciado:
+  es: Alguien mide $1{,}80\ \text{m}$. ¿Cuánto tiene que medir de alto, **como mínimo**, un espejo de
+    pared para verse entero?
+  en: Someone is $1{,}80\ \text{m}$ tall. How tall must a wall mirror be, **at least**, for them to see
+    their whole body?
+respuesta: 90 cm
+pistas:
+- es: 'Dibuja el rayo que va de los pies al ojo: da en el espejo a mitad de altura entre los dos.'
+  en: 'Draw the ray from the feet to the eye: it hits the mirror halfway up between the two.'
+- es: Lo mismo para la coronilla.
+  en: The same for the top of the head.
+explicacion:
+  es: 'Los dos puntos del espejo están a la mitad de cada tramo, así que basta con la mitad de la altura:
+    $\dfrac{1{,}80\ \text{m}}{2} = 90\ \text{cm}$. No depende de lo lejos que se esté ([[ley-de-la-reflexion|ley
+    de la reflexión]]).'
+  en: 'Both points of the mirror are halfway along each stretch, so half the height is enough: $\dfrac{1{,}80\
+    \text{m}}{2} = 90\ \text{cm}$. It does not depend on how far away one is ([[ley-de-la-reflexion|law
+    of reflection]]).'

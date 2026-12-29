@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- rayo-de-luz
+enunciado:
+  es: ¿En cuál de estos casos **no** basta con rayos?
+  en: In which of these cases are rays **not** enough?
+opciones:
+- texto:
+    es: Luz de $400\ \text{nm}$ en una lente de $2\ \text{cm}$
+    en: $400\ \text{nm}$ light in a $2\ \text{cm}$ lens
+  porque:
+    es: Es muchísimo mayor que la onda.
+    en: It is far larger than the wave.
+- texto:
+    es: Luz de $600\ \text{nm}$ por una rendija de $1\ \mu \text{m}$
+    en: $600\ \text{nm}$ light through a $1\ \mu \text{m}$ slit
+  correcta: true
+  porque:
+    es: La rendija mide como la onda.
+    en: The slit is as large as the wave.
+- texto:
+    es: Luz de $500\ \text{nm}$ en un espejo de $5\ \text{mm}$
+    en: $500\ \text{nm}$ light on a $5\ \text{mm}$ mirror
+  porque:
+    es: Es diez mil veces mayor que la onda.
+    en: It is ten thousand times larger than the wave.
+- texto:
+    es: Luz de $600\ \text{nm}$ por una ventana de $1\ \text{m}$
+    en: $600\ \text{nm}$ light through a $1\ \text{m}$ window
+  porque:
+    es: Es muchísimo mayor que la onda.
+    en: It is far larger than the wave.
+pistas:
+- es: Compara cada tamaño con la longitud de onda.
+  en: Compare each size with the wavelength.
+- es: El rayo vale si todo es mucho mayor.
+  en: Rays hold if everything is much larger.
+explicacion:
+  es: '$1\ \mu \text{m}$ no llega al doble de $600\ \text{nm}$: hay que tratar la luz como onda ([[rayo-de-luz|rayo]]).'
+  en: '$1\ \mu \text{m}$ is less than twice $600\ \text{nm}$: light must be treated as a wave ([[rayo-de-luz|ray]]).'

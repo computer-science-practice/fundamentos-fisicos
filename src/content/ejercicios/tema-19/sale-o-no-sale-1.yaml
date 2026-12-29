@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion-total
+enunciado:
+  es: Un rayo va del vidrio ($n = 1{,}5$) al aire ($n = 1$) con un ángulo de incidencia de $40^\circ $.
+    ¿Qué pasa?
+  en: A ray goes from glass ($n = 1{,}5$) to air ($n = 1$) at an angle of incidence of $40^\circ $. What
+    happens?
+opciones:
+- texto:
+    es: Sale con unos $25^\circ $
+    en: It leaves at about $25^\circ $
+  porque:
+    es: Están cambiados los índices.
+    en: The indices are swapped.
+- texto:
+    es: Sale con unos $75^\circ $
+    en: It leaves at about $75^\circ $
+  correcta: true
+  porque:
+    es: El ángulo límite es de $41{,}8^\circ $.
+    en: The critical angle is $41{,}8^\circ $.
+- texto:
+    es: Sale recto, con $40^\circ $
+    en: It goes straight on, at $40^\circ $
+  porque:
+    es: Solo seguiría recto de frente.
+    en: It would only go straight on head-on.
+- texto:
+    es: Se refleja del todo
+    en: It is totally reflected
+  porque:
+    es: El ángulo límite es de $41{,}8^\circ $.
+    en: The critical angle is $41{,}8^\circ $.
+pistas:
+- es: 'Compara con el ángulo límite: $\operatorname{sen} θ_L = \dfrac{1}{1{,}5}$.'
+  en: 'Compare with the critical angle: $\operatorname{sen} θ_L = \dfrac{1}{1{,}5}$.'
+- es: 'O prueba la ley de Snell: un seno no puede pasar de $1$.'
+  en: 'Or try Snell''s law: a sine cannot exceed $1$.'
+explicacion:
+  es: '$\dfrac{1{,}5 \cdot \operatorname{sen} 40^\circ }{1} = 0{,}964$: es menor que $1$, así que sale
+    ([[reflexion-total|reflexión total]]).'
+  en: '$\dfrac{1{,}5 \cdot \operatorname{sen} 40^\circ }{1} = 0{,}964$: it is less than $1$, so it gets
+    out ([[reflexion-total|total internal reflection]]).'

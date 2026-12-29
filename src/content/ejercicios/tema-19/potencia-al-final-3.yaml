@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Entran $500\ \mu \text{W}$ en una fibra de $4\ \text{km}$ que pierde $2{,}5$ dB por kilómetro. ¿Qué
+    potencia llega?
+  en: $500\ \mu \text{W}$ go into a $4\ \text{km}$ fibre that loses $2{,}5$ dB per kilometre. What power
+    arrives?
+respuesta: 50 µW
+tolerancia: 0.02
+pistas:
+- es: Primero, cuántos decibelios se pierden en total.
+  en: First, how many decibels are lost in all.
+- es: 'Es una potencia: $10^{-dB/10}$.'
+  en: 'It is a power: $10^{-dB/10}$.'
+explicacion:
+  es: '$2{,}5 \cdot 4 = 10$ dB, y $10^{-1} = 0{,}1$: $500\ \mu \text{W} \cdot 0{,}1 = 50\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|atenuación]]).'
+  en: '$2{,}5 \cdot 4 = 10$ dB, and $10^{-1} = 0{,}1$: $500\ \mu \text{W} \cdot 0{,}1 = 50\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|attenuation]]).'

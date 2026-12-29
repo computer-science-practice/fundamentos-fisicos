@@ -1,0 +1,32 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-snell
+enunciado:
+  es: La luz pasa del aire ($n = 1$) al vidrio ($n = 1{,}5$). ¿Cuánto vale $θ_2$?
+  en: Light goes from air ($n = 1$) into glass ($n = 1{,}5$). What is $θ_2$?
+figura:
+  diagrama:
+    tipo: rayos
+    medios:
+    - n: 1
+      nombre: aire|air
+    - n: 1.5
+      nombre: vidrio|glass
+    angulo: 30
+    angulos:
+    - 30°
+    - θ_2
+respuesta: 19,5°
+etiqueta:
+  es: $θ_2 =$
+  en: $θ_2 =$
+tolerancia: 0.02
+pistas:
+- es: $n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2$.
+  en: $n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2$.
+explicacion:
+  es: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 30^\circ }{1{,}5} = 0{,}3333$, y $θ_2
+    = 19{,}5^\circ $ ([[ley-de-snell|ley de Snell]]).
+  en: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 30^\circ }{1{,}5} = 0{,}3333$, and $θ_2
+    = 19{,}5^\circ $ ([[ley-de-snell|Snell's law]]).

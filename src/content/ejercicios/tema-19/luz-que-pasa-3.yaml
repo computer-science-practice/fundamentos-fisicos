@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- luz-reflejada
+enunciado:
+  es: La luz llega de frente a 4 superficies seguidas de aire y cristal ($n = 1{,}6$). ¿Qué **porcentaje**
+    las atraviesa? No cuentes la luz que rebota más de una vez.
+  en: Light arrives head-on at 4 surfaces in a row of air and crystal ($n = 1{,}6$). What **percentage**
+    gets through? Do not count light that bounces more than once.
+respuesta: 80,3 %
+tolerancia: 0.01
+pistas:
+- es: En cada una se refleja $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$.
+  en: At each one, $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$ is reflected.
+- es: De cada superficie pasa $1 - R$, y eso se multiplica.
+  en: $1 - R$ gets through each surface, and that is multiplied.
+explicacion:
+  es: $R = \left(\dfrac{1 - 1{,}6}{1 + 1{,}6}\right)^2 = 0{,}0533$ y pasa $0{,}9467^4 = 0{,}803$ ([[luz-reflejada|parte
+    reflejada]]).
+  en: $R = \left(\dfrac{1 - 1{,}6}{1 + 1{,}6}\right)^2 = 0{,}0533$ and $0{,}9467^4 = 0{,}803$ gets through
+    ([[luz-reflejada|reflected part]]).

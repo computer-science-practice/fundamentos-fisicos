@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- luz-reflejada
+enunciado:
+  es: La luz llega de frente a 1 superficie de aire y diamante ($n = 2{,}42$). ¿Qué **porcentaje** las
+    atraviesa? No cuentes la luz que rebota más de una vez.
+  en: Light arrives head-on at 1 surface of air and diamond ($n = 2{,}42$). What **percentage** gets through?
+    Do not count light that bounces more than once.
+respuesta: 82,8 %
+tolerancia: 0.01
+pistas:
+- es: En cada una se refleja $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$.
+  en: At each one, $R = \left(\dfrac{n_1 - n_2}{n_1 + n_2}\right)^2$ is reflected.
+- es: De cada superficie pasa $1 - R$.
+  en: $1 - R$ gets through each surface.
+explicacion:
+  es: $R = \left(\dfrac{1 - 2{,}42}{1 + 2{,}42}\right)^2 = 0{,}172$ y pasa $1 - 0{,}172 = 0{,}828$ ([[luz-reflejada|parte
+    reflejada]]).
+  en: $R = \left(\dfrac{1 - 2{,}42}{1 + 2{,}42}\right)^2 = 0{,}172$ and $1 - 0{,}172 = 0{,}828$ gets through
+    ([[luz-reflejada|reflected part]]).

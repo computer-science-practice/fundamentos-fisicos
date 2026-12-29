@@ -1,0 +1,32 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-snell
+enunciado:
+  es: La luz pasa del aire ($n = 1$) al agua ($n = 1{,}33$). ¿Cuánto vale $θ_2$?
+  en: Light goes from air ($n = 1$) into water ($n = 1{,}33$). What is $θ_2$?
+figura:
+  diagrama:
+    tipo: rayos
+    medios:
+    - n: 1
+      nombre: aire|air
+    - n: 1.33
+      nombre: agua|water
+    angulo: 60
+    angulos:
+    - 60°
+    - θ_2
+respuesta: 40,6°
+etiqueta:
+  es: $θ_2 =$
+  en: $θ_2 =$
+tolerancia: 0.02
+pistas:
+- es: $n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2$.
+  en: $n_1 \operatorname{sen} θ_1 = n_2 \operatorname{sen} θ_2$.
+explicacion:
+  es: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 60^\circ }{1{,}33} = 0{,}6511$, y $θ_2
+    = 40{,}6^\circ $ ([[ley-de-snell|ley de Snell]]).
+  en: $\operatorname{sen} θ_2 = \dfrac{1 \cdot \operatorname{sen} 60^\circ }{1{,}33} = 0{,}6511$, and
+    $θ_2 = 40{,}6^\circ $ ([[ley-de-snell|Snell's law]]).

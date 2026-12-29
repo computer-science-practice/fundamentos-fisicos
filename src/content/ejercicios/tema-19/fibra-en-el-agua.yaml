@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- apertura-numerica
+- ley-de-snell
+enunciado:
+  es: Una fibra con apertura numérica $0{,}3$ se mete en agua ($n = 1{,}33$). ¿Con qué ángulo máximo puede
+    entrar ahora la luz?
+  en: A fibre with a numerical aperture of $0{,}3$ is put in water ($n = 1{,}33$). At what largest angle
+    can light enter now?
+respuesta: 13,0°
+tolerancia: 0.02
+pistas:
+- es: Desde el agua, $1{,}33 \cdot \operatorname{sen} θ = 0{,}3$.
+  en: From water, $1{,}33 \cdot \operatorname{sen} θ = 0{,}3$.
+- es: Dentro de la fibra no cambia nada.
+  en: Inside the fibre nothing changes.
+explicacion:
+  es: $\operatorname{sen} θ = \dfrac{0{,}3}{1{,}33} = 0{,}2256$, y $θ = 13{,}0^\circ $ ([[apertura-numerica|apertura
+    numérica]]).
+  en: $\operatorname{sen} θ = \dfrac{0{,}3}{1{,}33} = 0{,}2256$, and $θ = 13{,}0^\circ $ ([[apertura-numerica|numerical
+    aperture]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-snell
+enunciado:
+  es: ¿Por qué una piscina parece menos honda de lo que es?
+  en: Why does a swimming pool look shallower than it is?
+opciones:
+- texto:
+    es: La luz se refleja del todo en el fondo
+    en: Light is totally reflected at the bottom
+  porque:
+    es: El fondo se ve por la luz que llega de él.
+    en: The bottom is seen by the light coming from it.
+- texto:
+    es: El agua absorbe parte de la luz del fondo
+    en: Water absorbs part of the light from the bottom
+  porque:
+    es: Eso cambia el brillo, no la profundidad.
+    en: That changes the brightness, not the depth.
+- texto:
+    es: La luz se acerca a la normal al salir del agua
+    en: Light bends towards the normal on leaving water
+  porque:
+    es: Va a un índice menor.
+    en: It goes to a lower index.
+- texto:
+    es: La luz se aleja de la normal al salir del agua
+    en: Light bends away from the normal on leaving water
+  correcta: true
+  porque:
+    es: El ojo prolonga el rayo en línea recta.
+    en: The eye extends the ray in a straight line.
+pistas:
+- es: Dibuja un rayo que sale del fondo y llega al ojo.
+  en: Draw a ray leaving the bottom and reaching the eye.
+- es: El ojo supone que ha venido recto.
+  en: The eye assumes it has come straight.
+explicacion:
+  es: Al prolongar hacia atrás el rayo ya torcido, el fondo parece estar más arriba ([[ley-de-snell|ley
+    de Snell]]).
+  en: Extending the bent ray backwards, the bottom seems to be higher up ([[ley-de-snell|Snell's law]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fibra-optica
+- reflexion-total
+enunciado:
+  es: ¿Por qué no se usa un hilo de vidrio **sin** revestimiento, con el aire alrededor? Su ángulo límite
+    sería mucho menor.
+  en: Why not use a glass thread **without** cladding, with air around it? Its critical angle would be
+    much smaller.
+opciones:
+- texto:
+    es: No podría haber reflexión total, porque el aire tiene menos índice
+    en: There could be no total reflection, because air has a lower index
+  porque:
+    es: Justo por eso la habría.
+    en: That is exactly why there would be.
+- texto:
+    es: Entraría muchísima menos luz por el extremo de la fibra
+    en: Much less light would enter at the end of the fibre
+  porque:
+    es: 'Entraría más: la apertura es mayor.'
+    en: 'More would: the aperture is larger.'
+- texto:
+    es: Admite muchísimos modos y pierde luz en cada roce
+    en: It allows a huge number of modes and loses light at each touch
+  correcta: true
+  porque:
+    es: Mucho ensanchamiento, y la suciedad rompe la reflexión total.
+    en: A lot of broadening, and dirt spoils total reflection.
+- texto:
+    es: La luz iría más despacio que con el revestimiento puesto
+    en: Light would go slower than with the cladding on
+  porque:
+    es: Por el eje va a $\dfrac{c}{n_1}$ igual.
+    en: Along the axis it goes at $\dfrac{c}{n_1}$ all the same.
+pistas:
+- es: Calcula $\dfrac{n_1}{n_2} - 1$ con $n_2 = 1$ y con $n_2 = 1{,}46$.
+  en: Work out $\dfrac{n_1}{n_2} - 1$ with $n_2 = 1$ and with $n_2 = 1{,}46$.
+- es: ¿Qué pasa donde el hilo toca otra cosa?
+  en: What happens where the thread touches something else?
+explicacion:
+  es: Con aire, $\dfrac{1{,}48}{1} - 1 = 0{,}48$, unas $35$ veces más ensanchamiento que con $1{,}46$.
+    Y donde lo toca algo, la luz se sale ([[fibra-optica|fibra óptica]]).
+  en: With air, $\dfrac{1{,}48}{1} - 1 = 0{,}48$, about $35$ times more broadening than with $1{,}46$.
+    And where something touches it, light gets out ([[fibra-optica|optical fibre]]).

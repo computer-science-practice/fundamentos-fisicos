@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-snell
+enunciado:
+  es: Un rayo pasa del agua al aire, sin llegar de frente. ¿Qué hace?
+  en: A ray goes from water into air, not head-on. What does it do?
+opciones:
+- texto:
+    es: Se da la vuelta
+    en: It turns back
+  porque:
+    es: Eso solo pasa con reflexión total.
+    en: That only happens with total reflection.
+- texto:
+    es: Se acerca a la normal
+    en: It bends towards the normal
+  porque:
+    es: Eso, al entrar en el agua.
+    en: That is on entering water.
+- texto:
+    es: Sigue recto
+    en: It goes straight on
+  porque:
+    es: Eso, solo de frente.
+    en: That is only head-on.
+- texto:
+    es: Se aleja de la normal
+    en: It bends away from the normal
+  correcta: true
+  porque:
+    es: Va a un índice menor.
+    en: It goes to a lower index.
+pistas:
+- es: El aire tiene menos índice que el agua.
+  en: Air has a lower index than water.
+explicacion:
+  es: A menor índice, mayor seno y mayor ángulo ([[ley-de-snell|ley de Snell]]).
+  en: The lower the index, the larger the sine and the angle ([[ley-de-snell|Snell's law]]).

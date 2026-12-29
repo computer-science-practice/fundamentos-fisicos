@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- luz-reflejada
+enunciado:
+  es: Entre el cristal de una pantalla ($n = 1{,}5$) y el panel ($n = 1{,}5$) hay una rendija de aire.
+    ¿Qué porcentaje de luz se gana al **rellenarla** con un pegamento de $n = 1{,}5$, aproximadamente?
+  en: Between the glass of a screen ($n = 1{,}5$) and the panel ($n = 1{,}5$) there is an air gap. Roughly
+    what percentage of light is gained by **filling** it with a glue of $n = 1{,}5$?
+opciones:
+- texto:
+    es: Un $8$ %
+    en: $8$% of it
+  correcta: true
+  porque:
+    es: Desaparecen dos superficies con un $4$ % cada una.
+    en: Two surfaces with $4$% each vanish.
+- texto:
+    es: Un $4$ %
+    en: $4$% of it
+  porque:
+    es: Son dos superficies.
+    en: There are two surfaces.
+- texto:
+    es: Un $50$ %
+    en: $50$% of it
+  porque:
+    es: Los reflejos no son tan grandes.
+    en: The reflections are not that large.
+- texto:
+    es: Nada
+    en: None at all
+  porque:
+    es: Se evitan dos reflejos.
+    en: Two reflections are avoided.
+pistas:
+- es: ¿Cuántas superficies de vidrio y aire desaparecen?
+  en: How many glass and air surfaces vanish?
+- es: En cada una, $R = 0{,}04$.
+  en: At each one, $R = 0{,}04$.
+explicacion:
+  es: '$0{,}96^2 = 0{,}92$: se pierde un $8$ %, y con el pegamento, nada. Por eso las pantallas buenas
+    van pegadas ([[luz-reflejada|parte reflejada]]).'
+  en: '$0{,}96^2 = 0{,}92$: $8$% is lost, and with the glue, nothing. That is why good screens are glued
+    ([[luz-reflejada|reflected part]]).'

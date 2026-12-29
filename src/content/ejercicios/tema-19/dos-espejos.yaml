@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-la-reflexion
+enunciado:
+  es: Dos espejos forman $90^\circ $. Un rayo llega al primero con $25^\circ $ de incidencia y después
+    al segundo. ¿Con qué ángulo de incidencia llega al segundo?
+  en: Two mirrors are at $90^\circ $. A ray reaches the first at an incidence of $25^\circ $ and then
+    the second. At what angle of incidence does it reach the second?
+respuesta: 65°
+pistas:
+- es: Dibuja el triángulo que forman el rayo y los dos espejos.
+  en: Draw the triangle formed by the ray and the two mirrors.
+- es: Con el primer espejo el rayo forma $90^\circ  - 25^\circ $.
+  en: The ray is at $90^\circ  - 25^\circ $ to the first mirror.
+explicacion:
+  es: 'El rayo forma $65^\circ $ con el primero. El triángulo es rectángulo, así que forma $25^\circ $
+    con el segundo: $90^\circ  - 25^\circ  = 65^\circ $ de incidencia. Al final sale justo por donde vino,
+    y así funcionan los reflectantes ([[ley-de-la-reflexion|ley de la reflexión]]).'
+  en: 'The ray is at $65^\circ $ to the first. The triangle is right-angled, so it is at $25^\circ $ to
+    the second: an incidence of $90^\circ  - 25^\circ  = 65^\circ $. In the end it goes back the way it
+    came, and that is how reflectors work ([[ley-de-la-reflexion|law of reflection]]).'

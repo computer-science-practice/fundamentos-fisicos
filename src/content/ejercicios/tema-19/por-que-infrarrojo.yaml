@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: ¿Por qué se usa luz de $1550\ \text{nm}$ en las fibras de larga distancia?
+  en: Why is $1550\ \text{nm}$ light used in long-distance fibres?
+opciones:
+- texto:
+    es: Es la única con reflexión total
+    en: It is the only one with total reflection
+  porque:
+    es: La tienen todas.
+    en: They all have it.
+- texto:
+    es: Es la que mejor se ve
+    en: It is the easiest to see
+  porque:
+    es: 'Es infrarroja: no se ve.'
+    en: 'It is infrared: it cannot be seen.'
+- texto:
+    es: Es la que va más rápida, a $c$
+    en: It is the fastest, at $c$
+  porque:
+    es: Va a $\dfrac{c}{n}$, como las demás.
+    en: It goes at $\dfrac{c}{n}$, like the others.
+- texto:
+    es: Es la que menos absorbe el vidrio
+    en: It is the one glass absorbs least
+  correcta: true
+  porque:
+    es: Unos $0{,}2$ dB por kilómetro.
+    en: About $0{,}2$ dB per kilometre.
+pistas:
+- es: ¿Qué obliga a poner amplificadores?
+  en: What makes amplifiers necessary?
+- es: Con luz visible la pérdida es mucho mayor.
+  en: With visible light the loss is much larger.
+explicacion:
+  es: Con menos pérdida hacen falta menos amplificadores ([[atenuacion-de-la-fibra|atenuación]]).
+  en: With less loss, fewer amplifiers are needed ([[atenuacion-de-la-fibra|attenuation]]).

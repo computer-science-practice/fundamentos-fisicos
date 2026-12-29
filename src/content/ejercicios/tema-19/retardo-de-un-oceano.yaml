@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- indice-de-refraccion
+enunciado:
+  es: Una partida en línea manda datos a un servidor que está a $5500\ \text{km}$ de fibra ($n = 1{,}47$).
+    ¿Cuánto tardan, como mínimo, en ir y **volver**? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: An online game sends data to a server $5500\ \text{km}$ of fibre away ($n = 1{,}47$). How long,
+    at least, do they take to go and come **back**? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 53,9 ms
+tolerancia: 0.02
+pistas:
+- es: Dentro de la fibra la velocidad es $\dfrac{c}{n}$.
+  en: Inside the fibre the speed is $\dfrac{c}{n}$.
+- es: El camino es el doble.
+  en: The path is double.
+explicacion:
+  es: $\dfrac{2 \cdot 5500\ \text{km} \cdot 1{,}47}{3 \cdot 10^8\ \text{m}/\text{s}} = 53{,}9\ \text{ms}$.
+    Ninguna conexión mejor puede bajar de ahí ([[indice-de-refraccion|índice de refracción]]).
+  en: $\dfrac{2 \cdot 5500\ \text{km} \cdot 1{,}47}{3 \cdot 10^8\ \text{m}/\text{s}} = 53{,}9\ \text{ms}$.
+    No better connection can go below that ([[indice-de-refraccion|refractive index]]).

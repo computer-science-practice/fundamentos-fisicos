@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- apertura-numerica
+- modos-de-una-fibra
+enunciado:
+  es: Una fibra multimodo tiene $n_1 = 1{,}48$ y apertura numérica $0{,}3$. ¿Cuál es el índice del revestimiento
+    (con cuatro cifras), y cuánto se ensancha un destello en $300\ \text{m}$? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A multimode fibre has $n_1 = 1{,}48$ and a numerical aperture of $0{,}3$. What is the index of the
+    cladding (with four figures), and how much is a flash broadened over $300\ \text{m}$? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+casillas:
+- nombre:
+    es: $n_2$
+    en: $n_2$
+  respuesta: 1,449
+  tolerancia: 0.001
+- nombre:
+    es: $Δt$
+    en: $Δt$
+  respuesta: 31,4 ns
+  tolerancia: 0.04
+pistas:
+- es: Despeja $n_2$ en $A^2 = n_1^2 - n_2^2$.
+  en: Solve $A^2 = n_1^2 - n_2^2$ for $n_2$.
+- es: $Δt = \dfrac{n_1\,L}{c}\left(\dfrac{n_1}{n_2} - 1\right)$. Guarda todas las cifras de $n_2$.
+  en: $Δt = \dfrac{n_1\,L}{c}\left(\dfrac{n_1}{n_2} - 1\right)$. Keep all the figures of $n_2$.
+explicacion:
+  es: $n_2 = \sqrt{1{,}48^2 - 0{,}3^2} = 1{,}449$ y $Δt = 1{,}48\ \mu \text{s} \cdot 0{,}0212 = 31{,}4\
+    \text{ns}$. Más apertura mete más luz, pero ensancha más ([[apertura-numerica|apertura numérica]]).
+  en: $n_2 = \sqrt{1{,}48^2 - 0{,}3^2} = 1{,}449$ and $Δt = 1{,}48\ \mu \text{s} \cdot 0{,}0212 = 31{,}4\
+    \text{ns}$. More aperture lets more light in, but broadens more ([[apertura-numerica|numerical aperture]]).

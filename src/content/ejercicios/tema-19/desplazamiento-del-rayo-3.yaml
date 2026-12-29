@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-snell
+- indice-de-refraccion
+enunciado:
+  es: Un rayo llega desde el aire con $45^\circ $ a una lámina de $5\ \text{mm}$ de grosor y $n = 1{,}6$.
+    ¿Qué distancia recorre dentro, y cuánto tarda en cruzarla? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A ray arrives from air at $45^\circ $ at a sheet $5\ \text{mm}$ thick with $n = 1{,}6$. What distance
+    does it cover inside, and how long does it take to cross it? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+casillas:
+- nombre:
+    es: distancia
+    en: distance
+  respuesta: 5,57 mm
+  tolerancia: 0.02
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 29,7 ps
+  tolerancia: 0.02
+pistas:
+- es: Con el ángulo de dentro, $\cos θ_2 = \dfrac{\text{grosor}}{\text{distancia}}$.
+  en: With the angle inside, $\cos θ_2 = \dfrac{\text{thickness}}{\text{distance}}$.
+- es: Dentro va a $\dfrac{c}{n}$.
+  en: Inside it goes at $\dfrac{c}{n}$.
+explicacion:
+  es: $θ_2 = 26{,}2^\circ $ y la distancia es $\dfrac{5\ \text{mm}}{\cos 26{,}2^\circ } = 5{,}57\ \text{mm}$.
+    El tiempo, $\dfrac{1{,}6 \cdot 5{,}574\ \text{mm}}{3 \cdot 10^8\ \text{m}/\text{s}} = 29{,}7\ \text{ps}$
+    ([[ley-de-snell|ley de Snell]]).
+  en: $θ_2 = 26{,}2^\circ $ and the distance is $\dfrac{5\ \text{mm}}{\cos 26{,}2^\circ } = 5{,}57\ \text{mm}$.
+    The time, $\dfrac{1{,}6 \cdot 5{,}574\ \text{mm}}{3 \cdot 10^8\ \text{m}/\text{s}} = 29{,}7\ \text{ps}$
+    ([[ley-de-snell|Snell's law]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fibra-optica
+- ley-de-snell
+enunciado:
+  es: Un rayo entra con $10^\circ $ respecto al eje en una fibra con $n_1 = 1{,}5$. ¿Con qué ángulo llega
+    a la **pared** del núcleo, medido desde su normal?
+  en: A ray enters a fibre with $n_1 = 1{,}5$ at $10^\circ $ to the axis. At what angle does it reach
+    the **wall** of the core, measured from its normal?
+respuesta: 83,4°
+tolerancia: 0.01
+pistas:
+- es: Primero, el ángulo con el eje dentro.
+  en: First, the angle to the axis inside.
+- es: La normal de la pared es perpendicular al eje.
+  en: The normal to the wall is perpendicular to the axis.
+explicacion:
+  es: $\operatorname{sen} θ' = \dfrac{\operatorname{sen} 10^\circ }{1{,}5} = 0{,}1158$, $θ' = 6{,}6^\circ
+    $ y $90^\circ  - 6{,}6^\circ  = 83{,}4^\circ $ ([[fibra-optica|fibra óptica]]).
+  en: $\operatorname{sen} θ' = \dfrac{\operatorname{sen} 10^\circ }{1{,}5} = 0{,}1158$, $θ' = 6{,}6^\circ
+    $ and $90^\circ  - 6{,}6^\circ  = 83{,}4^\circ $ ([[fibra-optica|optical fibre]]).

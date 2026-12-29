@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Un cable de $6400\ \text{km}$ con $0{,}2$ dB por kilómetro lleva amplificadores que multiplican
+    la potencia por $40$. ¿Cada cuántos kilómetros hacen falta, y cuántos son, más o menos?
+  en: A $6400\ \text{km}$ cable with $0{,}2$ dB per kilometre has amplifiers that multiply the power by
+    $40$. How many kilometres apart must they be, and roughly how many are there?
+casillas:
+- nombre:
+    es: separación
+    en: spacing
+  respuesta: 80,1 km
+  tolerancia: 0.02
+- nombre:
+    es: número
+    en: number
+  respuesta: '80'
+  tolerancia: 0.03
+pistas:
+- es: ¿Cuántos decibelios da un amplificador? $10 \log_{10} 40$.
+  en: How many decibels does an amplifier give? $10 \log_{10} 40$.
+- es: Tiene que devolver justo lo que se pierde en un tramo.
+  en: It must give back exactly what is lost in a stretch.
+explicacion:
+  es: $10 \log_{10} 40 = 16$ dB, y $\dfrac{16}{0{,}2} = 80$ kilómetros. $\dfrac{6400}{80} = 80$ tramos
+    ([[atenuacion-de-la-fibra|atenuación]]).
+  en: $10 \log_{10} 40 = 16$ dB, and $\dfrac{16}{0{,}2} = 80$ kilometres. $\dfrac{6400}{80} = 80$ stretches
+    ([[atenuacion-de-la-fibra|attenuation]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indice-de-refraccion
+enunciado:
+  es: ¿Qué **no** cambia cuando la luz pasa del aire al vidrio?
+  en: What does **not** change when light goes from air into glass?
+opciones:
+- texto:
+    es: La velocidad
+    en: The speed
+  porque:
+    es: Pasa a $\dfrac{c}{n}$.
+    en: It becomes $\dfrac{c}{n}$.
+- texto:
+    es: La longitud de onda
+    en: The wavelength
+  porque:
+    es: Se divide entre $n$.
+    en: It is divided by $n$.
+- texto:
+    es: La frecuencia
+    en: The frequency
+  correcta: true
+  porque:
+    es: La decide quien emite.
+    en: It is set by the emitter.
+- texto:
+    es: La dirección, en cualquier caso
+    en: The direction, in every case
+  porque:
+    es: Solo si llega de frente.
+    en: Only if it arrives head-on.
+pistas:
+- es: Lo mismo que con el sonido al entrar en el agua.
+  en: The same as with sound entering water.
+explicacion:
+  es: Entran tantas crestas por segundo como llegan ([[indice-de-refraccion|índice de refracción]]).
+  en: As many crests go in each second as arrive ([[indice-de-refraccion|refractive index]]).

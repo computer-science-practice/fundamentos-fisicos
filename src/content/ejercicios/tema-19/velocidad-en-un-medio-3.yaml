@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- indice-de-refraccion
+enunciado:
+  es: El índice de refracción de una fibra es $1{,}47$. ¿A qué velocidad va la luz dentro? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+  en: The refractive index of a fibre is $1{,}47$. How fast does light go inside? ($c = 3 \cdot 10^8\
+    \text{m}/\text{s}$).
+respuesta: 2,04·10^8 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+tolerancia: 0.02
+pistas:
+- es: $n = \dfrac{c}{v}$.
+  en: $n = \dfrac{c}{v}$.
+explicacion:
+  es: $v = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1{,}47} = 2{,}04 \cdot 10^{8}\ \text{m}/\text{s}$ ([[indice-de-refraccion|índice
+    de refracción]]).
+  en: $v = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1{,}47} = 2{,}04 \cdot 10^{8}\ \text{m}/\text{s}$ ([[indice-de-refraccion|refractive
+    index]]).

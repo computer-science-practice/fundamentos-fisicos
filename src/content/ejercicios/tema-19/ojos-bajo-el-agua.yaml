@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-snell
+- indice-de-refraccion
+enunciado:
+  es: Un trozo de vidrio casi no se ve dentro de un aceite con su **mismo** índice. ¿Por qué?
+  en: A piece of glass is almost invisible in an oil with its **same** index. Why?
+opciones:
+- texto:
+    es: La luz va más despacio en el aceite que en el vidrio
+    en: Light goes slower in the oil than in the glass
+  porque:
+    es: 'Va igual: tienen el mismo índice.'
+    en: 'It goes the same: they have the same index.'
+- texto:
+    es: La luz se refleja del todo en el vidrio
+    en: Light is totally reflected by the glass
+  porque:
+    es: Hace falta un índice menor.
+    en: A lower index is needed.
+- texto:
+    es: El aceite absorbe la luz que llega al vidrio
+    en: Oil absorbs the light reaching the glass
+  porque:
+    es: Entonces se vería una mancha oscura.
+    en: Then a dark patch would be seen.
+- texto:
+    es: La luz ni se tuerce ni se refleja al pasar
+    en: Light neither bends nor reflects on passing
+  correcta: true
+  porque:
+    es: $R = 0$ y $θ_2 = θ_1$.
+    en: $R = 0$ and $θ_2 = θ_1$.
+pistas:
+- es: Pon $n_1 = n_2$ en la ley de Snell.
+  en: Put $n_1 = n_2$ in Snell's law.
+- es: Y en la fórmula de la parte reflejada.
+  en: And in the formula of the reflected part.
+explicacion:
+  es: Un objeto transparente se ve porque tuerce o refleja la luz ([[indice-de-refraccion|índice de refracción]]).
+  en: A transparent object is seen because it bends or reflects light ([[indice-de-refraccion|refractive
+    index]]).

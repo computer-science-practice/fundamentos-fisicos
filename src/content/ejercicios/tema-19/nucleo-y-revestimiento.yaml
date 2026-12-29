@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fibra-optica
+enunciado:
+  es: ¿Verdadero o falso? En una fibra óptica, el revestimiento tiene un índice **mayor** que el núcleo.
+  en: True or false? In an optical fibre, the cladding has a **higher** index than the core.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué hace falta para que haya reflexión total?
+  en: What is needed for total internal reflection?
+explicacion:
+  es: 'Tiene que ser menor: la reflexión total solo ocurre hacia un índice menor ([[fibra-optica|fibra
+    óptica]]).'
+  en: 'It must be lower: total internal reflection only happens towards a lower index ([[fibra-optica|optical
+    fibre]]).'

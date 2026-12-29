@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: El láser da $2\ \text{mW}$ y el sensor necesita $10\ \mu \text{W}$ como mínimo. Con $0{,}25$ dB
+    por kilómetro, ¿qué longitud máxima puede tener la fibra?
+  en: The laser gives $2\ \text{mW}$ and the sensor needs at least $10\ \mu \text{W}$. With $0{,}25$ dB
+    per kilometre, how long can the fibre be at most?
+respuesta: 92,0 km
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántos decibelios se pueden perder? $10 \log_{10} \dfrac{2\ \text{mW}}{10\ \mu \text{W}}$.
+  en: How many decibels can be lost? $10 \log_{10} \dfrac{2\ \text{mW}}{10\ \mu \text{W}}$.
+- es: Divide entre lo que se pierde en cada kilómetro.
+  en: Divide by what is lost in each kilometre.
+explicacion:
+  es: $10 \log_{10} 200 = 23$ dB, y $\dfrac{23}{0{,}25} = 92$ kilómetros ([[atenuacion-de-la-fibra|atenuación]]).
+  en: $10 \log_{10} 200 = 23$ dB, and $\dfrac{23}{0{,}25} = 92$ kilometres ([[atenuacion-de-la-fibra|attenuation]]).

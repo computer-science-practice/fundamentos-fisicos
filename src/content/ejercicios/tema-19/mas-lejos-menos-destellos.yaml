@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- modos-de-una-fibra
+enunciado:
+  es: Una fibra multimodo admite $200$ millones de destellos por segundo en $100\ \text{m}$. ¿Cuántos
+    admite en $1\ \text{km}$?
+  en: A multimode fibre takes $200$ million flashes per second over $100\ \text{m}$. How many does it
+    take over $1\ \text{km}$?
+opciones:
+- texto:
+    es: $2000$ millones
+    en: $2000$ million
+  porque:
+    es: Más lejos, más mezcla.
+    en: Further away, more mixing.
+- texto:
+    es: $20$ millones
+    en: $20$ million
+  correcta: true
+  porque:
+    es: $Δt$ es diez veces mayor.
+    en: $Δt$ is ten times larger.
+- texto:
+    es: $2$ millones
+    en: $2$ million
+  porque:
+    es: No va con el cuadrado.
+    en: It does not go with the square.
+- texto:
+    es: $200$ millones
+    en: $200$ million
+  porque:
+    es: El ensanchamiento crece con la longitud.
+    en: The broadening grows with length.
+pistas:
+- es: $Δt$ es proporcional a $L$.
+  en: $Δt$ is proportional to $L$.
+- es: Caben $\dfrac{1}{Δt}$.
+  en: $\dfrac{1}{Δt}$ fit.
+explicacion:
+  es: Diez veces más longitud, diez veces menos destellos ([[modos-de-una-fibra|modos]]).
+  en: Ten times the length, ten times fewer flashes ([[modos-de-una-fibra|modes]]).

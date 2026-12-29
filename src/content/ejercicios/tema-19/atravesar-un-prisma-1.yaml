@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-snell
+- reflexion-total
+enunciado:
+  es: Un prisma de vidrio ($n = 1{,}5$) está en el aire, y dos de sus caras forman $60^\circ $. Un rayo
+    entra **de frente** por la primera. ¿Con qué ángulo llega a la segunda, y cuál es el ángulo límite?
+  en: A glass prism ($n = 1{,}5$) is in air, and two of its faces are at $60^\circ $. A ray enters the
+    first **head-on**. At what angle does it reach the second, and what is the critical angle?
+casillas:
+- nombre:
+    es: llega
+    en: reaches
+  respuesta: 60°
+- nombre:
+    es: límite
+    en: critical
+  respuesta: 41,8°
+  tolerancia: 0.02
+pistas:
+- es: 'De frente no se tuerce: dibuja el triángulo que forma con las dos caras.'
+  en: 'Head-on it does not bend: draw the triangle it forms with the two faces.'
+- es: El ángulo entre dos normales es el mismo que entre las dos caras.
+  en: The angle between the two normals is the same as between the two faces.
+explicacion:
+  es: Llega con $60^\circ $, y $\operatorname{sen} θ_L = \dfrac{1}{1{,}5}$ da $41{,}8^\circ $. Como $60^\circ  >
+    41{,}8^\circ $, se refleja del todo ([[reflexion-total|reflexión total]]).
+  en: It reaches it at $60^\circ $, and $\operatorname{sen} θ_L = \dfrac{1}{1{,}5}$ gives $41{,}8^\circ
+    $. As $60^\circ  > 41{,}8^\circ $, it is totally reflected ([[reflexion-total|total internal reflection]]).

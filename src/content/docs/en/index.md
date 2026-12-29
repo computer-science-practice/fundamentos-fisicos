@@ -66,7 +66,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Waves and light
 
 18. [Waves and the electromagnetic spectrum](temario/tema-18/) · [summary](resumen/tema-18/) · [exercises](ejercicios/tema-18/) · [exam](ejercicios/tema-18/examen/)
-19. Reflection, refraction and optical fibre
+19. [Reflection, refraction and optical fibre](temario/tema-19/) · [summary](resumen/tema-19/) · [exercises](ejercicios/tema-19/) · [exam](ejercicios/tema-19/examen/)
 20. Interference and diffraction
 21. Photons, light emission and lasers
 

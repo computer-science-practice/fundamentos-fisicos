@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-snell
+enunciado:
+  es: ¿Con qué ángulo hay que entrar desde el aire en un vidrio de $n = 1{,}5$ para que dentro el rayo
+    forme $25^\circ $ con la normal?
+  en: At what angle must a ray enter a glass of $n = 1{,}5$ from air to be at $25^\circ $ to the normal
+    inside?
+respuesta: 39,3°
+tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ_1 = 1{,}5 \cdot \operatorname{sen} 25^\circ $.
+  en: $\operatorname{sen} θ_1 = 1{,}5 \cdot \operatorname{sen} 25^\circ $.
+- es: Fuera el ángulo es mayor.
+  en: The angle is larger outside.
+explicacion:
+  es: $1{,}5 \cdot \operatorname{sen} 25^\circ  = 0{,}634$, y $θ_1 = 39{,}3^\circ $. El camino es el mismo
+    en los dos sentidos ([[ley-de-snell|ley de Snell]]).
+  en: $1{,}5 \cdot \operatorname{sen} 25^\circ  = 0{,}634$, and $θ_1 = 39{,}3^\circ $. The path is the
+    same both ways ([[ley-de-snell|Snell's law]]).

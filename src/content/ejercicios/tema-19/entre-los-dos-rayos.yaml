@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-la-reflexion
+enunciado:
+  es: Un rayo llega a un espejo con un ángulo de incidencia de $35^\circ $. ¿Qué ángulo forman el rayo
+    que llega y el que sale?
+  en: A ray reaches a mirror at an angle of incidence of $35^\circ $. What angle do the arriving and the
+    leaving ray form?
+respuesta: 70°
+pistas:
+- es: El que sale forma $35^\circ $ al otro lado de la normal.
+  en: The one leaving is at $35^\circ $ on the other side of the normal.
+explicacion:
+  es: $35^\circ  + 35^\circ  = 70^\circ $ ([[ley-de-la-reflexion|ley de la reflexión]]).
+  en: $35^\circ  + 35^\circ  = 70^\circ $ ([[ley-de-la-reflexion|law of reflection]]).

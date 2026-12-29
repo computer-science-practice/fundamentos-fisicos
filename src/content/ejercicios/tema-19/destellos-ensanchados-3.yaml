@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- modos-de-una-fibra
+enunciado:
+  es: Una fibra multimodo tiene $n_1 = 1{,}6$, $n_2 = 1{,}5$ y $100\ \text{m}$ de largo. ¿Cuánto tiempo
+    separa al primer rayo del último, y cuántos destellos por segundo caben, más o menos? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+  en: A multimode fibre has $n_1 = 1{,}6$, $n_2 = 1{,}5$ and is $100\ \text{m}$ long. How much time is
+    there between the first ray and the last, and roughly how many flashes per second fit? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+casillas:
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 35,6 ns
+  tolerancia: 0.02
+- nombre:
+    es: destellos
+    en: flashes
+  respuesta: 28,1 MHz
+  tolerancia: 0.02
+pistas:
+- es: $Δt = \dfrac{n_1\,L}{c}\left(\dfrac{n_1}{n_2} - 1\right)$.
+  en: $Δt = \dfrac{n_1\,L}{c}\left(\dfrac{n_1}{n_2} - 1\right)$.
+- es: 'Por segundo caben $\dfrac{1}{Δt}$: se puede dar en hercios.'
+  en: '$\dfrac{1}{Δt}$ fit in a second: it can be given in hertz.'
+explicacion:
+  es: '$\dfrac{1{,}6 \cdot 100\ \text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 533{,}3\ \text{ns}$, y $\dfrac{1{,}6}{1{,}5}
+    - 1 = 0{,}06667$: $Δt = 35{,}6\ \text{ns}$ y caben $28{,}1\ \text{MHz}$ ([[modos-de-una-fibra|modos]]).'
+  en: '$\dfrac{1{,}6 \cdot 100\ \text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 533{,}3\ \text{ns}$, and
+    $\dfrac{1{,}6}{1{,}5} - 1 = 0{,}06667$: $Δt = 35{,}6\ \text{ns}$ and $28{,}1\ \text{MHz}$ fit ([[modos-de-una-fibra|modes]]).'

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: En $10\ \text{km}$ de fibra la potencia baja de $4\ \text{mW}$ a $1\ \text{mW}$. ¿Cuántos decibelios
+    se pierden **por kilómetro**? Escribe solo el número.
+  en: Over $10\ \text{km}$ of fibre the power falls from $4\ \text{mW}$ to $1\ \text{mW}$. How many decibels
+    are lost **per kilometre**? Write only the number.
+respuesta: 0,602
+tolerancia: 0.02
+pistas:
+- es: 'Decibelios en total: $10 \log_{10} \dfrac{4\ \text{mW}}{1\ \text{mW}}$.'
+  en: 'Decibels in all: $10 \log_{10} \dfrac{4\ \text{mW}}{1\ \text{mW}}$.'
+- es: Reparte entre los $10\ \text{km}$.
+  en: Share them out among the $10\ \text{km}$.
+explicacion:
+  es: '$10 \log_{10} 4 = 6{,}02$ dB en $10$ kilómetros: $0{,}602$ en cada uno ([[atenuacion-de-la-fibra|atenuación]]).'
+  en: '$10 \log_{10} 4 = 6{,}02$ dB over $10$ kilometres: $0{,}602$ in each one ([[atenuacion-de-la-fibra|attenuation]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- modos-de-una-fibra
+enunciado:
+  es: ¿Qué fibra se usa bajo el océano?
+  en: Which fibre is used under the ocean?
+opciones:
+- texto:
+    es: Da igual una que otra
+    en: Either will do
+  porque:
+    es: En miles de kilómetros se nota mucho.
+    en: Over thousands of kilometres it matters a lot.
+- texto:
+    es: Multimodo, porque es más fina
+    en: Multimode, because it is thinner
+  porque:
+    es: Su núcleo es más ancho.
+    en: Its core is wider.
+- texto:
+    es: Multimodo, porque cabe más luz
+    en: Multimode, because more light fits
+  porque:
+    es: Los destellos se mezclarían.
+    en: The flashes would get mixed.
+- texto:
+    es: Monomodo
+    en: Single-mode
+  correcta: true
+  porque:
+    es: No ensancha los destellos por caminos distintos.
+    en: It does not broaden flashes by different paths.
+pistas:
+- es: ¿En cuál llegan todos los rayos a la vez?
+  en: In which do all the rays arrive at once?
+explicacion:
+  es: Con un solo modo no hay rayos que lleguen tarde ([[modos-de-una-fibra|modos]]).
+  en: With a single mode no rays arrive late ([[modos-de-una-fibra|modes]]).

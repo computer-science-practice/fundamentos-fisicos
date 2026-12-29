@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Tras perder $3$ dB en una fibra, ¿cuánta potencia queda, más o menos?
+  en: After losing $3$ dB in a fibre, roughly how much power is left?
+opciones:
+- texto:
+    es: La mitad
+    en: Half
+  correcta: true
+  porque:
+    es: $10^{-0{,}3} = 0{,}5$.
+    en: $10^{-0{,}3} = 0{,}5$.
+- texto:
+    es: Alrededor del $97$ %
+    en: About $97$%
+  porque:
+    es: Los decibelios no son un porcentaje.
+    en: Decibels are not a percentage.
+- texto:
+    es: Un tercio
+    en: A third
+  porque:
+    es: No se divide entre $3$.
+    en: You do not divide by $3$.
+- texto:
+    es: Alrededor del $70{,}7$ %
+    en: About $70{,}7$%
+  porque:
+    es: Eso es la amplitud.
+    en: That is the amplitude.
+pistas:
+- es: $10^{-3/10}$.
+  en: $10^{-3/10}$.
+explicacion:
+  es: $10^{-0{,}3} = 0{,}501$ ([[atenuacion-de-la-fibra|atenuación]]).
+  en: $10^{-0{,}3} = 0{,}501$ ([[atenuacion-de-la-fibra|attenuation]]).

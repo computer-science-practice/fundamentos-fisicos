@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion-total
+enunciado:
+  es: Un rayo va del cristal ($n = 1{,}6$) al aire ($n = 1$) con un ángulo de incidencia de $38^\circ
+    $. ¿Qué pasa?
+  en: A ray goes from crystal ($n = 1{,}6$) to air ($n = 1$) at an angle of incidence of $38^\circ $.
+    What happens?
+opciones:
+- texto:
+    es: Sale con unos $23^\circ $
+    en: It leaves at about $23^\circ $
+  porque:
+    es: Están cambiados los índices.
+    en: The indices are swapped.
+- texto:
+    es: Se refleja del todo
+    en: It is totally reflected
+  porque:
+    es: El ángulo límite es de $38{,}7^\circ $.
+    en: The critical angle is $38{,}7^\circ $.
+- texto:
+    es: Sale con unos $80^\circ $
+    en: It leaves at about $80^\circ $
+  correcta: true
+  porque:
+    es: El ángulo límite es de $38{,}7^\circ $.
+    en: The critical angle is $38{,}7^\circ $.
+- texto:
+    es: Sale recto, con $38^\circ $
+    en: It goes straight on, at $38^\circ $
+  porque:
+    es: Solo seguiría recto de frente.
+    en: It would only go straight on head-on.
+pistas:
+- es: 'Compara con el ángulo límite: $\operatorname{sen} θ_L = \dfrac{1}{1{,}6}$.'
+  en: 'Compare with the critical angle: $\operatorname{sen} θ_L = \dfrac{1}{1{,}6}$.'
+- es: 'O prueba la ley de Snell: un seno no puede pasar de $1$.'
+  en: 'Or try Snell''s law: a sine cannot exceed $1$.'
+explicacion:
+  es: '$\dfrac{1{,}6 \cdot \operatorname{sen} 38^\circ }{1} = 0{,}985$: es menor que $1$, así que sale
+    ([[reflexion-total|reflexión total]]).'
+  en: '$\dfrac{1{,}6 \cdot \operatorname{sen} 38^\circ }{1} = 0{,}985$: it is less than $1$, so it gets
+    out ([[reflexion-total|total internal reflection]]).'

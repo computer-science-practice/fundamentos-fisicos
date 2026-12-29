@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion-total
+enunciado:
+  es: ¿Por qué brilla tanto un diamante tallado ($n = 2{,}42$)?
+  en: Why does a cut diamond ($n = 2{,}42$) sparkle so much?
+opciones:
+- texto:
+    es: Su ángulo límite es de solo $24^\circ $
+    en: Its critical angle is only $24^\circ $
+  correcta: true
+  porque:
+    es: Casi toda la luz rebota dentro varias veces.
+    en: Almost all the light bounces inside several times.
+- texto:
+    es: Produce su propia luz
+    en: It makes its own light
+  porque:
+    es: Solo devuelve la que recibe.
+    en: It only gives back what it receives.
+- texto:
+    es: No refleja nada en la superficie
+    en: It reflects nothing at the surface
+  porque:
+    es: Refleja un $17$ %.
+    en: It reflects $17$%.
+- texto:
+    es: Su índice es menor que el del aire
+    en: Its index is lower than that of air
+  porque:
+    es: Es mucho mayor.
+    en: It is much higher.
+pistas:
+- es: $\operatorname{sen} θ_L = \dfrac{1}{2{,}42}$.
+  en: $\operatorname{sen} θ_L = \dfrac{1}{2{,}42}$.
+- es: ¿Es fácil que la luz salga por las caras de atrás?
+  en: Is it easy for light to leave through the back faces?
+explicacion:
+  es: Con un ángulo límite tan pequeño, la luz que entra por delante casi no puede salir por detrás ([[reflexion-total|reflexión
+    total]]).
+  en: With such a small critical angle, light entering at the front can hardly leave at the back ([[reflexion-total|total
+    internal reflection]]).

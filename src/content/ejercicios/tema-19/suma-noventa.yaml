@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-snell
+- ley-de-la-reflexion
+enunciado:
+  es: La luz llega del aire a un vidrio de $n = 1{,}5$ con un ángulo tal que el rayo reflejado y el refractado
+    son **perpendiculares**. ¿Cuál es ese ángulo?
+  en: Light arrives from air at a glass of $n = 1{,}5$ at such an angle that the reflected and the refracted
+    ray are **perpendicular**. What is that angle?
+respuesta: 56,3°
+tolerancia: 0.02
+pistas:
+- es: 'Dibújalo: $θ_1 + 90^\circ  + θ_2 = 180^\circ $.'
+  en: 'Draw it: $θ_1 + 90^\circ  + θ_2 = 180^\circ $.'
+- es: $\operatorname{sen} θ_2 = \operatorname{sen}(90^\circ  - θ_1) = \cos θ_1$.
+  en: $\operatorname{sen} θ_2 = \operatorname{sen}(90^\circ  - θ_1) = \cos θ_1$.
+explicacion:
+  es: $\operatorname{sen} θ_1 = 1{,}5 \cos θ_1$, así que $\operatorname{tg} θ_1 = 1{,}5$ y $θ_1 = 56{,}3^\circ
+    $. Con ese ángulo la luz reflejada sale polarizada, y las gafas de sol polarizadas la quitan ([[ley-de-snell|ley
+    de Snell]]).
+  en: $\operatorname{sen} θ_1 = 1{,}5 \cos θ_1$, so $\operatorname{tg} θ_1 = 1{,}5$ and $θ_1 = 56{,}3^\circ
+    $. At that angle the reflected light is polarized, and polarized sunglasses remove it ([[ley-de-snell|Snell's
+    law]]).

@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- modulacion
+- fibra-optica
+enunciado:
+  es: Por una fibra monomodo van a la vez $80$ colores de infrarrojo, cada uno con un ancho de $50\ \text{GHz}$
+    y $16$ símbolos. ¿Cuántos bits por segundo caben, más o menos?
+  en: $80$ infrared colours go at once along a single-mode fibre, each with a width of $50\ \text{GHz}$
+    and $16$ symbols. Roughly how many bits per second fit?
+respuesta: 16 Tbit/s
+pistas:
+- es: 'Cada color, como un canal del tema 18: $Δf \cdot \log_2 M$.'
+  en: 'Each colour, like a channel of topic 18: $Δf \cdot \log_2 M$.'
+- es: Multiplica por los $80$ colores.
+  en: Multiply by the $80$ colours.
+explicacion:
+  es: $50\ \text{GHz} \cdot 4\ \text{bits} = 200\ \text{Gbit}/\text{s}$ en cada color, y $80 \cdot 200\
+    \text{Gbit}/\text{s} = 16\ \text{Tbit}/\text{s}$. No se mezclan porque al final un prisma, o algo
+    parecido, los separa ([[fibra-optica|fibra óptica]]).
+  en: $50\ \text{GHz} \cdot 4\ \text{bits} = 200\ \text{Gbit}/\text{s}$ in each colour, and $80 \cdot
+    200\ \text{Gbit}/\text{s} = 16\ \text{Tbit}/\text{s}$. They do not get mixed because at the end a
+    prism, or something similar, separates them ([[fibra-optica|optical fibre]]).

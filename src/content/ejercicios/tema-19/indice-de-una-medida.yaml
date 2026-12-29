@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- indice-de-refraccion
+enunciado:
+  es: En un líquido la luz va a $2{,}2 \cdot 10^8\ \text{m}/\text{s}$. ¿Cuál es su índice de refracción?
+  en: In a liquid light goes at $2{,}2 \cdot 10^8\ \text{m}/\text{s}$. What is its refractive index?
+respuesta: 1,36
+tolerancia: 0.02
+pistas:
+- es: $n = \dfrac{c}{v}$, siempre mayor que $1$.
+  en: $n = \dfrac{c}{v}$, always larger than $1$.
+explicacion:
+  es: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}2 \cdot 10^8\ \text{m}/\text{s}} = 1{,}36$ ([[indice-de-refraccion|índice
+    de refracción]]).
+  en: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}2 \cdot 10^8\ \text{m}/\text{s}} = 1{,}36$ ([[indice-de-refraccion|refractive
+    index]]).

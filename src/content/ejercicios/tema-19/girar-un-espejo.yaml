@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-la-reflexion
+enunciado:
+  es: Un rayo láser da en un espejo. Si el espejo se gira $10^\circ $, ¿cuánto gira el rayo reflejado?
+  en: A laser ray hits a mirror. If the mirror is turned by $10^\circ $, by how much does the reflected
+    ray turn?
+respuesta: 20°
+pistas:
+- es: Al girar el espejo gira también la normal.
+  en: Turning the mirror also turns the normal.
+- es: El ángulo entre los dos rayos es $2\,θ_i$.
+  en: The angle between the two rays is $2\,θ_i$.
+explicacion:
+  es: $θ_i$ cambia $10^\circ $ y el ángulo entre los rayos, $20^\circ $. Con espejos que giran se mueve
+    la luz de un proyector láser ([[ley-de-la-reflexion|ley de la reflexión]]).
+  en: $θ_i$ changes by $10^\circ $ and the angle between the rays, by $20^\circ $. Turning mirrors move
+    the light of a laser projector ([[ley-de-la-reflexion|law of reflection]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reflexion-total
+- ley-de-snell
+enunciado:
+  es: Un buzo mira hacia arriba. ¿Qué ve en la superficie del agua en calma?
+  en: A diver looks up. What does the diver see at the surface of calm water?
+opciones:
+- texto:
+    es: Solo lo que tiene justo encima, y alrededor, todo negro
+    en: Only what is right above and, around it, all black
+  porque:
+    es: Alrededor se refleja el fondo.
+    en: Around it the bottom is reflected.
+- texto:
+    es: El exterior en toda la superficie, como a través de una ventana
+    en: The outside over the whole surface, as through a window
+  porque:
+    es: Con ángulos grandes hay reflexión total.
+    en: At large angles there is total reflection.
+- texto:
+    es: Todo el exterior metido en un círculo, y alrededor, un espejo
+    en: The whole outside squeezed into a circle and, around it, a mirror
+  correcta: true
+  porque:
+    es: El círculo acaba en el ángulo límite, $48{,}8^\circ $.
+    en: The circle ends at the critical angle, $48{,}8^\circ $.
+- texto:
+    es: Un espejo en toda la superficie, porque el agua lo refleja todo
+    en: A mirror over the whole surface, because water reflects everything
+  porque:
+    es: De frente pasa casi toda la luz.
+    en: Head-on almost all the light goes through.
+pistas:
+- es: ¿Con qué ángulo llega al agua la luz que venía rozando la superficie?
+  en: At what angle does light that came skimming the surface travel in the water?
+- es: Más allá de ese ángulo no llega nada de fuera.
+  en: Beyond that angle nothing arrives from outside.
+explicacion:
+  es: La luz de fuera, venga de donde venga, entra con menos de $48{,}8^\circ $ ([[reflexion-total|reflexión
+    total]]).
+  en: Outside light, wherever it comes from, enters at less than $48{,}8^\circ $ ([[reflexion-total|total
+    internal reflection]]).

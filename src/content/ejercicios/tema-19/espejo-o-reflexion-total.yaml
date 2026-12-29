@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion-total
+enunciado:
+  es: Unos prismáticos doblan la luz con prismas de vidrio, no con espejos. ¿Qué ventaja tiene?
+  en: Binoculars fold light with glass prisms, not mirrors. What is the advantage?
+opciones:
+- texto:
+    es: La luz va más rápida por el vidrio
+    en: Light goes faster in glass
+  porque:
+    es: Va más despacio.
+    en: It goes slower.
+- texto:
+    es: El prisma quita los colores que sobran
+    en: The prism removes unwanted colours
+  porque:
+    es: No es para eso.
+    en: That is not its purpose.
+- texto:
+    es: El vidrio amplifica la luz
+    en: Glass amplifies light
+  porque:
+    es: Ningún vidrio da energía.
+    en: No glass gives energy.
+- texto:
+    es: La reflexión total no pierde luz
+    en: Total reflection loses no light
+  correcta: true
+  porque:
+    es: Un espejo se queda con algo en cada rebote.
+    en: A mirror keeps some at each bounce.
+pistas:
+- es: El rayo llega a la cara de dentro con $45^\circ $.
+  en: The ray reaches the inner face at $45^\circ $.
+- es: El ángulo límite del vidrio al aire es de unos $42^\circ $.
+  en: The critical angle from glass to air is about $42^\circ $.
+explicacion:
+  es: '$45^\circ  > 41{,}8^\circ $: la reflexión es total ([[reflexion-total|reflexión total]]).'
+  en: '$45^\circ  > 41{,}8^\circ $: the reflection is total ([[reflexion-total|total internal reflection]]).'

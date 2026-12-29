@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fibra-optica
+enunciado:
+  es: En una fibra con un núcleo de $50\ \mu \text{m}$ de diámetro, un rayo avanza formando $5^\circ $
+    con el eje. ¿Cuántas veces rebota en $1\ \text{km}$?
+  en: In a fibre with a core $50\ \mu \text{m}$ across, a ray moves at $5^\circ $ to the axis. How many
+    times does it bounce over $1\ \text{km}$?
+respuesta: 1,75·10^6
+tolerancia: 0.02
+pistas:
+- es: Entre rebote y rebote cruza el núcleo de lado a lado.
+  en: Between bounces it crosses the core from side to side.
+- es: En ese trozo avanza $\dfrac{50\ \mu \text{m}}{\operatorname{tg} 5^\circ }$.
+  en: In that stretch it moves forward $\dfrac{50\ \mu \text{m}}{\operatorname{tg} 5^\circ }$.
+explicacion:
+  es: '$\dfrac{50\ \mu \text{m}}{\operatorname{tg} 5^\circ } = 571{,}5\ \mu \text{m}$ por rebote: $\dfrac{1\
+    \text{km}}{571{,}5\ \mu \text{m}} = 1{,}75 \cdot 10^6$. Con un espejo que perdiera un $0{,}1$ % en
+    cada uno no quedaría nada: la reflexión tiene que ser **total** ([[fibra-optica|fibra óptica]]).'
+  en: '$\dfrac{50\ \mu \text{m}}{\operatorname{tg} 5^\circ } = 571{,}5\ \mu \text{m}$ per bounce: $\dfrac{1\
+    \text{km}}{571{,}5\ \mu \text{m}} = 1{,}75 \cdot 10^6$. With a mirror losing $0{,}1$% at each one
+    nothing would be left: the reflection must be **total** ([[fibra-optica|optical fibre]]).'

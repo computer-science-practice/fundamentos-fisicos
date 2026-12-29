@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- reflexion-total
+enunciado:
+  es: Una luz pequeña está dentro de agua ($n = 1{,}33$), a $500\ \text{mm}$ de la superficie. Desde el
+    aire, solo sale luz por un círculo. ¿Cuál es su radio?
+  en: A small light is inside water ($n = 1{,}33$), $500\ \text{mm}$ from the surface. Light only gets
+    out into the air through a circle. What is its radius?
+respuesta: 570 mm
+tolerancia: 0.02
+pistas:
+- es: En el borde del círculo, la luz llega con el ángulo límite.
+  en: At the edge of the circle, light arrives at the critical angle.
+- es: $\operatorname{tg} θ_L = \dfrac{\text{radio}}{\text{profundidad}}$.
+  en: $\operatorname{tg} θ_L = \dfrac{\text{radius}}{\text{depth}}$.
+explicacion:
+  es: $\operatorname{sen} θ_L = \dfrac{1}{1{,}33}$ da $48{,}8^\circ $, y el radio es $500\ \text{mm} \cdot
+    \operatorname{tg} 48{,}75^\circ  = 570\ \text{mm}$ ([[reflexion-total|reflexión total]]).
+  en: $\operatorname{sen} θ_L = \dfrac{1}{1{,}33}$ gives $48{,}8^\circ $, and the radius is $500\ \text{mm}
+    \cdot \operatorname{tg} 48{,}75^\circ  = 570\ \text{mm}$ ([[reflexion-total|total internal reflection]]).

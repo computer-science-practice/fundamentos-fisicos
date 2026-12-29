@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Entran $1\ \text{mW}$ en una fibra de $100\ \text{km}$ que pierde $0{,}2$ dB por kilómetro. ¿Qué
+    potencia llega?
+  en: $1\ \text{mW}$ go into a $100\ \text{km}$ fibre that loses $0{,}2$ dB per kilometre. What power
+    arrives?
+respuesta: 10 µW
+tolerancia: 0.02
+pistas:
+- es: Primero, cuántos decibelios se pierden en total.
+  en: First, how many decibels are lost in all.
+- es: 'Es una potencia: $10^{-dB/10}$.'
+  en: 'It is a power: $10^{-dB/10}$.'
+explicacion:
+  es: '$0{,}2 \cdot 100 = 20$ dB, y $10^{-2} = 0{,}01$: $1\ \text{mW} \cdot 0{,}01 = 10\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|atenuación]]).'
+  en: '$0{,}2 \cdot 100 = 20$ dB, and $10^{-2} = 0{,}01$: $1\ \text{mW} \cdot 0{,}01 = 10\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|attenuation]]).'

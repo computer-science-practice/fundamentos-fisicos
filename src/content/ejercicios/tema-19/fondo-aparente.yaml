@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-snell
+enunciado:
+  es: Una moneda está a $1{,}2\ \text{m}$ de profundidad en el agua ($n = 1{,}33$) y se mira casi desde
+    la vertical. ¿A qué profundidad **parece** estar? Con ángulos pequeños, $\operatorname{sen} θ \approx
+    \operatorname{tg} θ$.
+  en: A coin is $1{,}2\ \text{m}$ deep in water ($n = 1{,}33$) and is looked at almost from straight above.
+    How deep does it **seem** to be? For small angles, $\operatorname{sen} θ \approx \operatorname{tg}
+    θ$.
+respuesta: 90,2 cm
+tolerancia: 0.02
+pistas:
+- es: 'El rayo sale a una distancia $x$ de la vertical: $x = 1{,}2\ \text{m} \cdot \operatorname{tg} θ_1$.'
+  en: 'The ray leaves at a distance $x$ from the vertical: $x = 1{,}2\ \text{m} \cdot \operatorname{tg}
+    θ_1$.'
+- es: 'El ojo lo prolonga recto: $x = h'' \operatorname{tg} θ_2$.'
+  en: 'The eye extends it straight: $x = h'' \operatorname{tg} θ_2$.'
+explicacion:
+  es: $\dfrac{h'}{1{,}2\ \text{m}} = \dfrac{\operatorname{tg} θ_1}{\operatorname{tg} θ_2} \approx \dfrac{\operatorname{sen}
+    θ_1}{\operatorname{sen} θ_2}$, que es $\dfrac{1}{1{,}33}$. Así que $h' = \dfrac{1{,}2\ \text{m}}{1{,}33}
+    = 90{,}2\ \text{cm}$ ([[ley-de-snell|ley de Snell]]).
+  en: $\dfrac{h'}{1{,}2\ \text{m}} = \dfrac{\operatorname{tg} θ_1}{\operatorname{tg} θ_2} \approx \dfrac{\operatorname{sen}
+    θ_1}{\operatorname{sen} θ_2}$, which is $\dfrac{1}{1{,}33}$. So $h' = \dfrac{1{,}2\ \text{m}}{1{,}33}
+    = 90{,}2\ \text{cm}$ ([[ley-de-snell|Snell's law]]).

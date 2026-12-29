@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-snell
+enunciado:
+  es: 'Un rayo va del vidrio ($n = 1{,}5$) al aire con $30^\circ $. Alguien escribe: "(1) $1 \cdot \operatorname{sen}
+    30^\circ  = 1{,}5 \cdot \operatorname{sen} θ_2$. (2) $\operatorname{sen} θ_2 = 0{,}333$. (3) $θ_2
+    = 19{,}5^\circ $". ¿Dónde está el fallo?'
+  en: 'A ray goes from glass ($n = 1{,}5$) into air at $30^\circ $. Someone writes: "(1) $1 \cdot \operatorname{sen}
+    30^\circ  = 1{,}5 \cdot \operatorname{sen} θ_2$. (2) $\operatorname{sen} θ_2 = 0{,}333$. (3) $θ_2
+    = 19{,}5^\circ $". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (2): el seno tiene que ser $0{,}75$'
+    en: 'In (2): the sine is $0{,}75$'
+  porque:
+    es: Con esa ecuación sale $0{,}333$.
+    en: With that equation it is $0{,}333$.
+- texto:
+    es: 'No hay fallo: sale con $19{,}5^\circ $'
+    en: 'There is no mistake: it leaves at $19{,}5^\circ $'
+  porque:
+    es: Hacia el aire tiene que alejarse de la normal.
+    en: Towards air it must bend away from the normal.
+- texto:
+    es: 'En (3): el ángulo sería de $33{,}3^\circ $'
+    en: 'In (3): the angle is $33{,}3^\circ $'
+  porque:
+    es: El arcoseno está bien.
+    en: The arcsine is right.
+- texto:
+    es: 'En (1): los índices están cambiados'
+    en: 'In (1): the indices are swapped'
+  correcta: true
+  porque:
+    es: Los $30^\circ $ están en el vidrio.
+    en: The $30^\circ $ are in the glass.
+pistas:
+- es: ¿Tiene sentido que se acerque a la normal?
+  en: Does it make sense for it to bend towards the normal?
+- es: Cada índice va con el ángulo de **su** medio.
+  en: Each index goes with the angle in **its** medium.
+explicacion:
+  es: '$1{,}5 \cdot \operatorname{sen} 30^\circ  = 1 \cdot \operatorname{sen} θ_2$: el seno es $0{,}75$
+    y $θ_2 = 48{,}6^\circ $ ([[ley-de-snell|ley de Snell]]).'
+  en: '$1{,}5 \cdot \operatorname{sen} 30^\circ  = 1 \cdot \operatorname{sen} θ_2$: the sine is $0{,}75$
+    and $θ_2 = 48{,}6^\circ $ ([[ley-de-snell|Snell''s law]]).'

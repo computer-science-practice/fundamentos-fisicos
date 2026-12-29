@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: Un láser mete $4\ \text{mW}$ en una fibra de $30\ \text{km}$ con $0{,}3$ dB por kilómetro y $6$
+    empalmes de $0{,}5$ dB cada uno. ¿Cuántos decibelios se pierden en total (solo el número), y qué potencia
+    llega?
+  en: A laser puts $4\ \text{mW}$ into a $30\ \text{km}$ fibre with $0{,}3$ dB per kilometre and $6$ joints
+    of $0{,}5$ dB each. How many decibels are lost in all (only the number), and what power arrives?
+casillas:
+- nombre:
+    es: decibelios
+    en: decibels
+  respuesta: '12'
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 252 µW
+  tolerancia: 0.02
+pistas:
+- es: Suma los decibelios de la fibra y los de los empalmes.
+  en: Add the decibels of the fibre and those of the joints.
+- es: $P \cdot 10^{-dB/10}$.
+  en: $P \cdot 10^{-dB/10}$.
+explicacion:
+  es: $0{,}3 \cdot 30 + 6 \cdot 0{,}5 = 12$ dB, y $4\ \text{mW} \cdot 10^{-1{,}2} = 252\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|atenuación]]).
+  en: $0{,}3 \cdot 30 + 6 \cdot 0{,}5 = 12$ dB, and $4\ \text{mW} \cdot 10^{-1{,}2} = 252\ \mu \text{W}$
+    ([[atenuacion-de-la-fibra|attenuation]]).

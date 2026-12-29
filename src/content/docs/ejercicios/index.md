@@ -45,3 +45,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Ondas y luz
 
 18. [Ondas y espectro electromagnético](tema-18/) · [examen](tema-18/examen/)
+19. [Reflexión, refracción y fibra óptica](tema-19/) · [examen](tema-19/examen/)

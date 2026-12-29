@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-la-reflexion
+- rayo-de-luz
+enunciado:
+  es: Una hoja de papel refleja casi tanta luz como un espejo. ¿Por qué no te ves en ella?
+  en: A sheet of paper reflects almost as much light as a mirror. Why can't you see yourself in it?
+opciones:
+- texto:
+    es: El papel deja pasar toda la luz
+    en: Paper lets all the light through
+  porque:
+    es: Entonces no se vería blanco.
+    en: Then it would not look white.
+- texto:
+    es: El papel refleja solo la luz blanca
+    en: Paper reflects only white light
+  porque:
+    es: Refleja todos los colores.
+    en: It reflects all colours.
+- texto:
+    es: En el papel no se cumple $θ_r = θ_i$
+    en: On paper $θ_r = θ_i$ does not hold
+  porque:
+    es: Se cumple en cada trocito.
+    en: It holds at each little piece.
+- texto:
+    es: 'Es rugosa: cada rayo sale hacia un lado'
+    en: 'It is rough: each ray leaves a different way'
+  correcta: true
+  porque:
+    es: Los rayos salen desordenados.
+    en: The rays leave out of order.
+pistas:
+- es: Piensa en la superficie vista con un microscopio.
+  en: Think of the surface seen under a microscope.
+explicacion:
+  es: La ley vale en cada punto, pero la normal de cada punto apunta hacia un sitio ([[ley-de-la-reflexion|ley
+    de la reflexión]]).
+  en: The law holds at each point, but the normal at each point faces a different way ([[ley-de-la-reflexion|law
+    of reflection]]).

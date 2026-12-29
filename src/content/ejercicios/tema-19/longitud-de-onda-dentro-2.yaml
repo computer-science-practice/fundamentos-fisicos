@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- indice-de-refraccion
+- longitud-de-onda
+enunciado:
+  es: Una luz de $1{,}55\ \mu \text{m}$ en el vacío entra en un medio con $n = 1{,}45$. ¿Cuánto mide dentro
+    su longitud de onda?
+  en: A light of $1{,}55\ \mu \text{m}$ in a vacuum enters a medium with $n = 1{,}45$. What is its wavelength
+    inside?
+respuesta: 1,069 µm
+tolerancia: 0.02
+pistas:
+- es: Es la del vacío entre $n$.
+  en: It is that in a vacuum over $n$.
+explicacion:
+  es: $\dfrac{1{,}55\ \mu \text{m}}{1{,}45} = 1{,}069\ \mu \text{m}$ ([[indice-de-refraccion|índice de
+    refracción]]).
+  en: $\dfrac{1{,}55\ \mu \text{m}}{1{,}45} = 1{,}069\ \mu \text{m}$ ([[indice-de-refraccion|refractive
+    index]]).

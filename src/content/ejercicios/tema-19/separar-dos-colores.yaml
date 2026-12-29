@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- dispersion-de-la-luz
+- ley-de-snell
+enunciado:
+  es: Un rayo con luz roja ($n = 1{,}51$) y violeta ($n = 1{,}53$) entra en un vidrio con $70^\circ $
+    desde el aire. ¿Cuántos grados se separan?
+  en: A ray with red ($n = 1{,}51$) and violet ($n = 1{,}53$) light enters a glass at $70^\circ $ from
+    air. By how many degrees do they separate?
+respuesta: 0,59°
+tolerancia: 0.05
+pistas:
+- es: Aplica la ley de Snell a cada color.
+  en: Apply Snell's law to each colour.
+- es: No redondees hasta el final.
+  en: Do not round until the end.
+explicacion:
+  es: 'Rojo: $\dfrac{\operatorname{sen} 70^\circ }{1{,}51} = 0{,}6223$, $38{,}48^\circ $. Violeta: $\dfrac{\operatorname{sen}
+    70^\circ }{1{,}53} = 0{,}6142$, $37{,}89^\circ $. Se separan $0{,}59^\circ $ ([[dispersion-de-la-luz|dispersión]]).'
+  en: 'Red: $\dfrac{\operatorname{sen} 70^\circ }{1{,}51} = 0{,}6223$, $38{,}48^\circ $. Violet: $\dfrac{\operatorname{sen}
+    70^\circ }{1{,}53} = 0{,}6142$, $37{,}89^\circ $. They separate by $0{,}59^\circ $ ([[dispersion-de-la-luz|dispersion]]).'

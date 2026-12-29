@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reflexion-total
+enunciado:
+  es: ¿Cuál es el ángulo límite para la luz que va del cristal ($n = 1{,}6$) al agua ($n = 1{,}33$)?
+  en: What is the critical angle for light going from crystal ($n = 1{,}6$) to water ($n = 1{,}33$)?
+respuesta: 56,2°
+etiqueta:
+  es: $θ_L =$
+  en: $θ_L =$
+tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+  en: $\operatorname{sen} θ_L = \dfrac{n_2}{n_1}$.
+explicacion:
+  es: $\operatorname{sen} θ_L = \dfrac{1{,}33}{1{,}6} = 0{,}8313$, y $θ_L = 56{,}2^\circ $ ([[reflexion-total|reflexión
+    total]]).
+  en: $\operatorname{sen} θ_L = \dfrac{1{,}33}{1{,}6} = 0{,}8313$, and $θ_L = 56{,}2^\circ $ ([[reflexion-total|total
+    internal reflection]]).

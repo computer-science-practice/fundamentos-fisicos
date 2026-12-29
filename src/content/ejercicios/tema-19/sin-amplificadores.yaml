@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- atenuacion-de-la-fibra
+enunciado:
+  es: ¿Qué fracción de la potencia llegaría tras $6000\ \text{km}$ a $0{,}2$ dB por kilómetro, **sin**
+    amplificadores?
+  en: What fraction of the power would arrive after $6000\ \text{km}$ at $0{,}2$ dB per kilometre, **without**
+    amplifiers?
+opciones:
+- texto:
+    es: '$10^{-12}$: muy poca, pero suficiente'
+    en: '$10^{-12}$: very little, but enough'
+  porque:
+    es: Son $1200$ dB, no $120$.
+    en: It is $1200$ dB, not $120$.
+- texto:
+    es: '$10^{-120}$: ni un solo fotón'
+    en: '$10^{-120}$: not a single photon'
+  correcta: true
+  porque:
+    es: $1200$ dB.
+    en: $1200$ dB.
+- texto:
+    es: 'Un $0{,}2$ %: se puede leer todavía'
+    en: '$0{,}2$%: it can still be read'
+  porque:
+    es: Los $0{,}2$ son decibelios por kilómetro.
+    en: The $0{,}2$ are decibels per kilometre.
+- texto:
+    es: '$10^{-60}$: casi nada de lo que entró'
+    en: '$10^{-60}$: almost nothing of what went in'
+  porque:
+    es: 'Es una potencia: se divide entre $10$, no entre $20$.'
+    en: 'It is a power: divide by $10$, not by $20$.'
+pistas:
+- es: $0{,}2 \cdot 6000$ decibelios.
+  en: $0{,}2 \cdot 6000$ decibels.
+- es: $10^{-dB/10}$.
+  en: $10^{-dB/10}$.
+explicacion:
+  es: '$0{,}2 \cdot 6000 = 1200$ y $10^{-1200/10} = 10^{-120}$: por eso no hay fibra larga sin amplificadores
+    (los fotones, en el tema 21) ([[atenuacion-de-la-fibra|atenuación]]).'
+  en: '$0{,}2 \cdot 6000 = 1200$ and $10^{-1200/10} = 10^{-120}$: that is why there is no long fibre without
+    amplifiers (photons, in topic 21) ([[atenuacion-de-la-fibra|attenuation]]).'

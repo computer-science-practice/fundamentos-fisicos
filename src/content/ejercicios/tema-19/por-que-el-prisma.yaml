@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dispersion-de-la-luz
+enunciado:
+  es: ¿Por qué un prisma separa los colores?
+  en: Why does a prism separate colours?
+opciones:
+- texto:
+    es: Cada color llega con un ángulo distinto
+    en: Each colour arrives at a different angle
+  porque:
+    es: Llegan todos juntos.
+    en: They all arrive together.
+- texto:
+    es: Refleja unos colores y otros no
+    en: It reflects some colours and not others
+  porque:
+    es: Pasan todos.
+    en: They all go through.
+- texto:
+    es: El vidrio tiñe la luz al atravesarlo
+    en: Glass dyes light as it goes through
+  porque:
+    es: Los colores ya estaban en la luz blanca.
+    en: The colours were already in white light.
+- texto:
+    es: El índice es algo distinto para cada uno
+    en: The index is slightly different for each
+  correcta: true
+  porque:
+    es: Y cada uno se tuerce distinto.
+    en: And each one bends differently.
+pistas:
+- es: ¿De qué depende el ángulo de salida?
+  en: What does the angle of exit depend on?
+explicacion:
+  es: Con otro $n$, la ley de Snell da otro ángulo ([[dispersion-de-la-luz|dispersión]]).
+  en: With another $n$, Snell's law gives another angle ([[dispersion-de-la-luz|dispersion]]).

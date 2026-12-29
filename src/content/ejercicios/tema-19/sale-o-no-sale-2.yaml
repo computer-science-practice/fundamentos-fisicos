@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- reflexion-total
+enunciado:
+  es: Un rayo va del vidrio ($n = 1{,}5$) al agua ($n = 1{,}33$) con un ángulo de incidencia de $65^\circ
+    $. ¿Qué pasa?
+  en: A ray goes from glass ($n = 1{,}5$) to water ($n = 1{,}33$) at an angle of incidence of $65^\circ
+    $. What happens?
+opciones:
+- texto:
+    es: Se refleja del todo
+    en: It is totally reflected
+  correcta: true
+  porque:
+    es: El ángulo límite es de $62{,}5^\circ $.
+    en: The critical angle is $62{,}5^\circ $.
+- texto:
+    es: Sale pegado a la superficie
+    en: It leaves along the surface
+  porque:
+    es: El ángulo límite es de $62{,}5^\circ $.
+    en: The critical angle is $62{,}5^\circ $.
+- texto:
+    es: Sale recto, con $65^\circ $
+    en: It goes straight on, at $65^\circ $
+  porque:
+    es: Solo seguiría recto de frente.
+    en: It would only go straight on head-on.
+- texto:
+    es: Sale con unos $53^\circ $
+    en: It leaves at about $53^\circ $
+  porque:
+    es: Están cambiados los índices.
+    en: The indices are swapped.
+pistas:
+- es: 'Compara con el ángulo límite: $\operatorname{sen} θ_L = \dfrac{1{,}33}{1{,}5}$.'
+  en: 'Compare with the critical angle: $\operatorname{sen} θ_L = \dfrac{1{,}33}{1{,}5}$.'
+- es: 'O prueba la ley de Snell: un seno no puede pasar de $1$.'
+  en: 'Or try Snell''s law: a sine cannot exceed $1$.'
+explicacion:
+  es: '$\dfrac{1{,}5 \cdot \operatorname{sen} 65^\circ }{1{,}33} = 1{,}02$: es mayor que $1$, así que
+    no hay rayo refractado ([[reflexion-total|reflexión total]]).'
+  en: '$\dfrac{1{,}5 \cdot \operatorname{sen} 65^\circ }{1{,}33} = 1{,}02$: it is more than $1$, so there
+    is no refracted ray ([[reflexion-total|total internal reflection]]).'

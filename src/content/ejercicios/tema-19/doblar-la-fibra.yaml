@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fibra-optica
+- reflexion-total
+enunciado:
+  es: ¿Qué pasa si una fibra se dobla demasiado?
+  en: What happens if a fibre is bent too much?
+opciones:
+- texto:
+    es: La luz va más rápida, porque el camino es menor
+    en: Light goes faster, because the path is shorter
+  porque:
+    es: La velocidad depende del índice.
+    en: The speed depends on the index.
+- texto:
+    es: 'Nada: la reflexión total ocurre con cualquier ángulo'
+    en: 'Nothing: total reflection happens at any angle'
+  porque:
+    es: Solo por encima del límite.
+    en: Only above the critical one.
+- texto:
+    es: 'Se escapa luz: llega a la pared con un ángulo menor que el límite'
+    en: 'Light escapes: it reaches the wall below the critical angle'
+  correcta: true
+  porque:
+    es: Ya no hay reflexión total.
+    en: There is no longer total reflection.
+- texto:
+    es: La luz se para en la curva y vuelve hacia atrás
+    en: Light stops at the bend and goes back
+  porque:
+    es: Sigue avanzando o se sale.
+    en: It goes on or gets out.
+pistas:
+- es: Mira el ángulo entre el rayo y la normal en la curva.
+  en: Look at the angle between the ray and the normal at the bend.
+- es: En la curva, la pared se pone más de frente.
+  en: At the bend, the wall faces the ray more.
+explicacion:
+  es: En el tramo curvo el rayo da más de frente en la pared ([[fibra-optica|fibra óptica]]).
+  en: Along the bend the ray hits the wall more head-on ([[fibra-optica|optical fibre]]).

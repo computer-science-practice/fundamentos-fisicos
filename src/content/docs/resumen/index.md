@@ -43,7 +43,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Ondas y luz
 
 18. [Ondas y espectro electromagnético](tema-18/)
-19. Reflexión, refracción y fibra óptica
+19. [Reflexión, refracción y fibra óptica](tema-19/)
 20. Interferencia y difracción
 21. Fotones, emisión de luz y láser
 
