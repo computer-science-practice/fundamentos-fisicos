@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- doble-rendija
+enunciado:
+  es: Luz de $450\ \text{nm}$ pasa por dos rendijas separadas $500\ \mu \text{m}$ y llega a una pantalla
+    a $3\ \text{m}$. ¿Cuál es la distancia entre dos franjas claras seguidas?
+  en: Light of $450\ \text{nm}$ goes through two slits $500\ \mu \text{m}$ apart and reaches a screen
+    $3\ \text{m}$ away. What is the distance between two bright fringes in a row?
+respuesta: 2,7 mm
+tolerancia: 0.02
+pistas:
+- es: La interfranja es $\dfrac{λ\,L}{d}$.
+  en: The fringe spacing is $\dfrac{λ\,L}{d}$.
+explicacion:
+  es: $\dfrac{450\ \text{nm} \cdot 3\ \text{m}}{500\ \mu \text{m}} = 2{,}7\ \text{mm}$ ([[doble-rendija|doble
+    rendija]]).
+  en: $\dfrac{450\ \text{nm} \cdot 3\ \text{m}}{500\ \mu \text{m}} = 2{,}7\ \text{mm}$ ([[doble-rendija|double
+    slit]]).

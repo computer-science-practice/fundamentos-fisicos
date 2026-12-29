@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- difraccion
+enunciado:
+  es: Una onda de $30\ \text{mm}$ pasa por una rendija de $60\ \text{mm}$ de ancho. ¿A qué ángulo está
+    el primer mínimo?
+  en: A wave of $30\ \text{mm}$ goes through a slit $60\ \text{mm}$ wide. At what angle is the first minimum?
+respuesta: 30°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ = \dfrac{λ}{a}$.
+  en: $\operatorname{sen} θ = \dfrac{λ}{a}$.
+explicacion:
+  es: $\operatorname{sen} θ = \dfrac{30\ \text{mm}}{60\ \text{mm}} = 0{,}5$, y $θ = 30^\circ $ ([[difraccion|difracción]]).
+  en: $\operatorname{sen} θ = \dfrac{30\ \text{mm}}{60\ \text{mm}} = 0{,}5$, and $θ = 30^\circ $ ([[difraccion|diffraction]]).

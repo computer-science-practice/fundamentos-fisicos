@@ -44,7 +44,7 @@ A full explanation of each topic in the subject.
 
 18. [Waves and the electromagnetic spectrum](tema-18/)
 19. [Reflection, refraction and optical fibre](tema-19/)
-20. Interference and diffraction
+20. [Interference and diffraction](tema-20/)
 21. Photons, light emission and lasers
 
 ## Semiconductors

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-estacionaria
+- longitud-de-onda
+enunciado:
+  es: Por una cuerda de $650\ \text{mm}$, fija por los extremos, las ondas van a $143\ \text{m}/\text{s}$.
+    ¿Qué frecuencia tiene la onda estacionaria de $1$ media onda?
+  en: Waves go at $143\ \text{m}/\text{s}$ along a string of $650\ \text{mm}$ fixed at its ends. What
+    is the frequency of the standing wave with $1$ half wave?
+respuesta: 110 Hz
+tolerancia: 0.02
+pistas:
+- es: $λ = \dfrac{2\,L}{m}$.
+  en: $λ = \dfrac{2\,L}{m}$.
+- es: $f = \dfrac{v}{λ}$.
+  en: $f = \dfrac{v}{λ}$.
+explicacion:
+  es: $λ = \dfrac{2 \cdot 650\ \text{mm}}{1} = 1{,}3\ \text{m}$ y $f = \dfrac{143\ \text{m}/\text{s}}{1{,}3\
+    \text{m}} = 110\ \text{Hz}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $λ = \dfrac{2 \cdot 650\ \text{mm}}{1} = 1{,}3\ \text{m}$ and $f = \dfrac{143\ \text{m}/\text{s}}{1{,}3\
+    \text{m}} = 110\ \text{Hz}$ ([[onda-estacionaria|standing wave]]).

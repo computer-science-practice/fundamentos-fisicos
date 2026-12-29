@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-de-difraccion
+- interferencia-de-ondas
+enunciado:
+  es: Tres rendijas iguales. En una dirección, cada una llega $120^\circ $ por detrás de la anterior.
+    ¿Qué intensidad hay, si cada una sola da $I$?
+  en: Three equal slits. In one direction, each arrives $120^\circ $ behind the previous one. What is
+    the intensity, if each alone gives $I$?
+opciones:
+- texto:
+    es: Dan $9\,I$
+    en: They give $9\,I$
+  porque:
+    es: Eso, si llegaran en fase.
+    en: That is if they arrived in phase.
+- texto:
+    es: Dan $I$
+    en: They give $I$
+  porque:
+    es: Eso sale con $180^\circ $.
+    en: That comes out at $180^\circ $.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: Los tres fasores se cierran en un triángulo.
+    en: The three phasors close into a triangle.
+- texto:
+    es: Dan $3\,I$
+    en: They give $3\,I$
+  porque:
+    es: Eso, sin coherencia.
+    en: That is without coherence.
+pistas:
+- es: Dibuja los tres fasores uno detrás de otro.
+  en: Draw the three phasors one after another.
+- es: $1 + 1 \angle -120^\circ  + 1 \angle -240^\circ $.
+  en: $1 + 1 \angle -120^\circ  + 1 \angle -240^\circ $.
+explicacion:
+  es: Suman cero. Con más rendijas hay más direcciones en las que todo se anula, y los máximos quedan
+    más finos ([[red-de-difraccion|red]]).
+  en: They add up to zero. With more slits there are more directions in which everything cancels, and
+    the maxima are thinner ([[red-de-difraccion|grating]]).

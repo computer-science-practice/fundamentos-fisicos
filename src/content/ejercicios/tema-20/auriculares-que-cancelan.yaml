@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interferencia-de-ondas
+enunciado:
+  es: ¿Cómo quitan el ruido unos auriculares con cancelación?
+  en: How do noise-cancelling headphones remove noise?
+opciones:
+- texto:
+    es: Emiten el mismo sonido en fase
+    en: They emit the same sound in phase
+  porque:
+    es: Se reforzarían.
+    en: They would reinforce.
+- texto:
+    es: Emiten la misma onda dada la vuelta
+    en: They emit the same wave upside down
+  correcta: true
+  porque:
+    es: A $180^\circ $ se anulan.
+    en: At $180^\circ $ they cancel out.
+- texto:
+    es: Emiten un sonido más fuerte que lo tapa
+    en: They emit a louder sound that covers it
+  porque:
+    es: Habría más ruido.
+    en: There would be more noise.
+- texto:
+    es: Absorben el sonido con la batería
+    en: They absorb the sound with the battery
+  porque:
+    es: Añaden una onda, no la quitan.
+    en: They add a wave, they do not remove it.
+pistas:
+- es: ¿Con qué desfase se anulan dos ondas?
+  en: At what phase shift do two waves cancel out?
+explicacion:
+  es: 'Cresta con valle: interferencia destructiva ([[interferencia-de-ondas|interferencia]]).'
+  en: 'Crest with trough: destructive interference ([[interferencia-de-ondas|interference]]).'

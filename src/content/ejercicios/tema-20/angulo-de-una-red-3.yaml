@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Una red tiene $800$ líneas por milímetro. ¿A qué ángulo manda el máximo de orden $2$ de una luz
+    de $450\ \text{nm}$?
+  en: A grating has $800$ lines per millimetre. At what angle does it send the maximum of order $2$ of
+    a light of $450\ \text{nm}$?
+respuesta: 46,1°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+tolerancia: 0.02
+pistas:
+- es: $d = \dfrac{1\ \text{mm}}{800}$.
+  en: $d = \dfrac{1\ \text{mm}}{800}$.
+- es: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$.
+  en: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$.
+explicacion:
+  es: '$d = \dfrac{1\ \text{mm}}{800} = 1{,}25\ \mu \text{m}$ y $\operatorname{sen} θ = \dfrac{2 \cdot
+    450\ \text{nm}}{1{,}25\ \mu \text{m}} = 0{,}72$: $θ = 46{,}1^\circ $ ([[red-de-difraccion|red]]).'
+  en: '$d = \dfrac{1\ \text{mm}}{800} = 1{,}25\ \mu \text{m}$ and $\operatorname{sen} θ = \dfrac{2 \cdot
+    450\ \text{nm}}{1{,}25\ \mu \text{m}} = 0{,}72$: $θ = 46{,}1^\circ $ ([[red-de-difraccion|grating]]).'

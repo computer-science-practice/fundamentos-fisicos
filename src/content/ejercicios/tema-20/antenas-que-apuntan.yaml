@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- interferencia-de-ondas
+- diferencia-de-camino
+enunciado:
+  es: Un router tiene dos antenas separadas media longitud de onda, alimentadas **en fase**. ¿Hacia dónde
+    manda más señal?
+  en: A router has two antennas half a wavelength apart, fed **in phase**. Which way does it send most
+    signal?
+opciones:
+- texto:
+    es: Igual en todas las direcciones
+    en: Equally in all directions
+  porque:
+    es: Eso, con una sola.
+    en: That is with just one.
+- texto:
+    es: A lo largo de la línea que las une
+    en: Along the line joining them
+  porque:
+    es: 'Ahí hay media onda: se anulan.'
+    en: 'There is half a wave there: they cancel.'
+- texto:
+    es: Perpendicular a la línea que las une
+    en: Perpendicular to the line joining them
+  correcta: true
+  porque:
+    es: Los caminos son iguales.
+    en: The paths are equal.
+- texto:
+    es: 'En ninguna: se anulan siempre'
+    en: 'Nowhere: they always cancel'
+  porque:
+    es: Solo en la línea que las une.
+    en: Only along the line joining them.
+pistas:
+- es: Mira la diferencia de camino en cada dirección.
+  en: Look at the path difference in each direction.
+- es: A lo largo de la línea es $\dfrac{λ}{2}$.
+  en: Along the line it is $\dfrac{λ}{2}$.
+explicacion:
+  es: 'Con más antenas, y cambiando la fase de cada una, se dirige la señal hacia cada móvil: así lo hacen
+    el wifi y la telefonía modernos ([[interferencia-de-ondas|interferencia]]).'
+  en: 'With more antennas, and changing the phase of each, the signal is aimed at each phone: that is
+    how modern wifi and mobile networks do it ([[interferencia-de-ondas|interference]]).'

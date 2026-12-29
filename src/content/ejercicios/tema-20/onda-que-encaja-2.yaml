@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- onda-estacionaria
+enunciado:
+  es: En una cuerda de $900\ \text{mm}$ fija por los extremos se forma una onda estacionaria con $3$ medias
+    ondas. ¿Cuál es su longitud de onda?
+  en: On a string of $900\ \text{mm}$ fixed at its ends a standing wave forms with $3$ half waves. What
+    is its wavelength?
+respuesta: 600 mm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+pistas:
+- es: $L = m\,\dfrac{λ}{2}$.
+  en: $L = m\,\dfrac{λ}{2}$.
+explicacion:
+  es: $λ = \dfrac{2 \cdot 900\ \text{mm}}{3} = 600\ \text{mm}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $λ = \dfrac{2 \cdot 900\ \text{mm}}{3} = 600\ \text{mm}$ ([[onda-estacionaria|standing wave]]).

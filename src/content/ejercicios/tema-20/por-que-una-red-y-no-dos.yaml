@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: ¿Qué ventaja tiene una red de miles de rendijas frente a solo dos?
+  en: What is the advantage of a grating with thousands of slits over just two?
+opciones:
+- texto:
+    es: Funciona con cualquier color y dos no
+    en: It works with any colour and two do not
+  porque:
+    es: Dos también.
+    en: Two do as well.
+- texto:
+    es: Los máximos están más separados
+    en: The maxima are further apart
+  porque:
+    es: Con la misma $d$, están en el mismo sitio.
+    en: With the same $d$, they are in the same place.
+- texto:
+    es: Hay menos difracción en cada rendija
+    en: There is less diffraction at each slit
+  porque:
+    es: Es la misma.
+    en: It is the same.
+- texto:
+    es: Los máximos son mucho más finos
+    en: The maxima are much thinner
+  correcta: true
+  porque:
+    es: Separa colores casi iguales.
+    en: It separates almost equal colours.
+pistas:
+- es: La condición $d \operatorname{sen} θ = m\,λ$ es la misma.
+  en: The condition $d \operatorname{sen} θ = m\,λ$ is the same.
+- es: ¿Qué pasa si el ángulo se aparta un poco?
+  en: What happens if the angle is slightly off?
+explicacion:
+  es: Con miles de ondas, un pequeño desvío ya las anula entre sí ([[red-de-difraccion|red]]).
+  en: With thousands of waves, a slight deviation already makes them cancel ([[red-de-difraccion|grating]]).

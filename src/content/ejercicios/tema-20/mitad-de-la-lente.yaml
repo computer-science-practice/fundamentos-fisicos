@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- poder-de-resolucion
+- difraccion
+enunciado:
+  es: Un fotógrafo cierra el agujero de su lente a la **mitad** de diámetro. ¿Qué le pasa al detalle más
+    fino, si solo cuenta la difracción?
+  en: A photographer closes the hole of the lens to **half** its diameter. What happens to the finest
+    detail, if only diffraction counts?
+opciones:
+- texto:
+    es: 'Es la mitad de grande: se ve mejor'
+    en: 'It is half as large: better'
+  porque:
+    es: Un agujero menor abre más la luz.
+    en: A smaller hole spreads light more.
+- texto:
+    es: 'Es igual de grande: solo hay menos luz'
+    en: 'It is the same size: just less light'
+  porque:
+    es: La mancha depende de $D$.
+    en: The blot depends on $D$.
+- texto:
+    es: 'Es cuatro veces más grande: se ve peor'
+    en: 'It is four times as large: worse'
+  porque:
+    es: Lo que baja a la cuarta parte es la luz que entra.
+    en: What falls to a quarter is the light coming in.
+- texto:
+    es: 'Es el doble de grande: se ve peor'
+    en: 'It is twice as large: worse'
+  correcta: true
+  porque:
+    es: $θ$ va con $\dfrac{1}{D}$.
+    en: $θ$ goes with $\dfrac{1}{D}$.
+pistas:
+- es: $θ = 1{,}22\,\dfrac{λ}{D}$.
+  en: $θ = 1{,}22\,\dfrac{λ}{D}$.
+- es: Sustituye $D$ por $\dfrac{D}{2}$.
+  en: Replace $D$ with $\dfrac{D}{2}$.
+explicacion:
+  es: Con la mitad de $D$, el doble de $θ$ ([[poder-de-resolucion|resolución]]).
+  en: With half $D$, twice $θ$ ([[poder-de-resolucion|resolution]]).

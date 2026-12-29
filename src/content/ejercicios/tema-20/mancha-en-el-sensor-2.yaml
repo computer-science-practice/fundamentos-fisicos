@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: Una cámara tiene un agujero de $2\ \text{mm}$ y el sensor a $5\ \text{mm}$, con puntos de $800\
+    \text{nm}$. Con luz de $550\ \text{nm}$, ¿cuánto mide en el sensor la mancha de un punto lejano, y
+    cuántos puntos del sensor ocupa a lo ancho?
+  en: A camera has a $2\ \text{mm}$ hole and the sensor $5\ \text{mm}$ away, with dots of $800\ \text{nm}$.
+    With light of $550\ \text{nm}$, how large on the sensor is the blot of a distant point, and how many
+    dots of the sensor does it cover across?
+casillas:
+- nombre:
+    es: mancha
+    en: blot
+  respuesta: 1,68 µm
+  tolerancia: 0.02
+- nombre:
+    es: puntos
+    en: dots
+  respuesta: 2,1
+  tolerancia: 0.02
+pistas:
+- es: $θ = 1{,}22\,\dfrac{λ}{D}$, y la mancha es $θ$ por la distancia al sensor.
+  en: $θ = 1{,}22\,\dfrac{λ}{D}$, and the blot is $θ$ times the distance to the sensor.
+- es: Divide entre el tamaño de un punto.
+  en: Divide by the size of a dot.
+explicacion:
+  es: $θ = 3{,}355 \cdot 10^{-4}\ \text{rad}$ y $5\ \text{mm} \cdot 3{,}355 \cdot 10^{-4}\ \text{rad}
+    = 1{,}68\ \mu \text{m}$. $\dfrac{1{,}678\ \mu \text{m}}{800\ \text{nm}} = 2{,}1$ ([[poder-de-resolucion|resolución]]).
+  en: $θ = 3{,}355 \cdot 10^{-4}\ \text{rad}$ and $5\ \text{mm} \cdot 3{,}355 \cdot 10^{-4}\ \text{rad}
+    = 1{,}68\ \mu \text{m}$. $\dfrac{1{,}678\ \mu \text{m}}{800\ \text{nm}} = 2{,}1$ ([[poder-de-resolucion|resolution]]).

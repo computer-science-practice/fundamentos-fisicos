@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: Un ojo de noche recoge la luz ($550\ \text{nm}$) por un agujero de $7\ \text{mm}$. ¿Qué detalle
+    distingue, como mucho, a $1\ \text{km}$?
+  en: An eye at night takes in light ($550\ \text{nm}$) through a $7\ \text{mm}$ hole. What is the finest
+    detail it can tell apart at $1\ \text{km}$?
+respuesta: 95,9 mm
+tolerancia: 0.02
+pistas:
+- es: $θ = 1{,}22\,\dfrac{λ}{D}$, en radianes.
+  en: $θ = 1{,}22\,\dfrac{λ}{D}$, in radians.
+- es: Con ángulos pequeños, tamaño es distancia por ángulo.
+  en: For small angles, size is distance times angle.
+explicacion:
+  es: $θ = 1{,}22 \cdot \dfrac{550\ \text{nm}}{7\ \text{mm}} = 9{,}59 \cdot 10^{-5}\ \text{rad}$ y $1\
+    \text{km} \cdot 9{,}586 \cdot 10^{-5}\ \text{rad} = 95{,}9\ \text{mm}$ ([[poder-de-resolucion|resolución]]).
+  en: $θ = 1{,}22 \cdot \dfrac{550\ \text{nm}}{7\ \text{mm}} = 9{,}59 \cdot 10^{-5}\ \text{rad}$ and $1\
+    \text{km} \cdot 9{,}586 \cdot 10^{-5}\ \text{rad} = 95{,}9\ \text{mm}$ ([[poder-de-resolucion|resolution]]).

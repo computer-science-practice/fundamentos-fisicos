@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- doble-rendija
+enunciado:
+  es: Luz de $532\ \text{nm}$ pasa por dos rendijas separadas $200\ \mu \text{m}$ y llega a una pantalla
+    a $2\ \text{m}$. ¿Cuál es la distancia entre dos franjas claras seguidas?
+  en: Light of $532\ \text{nm}$ goes through two slits $200\ \mu \text{m}$ apart and reaches a screen
+    $2\ \text{m}$ away. What is the distance between two bright fringes in a row?
+respuesta: 5,32 mm
+tolerancia: 0.02
+pistas:
+- es: La interfranja es $\dfrac{λ\,L}{d}$.
+  en: The fringe spacing is $\dfrac{λ\,L}{d}$.
+explicacion:
+  es: $\dfrac{532\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 5{,}32\ \text{mm}$ ([[doble-rendija|doble
+    rendija]]).
+  en: $\dfrac{532\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 5{,}32\ \text{mm}$ ([[doble-rendija|double
+    slit]]).

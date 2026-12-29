@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- interferencia-de-ondas
+enunciado:
+  es: Dos ondas coherentes iguales, que solas darían $2\ \text{W}/\text{m}^2$ cada una, llegan con un
+    desfase de $120^\circ $. ¿Qué intensidad dan juntas?
+  en: Two equal coherent waves, which alone would give $2\ \text{W}/\text{m}^2$ each, arrive with a phase
+    shift of $120^\circ $. What intensity do they give together?
+respuesta: 2 W/m²
+pistas:
+- es: 'Suma los fasores: $1 + 1 \angle 120^\circ $.'
+  en: 'Add the phasors: $1 + 1 \angle 120^\circ $.'
+- es: La intensidad va con el cuadrado de la distancia que salga.
+  en: Intensity goes with the square of the resulting distance.
+explicacion:
+  es: '$1 + 1 \angle 120^\circ  = 1 \angle 60^\circ $, y $1^2 = 1$ veces la de una: $2\ \text{W}/\text{m}^2$
+    ([[interferencia-de-ondas|interferencia]]).'
+  en: '$1 + 1 \angle 120^\circ  = 1 \angle 60^\circ $, and $1^2 = 1$ times that of one: $2\ \text{W}/\text{m}^2$
+    ([[interferencia-de-ondas|interference]]).'

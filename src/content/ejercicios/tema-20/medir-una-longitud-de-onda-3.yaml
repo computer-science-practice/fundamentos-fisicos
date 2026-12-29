@@ -1,0 +1,34 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- doble-rendija
+enunciado:
+  es: Dos rendijas separadas $300\ \mu \text{m}$ están a $2{,}5\ \text{m}$ de una pantalla. La franja
+    clara número $5$ está a $26{,}5\ \text{mm}$ del centro. ¿Cuál es la longitud de onda?
+  en: Two slits $300\ \mu \text{m}$ apart are $2{,}5\ \text{m}$ from a screen. Bright fringe number $5$
+    is $26{,}5\ \text{mm}$ from the centre. What is the wavelength?
+figura:
+  diagrama:
+    tipo: rendijas
+    rendijas: 2
+    separacion: 40
+    interfranja: 32
+    punto: 64
+    cotaD: d
+    cotaL: L
+    cotaY: y
+respuesta: 636 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $y_m = \dfrac{m\,λ\,L}{d}$.
+  en: $y_m = \dfrac{m\,λ\,L}{d}$.
+- es: Despeja $λ$.
+  en: Solve for $λ$.
+explicacion:
+  es: $λ = \dfrac{26{,}5\ \text{mm} \cdot 300\ \mu \text{m}}{5 \cdot 2{,}5\ \text{m}} = 636\ \text{nm}$.
+    (En el dibujo se marca una franja cualquiera) ([[doble-rendija|doble rendija]]).
+  en: $λ = \dfrac{26{,}5\ \text{mm} \cdot 300\ \mu \text{m}}{5 \cdot 2{,}5\ \text{m}} = 636\ \text{nm}$.
+    (The drawing marks just any fringe) ([[doble-rendija|double slit]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- doble-rendija
+enunciado:
+  es: Dos rendijas separadas $300\ \mu \text{m}$, a $1{,}5\ \text{m}$ de la pantalla, reciben a la vez
+    luz de $480\ \text{nm}$ y de $600\ \text{nm}$. ¿Qué distancia hay entre sus franjas claras de orden
+    $3$?
+  en: Two slits $300\ \mu \text{m}$ apart, $1{,}5\ \text{m}$ from the screen, receive at once light of
+    $480\ \text{nm}$ and of $600\ \text{nm}$. How far apart are their bright fringes of order $3$?
+respuesta: 1,8 mm
+tolerancia: 0.02
+pistas:
+- es: $y_m = \dfrac{m\,λ\,L}{d}$ para cada color.
+  en: $y_m = \dfrac{m\,λ\,L}{d}$ for each colour.
+- es: O directamente, con la resta de las longitudes de onda.
+  en: Or directly, with the difference of the wavelengths.
+explicacion:
+  es: '$\dfrac{3 \cdot 480\ \text{nm} \cdot 1{,}5\ \text{m}}{300\ \mu \text{m}} = 7{,}2\ \text{mm}$ y
+    $\dfrac{3 \cdot 600\ \text{nm} \cdot 1{,}5\ \text{m}}{300\ \mu \text{m}} = 9\ \text{mm}$: $1{,}8\
+    \text{mm}$ ([[doble-rendija|doble rendija]]).'
+  en: '$\dfrac{3 \cdot 480\ \text{nm} \cdot 1{,}5\ \text{m}}{300\ \mu \text{m}} = 7{,}2\ \text{mm}$ and
+    $\dfrac{3 \cdot 600\ \text{nm} \cdot 1{,}5\ \text{m}}{300\ \mu \text{m}} = 9\ \text{mm}$: $1{,}8\
+    \text{mm}$ ([[doble-rendija|double slit]]).'

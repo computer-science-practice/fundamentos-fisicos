@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- lamina-delgada
+enunciado:
+  es: En una pompa ($n = 1{,}33$), el agua tiene aire a los dos lados y solo se da la vuelta la primera
+    reflexión. ¿Qué grosor mínimo **refuerza** la luz de $600\ \text{nm}$?
+  en: In a bubble ($n = 1{,}33$), water has air on both sides and only the first reflection is turned
+    upside down. What is the smallest thickness that **boosts** light of $600\ \text{nm}$?
+respuesta: 113 nm
+tolerancia: 0.02
+pistas:
+- es: La vuelta ya mete media longitud de onda.
+  en: The flip already adds half a wavelength.
+- es: 'El camino de más tiene que poner la otra media: $2\,e = \dfrac{λ}{2\,n}$.'
+  en: 'The extra path must add the other half: $2\,e = \dfrac{λ}{2\,n}$.'
+explicacion:
+  es: $e = \dfrac{600\ \text{nm}}{4 \cdot 1{,}33} = 113\ \text{nm}$. Con el mismo grosor, sobre vidrio,
+    se anularía ([[lamina-delgada|lámina delgada]]).
+  en: $e = \dfrac{600\ \text{nm}}{4 \cdot 1{,}33} = 113\ \text{nm}$. With the same thickness, on glass,
+    it would cancel out ([[lamina-delgada|thin film]]).

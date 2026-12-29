@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-estacionaria
+- longitud-de-onda
+enunciado:
+  es: Por una cuerda de $500\ \text{mm}$, fija por los extremos, las ondas van a $340\ \text{m}/\text{s}$.
+    ¿Qué frecuencia tiene la onda estacionaria de $3$ medias ondas?
+  en: Waves go at $340\ \text{m}/\text{s}$ along a string of $500\ \text{mm}$ fixed at its ends. What
+    is the frequency of the standing wave with $3$ half waves?
+respuesta: 1020 Hz
+tolerancia: 0.02
+pistas:
+- es: $λ = \dfrac{2\,L}{m}$.
+  en: $λ = \dfrac{2\,L}{m}$.
+- es: $f = \dfrac{v}{λ}$.
+  en: $f = \dfrac{v}{λ}$.
+explicacion:
+  es: $λ = \dfrac{2 \cdot 500\ \text{mm}}{3} = 333{,}3\ \text{mm}$ y $f = \dfrac{340\ \text{m}/\text{s}}{333{,}3\
+    \text{mm}} = 1020\ \text{Hz}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $λ = \dfrac{2 \cdot 500\ \text{mm}}{3} = 333{,}3\ \text{mm}$ and $f = \dfrac{340\ \text{m}/\text{s}}{333{,}3\
+    \text{mm}} = 1020\ \text{Hz}$ ([[onda-estacionaria|standing wave]]).

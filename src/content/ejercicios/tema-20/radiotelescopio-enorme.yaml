@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: Un telescopio de luz de $550\ \text{nm}$ mide $2\ \text{m}$. ¿Qué diámetro necesita un radiotelescopio
+    para distinguir **lo mismo** con ondas de $21\ \text{cm}$?
+  en: A telescope for $550\ \text{nm}$ light is $2\ \text{m}$ across. What diameter does a radio telescope
+    need to tell apart **the same** with $21\ \text{cm}$ waves?
+respuesta: 764 km
+tolerancia: 0.02
+pistas:
+- es: $\dfrac{λ}{D}$ tiene que ser igual en los dos.
+  en: $\dfrac{λ}{D}$ must be equal in both.
+- es: $D' = D \cdot \dfrac{λ'}{λ}$.
+  en: $D' = D \cdot \dfrac{λ'}{λ}$.
+explicacion:
+  es: '$2\ \text{m} \cdot \dfrac{21\ \text{cm}}{550\ \text{nm}} = 764\ \text{km}$. No se puede construir,
+    pero juntando las señales de muchas antenas repartidas por el mundo se consigue lo mismo: es interferencia
+    ([[poder-de-resolucion|resolución]]).'
+  en: '$2\ \text{m} \cdot \dfrac{21\ \text{cm}}{550\ \text{nm}} = 764\ \text{km}$. It cannot be built,
+    but joining the signals of many antennas spread over the world does the same: it is interference ([[poder-de-resolucion|resolution]]).'

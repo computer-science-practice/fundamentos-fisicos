@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- difraccion
+enunciado:
+  es: Un pelo delante de un láser de $650\ \text{nm}$ da en una pantalla a $2\ \text{m}$ el mismo dibujo
+    que una rendija de su grosor. El primer mínimo está a $1{,}6\ \text{cm}$ del centro. ¿Cuánto mide
+    el pelo?
+  en: A hair in front of a $650\ \text{nm}$ laser gives on a screen $2\ \text{m}$ away the same pattern
+    as a slit of its thickness. The first minimum is $1{,}6\ \text{cm}$ from the centre. How thick is
+    the hair?
+respuesta: 81,3 µm
+tolerancia: 0.02
+pistas:
+- es: $\operatorname{sen} θ \approx \dfrac{y}{L}$.
+  en: $\operatorname{sen} θ \approx \dfrac{y}{L}$.
+- es: $a = \dfrac{λ\,L}{y}$.
+  en: $a = \dfrac{λ\,L}{y}$.
+explicacion:
+  es: $\dfrac{650\ \text{nm} \cdot 2\ \text{m}}{1{,}6\ \text{cm}} = 81{,}3\ \mu \text{m}$ ([[difraccion|difracción]]).
+  en: $\dfrac{650\ \text{nm} \cdot 2\ \text{m}}{1{,}6\ \text{cm}} = 81{,}3\ \mu \text{m}$ ([[difraccion|diffraction]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- interferencia-de-ondas
+enunciado:
+  es: Un interferómetro parte un láser de $1064\ \text{nm}$ en dos brazos con espejos al final y junta
+    los rayos de vuelta. Si un brazo se alarga $266\ \text{nm}$, ¿qué desfase aparece?
+  en: An interferometer splits a $1064\ \text{nm}$ laser into two arms with mirrors at the end and joins
+    the returning rays. If one arm gets $266\ \text{nm}$ longer, what phase shift appears?
+respuesta: 180°
+pistas:
+- es: La luz recorre el brazo dos veces.
+  en: Light covers the arm twice.
+- es: $\dfrac{2 \cdot 266\ \text{nm}}{1064\ \text{nm}}$ de ciclo.
+  en: $\dfrac{2 \cdot 266\ \text{nm}}{1064\ \text{nm}}$ of a cycle.
+explicacion:
+  es: '$360^\circ \cdot \dfrac{532\ \text{nm}}{1064\ \text{nm}} = 180^\circ $: de claro a oscuro con un
+    cuarto de micrómetro. Así se midieron las ondas gravitatorias ([[interferencia-de-ondas|interferencia]]).'
+  en: '$360^\circ \cdot \dfrac{532\ \text{nm}}{1064\ \text{nm}} = 180^\circ $: from bright to dark with
+    a quarter of a micrometre. This is how gravitational waves were measured ([[interferencia-de-ondas|interference]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- difraccion
+enunciado:
+  es: ¿Por qué se oye a alguien detrás de una puerta abierta y no se le ve?
+  en: Why can someone behind an open door be heard but not seen?
+opciones:
+- texto:
+    es: El sonido es una onda y la luz no
+    en: Sound is a wave and light is not
+  porque:
+    es: Lo son las dos.
+    en: Both are.
+- texto:
+    es: La onda del sonido es tan grande como la puerta
+    en: The sound wave is as large as the door
+  correcta: true
+  porque:
+    es: Se abre al pasar; la luz, casi nada.
+    en: It spreads on passing; light hardly does.
+- texto:
+    es: El sonido atraviesa mejor las paredes
+    en: Sound goes through walls better
+  porque:
+    es: Pasa por la puerta.
+    en: It goes through the door.
+- texto:
+    es: El sonido va más despacio que la luz
+    en: Sound goes slower than light
+  porque:
+    es: La velocidad no influye.
+    en: Speed has no influence.
+pistas:
+- es: Compara $λ$ con el hueco en los dos casos.
+  en: Compare $λ$ with the gap in both cases.
+explicacion:
+  es: $1\ \text{m}$ frente a $0{,}0005\ \text{mm}$ ([[difraccion|difracción]]).
+  en: $1\ \text{m}$ against $0{,}0005\ \text{mm}$ ([[difraccion|diffraction]]).

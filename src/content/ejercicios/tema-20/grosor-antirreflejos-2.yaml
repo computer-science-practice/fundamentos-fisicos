@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- lamina-delgada
+enunciado:
+  es: ¿Qué grosor mínimo tiene una capa antirreflejos de $n = 1{,}4$, sobre vidrio, para luz de $1{,}55\
+    \mu \text{m}$?
+  en: What is the smallest thickness of an anti-reflective coating of $n = 1{,}4$, on glass, for light
+    of $1{,}55\ \mu \text{m}$?
+respuesta: 277 nm
+etiqueta:
+  es: $e =$
+  en: $e =$
+tolerancia: 0.02
+pistas:
+- es: $e = \dfrac{λ}{4\,n}$.
+  en: $e = \dfrac{λ}{4\,n}$.
+explicacion:
+  es: $\dfrac{1{,}55\ \mu \text{m}}{4 \cdot 1{,}4} = 277\ \text{nm}$ ([[lamina-delgada|lámina delgada]]).
+  en: $\dfrac{1{,}55\ \mu \text{m}}{4 \cdot 1{,}4} = 277\ \text{nm}$ ([[lamina-delgada|thin film]]).

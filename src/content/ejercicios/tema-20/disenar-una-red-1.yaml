@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: ¿Cuántas líneas por **milímetro** debe tener una red para mandar el orden $1$ de una luz de $600\
+    \text{nm}$ a $30^\circ $? Escribe solo el número.
+  en: How many lines per **millimetre** must a grating have to send order $1$ of a light of $600\ \text{nm}$
+    to $30^\circ $? Write only the number.
+respuesta: '833'
+tolerancia: 0.02
+pistas:
+- es: $d = \dfrac{m\,λ}{\operatorname{sen} θ}$.
+  en: $d = \dfrac{m\,λ}{\operatorname{sen} θ}$.
+- es: $N = \dfrac{1\ \text{mm}}{d}$.
+  en: $N = \dfrac{1\ \text{mm}}{d}$.
+explicacion:
+  es: $d = \dfrac{1 \cdot 600\ \text{nm}}{\operatorname{sen} 30^\circ } = 1{,}2\ \mu \text{m}$ y $\dfrac{1\
+    \text{mm}}{1{,}2\ \mu \text{m}} = 833$ ([[red-de-difraccion|red]]).
+  en: $d = \dfrac{1 \cdot 600\ \text{nm}}{\operatorname{sen} 30^\circ } = 1{,}2\ \mu \text{m}$ and $\dfrac{1\
+    \text{mm}}{1{,}2\ \mu \text{m}} = 833$ ([[red-de-difraccion|grating]]).

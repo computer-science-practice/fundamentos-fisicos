@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- doble-rendija
+- diferencia-de-camino
+enunciado:
+  es: En el centro de la pantalla, frente a dos rendijas iguales, siempre hay una franja…
+  en: At the centre of the screen, facing two equal slits, there is always a fringe that is…
+opciones:
+- texto:
+    es: clara u oscura, según el color
+    en: bright or dark, depending on the colour
+  porque:
+    es: La diferencia es cero para todos.
+    en: The difference is zero for all.
+- texto:
+    es: clara
+    en: bright
+  correcta: true
+  porque:
+    es: Los dos caminos son iguales.
+    en: Both paths are equal.
+- texto:
+    es: oscura
+    en: dark
+  porque:
+    es: Haría falta media onda de diferencia.
+    en: Half a wave of difference would be needed.
+- texto:
+    es: que se mueve
+    en: that moves
+  porque:
+    es: El desfase no cambia.
+    en: The phase shift does not change.
+pistas:
+- es: ¿Cuál es allí la diferencia de camino?
+  en: What is the path difference there?
+explicacion:
+  es: '$Δr = 0$: llegan en fase ([[doble-rendija|doble rendija]]).'
+  en: '$Δr = 0$: they arrive in phase ([[doble-rendija|double slit]]).'

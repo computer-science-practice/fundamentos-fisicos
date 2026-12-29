@@ -1,0 +1,34 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- doble-rendija
+enunciado:
+  es: Dos rendijas separadas $200\ \mu \text{m}$ están a $1{,}6\ \text{m}$ de una pantalla. La franja
+    clara número $4$ está a $17{,}6\ \text{mm}$ del centro. ¿Cuál es la longitud de onda?
+  en: Two slits $200\ \mu \text{m}$ apart are $1{,}6\ \text{m}$ from a screen. Bright fringe number $4$
+    is $17{,}6\ \text{mm}$ from the centre. What is the wavelength?
+figura:
+  diagrama:
+    tipo: rendijas
+    rendijas: 2
+    separacion: 40
+    interfranja: 32
+    punto: 64
+    cotaD: d
+    cotaL: L
+    cotaY: y
+respuesta: 550 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $y_m = \dfrac{m\,λ\,L}{d}$.
+  en: $y_m = \dfrac{m\,λ\,L}{d}$.
+- es: Despeja $λ$.
+  en: Solve for $λ$.
+explicacion:
+  es: $λ = \dfrac{17{,}6\ \text{mm} \cdot 200\ \mu \text{m}}{4 \cdot 1{,}6\ \text{m}} = 550\ \text{nm}$.
+    (En el dibujo se marca una franja cualquiera) ([[doble-rendija|doble rendija]]).
+  en: $λ = \dfrac{17{,}6\ \text{mm} \cdot 200\ \mu \text{m}}{4 \cdot 1{,}6\ \text{m}} = 550\ \text{nm}$.
+    (The drawing marks just any fringe) ([[doble-rendija|double slit]]).

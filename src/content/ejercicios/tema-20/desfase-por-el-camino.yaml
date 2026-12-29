@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- diferencia-de-camino
+enunciado:
+  es: Dos ondas de $20\ \text{cm}$ llegan con $5\ \text{cm}$ de diferencia de camino. ¿Cuál es su desfase,
+    en grados?
+  en: Two waves of $20\ \text{cm}$ arrive with a path difference of $5\ \text{cm}$. What is their phase
+    shift, in degrees?
+respuesta: 90°
+pistas:
+- es: Una longitud de onda son $360^\circ $.
+  en: A wavelength is $360^\circ $.
+explicacion:
+  es: $360^\circ \cdot \dfrac{5\ \text{cm}}{20\ \text{cm}} = 90^\circ $ ([[diferencia-de-camino|diferencia
+    de camino]]).
+  en: $360^\circ \cdot \dfrac{5\ \text{cm}}{20\ \text{cm}} = 90^\circ $ ([[diferencia-de-camino|path difference]]).

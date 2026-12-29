@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: 'Alguien calcula el primer máximo de una red de $400$ líneas por milímetro con $500\ \text{nm}$:
+    "(1) $d = 400\ \text{mm}$. (2) $\operatorname{sen} θ = \dfrac{λ}{d}$. (3) Sale casi cero: la luz no
+    se desvía". ¿Dónde está el fallo?'
+  en: 'Someone works out the first maximum of a grating of $400$ lines per millimetre with $500\ \text{nm}$:
+    "(1) $d = 400\ \text{mm}$. (2) $\operatorname{sen} θ = \dfrac{λ}{d}$. (3) It is almost zero: light
+    is not deviated". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (3): con seno cero saldría a $90^\circ $'
+    en: 'In (3): with zero sine it would be at $90^\circ $'
+  porque:
+    es: Seno cero son $0^\circ $.
+    en: Zero sine is $0^\circ $.
+- texto:
+    es: 'En (2): es $\operatorname{sen} θ = \dfrac{d}{λ}$'
+    en: 'In (2): it is $\operatorname{sen} θ = \dfrac{d}{λ}$'
+  porque:
+    es: $d \operatorname{sen} θ = λ$.
+    en: $d \operatorname{sen} θ = λ$.
+- texto:
+    es: 'En (2): falta un factor $1{,}22$'
+    en: 'In (2): a factor of $1{,}22$ is missing'
+  porque:
+    es: Ese es para agujeros redondos.
+    en: That one is for round holes.
+- texto:
+    es: 'En (1): $d$ es $\dfrac{1\ \text{mm}}{400} = 2{,}5\ \mu \text{m}$'
+    en: 'In (1): $d$ is $\dfrac{1\ \text{mm}}{400} = 2{,}5\ \mu \text{m}$'
+  correcta: true
+  porque:
+    es: $400$ es cuántas hay, no lo que las separa.
+    en: $400$ is how many there are, not their spacing.
+pistas:
+- es: ¿Puede haber $400\ \text{mm}$ entre dos líneas si caben $400$ en un milímetro?
+  en: Can there be $400\ \text{mm}$ between two lines if $400$ fit in a millimetre?
+- es: $d = \dfrac{1}{N}$.
+  en: $d = \dfrac{1}{N}$.
+explicacion:
+  es: $\operatorname{sen} θ = \dfrac{500\ \text{nm}}{2{,}5\ \mu \text{m}} = 0{,}2$ y $θ = 11{,}5^\circ
+    $ ([[red-de-difraccion|red]]).
+  en: $\operatorname{sen} θ = \dfrac{500\ \text{nm}}{2{,}5\ \mu \text{m}} = 0{,}2$ and $θ = 11{,}5^\circ
+    $ ([[red-de-difraccion|grating]]).

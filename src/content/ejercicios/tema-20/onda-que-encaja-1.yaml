@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- onda-estacionaria
+enunciado:
+  es: En una cuerda de $600\ \text{mm}$ fija por los extremos se forma una onda estacionaria con $1$ media
+    onda. ¿Cuál es su longitud de onda?
+  en: On a string of $600\ \text{mm}$ fixed at its ends a standing wave forms with $1$ half wave. What
+    is its wavelength?
+respuesta: 1,2 m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+pistas:
+- es: $L = m\,\dfrac{λ}{2}$.
+  en: $L = m\,\dfrac{λ}{2}$.
+explicacion:
+  es: $λ = \dfrac{2 \cdot 600\ \text{mm}}{1} = 1{,}2\ \text{m}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $λ = \dfrac{2 \cdot 600\ \text{mm}}{1} = 1{,}2\ \text{m}$ ([[onda-estacionaria|standing wave]]).

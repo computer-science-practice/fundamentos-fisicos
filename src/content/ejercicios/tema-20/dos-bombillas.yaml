@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- luz-coherente
+enunciado:
+  es: Dos bombillas iguales alumbran la misma pared. ¿Por qué no se ven franjas?
+  en: Two equal bulbs light the same wall. Why are no fringes seen?
+opciones:
+- texto:
+    es: Están demasiado lejos
+    en: They are too far away
+  porque:
+    es: Tampoco se verían cerca.
+    en: They would not be seen close up either.
+- texto:
+    es: Su luz es demasiado débil
+    en: Their light is too weak
+  porque:
+    es: No depende del brillo.
+    en: It does not depend on the brightness.
+- texto:
+    es: Su luz no es una onda
+    en: Their light is not a wave
+  porque:
+    es: Toda la luz lo es.
+    en: All light is.
+- texto:
+    es: Su desfase cambia sin parar
+    en: Their phase shift keeps changing
+  correcta: true
+  porque:
+    es: No son coherentes.
+    en: They are not coherent.
+pistas:
+- es: ¿Qué hace falta para que el dibujo se quede quieto?
+  en: What is needed for the pattern to stay still?
+explicacion:
+  es: Hace falta un desfase constante ([[luz-coherente|coherencia]]).
+  en: A constant phase shift is needed ([[luz-coherente|coherence]]).

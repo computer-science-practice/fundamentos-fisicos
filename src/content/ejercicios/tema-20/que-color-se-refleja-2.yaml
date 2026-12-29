@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- lamina-delgada
+enunciado:
+  es: Una lámina de $250\ \text{nm}$ con $n = 1{,}33$ tiene aire encima y, debajo, también aire. ¿Cuál
+    es la **mayor** longitud de onda, en el vacío, cuyo reflejo se refuerza?
+  en: A $250\ \text{nm}$ film with $n = 1{,}33$ has air above and, below, air too. What is the **longest**
+    wavelength, in a vacuum, whose reflection is boosted?
+respuesta: 1,33 µm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: 'Cuenta cuántas reflexiones se dan la vuelta: al llegar a un medio de índice mayor.'
+  en: 'Count how many reflections are flipped: on reaching a medium of higher index.'
+- es: Si se dan la vuelta las dos, hace falta $2\,e = \dfrac{λ}{n}$; si solo una, $2\,e = \dfrac{λ}{2\,n}$.
+  en: If both are flipped, $2\,e = \dfrac{λ}{n}$ is needed; if only one, $2\,e = \dfrac{λ}{2\,n}$.
+explicacion:
+  es: 'Solo se da la vuelta la primera: $λ = 4 \cdot 1{,}33 \cdot 250\ \text{nm} = 1{,}33\ \mu \text{m}$
+    ([[lamina-delgada|lámina delgada]]).'
+  en: 'Only the first is flipped: $λ = 4 \cdot 1{,}33 \cdot 250\ \text{nm} = 1{,}33\ \mu \text{m}$ ([[lamina-delgada|thin
+    film]]).'

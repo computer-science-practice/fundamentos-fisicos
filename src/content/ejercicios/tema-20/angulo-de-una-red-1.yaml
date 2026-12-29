@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Una red tiene $500$ líneas por milímetro. ¿A qué ángulo manda el máximo de orden $1$ de una luz
+    de $633\ \text{nm}$?
+  en: A grating has $500$ lines per millimetre. At what angle does it send the maximum of order $1$ of
+    a light of $633\ \text{nm}$?
+respuesta: 18,5°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+tolerancia: 0.02
+pistas:
+- es: $d = \dfrac{1\ \text{mm}}{500}$.
+  en: $d = \dfrac{1\ \text{mm}}{500}$.
+- es: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$.
+  en: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$.
+explicacion:
+  es: '$d = \dfrac{1\ \text{mm}}{500} = 2\ \mu \text{m}$ y $\operatorname{sen} θ = \dfrac{1 \cdot 633\
+    \text{nm}}{2\ \mu \text{m}} = 0{,}3165$: $θ = 18{,}5^\circ $ ([[red-de-difraccion|red]]).'
+  en: '$d = \dfrac{1\ \text{mm}}{500} = 2\ \mu \text{m}$ and $\operatorname{sen} θ = \dfrac{1 \cdot 633\
+    \text{nm}}{2\ \mu \text{m}} = 0{,}3165$: $θ = 18{,}5^\circ $ ([[red-de-difraccion|grating]]).'

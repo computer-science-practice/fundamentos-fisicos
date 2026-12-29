@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- diferencia-de-camino
+- indice-de-refraccion
+enunciado:
+  es: Delante de una de las dos rendijas se pone una lámina de vidrio ($n = 1{,}5$) de $6\ \mu \text{m}$.
+    Con luz de $600\ \text{nm}$, ¿cuántas **interfranjas** se desplaza el dibujo?
+  en: A sheet of glass ($n = 1{,}5$) of $6\ \mu \text{m}$ is placed in front of one of the two slits.
+    With light of $600\ \text{nm}$, by how many **fringe spacings** does the pattern move?
+respuesta: '5'
+pistas:
+- es: Cuenta las longitudes de onda que caben en la lámina y en el mismo grosor de aire.
+  en: Count the wavelengths that fit in the sheet and in the same thickness of air.
+- es: Cada longitud de onda de más corre el dibujo una franja.
+  en: Each extra wavelength moves the pattern by one fringe.
+explicacion:
+  es: '$\dfrac{6\ \mu \text{m}}{400\ \text{nm}} = 15$ y $\dfrac{6\ \mu \text{m}}{600\ \text{nm}} = 10$:
+    $15 - 10 = 5$ ([[diferencia-de-camino|diferencia de camino]]).'
+  en: '$\dfrac{6\ \mu \text{m}}{400\ \text{nm}} = 15$ and $\dfrac{6\ \mu \text{m}}{600\ \text{nm}} = 10$:
+    $15 - 10 = 5$ ([[diferencia-de-camino|path difference]]).'

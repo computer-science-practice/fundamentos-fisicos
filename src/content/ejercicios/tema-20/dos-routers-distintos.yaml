@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- luz-coherente
+- interferencia-de-ondas
+enunciado:
+  es: Dos routers en canales de **distinta** frecuencia cubren la misma habitación. ¿Hay zonas fijas en
+    las que se anulan el uno al otro?
+  en: Two routers on channels of **different** frequency cover the same room. Are there fixed spots where
+    they cancel each other out?
+opciones:
+- texto:
+    es: 'No: su desfase cambia sin parar'
+    en: 'No: their phase shift keeps changing'
+  correcta: true
+  porque:
+    es: No son coherentes.
+    en: They are not coherent.
+- texto:
+    es: 'No: las ondas de radio no interfieren'
+    en: 'No: radio waves do not interfere'
+  porque:
+    es: Todas las ondas lo hacen.
+    en: All waves do.
+- texto:
+    es: 'Sí: justo a mitad de camino'
+    en: 'Yes: exactly halfway'
+  porque:
+    es: Ahí también cambia el desfase.
+    en: The phase shift changes there too.
+- texto:
+    es: 'Sí: cada media longitud de onda'
+    en: 'Yes: every half wavelength'
+  porque:
+    es: Eso, con la misma frecuencia.
+    en: That is with the same frequency.
+pistas:
+- es: ¿Qué le pasa al desfase de dos ondas de distinta frecuencia?
+  en: What happens to the phase shift of two waves of different frequency?
+- es: Compara con dos bombillas.
+  en: Compare with two bulbs.
+explicacion:
+  es: Cada uno sí interfiere con sus **propios** rebotes ([[luz-coherente|coherencia]]).
+  en: Each one does interfere with its **own** echoes ([[luz-coherente|coherence]]).

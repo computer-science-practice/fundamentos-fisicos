@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lamina-delgada
+enunciado:
+  es: Justo antes de estallar, una pompa es finísima y se ve **negra**. ¿Por qué?
+  en: Just before bursting, a bubble is extremely thin and looks **black**. Why?
+opciones:
+- texto:
+    es: Sus dos reflexiones se anulan
+    en: Its two reflections cancel out
+  correcta: true
+  porque:
+    es: Una se da la vuelta y casi no hay diferencia de camino.
+    en: One is flipped and there is almost no path difference.
+- texto:
+    es: Absorbe toda la luz, como la tinta
+    en: It absorbs all the light, like ink
+  porque:
+    es: El agua casi no absorbe.
+    en: Water hardly absorbs.
+- texto:
+    es: La luz se refleja del todo hacia dentro
+    en: Light is totally reflected inwards
+  porque:
+    es: No hay reflexión total al entrar en el agua.
+    en: There is no total reflection on entering water.
+- texto:
+    es: Ya no queda agua que refleje la luz
+    en: There is no water left to reflect light
+  porque:
+    es: Queda una capa.
+    en: A layer remains.
+pistas:
+- es: Con un grosor casi nulo, ¿cuál es la diferencia de camino?
+  en: With almost no thickness, what is the path difference?
+- es: Queda solo la vuelta de una de las dos.
+  en: Only the flip of one of the two is left.
+explicacion:
+  es: Desfase de $180^\circ $ para todos los colores a la vez ([[lamina-delgada|lámina delgada]]).
+  en: A phase shift of $180^\circ $ for all colours at once ([[lamina-delgada|thin film]]).

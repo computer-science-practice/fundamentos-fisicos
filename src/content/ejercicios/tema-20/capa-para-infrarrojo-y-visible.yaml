@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- lamina-delgada
+enunciado:
+  es: Una capa antirreflejos con $n = 1{,}4$ está hecha para el infrarrojo de $1550\ \text{nm}$. ¿Qué
+    color visible queda **también** sin reflejo?
+  en: An anti-reflective coating with $n = 1{,}4$ is made for infrared of $1550\ \text{nm}$. Which visible
+    colour is **also** left without reflection?
+opciones:
+- texto:
+    es: Ninguno
+    en: None
+  porque:
+    es: La condición se repite con ondas más cortas.
+    en: The condition repeats with shorter waves.
+- texto:
+    es: $388\ \text{nm}$, casi violeta
+    en: $388\ \text{nm}$, almost violet
+  porque:
+    es: '$\dfrac{1550}{4}$: ahí se refuerza.'
+    en: '$\dfrac{1550}{4}$: it is boosted there.'
+- texto:
+    es: $517\ \text{nm}$, el verde
+    en: $517\ \text{nm}$, green
+  correcta: true
+  porque:
+    es: '$\dfrac{1550}{3}$: el camino es de una onda y media.'
+    en: '$\dfrac{1550}{3}$: the path is a wave and a half.'
+- texto:
+    es: $775\ \text{nm}$, casi rojo
+    en: $775\ \text{nm}$, almost red
+  porque:
+    es: '$\dfrac{1550}{2}$: ahí se refuerza.'
+    en: '$\dfrac{1550}{2}$: it is boosted there.'
+pistas:
+- es: El camino de más dentro de la capa es $\dfrac{1550\ \text{nm}}{2\,n}$.
+  en: The extra path inside the coating is $\dfrac{1550\ \text{nm}}{2\,n}$.
+- es: Se anula con media onda, onda y media, dos y media…
+  en: It cancels with half a wave, one and a half, two and a half…
+explicacion:
+  es: $\dfrac{1550\ \text{nm}}{2} = \dfrac{3}{2}\,λ$ da $λ = 517\ \text{nm}$ ([[lamina-delgada|lámina
+    delgada]]).
+  en: $\dfrac{1550\ \text{nm}}{2} = \dfrac{3}{2}\,λ$ gives $λ = 517\ \text{nm}$ ([[lamina-delgada|thin
+    film]]).

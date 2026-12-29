@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: Una máquina de hacer chips pasa de una luz de $193\ \text{nm}$ a otra de $13{,}5\ \text{nm}$. Con
+    lentes que recogen la luz igual, ¿cuántas veces más pequeños pueden ser los dibujos?
+  en: A chip-making machine goes from $193\ \text{nm}$ light to $13{,}5\ \text{nm}$ light. With optics
+    collecting light equally, how many times smaller can the drawings be?
+respuesta: 14,3
+tolerancia: 0.02
+pistas:
+- es: La resolución es proporcional a $λ$.
+  en: Resolution is proportional to $λ$.
+- es: Divide las dos longitudes de onda.
+  en: Divide the two wavelengths.
+explicacion:
+  es: $\dfrac{193\ \text{nm}}{13{,}5\ \text{nm}} = 14{,}3$. (Las máquinas reales de $13{,}5\ \text{nm}$
+    recogen menos luz, y la mejora es menor) ([[poder-de-resolucion|resolución]]).
+  en: $\dfrac{193\ \text{nm}}{13{,}5\ \text{nm}} = 14{,}3$. (Real $13{,}5\ \text{nm}$ machines collect
+    less light, and the gain is smaller) ([[poder-de-resolucion|resolution]]).

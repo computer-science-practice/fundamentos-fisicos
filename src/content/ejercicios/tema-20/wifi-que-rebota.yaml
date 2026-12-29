@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- diferencia-de-camino
+enunciado:
+  es: Un móvil recibe el wifi de $5\ \text{GHz}$ directo ($4\ \text{m}$) y rebotado en una pared ($4{,}15\
+    \text{m}$). Sin contar cambios al rebotar, ¿qué pasa?
+  en: A phone gets the $5\ \text{GHz}$ wifi directly ($4\ \text{m}$) and bounced off a wall ($4{,}15\
+    \text{m}$). Ignoring changes on bouncing, what happens?
+opciones:
+- texto:
+    es: 'Nada: solo cuenta la señal directa'
+    en: 'Nothing: only the direct signal counts'
+  porque:
+    es: Se suman las dos.
+    en: Both add up.
+- texto:
+    es: 'Se refuerzan: hay $2$ longitudes de onda'
+    en: 'They reinforce: $2$ wavelengths of difference'
+  porque:
+    es: $\dfrac{15}{6} = 2{,}5$.
+    en: $\dfrac{15}{6} = 2{,}5$.
+- texto:
+    es: 'Casi se anulan: hay $2{,}5$ longitudes de onda'
+    en: 'They almost cancel: $2{,}5$ wavelengths of difference'
+  correcta: true
+  porque:
+    es: $\dfrac{15\ \text{cm}}{6\ \text{cm}}$.
+    en: $\dfrac{15\ \text{cm}}{6\ \text{cm}}$.
+- texto:
+    es: 'Se refuerzan: hay $3$ longitudes de onda'
+    en: 'They reinforce: $3$ wavelengths of difference'
+  porque:
+    es: $λ = 6\ \text{cm}$, no $5\ \text{cm}$.
+    en: $λ = 6\ \text{cm}$, not $5\ \text{cm}$.
+pistas:
+- es: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{5\ \text{GHz}}$.
+  en: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{5\ \text{GHz}}$.
+- es: Divide la diferencia de camino entre $λ$.
+  en: Divide the path difference by $λ$.
+explicacion:
+  es: '$λ = 6\ \text{cm}$ y $\dfrac{15\ \text{cm}}{6\ \text{cm}} = 2{,}5$: a contrapié ([[diferencia-de-camino|diferencia
+    de camino]]).'
+  en: '$λ = 6\ \text{cm}$ and $\dfrac{15\ \text{cm}}{6\ \text{cm}} = 2{,}5$: out of step ([[diferencia-de-camino|path
+    difference]]).'

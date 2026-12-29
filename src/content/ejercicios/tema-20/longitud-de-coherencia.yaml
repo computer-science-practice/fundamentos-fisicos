@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- luz-coherente
+- diferencia-de-camino
+enunciado:
+  es: Una fuente de luz mantiene su fase durante $20\ \text{ps}$. ¿Hasta qué diferencia de camino se pueden
+    ver interferencias? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A light source keeps its phase for $20\ \text{ps}$. Up to what path difference can interference
+    be seen? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 6 mm
+pistas:
+- es: Si la diferencia es mayor, se juntan trozos de onda que no tienen que ver.
+  en: If the difference is larger, unrelated bits of wave meet.
+- es: La distancia que recorre la luz en ese tiempo.
+  en: The distance light covers in that time.
+explicacion:
+  es: $3 \cdot 10^8\ \text{m}/\text{s} \cdot 20\ \text{ps} = 6\ \text{mm}$. Un buen láser llega a metros
+    o kilómetros; una bombilla, a una milésima de milímetro ([[luz-coherente|coherencia]]).
+  en: $3 \cdot 10^8\ \text{m}/\text{s} \cdot 20\ \text{ps} = 6\ \text{mm}$. A good laser reaches metres
+    or kilometres; a bulb, a thousandth of a millimetre ([[luz-coherente|coherence]]).

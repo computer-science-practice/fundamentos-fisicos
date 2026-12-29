@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- difraccion
+- rayo-de-luz
+enunciado:
+  es: ¿En qué caso se nota **más** la difracción?
+  en: In which case is diffraction **most** noticeable?
+opciones:
+- texto:
+    es: Un wifi de $12\ \text{cm}$ por una ventana de $1\ \text{m}$
+    en: $12\ \text{cm}$ wifi through a $1\ \text{m}$ window
+  porque:
+    es: $\dfrac{λ}{a} = 0{,}12$.
+    en: $\dfrac{λ}{a} = 0{,}12$.
+- texto:
+    es: Un sonido de $2\ \text{cm}$ por una puerta de $80\ \text{cm}$
+    en: A $2\ \text{cm}$ sound through an $80\ \text{cm}$ door
+  porque:
+    es: $\dfrac{λ}{a} = 0{,}025$.
+    en: $\dfrac{λ}{a} = 0{,}025$.
+- texto:
+    es: Una radio de $3\ \text{m}$ entre dos edificios a $5\ \text{m}$
+    en: $3\ \text{m}$ radio between two buildings $5\ \text{m}$ apart
+  correcta: true
+  porque:
+    es: $\dfrac{λ}{a} = 0{,}6$.
+    en: $\dfrac{λ}{a} = 0{,}6$.
+- texto:
+    es: Una luz de $500\ \text{nm}$ por la pupila de $3\ \text{mm}$
+    en: $500\ \text{nm}$ light through a $3\ \text{mm}$ pupil
+  porque:
+    es: $\dfrac{λ}{a}$ es de unas diezmilésimas.
+    en: $\dfrac{λ}{a}$ is a few ten-thousandths.
+pistas:
+- es: Lo que cuenta es el cociente $\dfrac{λ}{a}$.
+  en: What counts is the quotient $\dfrac{λ}{a}$.
+- es: Calcúlalo en los cuatro.
+  en: Work it out for all four.
+explicacion:
+  es: Cuanto mayor es $\dfrac{λ}{a}$, más se abre la onda ([[difraccion|difracción]]).
+  en: The larger $\dfrac{λ}{a}$, the more the wave spreads ([[difraccion|diffraction]]).

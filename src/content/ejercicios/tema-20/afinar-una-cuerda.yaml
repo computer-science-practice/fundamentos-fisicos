@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-estacionaria
+enunciado:
+  es: Una cuerda de guitarra de $64\ \text{cm}$ suena a $330\ \text{Hz}$. ¿A qué distancia del extremo
+    hay que pisarla para que suene a $440\ \text{Hz}$? La velocidad de la onda no cambia.
+  en: A $64\ \text{cm}$ guitar string sounds at $330\ \text{Hz}$. How far from the end must it be pressed
+    to sound at $440\ \text{Hz}$? The speed of the wave does not change.
+respuesta: 16 cm
+pistas:
+- es: '$f = \dfrac{v}{2\,L}$: la frecuencia y la longitud van al revés.'
+  en: '$f = \dfrac{v}{2\,L}$: frequency and length go opposite ways.'
+- es: La parte que vibra mide $64\ \text{cm} \cdot \dfrac{330}{440}$.
+  en: The vibrating part measures $64\ \text{cm} \cdot \dfrac{330}{440}$.
+explicacion:
+  es: Tienen que vibrar $48\ \text{cm}$, así que se pisa a $64\ \text{cm} - 48\ \text{cm} = 16\ \text{cm}$
+    del extremo ([[onda-estacionaria|onda estacionaria]]).
+  en: $48\ \text{cm}$ must vibrate, so it is pressed $64\ \text{cm} - 48\ \text{cm} = 16\ \text{cm}$ from
+    the end ([[onda-estacionaria|standing wave]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-estacionaria
+- longitud-de-onda
+enunciado:
+  es: Por una cuerda de $320\ \text{mm}$, fija por los extremos, las ondas van a $512\ \text{m}/\text{s}$.
+    ¿Qué frecuencia tiene la onda estacionaria de $2$ medias ondas?
+  en: Waves go at $512\ \text{m}/\text{s}$ along a string of $320\ \text{mm}$ fixed at its ends. What
+    is the frequency of the standing wave with $2$ half waves?
+respuesta: 1600 Hz
+tolerancia: 0.02
+pistas:
+- es: $λ = \dfrac{2\,L}{m}$.
+  en: $λ = \dfrac{2\,L}{m}$.
+- es: $f = \dfrac{v}{λ}$.
+  en: $f = \dfrac{v}{λ}$.
+explicacion:
+  es: $λ = \dfrac{2 \cdot 320\ \text{mm}}{2} = 320\ \text{mm}$ y $f = \dfrac{512\ \text{m}/\text{s}}{320\
+    \text{mm}} = 1600\ \text{Hz}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $λ = \dfrac{2 \cdot 320\ \text{mm}}{2} = 320\ \text{mm}$ and $f = \dfrac{512\ \text{m}/\text{s}}{320\
+    \text{mm}} = 1600\ \text{Hz}$ ([[onda-estacionaria|standing wave]]).

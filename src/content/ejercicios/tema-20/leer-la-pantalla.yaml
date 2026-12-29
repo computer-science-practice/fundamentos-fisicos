@@ -1,0 +1,34 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- doble-rendija
+enunciado:
+  es: En la pantalla del dibujo, a $1{,}8\ \text{m}$ de dos rendijas separadas $0{,}3\ \text{mm}$, hay
+    $12\ \text{mm}$ entre las franjas marcadas $m = -1$ y $m = 1$. ¿Cuál es la longitud de onda?
+  en: On the screen of the drawing, $1{,}8\ \text{m}$ from two slits $0{,}3\ \text{mm}$ apart, there are
+    $12\ \text{mm}$ between the fringes marked $m = -1$ and $m = 1$. What is the wavelength?
+figura:
+  diagrama:
+    tipo: rendijas
+    rendijas: 2
+    separacion: 40
+    interfranja: 56
+    ordenes:
+    - -1
+    - 0
+    - 1
+respuesta: 1,00 µm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: Entre esas dos franjas hay dos interfranjas.
+  en: Between those two fringes there are two fringe spacings.
+- es: $λ = \dfrac{d \cdot 6\ \text{mm}}{L}$.
+  en: $λ = \dfrac{d \cdot 6\ \text{mm}}{L}$.
+explicacion:
+  es: '$\dfrac{0{,}3\ \text{mm} \cdot 6\ \text{mm}}{1{,}8\ \text{m}} = 1\ \mu \text{m}$: es infrarroja
+    y hace falta una cámara para verla ([[doble-rendija|doble rendija]]).'
+  en: '$\dfrac{0{,}3\ \text{mm} \cdot 6\ \text{mm}}{1{,}8\ \text{m}} = 1\ \mu \text{m}$: it is infrared
+    and a camera is needed to see it ([[doble-rendija|double slit]]).'

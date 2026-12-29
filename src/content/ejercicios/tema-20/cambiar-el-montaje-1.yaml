@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- doble-rendija
+enunciado:
+  es: En un montaje de doble rendija la interfranja es de $4\ \text{mm}$. Se duplica $L$ y duplica $d$.
+    ¿Cuánto mide ahora?
+  en: In a double-slit setup the fringe spacing is $4\ \text{mm}$. $L$ is doubled and $d$ is doubled.
+    What is it now?
+respuesta: 4 mm
+pistas:
+- es: $\dfrac{λ\,L}{d}$.
+  en: $\dfrac{λ\,L}{d}$.
+- es: Mira por cuánto se multiplica cada parte.
+  en: See by how much each part is multiplied.
+explicacion:
+  es: 'Se multiplica por $1$: $4\ \text{mm} \cdot 1 = 4\ \text{mm}$ ([[doble-rendija|doble rendija]]).'
+  en: 'It is multiplied by $1$: $4\ \text{mm} \cdot 1 = 4\ \text{mm}$ ([[doble-rendija|double slit]]).'

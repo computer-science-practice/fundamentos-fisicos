@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-estacionaria
+- diferencia-de-camino
+enunciado:
+  es: Dos altavoces enfrentados a $3\ \text{m}$ emiten en fase un tono de $425\ \text{Hz}$ ($v = 340\
+    \text{m}/\text{s}$). ¿Cuántos puntos de silencio hay en la recta que los une?
+  en: Two loudspeakers facing each other $3\ \text{m}$ apart emit in phase a $425\ \text{Hz}$ tone ($v
+    = 340\ \text{m}/\text{s}$). How many points of silence are there on the line joining them?
+respuesta: '8'
+pistas:
+- es: $λ = \dfrac{340}{425} = 0{,}8$ metros.
+  en: $λ = \dfrac{340}{425} = 0{,}8$ metres.
+- es: La diferencia de camino va de $-3\ \text{m}$ a $3\ \text{m}$, y hace falta que sea $\left(m + \dfrac{1}{2}\right)
+    λ$.
+  en: The path difference goes from $-3\ \text{m}$ to $3\ \text{m}$, and it must be $\left(m + \dfrac{1}{2}\right)
+    λ$.
+explicacion:
+  es: 'Valen $0{,}4$, $1{,}2$, $2$ y $2{,}8$ metros, a cada lado del centro: $2 \cdot 4 = 8$. Están separados
+    $\dfrac{λ}{2} = 0{,}4$ metros, como los nodos de una onda estacionaria ([[onda-estacionaria|onda estacionaria]]).'
+  en: '$0{,}4$, $1{,}2$, $2$ and $2{,}8$ metres work, on each side of the centre: $2 \cdot 4 = 8$. They
+    are $\dfrac{λ}{2} = 0{,}4$ metres apart, like the nodes of a standing wave ([[onda-estacionaria|standing
+    wave]]).'

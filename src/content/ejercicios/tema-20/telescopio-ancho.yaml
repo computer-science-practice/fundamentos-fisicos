@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: ¿Verdadero o falso? Un telescopio con un espejo más ancho distingue más detalles.
+  en: True or false? A telescope with a wider mirror shows more detail.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $θ = 1{,}22\,\dfrac{λ}{D}$.
+  en: $θ = 1{,}22\,\dfrac{λ}{D}$.
+explicacion:
+  es: Con más $D$, el menor ángulo que se distingue es más pequeño ([[poder-de-resolucion|resolución]]).
+  en: With a larger $D$, the smallest angle that can be told apart is smaller ([[poder-de-resolucion|resolution]]).

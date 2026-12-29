@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- onda-estacionaria
+enunciado:
+  es: En un horno de microondas las zonas frías están separadas $6{,}1\ \text{cm}$. ¿Cuál es la longitud
+    de onda?
+  en: In a microwave oven the cold spots are $6{,}1\ \text{cm}$ apart. What is the wavelength?
+respuesta: 12,2 cm
+pistas:
+- es: Entre dos nodos hay media longitud de onda.
+  en: Between two nodes there is half a wavelength.
+explicacion:
+  es: $2 \cdot 6{,}1\ \text{cm} = 12{,}2\ \text{cm}$ ([[onda-estacionaria|onda estacionaria]]).
+  en: $2 \cdot 6{,}1\ \text{cm} = 12{,}2\ \text{cm}$ ([[onda-estacionaria|standing wave]]).

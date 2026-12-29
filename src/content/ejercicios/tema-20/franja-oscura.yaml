@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- doble-rendija
+- diferencia-de-camino
+enunciado:
+  es: La interfranja de una doble rendija es de $6\ \text{mm}$. ¿A qué distancia del centro está la **primera**
+    franja oscura?
+  en: The fringe spacing of a double slit is $6\ \text{mm}$. How far from the centre is the **first**
+    dark fringe?
+respuesta: 3 mm
+pistas:
+- es: En ella la diferencia de camino es $\dfrac{λ}{2}$.
+  en: There the path difference is $\dfrac{λ}{2}$.
+- es: Está a medio camino entre dos claras.
+  en: It is halfway between two bright ones.
+explicacion:
+  es: $\dfrac{6\ \text{mm}}{2} = 3\ \text{mm}$ ([[doble-rendija|doble rendija]]).
+  en: $\dfrac{6\ \text{mm}}{2} = 3\ \text{mm}$ ([[doble-rendija|double slit]]).

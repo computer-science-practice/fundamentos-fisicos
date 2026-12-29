@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Una red de difracción tiene $1200$ líneas por milímetro. ¿Qué distancia $d$ hay entre dos seguidas?
+  en: A diffraction grating has $1200$ lines per millimetre. What is the distance $d$ between two in a
+    row?
+respuesta: 833 nm
+etiqueta:
+  es: $d =$
+  en: $d =$
+tolerancia: 0.02
+pistas:
+- es: $d = \dfrac{1}{N}$.
+  en: $d = \dfrac{1}{N}$.
+explicacion:
+  es: $\dfrac{1\ \text{mm}}{1200} = 833\ \text{nm}$ ([[red-de-difraccion|red]]).
+  en: $\dfrac{1\ \text{mm}}{1200} = 833\ \text{nm}$ ([[red-de-difraccion|grating]]).

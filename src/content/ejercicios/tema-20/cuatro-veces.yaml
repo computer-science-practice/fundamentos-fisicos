@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- interferencia-de-ondas
+enunciado:
+  es: Dos ondas iguales y coherentes llegan en fase. Cada una sola daría una intensidad $I$. ¿Cuánta dan
+    juntas?
+  en: Two equal coherent waves arrive in phase. Each alone would give an intensity $I$. How much do they
+    give together?
+opciones:
+- texto:
+    es: Dan $2\,I$
+    en: They give $2\,I$
+  porque:
+    es: Se suman los campos, no las intensidades.
+    en: The fields add up, not the intensities.
+- texto:
+    es: Dan $I$
+    en: They give $I$
+  porque:
+    es: Se refuerzan.
+    en: They reinforce.
+- texto:
+    es: Dan $4\,I$
+    en: They give $4\,I$
+  correcta: true
+  porque:
+    es: El doble de campo, al cuadrado.
+    en: Twice the field, squared.
+- texto:
+    es: Dan $0$
+    en: They give $0$
+  porque:
+    es: Eso, a $180^\circ $.
+    en: That is at $180^\circ $.
+pistas:
+- es: La intensidad va con el cuadrado del campo.
+  en: Intensity goes with the square of the field.
+explicacion:
+  es: $(2 E)^2 = 4 E^2$ ([[interferencia-de-ondas|interferencia]]).
+  en: $(2 E)^2 = 4 E^2$ ([[interferencia-de-ondas|interference]]).

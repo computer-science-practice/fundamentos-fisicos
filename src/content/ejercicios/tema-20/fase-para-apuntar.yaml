@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- diferencia-de-camino
+enunciado:
+  es: Dos antenas están separadas $\dfrac{λ}{2}$. ¿Cuántos grados hay que **retrasar** una para que las
+    dos ondas lleguen en fase a $30^\circ $ de la perpendicular?
+  en: Two antennas are $\dfrac{λ}{2}$ apart. By how many degrees must one be **delayed** so that both
+    waves arrive in phase at $30^\circ $ from the perpendicular?
+respuesta: 90°
+pistas:
+- es: La diferencia de camino es $d \operatorname{sen} θ$.
+  en: The path difference is $d \operatorname{sen} θ$.
+- es: 'Pásala a grados: $360^\circ \cdot \dfrac{Δr}{λ}$.'
+  en: 'Turn it into degrees: $360^\circ \cdot \dfrac{Δr}{λ}$.'
+explicacion:
+  es: $Δr = \dfrac{λ}{2} \cdot \operatorname{sen} 30^\circ  = \dfrac{λ}{4}$, y $\dfrac{360^\circ }{4}
+    = 90^\circ $ ([[diferencia-de-camino|diferencia de camino]]).
+  en: $Δr = \dfrac{λ}{2} \cdot \operatorname{sen} 30^\circ  = \dfrac{λ}{4}$, and $\dfrac{360^\circ }{4}
+    = 90^\circ $ ([[diferencia-de-camino|path difference]]).

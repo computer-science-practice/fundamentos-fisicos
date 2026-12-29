@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- difraccion
+- doble-rendija
+enunciado:
+  es: Dos rendijas de $20\ \mu \text{m}$ de ancho están separadas $60\ \mu \text{m}$. ¿Cuántas franjas
+    claras hay **dentro** de la franja central de difracción, sin contar las que caen justo en su borde?
+  en: Two slits $20\ \mu \text{m}$ wide are $60\ \mu \text{m}$ apart. How many bright fringes are there
+    **inside** the central diffraction band, not counting those falling right on its edge?
+respuesta: '5'
+pistas:
+- es: El borde está en $\operatorname{sen} θ = \dfrac{λ}{a}$ y las franjas, en $\operatorname{sen} θ =
+    \dfrac{m\,λ}{d}$.
+  en: The edge is at $\operatorname{sen} θ = \dfrac{λ}{a}$ and the fringes at $\operatorname{sen} θ =
+    \dfrac{m\,λ}{d}$.
+- es: 'Iguala: la franja del borde es $m = \dfrac{d}{a}$.'
+  en: 'Set them equal: the fringe at the edge is $m = \dfrac{d}{a}$.'
+explicacion:
+  es: '$\dfrac{d}{a} = 3$: la número $3$ cae en el borde y no se ve. Quedan $2$ a cada lado y la central:
+    $2 \cdot 2 + 1 = 5$ ([[difraccion|difracción]]).'
+  en: '$\dfrac{d}{a} = 3$: number $3$ falls on the edge and is not seen. $2$ are left on each side plus
+    the central one: $2 \cdot 2 + 1 = 5$ ([[difraccion|diffraction]]).'

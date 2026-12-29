@@ -44,7 +44,7 @@ Explicación completa de cada tema de la asignatura.
 
 18. [Ondas y espectro electromagnético](tema-18/)
 19. [Reflexión, refracción y fibra óptica](tema-19/)
-20. Interferencia y difracción
+20. [Interferencia y difracción](tema-20/)
 21. Fotones, emisión de luz y láser
 
 ## Semiconductores

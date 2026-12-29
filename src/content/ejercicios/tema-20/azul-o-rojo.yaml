@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- doble-rendija
+enunciado:
+  es: En la doble rendija, ¿qué luz da las franjas más **juntas**?
+  en: In the double slit, which light gives the fringes that are **closest** together?
+opciones:
+- texto:
+    es: La roja
+    en: Red
+  porque:
+    es: Es la que más las separa.
+    en: It spreads them the most.
+- texto:
+    es: La azul
+    en: Blue
+  correcta: true
+  porque:
+    es: Tiene menor longitud de onda.
+    en: It has a shorter wavelength.
+- texto:
+    es: La verde
+    en: Green
+  porque:
+    es: La azul es más corta.
+    en: Blue is shorter.
+- texto:
+    es: Todas igual
+    en: All the same
+  porque:
+    es: Dependen de $λ$.
+    en: They depend on $λ$.
+pistas:
+- es: La interfranja es $\dfrac{λ\,L}{d}$.
+  en: The fringe spacing is $\dfrac{λ\,L}{d}$.
+explicacion:
+  es: A menor $λ$, menor interfranja ([[doble-rendija|doble rendija]]).
+  en: The smaller $λ$, the smaller the fringe spacing ([[doble-rendija|double slit]]).

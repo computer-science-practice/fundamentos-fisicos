@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Un disco óptico recibe de frente un puntero verde de $532\ \text{nm}$, y el primer máximo sale a
+    $46^\circ $. ¿Qué distancia hay entre sus surcos?
+  en: An optical disc receives a green $532\ \text{nm}$ pointer head-on, and the first maximum leaves
+    at $46^\circ $. What is the distance between its grooves?
+respuesta: 740 nm
+tolerancia: 0.02
+pistas:
+- es: $d \operatorname{sen} θ = λ$.
+  en: $d \operatorname{sen} θ = λ$.
+- es: 'Despeja $d$: tiene que ser mayor que $λ$.'
+  en: 'Solve for $d$: it must be larger than $λ$.'
+explicacion:
+  es: '$d = \dfrac{532\ \text{nm}}{\operatorname{sen} 46^\circ } = 740\ \text{nm}$: es un DVD ([[red-de-difraccion|red]]).'
+  en: '$d = \dfrac{532\ \text{nm}}{\operatorname{sen} 46^\circ } = 740\ \text{nm}$: it is a DVD ([[red-de-difraccion|grating]]).'

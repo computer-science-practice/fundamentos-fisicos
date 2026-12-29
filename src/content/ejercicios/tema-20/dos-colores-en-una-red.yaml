@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Una red de $1000$ líneas por milímetro recibe dos infrarrojos de una fibra, uno de $800\ \text{nm}$
+    y otro de $810\ \text{nm}$. ¿Cuántos grados los separa en el primer orden?
+  en: A grating of $1000$ lines per millimetre receives two infrared colours from a fibre, one of $800\
+    \text{nm}$ and one of $810\ \text{nm}$. By how many degrees does it separate them in the first order?
+respuesta: 0,97°
+tolerancia: 0.03
+pistas:
+- es: $d = 1\ \mu \text{m}$.
+  en: $d = 1\ \mu \text{m}$.
+- es: Calcula los dos ángulos con dos decimales y resta.
+  en: Work out both angles with two decimals and subtract.
+explicacion:
+  es: '$\operatorname{sen} θ = 0{,}8$ da $53{,}13^\circ $ y $\operatorname{sen} θ = 0{,}81$, $54{,}10^\circ
+    $: $0{,}97^\circ $ ([[red-de-difraccion|red]]).'
+  en: '$\operatorname{sen} θ = 0{,}8$ gives $53{,}13^\circ $ and $\operatorname{sen} θ = 0{,}81$, $54{,}10^\circ
+    $: $0{,}97^\circ $ ([[red-de-difraccion|grating]]).'

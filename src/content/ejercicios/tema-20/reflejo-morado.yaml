@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- lamina-delgada
+enunciado:
+  es: Las lentes de una cámara se ven moradas al mirarlas de lado. ¿Por qué?
+  en: The lenses of a camera look purple when looked at from the side. Why?
+opciones:
+- texto:
+    es: Su capa solo deja pasar luz morada hacia el sensor de la cámara
+    en: Their coating only lets purple light through to the camera sensor
+  porque:
+    es: Deja pasar toda.
+    en: It lets all through.
+- texto:
+    es: El vidrio lleva un tinte morado para que las fotos salgan mejor
+    en: The glass has a purple dye so that photos come out better
+  porque:
+    es: La luz que pasa no sale teñida.
+    en: The light getting through is not dyed.
+- texto:
+    es: Su capa anula el reflejo verde, pero no del todo el rojo y el azul
+    en: Their coating cancels the green reflection, but not fully red and blue
+  correcta: true
+  porque:
+    es: El grosor es justo para el verde.
+    en: The thickness is right for green.
+- texto:
+    es: El vidrio dispersa la luz como un prisma y el morado sale el primero
+    en: The glass disperses light like a prism and purple comes out first
+  porque:
+    es: No es refracción.
+    en: It is not refraction.
+pistas:
+- es: La capa mide un cuarto de la longitud de onda de **un** color.
+  en: The coating is a quarter of the wavelength of **one** colour.
+- es: 'Quita el verde de la luz blanca: ¿qué queda?'
+  en: 'Remove green from white light: what is left?'
+explicacion:
+  es: Rojo y azul juntos se ven morados ([[lamina-delgada|lámina delgada]]).
+  en: Red and blue together look purple ([[lamina-delgada|thin film]]).

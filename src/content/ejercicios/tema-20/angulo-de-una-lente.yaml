@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: ¿Cuál es el menor ángulo que distingue una lente de $5\ \text{cm}$ con luz de $500\ \text{nm}$?
+  en: What is the smallest angle a $5\ \text{cm}$ lens can tell apart with light of $500\ \text{nm}$?
+respuesta: 1,22·10^-5 rad
+tolerancia: 0.02
+pistas:
+- es: $θ = 1{,}22\,\dfrac{λ}{D}$.
+  en: $θ = 1{,}22\,\dfrac{λ}{D}$.
+explicacion:
+  es: $1{,}22 \cdot \dfrac{500\ \text{nm}}{5\ \text{cm}} = 1{,}22 \cdot 10^{-5}\ \text{rad}$ ([[poder-de-resolucion|resolución]]).
+  en: $1{,}22 \cdot \dfrac{500\ \text{nm}}{5\ \text{cm}} = 1{,}22 \cdot 10^{-5}\ \text{rad}$ ([[poder-de-resolucion|resolution]]).

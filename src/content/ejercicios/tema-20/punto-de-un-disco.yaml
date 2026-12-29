@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- poder-de-resolucion
+enunciado:
+  es: Un lector de discos pasa de un láser rojo de $650\ \text{nm}$ a uno azul de $405\ \text{nm}$, con
+    la misma lente. ¿Cuántas veces más datos caben en la **misma superficie**?
+  en: A disc reader goes from a red $650\ \text{nm}$ laser to a blue $405\ \text{nm}$ one, with the same
+    lens. How many times more data fit in the **same area**?
+respuesta: 2,58
+tolerancia: 0.02
+pistas:
+- es: El tamaño del punto va con $λ$.
+  en: The size of the dot goes with $λ$.
+- es: En una superficie se gana a lo largo y a lo ancho.
+  en: In an area you gain along and across.
+explicacion:
+  es: $\left(\dfrac{650}{405}\right)^2 = 2{,}58$. El resto de la mejora real viene de una lente que recoge
+    más luz ([[poder-de-resolucion|resolución]]).
+  en: $\left(\dfrac{650}{405}\right)^2 = 2{,}58$. The rest of the real gain comes from a lens that collects
+    more light ([[poder-de-resolucion|resolution]]).

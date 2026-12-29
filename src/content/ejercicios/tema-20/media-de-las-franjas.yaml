@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- interferencia-de-ondas
+- luz-coherente
+enunciado:
+  es: En las franjas claras de una doble rendija hay $4\,I$, y en las oscuras, nada. ¿Se crea energía?
+  en: In the bright fringes of a double slit there is $4\,I$, and in the dark ones, nothing. Is energy
+    created?
+opciones:
+- texto:
+    es: 'No: las claras tienen en realidad $2\,I$'
+    en: 'No: the bright ones really have $2\,I$'
+  porque:
+    es: Tienen $4\,I$.
+    en: They have $4\,I$.
+- texto:
+    es: 'No: de media hay $2\,I$, la de las dos rendijas'
+    en: 'No: the average is $2\,I$, that of both slits'
+  correcta: true
+  porque:
+    es: Solo cambia de sitio.
+    en: It just changes place.
+- texto:
+    es: 'Sí: la pone la pantalla'
+    en: 'Yes: the screen provides it'
+  porque:
+    es: La pantalla no da energía.
+    en: The screen gives no energy.
+- texto:
+    es: 'Sí: en las claras hay el doble de lo que entra'
+    en: 'Yes: the bright ones have twice what comes in'
+  porque:
+    es: Falta en las oscuras.
+    en: It is missing from the dark ones.
+pistas:
+- es: Haz la media entre una franja clara y una oscura.
+  en: Average a bright and a dark fringe.
+- es: $\cos^2$ tiene media $\dfrac{1}{2}$.
+  en: $\cos^2$ averages $\dfrac{1}{2}$.
+explicacion:
+  es: La intensidad es $4\,I \cos^2$, con media $2\,I$ ([[interferencia-de-ondas|interferencia]]).
+  en: The intensity is $4\,I \cos^2$, averaging $2\,I$ ([[interferencia-de-ondas|interference]]).

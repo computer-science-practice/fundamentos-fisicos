@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- diferencia-de-camino
+- longitud-de-onda
+enunciado:
+  es: Dos altavoces en fase, separados $4\ \text{m}$, emiten el mismo tono de $170\ \text{Hz}$ ($v = 340\
+    \text{m}/\text{s}$). En la recta que los une, a $1{,}5\ \text{m}$ del primero, ¿qué se oye?
+  en: Two loudspeakers in phase, $4\ \text{m}$ apart, emit the same $170\ \text{Hz}$ tone ($v = 340\ \text{m}/\text{s}$).
+    On the line joining them, $1{,}5\ \text{m}$ from the first, what is heard?
+opciones:
+- texto:
+    es: Solo el más cercano
+    en: Only the nearest one
+  porque:
+    es: El otro llega casi igual de fuerte.
+    en: The other arrives almost as loud.
+- texto:
+    es: 'Casi nada: hay media longitud de onda'
+    en: 'Almost nothing: half a wavelength of difference'
+  correcta: true
+  porque:
+    es: $2{,}5\ \text{m} - 1{,}5\ \text{m} = 1\ \text{m}$.
+    en: $2{,}5\ \text{m} - 1{,}5\ \text{m} = 1\ \text{m}$.
+- texto:
+    es: 'El doble de fuerte: están en fase'
+    en: 'Twice as loud: they are in phase'
+  porque:
+    es: Salen en fase, pero no llegan en fase.
+    en: They leave in phase, but do not arrive in phase.
+- texto:
+    es: Un tono de $340\ \text{Hz}$
+    en: A tone of $340\ \text{Hz}$
+  porque:
+    es: Las frecuencias no se suman.
+    en: Frequencies do not add up.
+pistas:
+- es: $λ = \dfrac{340}{170} = 2$ metros.
+  en: $λ = \dfrac{340}{170} = 2$ metres.
+- es: ¿A qué distancia está el otro?
+  en: How far is the other one?
+explicacion:
+  es: La diferencia es de $1\ \text{m}$, justo $\dfrac{λ}{2}$ ([[diferencia-de-camino|diferencia de camino]]).
+  en: The difference is $1\ \text{m}$, exactly $\dfrac{λ}{2}$ ([[diferencia-de-camino|path difference]]).

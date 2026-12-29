@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- difraccion
+enunciado:
+  es: Si se estrecha una rendija, la mancha de luz en la pantalla…
+  en: If a slit is made narrower, the patch of light on the screen…
+opciones:
+- texto:
+    es: se ensancha
+    en: gets wider
+  correcta: true
+  porque:
+    es: $\operatorname{sen} θ = \dfrac{λ}{a}$.
+    en: $\operatorname{sen} θ = \dfrac{λ}{a}$.
+- texto:
+    es: queda igual
+    en: stays the same
+  porque:
+    es: Depende de $a$.
+    en: It depends on $a$.
+- texto:
+    es: cambia de color
+    en: changes colour
+  porque:
+    es: La luz es la misma.
+    en: The light is the same.
+- texto:
+    es: se estrecha
+    en: gets narrower
+  porque:
+    es: Eso harían los rayos.
+    en: That is what rays would do.
+pistas:
+- es: $a$ está en el denominador.
+  en: $a$ is in the denominator.
+explicacion:
+  es: Con menos $a$, mayor ángulo ([[difraccion|difracción]]).
+  en: With a smaller $a$, a larger angle ([[difraccion|diffraction]]).

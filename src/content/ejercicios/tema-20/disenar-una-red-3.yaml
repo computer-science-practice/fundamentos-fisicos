@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: ¿Cuántas líneas por **milímetro** debe tener una red para mandar el orden $2$ de una luz de $550\
+    \text{nm}$ a $45^\circ $? Escribe solo el número.
+  en: How many lines per **millimetre** must a grating have to send order $2$ of a light of $550\ \text{nm}$
+    to $45^\circ $? Write only the number.
+respuesta: '643'
+tolerancia: 0.02
+pistas:
+- es: $d = \dfrac{m\,λ}{\operatorname{sen} θ}$.
+  en: $d = \dfrac{m\,λ}{\operatorname{sen} θ}$.
+- es: $N = \dfrac{1\ \text{mm}}{d}$.
+  en: $N = \dfrac{1\ \text{mm}}{d}$.
+explicacion:
+  es: $d = \dfrac{2 \cdot 550\ \text{nm}}{\operatorname{sen} 45^\circ } = 1{,}556\ \mu \text{m}$ y $\dfrac{1\
+    \text{mm}}{1{,}556\ \mu \text{m}} = 643$ ([[red-de-difraccion|red]]).
+  en: $d = \dfrac{2 \cdot 550\ \text{nm}}{\operatorname{sen} 45^\circ } = 1{,}556\ \mu \text{m}$ and $\dfrac{1\
+    \text{mm}}{1{,}556\ \mu \text{m}} = 643$ ([[red-de-difraccion|grating]]).

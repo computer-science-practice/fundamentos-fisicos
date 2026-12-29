@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- interferencia-de-ondas
+- intensidad-de-una-onda
+enunciado:
+  es: Dos ondas coherentes dan, por separado, $9\ \text{W}/\text{m}^2$ y $4\ \text{W}/\text{m}^2$. ¿Cuáles
+    son la mayor y la menor intensidad que pueden dar juntas?
+  en: Two coherent waves give, on their own, $9\ \text{W}/\text{m}^2$ and $4\ \text{W}/\text{m}^2$. What
+    are the largest and the smallest intensity they can give together?
+casillas:
+- nombre:
+    es: mayor
+    en: largest
+  respuesta: 25 W/m²
+- nombre:
+    es: menor
+    en: smallest
+  respuesta: 1 W/m²
+pistas:
+- es: Lo que se suma es la amplitud, que va con la raíz de la intensidad.
+  en: What adds up is the amplitude, which goes with the root of the intensity.
+- es: Suma y resta las raíces, y eleva al cuadrado.
+  en: Add and subtract the roots, and square.
+explicacion:
+  es: 'Las amplitudes van como $\sqrt{9} = 3$ y $\sqrt{4} = 2$. $(3 + 2)^2 = 25$ y $(3 - 2)^2 = 1$. La
+    media de las dos es $13$: la energía cuadra ([[interferencia-de-ondas|interferencia]]).'
+  en: 'The amplitudes go as $\sqrt{9} = 3$ and $\sqrt{4} = 2$. $(3 + 2)^2 = 25$ and $(3 - 2)^2 = 1$. The
+    average of both is $13$: the energy balances ([[interferencia-de-ondas|interference]]).'

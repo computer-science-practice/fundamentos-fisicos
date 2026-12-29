@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- interferencia-de-ondas
+enunciado:
+  es: Dos ondas coherentes iguales, que solas darían $1\ \text{W}/\text{m}^2$ cada una, llegan con un
+    desfase de $60^\circ $. ¿Qué intensidad dan juntas?
+  en: Two equal coherent waves, which alone would give $1\ \text{W}/\text{m}^2$ each, arrive with a phase
+    shift of $60^\circ $. What intensity do they give together?
+respuesta: 3 W/m²
+pistas:
+- es: 'Suma los fasores: $1 + 1 \angle 60^\circ $.'
+  en: 'Add the phasors: $1 + 1 \angle 60^\circ $.'
+- es: La intensidad va con el cuadrado de la distancia que salga.
+  en: Intensity goes with the square of the resulting distance.
+explicacion:
+  es: '$1 + 1 \angle 60^\circ  = 1{,}73 \angle 30^\circ $, y $1{,}732^2 = 3$ veces la de una: $3\ \text{W}/\text{m}^2$
+    ([[interferencia-de-ondas|interferencia]]).'
+  en: '$1 + 1 \angle 60^\circ  = 1{,}73 \angle 30^\circ $, and $1{,}732^2 = 3$ times that of one: $3\
+    \text{W}/\text{m}^2$ ([[interferencia-de-ondas|interference]]).'

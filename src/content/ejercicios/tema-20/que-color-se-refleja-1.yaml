@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- lamina-delgada
+enunciado:
+  es: Una lámina de $200\ \text{nm}$ con $n = 1{,}38$ tiene aire encima y, debajo, vidrio de $n = 1{,}5$.
+    ¿Cuál es la **mayor** longitud de onda, en el vacío, cuyo reflejo se refuerza?
+  en: A $200\ \text{nm}$ film with $n = 1{,}38$ has air above and, below, glass of $n = 1{,}5$. What is
+    the **longest** wavelength, in a vacuum, whose reflection is boosted?
+respuesta: 552 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: 'Cuenta cuántas reflexiones se dan la vuelta: al llegar a un medio de índice mayor.'
+  en: 'Count how many reflections are flipped: on reaching a medium of higher index.'
+- es: Si se dan la vuelta las dos, hace falta $2\,e = \dfrac{λ}{n}$; si solo una, $2\,e = \dfrac{λ}{2\,n}$.
+  en: If both are flipped, $2\,e = \dfrac{λ}{n}$ is needed; if only one, $2\,e = \dfrac{λ}{2\,n}$.
+explicacion:
+  es: 'Se dan la vuelta las dos: $λ = 2 \cdot 1{,}38 \cdot 200\ \text{nm} = 552\ \text{nm}$ ([[lamina-delgada|lámina
+    delgada]]).'
+  en: 'Both are flipped: $λ = 2 \cdot 1{,}38 \cdot 200\ \text{nm} = 552\ \text{nm}$ ([[lamina-delgada|thin
+    film]]).'

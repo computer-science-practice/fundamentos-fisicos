@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- diferencia-de-camino
+enunciado:
+  es: Dos ondas de $12{,}5\ \text{cm}$ salen en fase y llegan a un punto con $37{,}5\ \text{cm}$ de diferencia
+    de camino. ¿Qué pasa allí?
+  en: Two waves of $12{,}5\ \text{cm}$ leave in phase and reach a point with a path difference of $37{,}5\
+    \text{cm}$. What happens there?
+opciones:
+- texto:
+    es: Se refuerzan
+    en: They reinforce
+  correcta: true
+  porque:
+    es: Son $3$ longitudes de onda.
+    en: That is $3$ wavelengths.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con dividir.
+    en: Just divide.
+- texto:
+    es: Se anulan
+    en: They cancel out
+  porque:
+    es: Son $3$ longitudes de onda.
+    en: That is $3$ wavelengths.
+- texto:
+    es: Se juntan a $90^\circ $
+    en: They meet at $90^\circ $
+  porque:
+    es: Para eso haría falta un cuarto de onda.
+    en: That would need a quarter of a wave.
+pistas:
+- es: Divide la diferencia entre la longitud de onda.
+  en: Divide the difference by the wavelength.
+explicacion:
+  es: '$\dfrac{37{,}5\ \text{cm}}{12{,}5\ \text{cm}} = 3$: un número entero, llegan en fase ([[diferencia-de-camino|diferencia
+    de camino]]).'
+  en: '$\dfrac{37{,}5\ \text{cm}}{12{,}5\ \text{cm}} = 3$: a whole number, they arrive in phase ([[diferencia-de-camino|path
+    difference]]).'

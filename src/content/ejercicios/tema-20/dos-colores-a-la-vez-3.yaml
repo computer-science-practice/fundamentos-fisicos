@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- doble-rendija
+enunciado:
+  es: Dos rendijas separadas $100\ \mu \text{m}$, a $1\ \text{m}$ de la pantalla, reciben a la vez luz
+    de $420\ \text{nm}$ y de $700\ \text{nm}$. ¿Qué distancia hay entre sus franjas claras de orden $1$?
+  en: Two slits $100\ \mu \text{m}$ apart, $1\ \text{m}$ from the screen, receive at once light of $420\
+    \text{nm}$ and of $700\ \text{nm}$. How far apart are their bright fringes of order $1$?
+respuesta: 2,8 mm
+tolerancia: 0.02
+pistas:
+- es: $y_m = \dfrac{m\,λ\,L}{d}$ para cada color.
+  en: $y_m = \dfrac{m\,λ\,L}{d}$ for each colour.
+- es: O directamente, con la resta de las longitudes de onda.
+  en: Or directly, with the difference of the wavelengths.
+explicacion:
+  es: '$\dfrac{1 \cdot 420\ \text{nm} \cdot 1\ \text{m}}{100\ \mu \text{m}} = 4{,}2\ \text{mm}$ y $\dfrac{1
+    \cdot 700\ \text{nm} \cdot 1\ \text{m}}{100\ \mu \text{m}} = 7\ \text{mm}$: $2{,}8\ \text{mm}$ ([[doble-rendija|doble
+    rendija]]).'
+  en: '$\dfrac{1 \cdot 420\ \text{nm} \cdot 1\ \text{m}}{100\ \mu \text{m}} = 4{,}2\ \text{mm}$ and $\dfrac{1
+    \cdot 700\ \text{nm} \cdot 1\ \text{m}}{100\ \mu \text{m}} = 7\ \text{mm}$: $2{,}8\ \text{mm}$ ([[doble-rendija|double
+    slit]]).'

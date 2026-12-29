@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Una red tiene $d = 2\ \mu \text{m}$. ¿Cuántos máximos se ven en total con luz de $600\ \text{nm}$,
+    contando el central y los de los dos lados?
+  en: A grating has $d = 2\ \mu \text{m}$. How many maxima are seen in all with light of $600\ \text{nm}$,
+    counting the central one and those on both sides?
+respuesta: '7'
+pistas:
+- es: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$ no puede pasar de $1$.
+  en: $\operatorname{sen} θ = \dfrac{m\,λ}{d}$ cannot exceed $1$.
+- es: $\dfrac{2\ \mu \text{m}}{600\ \text{nm}} = 3{,}33$.
+  en: $\dfrac{2\ \mu \text{m}}{600\ \text{nm}} = 3{,}33$.
+explicacion:
+  es: '$m$ puede ser $0$, $1$, $2$ y $3$ a cada lado: $3 + 3 + 1 = 7$ ([[red-de-difraccion|red]]).'
+  en: '$m$ can be $0$, $1$, $2$ and $3$ on each side: $3 + 3 + 1 = 7$ ([[red-de-difraccion|grating]]).'

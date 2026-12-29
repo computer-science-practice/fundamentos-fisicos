@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-estacionaria
+enunciado:
+  es: Entre dos espejos separados $0{,}3\ \text{mm}$, con aire en medio, hay luz de unos $1500\ \text{nm}$
+    formando una onda estacionaria. ¿Cuántas medias ondas caben?
+  en: Between two mirrors $0{,}3\ \text{mm}$ apart, with air in between, light of about $1500\ \text{nm}$
+    forms a standing wave. How many half waves fit?
+respuesta: '400'
+pistas:
+- es: $L = m\,\dfrac{λ}{2}$.
+  en: $L = m\,\dfrac{λ}{2}$.
+- es: $\dfrac{λ}{2} = 750\ \text{nm}$.
+  en: $\dfrac{λ}{2} = 750\ \text{nm}$.
+explicacion:
+  es: '$\dfrac{0{,}3\ \text{mm}}{750\ \text{nm}} = 400$. La siguiente que encaja, con $401$, es de $1496\
+    \text{nm}$: solo unas pocas longitudes de onda caben, y de ahí sale el color tan puro de un láser
+    ([[onda-estacionaria|onda estacionaria]]).'
+  en: '$\dfrac{0{,}3\ \text{mm}}{750\ \text{nm}} = 400$. The next one that fits, with $401$, is $1496\
+    \text{nm}$: only a few wavelengths fit, and hence the very pure colour of a laser ([[onda-estacionaria|standing
+    wave]]).'

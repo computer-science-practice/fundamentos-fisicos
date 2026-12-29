@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- difraccion
+enunciado:
+  es: Luz de $500\ \text{nm}$ pasa por una rendija de $50\ \mu \text{m}$ y llega a una pantalla a $1{,}5\
+    \text{m}$. ¿Cuánto mide la franja central, de un mínimo **al otro**?
+  en: Light of $500\ \text{nm}$ goes through a $50\ \mu \text{m}$ slit and reaches a screen $1{,}5\ \text{m}$
+    away. How wide is the central band, from one minimum **to the other**?
+figura:
+  diagrama:
+    tipo: rendijas
+    rendijas: 1
+    envolvente: 52
+    cotaL: L
+respuesta: 30 mm
+tolerancia: 0.02
+pistas:
+- es: Con ángulos pequeños, el mínimo está a $y = \dfrac{λ\,L}{a}$ del centro.
+  en: For small angles, the minimum is at $y = \dfrac{λ\,L}{a}$ from the centre.
+- es: Hay uno a cada lado.
+  en: There is one on each side.
+explicacion:
+  es: '$\dfrac{500\ \text{nm} \cdot 1{,}5\ \text{m}}{50\ \mu \text{m}} = 15\ \text{mm}$ a cada lado: $30\
+    \text{mm}$ en total ([[difraccion|difracción]]).'
+  en: '$\dfrac{500\ \text{nm} \cdot 1{,}5\ \text{m}}{50\ \mu \text{m}} = 15\ \text{mm}$ on each side:
+    $30\ \text{mm}$ in all ([[difraccion|diffraction]]).'

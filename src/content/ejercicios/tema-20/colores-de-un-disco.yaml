@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- red-de-difraccion
+enunciado:
+  es: Los colores que se ven en un disco óptico vienen de…
+  en: The colours seen in an optical disc come from…
+opciones:
+- texto:
+    es: la pintura de su superficie
+    en: the paint on its surface
+  porque:
+    es: No está pintado.
+    en: It is not painted.
+- texto:
+    es: la refracción en el plástico
+    en: refraction in the plastic
+  porque:
+    es: El plástico solo protege.
+    en: The plastic only protects.
+- texto:
+    es: sus surcos, que forman una red
+    en: its grooves, which form a grating
+  correcta: true
+  porque:
+    es: Mandan cada color hacia un lado.
+    en: They send each colour a different way.
+- texto:
+    es: la luz que emite el disco
+    en: light emitted by the disc
+  porque:
+    es: Solo refleja.
+    en: It only reflects.
+pistas:
+- es: Tiene miles de surcos muy juntos, a la misma distancia.
+  en: It has thousands of grooves very close together, evenly spaced.
+explicacion:
+  es: $d \operatorname{sen} θ = m\,λ$ da un ángulo distinto para cada color ([[red-de-difraccion|red]]).
+  en: $d \operatorname{sen} θ = m\,λ$ gives a different angle for each colour ([[red-de-difraccion|grating]]).

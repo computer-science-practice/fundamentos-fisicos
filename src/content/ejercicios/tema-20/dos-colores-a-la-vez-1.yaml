@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- doble-rendija
+enunciado:
+  es: Dos rendijas separadas $200\ \mu \text{m}$, a $2\ \text{m}$ de la pantalla, reciben a la vez luz
+    de $450\ \text{nm}$ y de $650\ \text{nm}$. ¿Qué distancia hay entre sus franjas claras de orden $2$?
+  en: Two slits $200\ \mu \text{m}$ apart, $2\ \text{m}$ from the screen, receive at once light of $450\
+    \text{nm}$ and of $650\ \text{nm}$. How far apart are their bright fringes of order $2$?
+respuesta: 4 mm
+tolerancia: 0.02
+pistas:
+- es: $y_m = \dfrac{m\,λ\,L}{d}$ para cada color.
+  en: $y_m = \dfrac{m\,λ\,L}{d}$ for each colour.
+- es: O directamente, con la resta de las longitudes de onda.
+  en: Or directly, with the difference of the wavelengths.
+explicacion:
+  es: '$\dfrac{2 \cdot 450\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 9\ \text{mm}$ y $\dfrac{2
+    \cdot 650\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 13\ \text{mm}$: $4\ \text{mm}$ ([[doble-rendija|doble
+    rendija]]).'
+  en: '$\dfrac{2 \cdot 450\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 9\ \text{mm}$ and $\dfrac{2
+    \cdot 650\ \text{nm} \cdot 2\ \text{m}}{200\ \mu \text{m}} = 13\ \text{mm}$: $4\ \text{mm}$ ([[doble-rendija|double
+    slit]]).'

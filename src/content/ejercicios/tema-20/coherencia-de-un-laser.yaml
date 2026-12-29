@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- luz-coherente
+enunciado:
+  es: ¿Por qué la luz de un puntero láser sobre una pared se ve con un granulado que brilla?
+  en: Why does the light of a laser pointer on a wall look grainy and sparkling?
+opciones:
+- texto:
+    es: La luz del láser se refracta en el aire
+    en: The laser light refracts in the air
+  porque:
+    es: El aire es igual en toda la habitación.
+    en: The air is the same all over the room.
+- texto:
+    es: El láser se enciende y se apaga muy deprisa
+    en: The laser switches on and off very fast
+  porque:
+    es: Eso no da un dibujo quieto.
+    en: That does not give a still pattern.
+- texto:
+    es: La luz que vuelve de cada punto interfiere
+    en: The light coming back from each point interferes
+  correcta: true
+  porque:
+    es: 'Es coherente: en unos sitios se refuerza y en otros se anula.'
+    en: 'It is coherent: it reinforces in some places and cancels in others.'
+- texto:
+    es: La pared absorbe unos colores y otros no
+    en: The wall absorbs some colours and not others
+  porque:
+    es: Hay un solo color.
+    en: There is a single colour.
+pistas:
+- es: ¿Se ve ese granulado con una linterna?
+  en: Is that graininess seen with a torch?
+- es: El láser mantiene su desfase.
+  en: The laser keeps its phase shift.
+explicacion:
+  es: Con una linterna, el desfase cambia sin parar y todo se promedia ([[luz-coherente|coherencia]]).
+  en: With a torch, the phase shift keeps changing and everything averages out ([[luz-coherente|coherence]]).
