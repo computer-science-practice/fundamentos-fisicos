@@ -1,0 +1,147 @@
+---
+title: 'Tema 8. Mallas y nudos'
+description: 'Fuentes de corriente, corrientes de malla, método de mallas, nudo de referencia, método de nudos, cómo elegir entre los dos y cómo comprobar la solución.'
+sidebar:
+  label: '8. Mallas y nudos'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Estás jugando con el móvil enchufado y, aun así, la batería baja. ¿De dónde sale la corriente, del cargador o de la batería? Hay dos fuentes en el mismo circuito, y ya no basta con juntar resistencias.
+
+Las leyes de Kirchhoff sirven siempre, pero dan muchas ecuaciones. Los dos métodos de este tema las ordenan para escribir las menos posibles.
+
+## Antes de empezar
+
+<Explica concepto="fuente-de-corriente">
+
+Hasta ahora las pilas fijan la **tensión**. Una **fuente de corriente** fija la **corriente**: da siempre la misma, y la tensión es la que haga falta.
+
+<Diagrama nombre="tema-8/fuente" />
+
+La flecha dice hacia dónde empuja. **Ejemplo.** Aquí, $V = 2\ \text{mA} \cdot 1500\ \Omega  = 3\ \text{V}$; con una resistencia del doble serían $6\ \text{V}$.
+
+No es una pila que se compre en una tienda, pero es un buen modelo: un cargador de baterías o un LED bien alimentado trabajan con corriente fija, y un aparato que gasta siempre lo mismo es una fuente de corriente que **saca** en vez de meter.
+
+</Explica>
+
+## Método de mallas
+
+<Explica concepto="metodo-de-mallas">
+
+La idea: imaginar una corriente que da vueltas por cada malla, y escribir una sola ecuación por malla. La ley de nudos se cumple sola.
+
+1. Dibuja una **corriente de malla** en cada una, todas en el mismo sentido (aquí, el de las agujas del reloj).
+2. Recorre cada malla con la ley de mallas. En una resistencia que está en **dos mallas** pasan las dos corrientes, en sentidos contrarios: cuenta la **diferencia**.
+3. Resuelve el sistema.
+4. Calcula la corriente de cada rama.
+
+<Diagrama nombre="tema-8/mallas" />
+
+**Ejemplo.** En la malla de la izquierda, $12 = 2 I_a + 3 (I_a - I_b)$. En la de la derecha, que cruza la pila de $+$ a $-$, $0 = 3 (I_b - I_a) + 4 I_b + 2$. Ordenando:
+
+$$
+\begin{cases} 5 I_a - 3 I_b = 12 \\ -3 I_a + 7 I_b = -2 \end{cases} \qquad I_a = 3\ \text{A}, \quad I_b = 1\ \text{A}
+$$
+
+Por $R_1$ pasan $3\ \text{A}$; por $R_2$, $1\ \text{A}$ hacia la derecha; y por $R_3$, $3\ \text{A} - 1\ \text{A} = 2\ \text{A}$ hacia abajo. La pila de $2\ \text{V}$ recibe corriente por su polo $+$: se está cargando.
+
+</Explica>
+
+<Explica concepto="sistema-de-las-mallas">
+
+Con todas las corrientes en el mismo sentido, el sistema sale siempre igual, y se puede escribir de un vistazo:
+
+$$
+\begin{pmatrix} R_1 + R_3 & -R_3 \\ -R_3 & R_2 + R_3 \end{pmatrix} \begin{pmatrix} I_a \\ I_b \end{pmatrix} = \begin{pmatrix} V_1 \\ -V_2 \end{pmatrix}
+$$
+
+- En la **diagonal**, la suma de todas las resistencias de esa malla.
+- **Fuera** de ella, menos la resistencia que comparten las dos mallas. La matriz es simétrica.
+- A la derecha, las pilas de cada malla: con $+$ las que empujan en el sentido de la corriente de malla, y con $-$ las que van en contra.
+
+El sistema se resuelve como en [Álgebra](https://computer-science-practice.github.io/algebra/): por reducción, por Gauss o con la regla de Cramer.
+
+</Explica>
+
+Si una fuente de corriente está en **una sola** malla, mejor todavía: ya da el valor de esa corriente de malla, y sobra una ecuación.
+
+## Método de nudos
+
+<Explica concepto="nudo-de-referencia">
+
+Los potenciales se miden respecto a un cero, y se puede elegir dónde ponerlo. El nudo elegido es la **referencia** o **tierra**, y se marca con un símbolo de tres rayas. Lo cómodo es el nudo donde se juntan más cables, normalmente el de abajo.
+
+El **potencial de un nudo** es su tensión respecto a la tierra. La corriente de una resistencia sale de los potenciales de sus extremos:
+
+$$
+I_{A \to B} = \frac{V_A - V_B}{R}
+$$
+
+</Explica>
+
+<Explica concepto="metodo-de-nudos">
+
+La idea: tomar como incógnitas los **potenciales de los nudos**, y escribir la ley de nudos en cada uno.
+
+1. Elige la tierra.
+2. Pon nombre al potencial de los demás. Los que están unidos a tierra por una pila ya se conocen.
+3. En cada nudo desconocido, iguala a cero la suma de las corrientes que **salen**, cada una como $\dfrac{V_{\text{nudo}} - V_{\text{otro}}}{R}$.
+4. Resuelve, y calcula las corrientes.
+
+<Diagrama nombre="tema-8/nudos" />
+
+**Ejemplo.** El mismo circuito de antes tiene un solo nudo desconocido, A. Los otros extremos de $R_1$ y $R_2$ están a $12\ \text{V}$ y $2\ \text{V}$:
+
+$$
+\frac{V_A - 12}{2} + \frac{V_A}{3} + \frac{V_A - 2}{4} = 0
+$$
+
+Multiplicando por 12, $13 V_A = 78$ y $V_A = 6\ \text{V}$. Por $R_1$ pasan $\dfrac{12\ \text{V} - 6\ \text{V}}{2\ \Omega } = 3\ \text{A}$; por $R_3$, $\dfrac{6\ \text{V}}{3\ \Omega } = 2\ \text{A}$; y por $R_2$, $\dfrac{6\ \text{V} - 2\ \text{V}}{4\ \Omega } = 1\ \text{A}$. Lo mismo que por mallas, con una ecuación en vez de dos.
+
+</Explica>
+
+Una **fuente de corriente** aquí es lo más fácil: su valor entra en la suma tal cual, con $-$ si llega al nudo y con $+$ si sale.
+
+## Cuál elegir
+
+<Explica concepto="mallas-o-nudos">
+
+Los dos llegan a lo mismo. Elige el que dé **menos ecuaciones**:
+
+- **Mallas:** tantas como mallas, menos las que ya fija una fuente de corriente.
+- **Nudos:** tantas como nudos menos uno, sin contar los que ya fija una pila.
+
+Con muchas ramas entre los mismos dos nudos ganan los nudos; con pocas mallas y piezas en serie, las mallas. Y si el circuito se puede [[reducir-un-circuito|reducir]], no hace falta ninguno de los dos.
+
+</Explica>
+
+<Explica concepto="comprobar-con-potencias">
+
+Una solución se comprueba con lo que **no** se ha usado para sacarla. Lo más seguro son las potencias: la suma de las que dan las fuentes es la suma de las que gastan las resistencias. Una fuente a la que le entra corriente por el $+$ no da: recibe.
+
+**Ejemplo.** La pila de $12\ \text{V}$ da $12\ \text{V} \cdot 3\ \text{A} = 36\ \text{W}$. La de $2\ \text{V}$ recibe $2\ \text{V} \cdot 1\ \text{A} = 2\ \text{W}$. Las resistencias gastan $(3\ \text{A})^2 \cdot 2\ \Omega  = 18\ \text{W}$, $(2\ \text{A})^2 \cdot 3\ \Omega  = 12\ \text{W}$ y $(1\ \text{A})^2 \cdot 4\ \Omega  = 4\ \text{W}$. Y $18\ \text{W} + 12\ \text{W} + 4\ \text{W} + 2\ \text{W} = 36\ \text{W}$.
+
+</Explica>
+
+## El móvil: por qué baja la batería enchufado
+
+Simplificado, el móvil es este circuito: el cargador, de $5\ \text{V}$ con $0{,}5\ \Omega $; la batería, de $3{,}8\ \text{V}$ con $0{,}1\ \Omega $; y lo que gasta el móvil, una fuente de corriente $I$ que saca.
+
+<Diagrama nombre="tema-8/movil" />
+
+En el nudo A: $\dfrac{V_A - 5}{0{,}5} + \dfrac{V_A - 3{,}8}{0{,}1} + I = 0$, así que $V_A = \dfrac{48 - I}{12}$.
+
+- **En reposo**, $I = 1\ \text{A}$: $V_A = 3{,}917\ \text{V}$. El cargador da $\dfrac{5\ \text{V} - 3{,}917\ \text{V}}{0{,}5\ \Omega } = 2{,}17\ \text{A}$; el móvil usa $1\ \text{A}$ y los otros $1{,}17\ \text{A}$ entran en la batería, que se carga.
+- **Jugando**, $I = 3\ \text{A}$: $V_A = 3{,}75\ \text{V}$. El cargador da $\dfrac{5\ \text{V} - 3{,}75\ \text{V}}{0{,}5\ \Omega } = 2{,}5\ \text{A}$, y no llega: la batería pone $\dfrac{3{,}8\ \text{V} - 3{,}75\ \text{V}}{0{,}1\ \Omega } = 0{,}5\ \text{A}$. Por eso **baja aunque esté enchufado**.
+
+(Los números son inventados, y un móvil de verdad lleva un chip que reparte la corriente, pero la cuenta que hace es esta).
+
+## Para practicar
+
+- ¿Cuántas ecuaciones hacen falta por mallas y por nudos en el circuito del ejemplo?
+- Cambia la pila de $2\ \text{V}$ por una de $6\ \text{V}$. ¿Cuánta corriente pasa ahora por $R_2$?
+- ¿Con qué corriente $I$ deja la batería del móvil de cargarse, pero tampoco se gasta?
+- Dale la vuelta a una corriente de malla y vuelve a escribir las ecuaciones. ¿Qué signos cambian?

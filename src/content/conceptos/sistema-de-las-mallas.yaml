@@ -1,0 +1,11 @@
+nombre: { es: "Sistema de las mallas", en: "System of the meshes" }
+tipo: metodo
+definicion:
+  es: "Matriz con la suma de resistencias de cada malla en la diagonal y, fuera, menos las compartidas."
+  en: "A matrix with the sum of the resistances of each mesh on the diagonal and, off it, minus the shared ones."
+formula: "$\\begin{pmatrix} R_1 + R_3 & -R_3 \\\\ -R_3 & R_2 + R_3 \\end{pmatrix}$"
+alias: { es: ["matriz de resistencias", "regla de Cramer"], en: ["resistance matrix", "Cramer's rule"] }
+relacionados: [metodo-de-mallas]
+errores:
+  - es: "Escribirlo de un vistazo con las corrientes de malla en sentidos distintos: cambia el signo de fuera."
+    en: "Writing it at a glance with mesh currents in different directions: the off-diagonal sign changes."

@@ -1,0 +1,10 @@
+nombre: { es: "Comprobar con las potencias", en: "Checking with powers" }
+tipo: regla
+definicion:
+  es: "Lo que dan unas fuentes es lo que gastan las resistencias más lo que reciben las otras fuentes."
+  en: "What some sources give is what the resistors use plus what the other sources take."
+alias: { es: ["balance de potencias"], en: ["power balance"] }
+relacionados: [potencia-electrica, efecto-joule]
+errores:
+  - es: "Contar como potencia dada la de una pila que se está cargando."
+    en: "Counting the power of a battery being charged as power given."

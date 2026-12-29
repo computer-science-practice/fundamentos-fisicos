@@ -1,0 +1,30 @@
+tipo: electrico
+piezas:
+- tipo: fuente-corriente
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: I_s
+  valor: 2 mA
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: R
+  valor: 1,5 kΩ
+  tension: V
+cables:
+- - - 0
+    - 0
+  - - 2
+    - 0
+- - - 0
+    - 2
+  - - 2
+    - 2

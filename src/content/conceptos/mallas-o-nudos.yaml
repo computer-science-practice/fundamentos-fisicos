@@ -1,0 +1,7 @@
+nombre: { es: "¿Mallas o nudos?", en: "Meshes or nodes?" }
+tipo: regla
+definicion:
+  es: "Se elige el método que da menos ecuaciones. Una fuente de corriente en una sola malla ahorra una de mallas; una pila unida a tierra, una de nudos."
+  en: "Choose the method giving fewer equations. A current source in a single mesh saves a mesh one; a battery joined to ground, a node one."
+alias: { es: ["número de ecuaciones"], en: ["number of equations"] }
+relacionados: [metodo-de-mallas, metodo-de-nudos]

@@ -1,0 +1,10 @@
+nombre: { es: "Método de mallas", en: "Mesh method" }
+tipo: metodo
+definicion:
+  es: "Se pone una corriente en cada malla y se escribe la ley de mallas en cada una. En una resistencia compartida cuenta la diferencia."
+  en: "A current is set in each mesh and the voltage law is written for each. In a shared resistor the difference counts."
+alias: { es: ["corriente de malla", "análisis de mallas"], en: ["mesh current", "mesh analysis"] }
+relacionados: [sistema-de-las-mallas, metodo-de-nudos, ley-de-mallas, mallas-o-nudos]
+errores:
+  - es: "Olvidar la corriente de la malla vecina en la resistencia compartida."
+    en: "Forgetting the current of the neighbouring mesh in the shared resistor."

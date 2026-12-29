@@ -1,0 +1,8 @@
+nombre: { es: "Método de nudos", en: "Node method" }
+tipo: metodo
+definicion:
+  es: "Las incógnitas son los potenciales de los nudos. En cada uno, la suma de las corrientes que salen es cero."
+  en: "The unknowns are the potentials of the nodes. At each one, the sum of the currents leaving it is zero."
+formula: "$\\sum \\dfrac{V_{\\text{nudo}} - V_{\\text{otro}}}{R} = 0$ || $\\sum \\dfrac{V_{\\text{node}} - V_{\\text{other}}}{R} = 0$"
+alias: { es: ["análisis de nudos", "potenciales"], en: ["node analysis", "potentials"] }
+relacionados: [nudo-de-referencia, metodo-de-mallas, ley-de-nudos, mallas-o-nudos]

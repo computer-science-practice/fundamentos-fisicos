@@ -1,0 +1,8 @@
+nombre: { es: "Nudo de referencia (tierra)", en: "Reference node (ground)" }
+tipo: definicion
+definicion:
+  es: "Nudo al que se le da el potencial cero. Los demás se miden respecto a él."
+  en: "The node given zero potential. The others are measured from it."
+formula: "$I_{A \\to B} = \\dfrac{V_A - V_B}{R}$"
+alias: { es: ["tierra", "masa", "potencial de un nudo"], en: ["ground", "earth", "node potential"] }
+relacionados: [metodo-de-nudos, diferencia-de-potencial]

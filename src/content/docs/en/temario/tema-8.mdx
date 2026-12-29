@@ -1,0 +1,147 @@
+---
+title: 'Topic 8. Meshes and nodes'
+description: 'Current sources, mesh currents, the mesh method, the reference node, the node method, how to choose between them and how to check the solution.'
+sidebar:
+  label: '8. Meshes and nodes'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+You are playing with the phone plugged in and, even so, the battery goes down. Where does the current come from, the charger or the battery? There are two sources in the same circuit, and combining resistors is no longer enough.
+
+Kirchhoff's laws always work, but they give many equations. The two methods in this topic organise them so as to write as few as possible.
+
+## Before starting
+
+<Explica concepto="fuente-de-corriente">
+
+So far batteries fix the **voltage**. A **current source** fixes the **current**: it always gives the same one, and the voltage is whatever it takes.
+
+<Diagrama nombre="tema-8/fuente" />
+
+The arrow says which way it pushes. **Example.** Here, $V = 2\ \text{mA} \cdot 1500\ \Omega  = 3\ \text{V}$; with twice the resistance it would be $6\ \text{V}$.
+
+It is not a battery you can buy in a shop, but it is a good model: a battery charger or a well-fed LED work at a fixed current, and a device that always takes the same is a current source that **draws** instead of feeding.
+
+</Explica>
+
+## The mesh method
+
+<Explica concepto="metodo-de-mallas">
+
+The idea: imagine a current going round each mesh, and write a single equation per mesh. The current law is satisfied by itself.
+
+1. Draw a **mesh current** in each one, all in the same direction (here, clockwise).
+2. Go round each mesh with the voltage law. A resistor that is in **two meshes** carries both currents, in opposite directions: the **difference** counts.
+3. Solve the system.
+4. Work out the current of each branch.
+
+<Diagrama nombre="tema-8/mallas" />
+
+**Example.** In the left mesh, $12 = 2 I_a + 3 (I_a - I_b)$. In the right one, which crosses the battery from $+$ to $-$, $0 = 3 (I_b - I_a) + 4 I_b + 2$. Tidying up:
+
+$$
+\begin{cases} 5 I_a - 3 I_b = 12 \\ -3 I_a + 7 I_b = -2 \end{cases} \qquad I_a = 3\ \text{A}, \quad I_b = 1\ \text{A}
+$$
+
+$3 A$ go through $R_1$; through $R_2$, $1 A$ to the right; and through $R_3$, $3 A - 1 A = 2 A$ downwards. The $2 V$ battery takes in current through its $+$ terminal: it is being charged.
+
+</Explica>
+
+<Explica concepto="sistema-de-las-mallas">
+
+With all the currents in the same direction, the system always looks the same, and it can be written at a glance:
+
+$$
+\begin{pmatrix} R_1 + R_3 & -R_3 \\ -R_3 & R_2 + R_3 \end{pmatrix} \begin{pmatrix} I_a \\ I_b \end{pmatrix} = \begin{pmatrix} V_1 \\ -V_2 \end{pmatrix}
+$$
+
+- On the **diagonal**, the sum of all the resistances in that mesh.
+- **Off** it, minus the resistance the two meshes share. The matrix is symmetric.
+- On the right, the batteries of each mesh: with $+$ those pushing in the direction of the mesh current, and with $-$ those going against it.
+
+The system is solved as in [Algebra](https://computer-science-practice.github.io/algebra/en/): by elimination, by Gauss or with Cramer's rule.
+
+</Explica>
+
+If a current source is in **only one** mesh, even better: it already gives the value of that mesh current, and one equation is not needed.
+
+## The node method
+
+<Explica concepto="nudo-de-referencia">
+
+Potentials are measured from a zero, and you can choose where to put it. The chosen node is the **reference** or **ground**, marked with a symbol of three lines. The convenient one is the node where most wires meet, usually the bottom one.
+
+The **potential of a node** is its voltage with respect to ground. The current of a resistor comes from the potentials at its ends:
+
+$$
+I_{A \to B} = \frac{V_A - V_B}{R}
+$$
+
+</Explica>
+
+<Explica concepto="metodo-de-nudos">
+
+The idea: take the **potentials of the nodes** as unknowns, and write the current law at each one.
+
+1. Choose the ground.
+2. Name the potential of the others. Those joined to ground by a battery are already known.
+3. At each unknown node, set to zero the sum of the currents **leaving** it, each one as $\dfrac{V_{\text{node}} - V_{\text{other}}}{R}$.
+4. Solve, and work out the currents.
+
+<Diagrama nombre="tema-8/nudos" />
+
+**Example.** The same circuit as before has a single unknown node, A. The other ends of $R_1$ and $R_2$ are at $12 V$ and $2 V$:
+
+$$
+\frac{V_A - 12}{2} + \frac{V_A}{3} + \frac{V_A - 2}{4} = 0
+$$
+
+Multiplying by 12, $13 V_A = 78$ and $V_A = 6\ \text{V}$. $\dfrac{12\ \text{V} - 6\ \text{V}}{2\ \Omega } = 3\ \text{A}$ go through $R_1$; through $R_3$, $\dfrac{6\ \text{V}}{3\ \Omega } = 2\ \text{A}$; and through $R_2$, $\dfrac{6\ \text{V} - 2\ \text{V}}{4\ \Omega } = 1\ \text{A}$. The same as with meshes, with one equation instead of two.
+
+</Explica>
+
+A **current source** is the easiest thing here: its value goes into the sum as it is, with $-$ if it reaches the node and with $+$ if it leaves.
+
+## Which one to choose
+
+<Explica concepto="mallas-o-nudos">
+
+Both lead to the same. Choose the one giving **fewer equations**:
+
+- **Meshes:** as many as meshes, minus those already fixed by a current source.
+- **Nodes:** as many as nodes minus one, not counting those already fixed by a battery.
+
+With many branches between the same two nodes, nodes win; with few meshes and parts in series, meshes. And if the circuit can be [[reducir-un-circuito|reduced]], neither of the two is needed.
+
+</Explica>
+
+<Explica concepto="comprobar-con-potencias">
+
+A solution is checked with what has **not** been used to get it. Powers are the safest: the sum of what the sources give is the sum of what the resistors use. A source with current entering through its $+$ does not give: it takes.
+
+**Example.** The $12\ \text{V}$ battery gives $12\ \text{V} \cdot 3\ \text{A} = 36\ \text{W}$. The $2\ \text{V}$ one takes $2\ \text{V} \cdot 1\ \text{A} = 2\ \text{W}$. The resistors use $(3\ \text{A})^2 \cdot 2\ \Omega  = 18\ \text{W}$, $(2\ \text{A})^2 \cdot 3\ \Omega  = 12\ \text{W}$ and $(1\ \text{A})^2 \cdot 4\ \Omega  = 4\ \text{W}$. And $18\ \text{W} + 12\ \text{W} + 4\ \text{W} + 2\ \text{W} = 36\ \text{W}$.
+
+</Explica>
+
+## The phone: why the battery goes down while plugged in
+
+Simplified, the phone is this circuit: the charger, $5\ \text{V}$ with $0{,}5\ \Omega $; the battery, $3{,}8\ \text{V}$ with $0{,}1\ \Omega $; and what the phone uses, a current source $I$ that draws.
+
+<Diagrama nombre="tema-8/movil" />
+
+At node A: $\dfrac{V_A - 5}{0{,}5} + \dfrac{V_A - 3{,}8}{0{,}1} + I = 0$, so $V_A = \dfrac{48 - I}{12}$.
+
+- **Idle**, $I = 1\ \text{A}$: $V_A = 3{,}917\ \text{V}$. The charger gives $\dfrac{5\ \text{V} - 3{,}917\ \text{V}}{0{,}5\ \Omega } = 2{,}17\ \text{A}$; the phone uses $1\ \text{A}$ and the other $1{,}17\ \text{A}$ go into the battery, which charges.
+- **Playing**, $I = 3\ \text{A}$: $V_A = 3{,}75\ \text{V}$. The charger gives $\dfrac{5\ \text{V} - 3{,}75\ \text{V}}{0{,}5\ \Omega } = 2{,}5\ \text{A}$, and it is not enough: the battery supplies $\dfrac{3{,}8\ \text{V} - 3{,}75\ \text{V}}{0{,}1\ \Omega } = 0{,}5\ \text{A}$. That is why it **goes down even when plugged in**.
+
+(The numbers are made up, and a real phone has a chip that shares out the current, but this is the sum it does.)
+
+## Practice
+
+- How many equations are needed by meshes and by nodes in the example circuit?
+- Replace the $2\ \text{V}$ battery with a $6\ \text{V}$ one. How much current now goes through $R_2$?
+- At what current $I$ does the phone battery stop charging, but not run down either?
+- Reverse one mesh current and write the equations again. Which signs change?

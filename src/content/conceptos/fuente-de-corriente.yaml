@@ -1,0 +1,10 @@
+nombre: { es: "Fuente de corriente", en: "Current source" }
+tipo: definicion
+definicion:
+  es: "Fuente que da siempre la misma corriente, con la tensión que haga falta."
+  en: "A source that always gives the same current, at whatever voltage it takes."
+alias: { es: ["generador de corriente", "fuente ideal"], en: ["current generator", "ideal source"] }
+relacionados: [metodo-de-nudos, resistencia-interna]
+errores:
+  - es: "Creer que su tensión es cero: depende de lo que tenga conectado."
+    en: "Believing that its voltage is zero: it depends on what is connected to it."
