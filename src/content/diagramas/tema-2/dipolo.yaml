@@ -1,0 +1,19 @@
+tipo: campo
+descripcion: Las líneas de campo de un dipolo salen de la carga positiva y se curvan hasta la negativa|The
+  field lines of a dipole leave the positive charge and bend round to the negative one
+x:
+- -4
+- 4
+y:
+- -2.7
+- 2.7
+cargas:
+- en:
+  - -1.2
+  - 0
+  q: 1
+- en:
+  - 1.2
+  - 0
+  q: -1
+lineas: 14

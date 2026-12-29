@@ -1,0 +1,11 @@
+nombre: { es: "Principio de superposición", en: "Superposition principle" }
+tipo: teorema
+definicion:
+  es: "Con varias cargas, la fuerza (o el campo) total es la suma, como vectores, de lo que haría cada una sola."
+  en: "With several charges, the total force (or field) is the sum, as vectors, of what each one would do alone."
+formula: "$\\vec F = \\vec F_1 + \\vec F_2 + \\dots \\qquad \\vec E = \\vec E_1 + \\vec E_2 + \\dots$"
+alias: { es: ["suma de fuerzas", "suma de campos", "varias cargas"], en: ["adding forces", "adding fields", "several charges"] }
+relacionados: [ley-de-coulomb, campo-electrico, suma-de-vectores]
+errores:
+  - es: "Sumar los módulos sin mirar hacia dónde apunta cada uno."
+    en: "Adding the magnitudes without checking which way each one points."

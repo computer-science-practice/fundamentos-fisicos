@@ -1,0 +1,7 @@
+nombre: { es: "Campo uniforme", en: "Uniform field" }
+tipo: definicion
+definicion:
+  es: "El que tiene el mismo valor y la misma dirección en todos los puntos, como entre dos placas grandes con cargas opuestas."
+  en: "One with the same value and direction at every point, as between two large plates with opposite charges."
+alias: { es: ["placas paralelas", "campo entre dos placas", "campo constante"], en: ["parallel plates", "field between two plates", "constant field"] }
+relacionados: [campo-electrico, lineas-de-campo, carga-en-un-campo-uniforme]

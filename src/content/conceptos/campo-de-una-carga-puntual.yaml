@@ -1,0 +1,11 @@
+nombre: { es: "Campo de una carga puntual", en: "Field of a point charge" }
+tipo: teorema
+definicion:
+  es: "El que crea una carga a una distancia $r$. Apunta hacia fuera si es positiva y hacia ella si es negativa."
+  en: "The one created by a charge at a distance $r$. It points outwards if it is positive and towards it if it is negative."
+formula: "$E = K\\,\\dfrac{|Q|}{r^2}$"
+alias: { es: ["campo creado por una carga", "carga puntual"], en: ["field created by a charge", "point charge"] }
+relacionados: [campo-electrico, ley-de-coulomb, principio-de-superposicion]
+errores:
+  - es: "Dividir entre la carga que nota el campo: el campo solo depende de la que lo crea."
+    en: "Dividing by the charge that feels the field: the field only depends on the one creating it."

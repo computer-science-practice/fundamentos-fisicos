@@ -1,0 +1,234 @@
+---
+title: 'Topic 2. Charge, force and electric field'
+description: 'Electric charge, conductors and insulators, Coulomb''s law, the superposition principle, electric field, field lines, dipoles, uniform fields and spread-out charge.'
+sidebar:
+  label: '2. Charge, force and electric field'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+You peel off the plastic protecting the screen of a new phone and it sticks to your fingers: you let go and it comes back. What force is that, and why does it beat the weight of the plastic? It is the force between electric charges, the same one that moves electrons in every circuit in the phone.
+
+## Charge
+
+<Explica concepto="carga-electrica">
+
+**Electric charge** is a property of matter, like mass, but it comes in two kinds: **positive** and **negative**. Charges of the **same sign repel** and those of **opposite sign attract**. It is measured in coulombs (C).
+
+In an atom, the protons in the nucleus are positive and the electrons around it, negative. There are as many of one as of the other, so the whole atom is **neutral**.
+
+</Explica>
+
+<Explica concepto="carga-elemental">
+
+The smallest charge found on its own is that of the proton, the **elementary charge**:
+
+$$
+e = 1{,}6 \cdot 10^{-19}\ \text{C}
+$$
+
+The electron's is $-e$. Every charge is a whole number of times $e$: $q = n\,e$. A coulomb is a huge amount of charge: $\frac{1 C}{1,6·10⁻¹⁹ C} = 6,25·10¹⁸$ electrons.
+
+</Explica>
+
+<Explica concepto="conservacion-de-la-carga">
+
+Charge is **neither created nor destroyed**: it only moves from one body to another. When you rub a piece of plastic, some electrons change place. Whoever gains them becomes negative and whoever loses them, positive, by **the same amount**.
+
+Electrons move, not protons, which are fixed in the nuclei. A positive body is one that is missing electrons.
+
+</Explica>
+
+<Explica concepto="conductor-y-aislante">
+
+- In a **conductor**, such as metals, there are electrons that are not tied to any atom and move throughout the material.
+- In an **insulator**, such as plastic or glass, all of them are tied: charge placed somewhere stays there.
+
+That is why rubbing charges plastics and not a wire you hold in your hand: from the metal, the charge leaves through your body.
+
+In between are **semiconductors**, such as silicon, which chips are made of. They have their own block, from topic 22.
+
+</Explica>
+
+## The force between two charges
+
+<Explica concepto="ley-de-coulomb">
+
+**Coulomb's law** gives the force between two point charges (much smaller than the distance $r$ between them):
+
+$$
+F = K\,\frac{|q_1|\,|q_2|}{r^2} \qquad K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2
+$$
+
+It lies on the line joining them, outwards if they repel and inwards if they attract. Both charges feel **the same force**, in opposite ways, even if one is much larger than the other.
+
+<Diagrama nombre="tema-2/coulomb" />
+
+The constant is also written $K = \dfrac{1}{4 \pi ε_0}$, with $ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$, the **permittivity of free space**. In air it is practically the same.
+
+**Example.** Between $2\ \mu \text{C}$ and $-3\ \mu \text{C}$ at $30\ \text{cm}$:
+
+$$
+F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{2 \cdot 10^{-6}\ \text{C} \cdot 3 \cdot 10^{-6}\ \text{C}}{(0{,}3\ \text{m})^2} = 0{,}6\ \text{N}
+$$
+
+They attract. The signs are used to find the way it points, not inside the formula.
+
+**Distance is squared:** at twice the distance, the force is a quarter; at a third, nine times larger.
+
+</Explica>
+
+<Explica concepto="principio-de-superposicion">
+
+If there are several charges, each one acts as if the others were not there. The total force is the **sum of the vectors**: this is the **superposition principle**.
+
+**Example on a line.** A charge $q$ feels $3 N$ to the right from one charge and $5 N$ to the left from another. In total, $2 N$ to the left. If they are not on the same line, they are added by components, as in topic 1.
+
+</Explica>
+
+## The electric field
+
+<Explica concepto="campo-electrico">
+
+How does a charge know that there is another one far away? We say that a charge creates an **electric field** $\vec E$ around it, and that the field pushes any charge placed in it. The field at a point is the force each coulomb would feel there:
+
+$$
+\vec E = \frac{\vec F}{q} \qquad \vec F = q\,\vec E
+$$
+
+It is measured in `N/C`. It exists even if there is no charge to feel it.
+
+- A **positive** charge is pushed **along** the field.
+- A **negative** one, **against** it.
+
+</Explica>
+
+<Explica concepto="campo-de-una-carga-puntual">
+
+Dividing Coulomb's force by the charge that feels it gives the field created by a charge $Q$ at a distance $r$:
+
+$$
+E = K\,\frac{|Q|}{r^2}
+$$
+
+It points **outwards if $Q$ is positive** and **towards it if it is negative**. With several charges, the fields are added as vectors.
+
+**Example.** The charge $q_1 = 10 nC$ is $30 cm$ to the left of $P$, and $q_2 = −7,5 nC$, $30 cm$ above it. What is the field at $P$?
+
+<Diagrama nombre="tema-2/dos-cargas" />
+
+- $E_1 = 9·10^9 · \dfrac{10⁻⁸}{0,3^2} = 1000$ `N/C`, to the right: away from $q_1$.
+- $E_2 = 9·10^9 · \dfrac{7,5·10⁻⁹}{0,3^2} = 750$ `N/C`, upwards: towards $q_2$.
+
+They are perpendicular, so $E = \sqrt{1000^2 + 750^2} = 1250$ `N/C`, at an angle of $\operatorname{arctg}(0,75) \approx 36,9°$.
+
+</Explica>
+
+<Explica concepto="lineas-de-campo">
+
+**Field lines** are curves that follow the direction of the field at each point.
+
+- They leave positive charges and arrive at negative ones (or go off to infinity).
+- Where they are **closer together**, the field is **stronger**.
+- They **never cross**: at a point, the field has only one direction.
+
+<Diagrama nombre="tema-2/lineas" />
+
+</Explica>
+
+<Explica concepto="dipolo-electrico">
+
+Two equal charges of opposite sign, very close together, form an **electric dipole**. The lines leave the positive one and bend round to the negative one.
+
+<Diagrama nombre="tema-2/dipolo" />
+
+Many neutral objects become dipoles when a charge comes near: the charge attracts the opposite ones, which come a little closer, and repels the equal ones, which move away. This is called **polarisation**. As the attracted ones end up closer, attraction wins: that is why a charged piece of plastic attracts **neutral** bits of paper.
+
+</Explica>
+
+## Uniform field
+
+<Explica concepto="campo-uniforme">
+
+Between two large plates with opposite charges, the field is the same at every point (except near the edges): a **uniform field**, with parallel, evenly spaced lines. It goes from the positive plate to the negative one.
+
+<Diagrama nombre="tema-2/placas" />
+
+</Explica>
+
+<Explica concepto="carga-en-un-campo-uniforme">
+
+In a uniform field the force on a charge does not change. A force $F$ on a mass $m$ produces an acceleration $a = F/m$ (Newton's second law), so
+
+$$
+a = \frac{|q|\,E}{m}
+$$
+
+If it starts at rest, after a time $t$ it has a velocity $v = a\,t$ and has travelled $d = \frac{1}{2} a\,t^2$. Solving the first for $t$ and putting it into the second gives $v = \sqrt{2\,a\,d}$.
+
+**Example.** An electron ($m = 9{,}11 \cdot 10^{-31}\ \text{kg}$) starts at rest in a field of $1000$ `N/C`.
+
+- $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1000\ \text{N}/\text{C} = 1{,}6 \cdot 10^{-16}\ \text{N}$
+- $a = \dfrac{1{,}6 \cdot 10^{-16}\ \text{N}}{9{,}11 \cdot 10^{-31}\ \text{kg}} \approx 1{,}76 \cdot 10^{14}\ \text{m}/\text{s}^2$
+- After $1\ \text{cm}$: $v = \sqrt{2 \cdot 1{,}76 \cdot 10^{14}\ \text{m}/\text{s}^2 \cdot 0{,}01\ \text{m}} \approx 1{,}88 \cdot 10^6\ \text{m}/\text{s}$
+
+The force is tiny, but the electron is so light that in one centimetre it reaches almost two million metres per second. Its weight, $9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2 \approx 8{,}93 \cdot 10^{-30}\ \text{N}$, can be ignored.
+
+</Explica>
+
+## Spread-out charge
+
+<Explica concepto="densidad-de-carga">
+
+When charge is spread out we use the **charge density**: how much there is in each metre, square metre or cubic metre.
+
+| Spread | Density | Unit |
+|---|---|---|
+| Along a line | $λ = Q/L$ | `C/m` |
+| Over a surface | $σ = Q/S$ | `C/m²` |
+| Through a volume | $ρ = Q/V$ | `C/m³` |
+
+(If the charge is spread evenly.)
+
+</Explica>
+
+<Explica concepto="campo-de-una-carga-repartida">
+
+To find the field, the charge is cut into pieces $dq$, so small that each is a point charge, and their fields are added. Adding infinitely many pieces is an **integral**.
+
+**Example.** A rod of length $L$ with a positive charge $Q$ spread evenly. What field does it create at a point on its own line, at a distance $d$ from its end?
+
+<Diagrama nombre="tema-2/varilla" />
+
+A piece of length $dx$ at a distance $x$ from $P$ has a charge $dq = λ\,dx$. The distances go from $d$ to $d + L$, and all the fields point the same way:
+
+$$
+E = \int_d^{d+L} \frac{K λ}{x^2}\,dx = K λ \left( \frac{1}{d} - \frac{1}{d+L} \right) = \frac{K\,Q}{d\,(d+L)}
+$$
+
+With $Q = 2 nC$ and $L = d = 10 cm$: $E = \dfrac{9·10^9 · 2·10⁻⁹}{0,1 · 0,2} = 900$ `N/C`. Very far away ($d$ much larger than $L$) we get $K Q / d^2$: the rod looks like a point charge.
+
+</Explica>
+
+The integral is easy only in a few cases. In the next topic you will see a shortcut, Gauss's law, for when there is symmetry.
+
+## The phone: why the plastic sticks
+
+When it is peeled off, the plastic and the screen are left with opposite charges, because some electrons move from one to the other. As it is an insulator, the plastic does not lose its charge. When it comes near your fingers, which are neutral, it polarises them and they attract.
+
+Does it beat its weight? A piece of plastic of $0,2 g$ weighs $2·10⁻⁴ kg · 9,8 m/s² = 1,96·10⁻³ N$. Two charges of just $30 nC$ at $5 cm$ attract with
+
+$$
+9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{(3 \cdot 10^{-8}\ \text{C})^2}{(0{,}05\ \text{m})^2} = 3{,}24 \cdot 10^{-3}\ \text{N}
+$$
+
+More than the weight. These are round numbers, and treating the plastic as a point is a simplification, but they give the idea: very little charge is enough.
+
+## Practice
+
+- How many electrons is a body with a charge of $8\ \text{nC}$ missing?
+- Two charges attract with $0{,}9\ \text{N}$. What would the force be at three times the distance?
+- Two equal positive charges are $20\ \text{cm}$ apart. What is the field exactly halfway? And if one were negative?
+- What field holds up in the air a drop of $2 \cdot 10^{-15}\ \text{kg}$ with 5 extra electrons? Which way must it point?

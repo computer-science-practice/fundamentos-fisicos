@@ -1,0 +1,10 @@
+nombre: { es: "Líneas de campo", en: "Field lines" }
+tipo: definicion
+definicion:
+  es: "Curvas que en cada punto llevan la dirección del campo. Salen de las cargas positivas, llegan a las negativas y no se cruzan. Donde se juntan, el campo es mayor."
+  en: "Curves that follow the direction of the field at each point. They leave positive charges, arrive at negative ones and do not cross. Where they are close, the field is larger."
+alias: { es: ["líneas de fuerza", "dibujo del campo"], en: ["lines of force", "drawing the field"] }
+relacionados: [campo-electrico, dipolo-electrico, campo-uniforme]
+errores:
+  - es: "Tomarlas por el camino que sigue una carga: marcan la fuerza, no la trayectoria."
+    en: "Taking them for the path a charge follows: they show the force, not the trajectory."

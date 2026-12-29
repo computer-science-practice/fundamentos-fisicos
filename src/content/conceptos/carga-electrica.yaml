@@ -1,0 +1,7 @@
+nombre: { es: "Carga eléctrica", en: "Electric charge" }
+tipo: definicion
+definicion:
+  es: "Propiedad de la materia, positiva o negativa. Las cargas iguales se repelen y las contrarias se atraen. Se mide en culombios."
+  en: "A property of matter, positive or negative. Equal charges repel and opposite ones attract. It is measured in coulombs."
+alias: { es: ["protón", "electrón", "neutro", "positiva", "negativa"], en: ["proton", "electron", "neutral", "positive", "negative"] }
+relacionados: [carga-elemental, conservacion-de-la-carga, ley-de-coulomb]

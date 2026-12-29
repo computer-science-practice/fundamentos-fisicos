@@ -1,0 +1,56 @@
+tipo: campo
+descripcion: Una carga positiva a la izquierda de P crea un campo hacia la derecha; una negativa, encima
+  de P, crea otro hacia arriba. La suma va en diagonal|A positive charge to the left of P creates a field
+  to the right; a negative one, above P, creates another upwards. The sum goes diagonally
+x:
+- -3.7
+- 2.4
+y:
+- -0.8
+- 3.7
+cargas:
+- en:
+  - -3
+  - 0
+  q: 1
+  nombre: q_1
+  lado: n
+- en:
+  - 0
+  - 3
+  q: -1
+  nombre: q_2
+  lado: o
+puntos:
+- en:
+  - 0
+  - 0
+  nombre: P
+  lado: so
+vectores:
+- en:
+  - 0
+  - 0
+  v:
+  - 1.6
+  - 0
+  nombre: E_1
+  color: b
+  lado: s
+- en:
+  - 0
+  - 0
+  v:
+  - 0
+  - 1.2
+  nombre: E_2
+  color: c
+  lado: o
+- en:
+  - 0
+  - 0
+  v:
+  - 1.6
+  - 1.2
+  nombre: E
+  lado: ne

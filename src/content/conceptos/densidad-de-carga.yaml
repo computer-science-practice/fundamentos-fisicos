@@ -1,0 +1,8 @@
+nombre: { es: "Densidad de carga", en: "Charge density" }
+tipo: definicion
+definicion:
+  es: "Cuánta carga hay por metro ($λ$), por metro cuadrado ($σ$) o por metro cúbico ($ρ$)."
+  en: "How much charge there is per metre ($λ$), per square metre ($σ$) or per cubic metre ($ρ$)."
+formula: "$λ = \\dfrac{Q}{L} \\qquad σ = \\dfrac{Q}{S} \\qquad ρ = \\dfrac{Q}{V}$"
+alias: { es: ["densidad lineal", "densidad superficial", "densidad volumétrica", "carga repartida"], en: ["linear density", "surface density", "volume density", "spread-out charge"] }
+relacionados: [carga-electrica, campo-de-una-carga-repartida]

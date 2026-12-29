@@ -1,0 +1,234 @@
+---
+title: 'Tema 2. Carga, fuerza y campo eléctrico'
+description: 'Carga eléctrica, conductores y aislantes, ley de Coulomb, principio de superposición, campo eléctrico, líneas de campo, dipolo, campo uniforme y cargas repartidas.'
+sidebar:
+  label: '2. Carga, fuerza y campo eléctrico'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Quitas el plástico que protege la pantalla de un móvil nuevo y se te pega a los dedos: lo sueltas y vuelve. ¿Qué fuerza es esa, y por qué puede con el peso del plástico? Es la fuerza entre cargas eléctricas, la misma que mueve los electrones en todos los circuitos del móvil.
+
+## La carga
+
+<Explica concepto="carga-electrica">
+
+La **carga eléctrica** es una propiedad de la materia, como la masa, pero de dos clases: **positiva** y **negativa**. Las cargas del **mismo signo se repelen** y las de **signo contrario se atraen**. Se mide en culombios (C).
+
+En un átomo, los protones del núcleo son positivos y los electrones que lo rodean, negativos. Hay tantos de unos como de otros, así que el átomo entero es **neutro**.
+
+</Explica>
+
+<Explica concepto="carga-elemental">
+
+La carga más pequeña que se encuentra suelta es la del protón, la **carga elemental**:
+
+$$
+e = 1{,}6 \cdot 10^{-19}\ \text{C}
+$$
+
+La del electrón es $-e$. Toda carga es un número entero de veces $e$: $q = n\,e$. Un culombio es muchísima carga: $\frac{1\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 6{,}25 \cdot 10^{18}$ electrones.
+
+</Explica>
+
+<Explica concepto="conservacion-de-la-carga">
+
+La carga **ni se crea ni se destruye**: solo pasa de un cuerpo a otro. Al frotar un plástico, unos electrones cambian de sitio. Quien los gana queda negativo y quien los pierde, positivo, con **la misma cantidad**.
+
+Se mueven los electrones, no los protones, que están fijos en los núcleos. Un cuerpo positivo es uno al que le faltan electrones.
+
+</Explica>
+
+<Explica concepto="conductor-y-aislante">
+
+- En un **conductor**, como los metales, hay electrones que no están atados a ningún átomo y se mueven por todo el material.
+- En un **aislante**, como el plástico o el vidrio, todos están atados: la carga que se pone en un sitio se queda ahí.
+
+Por eso se cargan frotando los plásticos y no un cable que tienes en la mano: del metal, la carga se va por tu cuerpo.
+
+Entre los dos están los **semiconductores**, como el silicio, con los que se hacen los chips. Tienen su propio bloque, desde el tema 22.
+
+</Explica>
+
+## La fuerza entre dos cargas
+
+<Explica concepto="ley-de-coulomb">
+
+La **ley de Coulomb** da la fuerza entre dos cargas puntuales (mucho más pequeñas que la distancia $r$ que las separa):
+
+$$
+F = K\,\frac{|q_1|\,|q_2|}{r^2} \qquad K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2
+$$
+
+Va en la recta que las une, hacia fuera si se repelen y hacia dentro si se atraen. Las dos cargas notan **la misma fuerza**, en sentidos opuestos, aunque una sea mucho mayor que la otra.
+
+<Diagrama nombre="tema-2/coulomb" />
+
+La constante también se escribe $K = \dfrac{1}{4 \pi ε_0}$, con $ε_0 = 8{,}85 \cdot 10^{-12}\ \text{C}^2/(\text{N}\cdot \text{m}^2)$, la **permitividad del vacío**. En el aire vale prácticamente lo mismo.
+
+**Ejemplo.** Entre $2\ \mu \text{C}$ y $-3\ \mu \text{C}$ a $30\ \text{cm}$:
+
+$$
+F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{2 \cdot 10^{-6}\ \text{C} \cdot 3 \cdot 10^{-6}\ \text{C}}{(0{,}3\ \text{m})^2} = 0{,}6\ \text{N}
+$$
+
+Se atraen. Los signos se usan para saber el sentido, no dentro de la fórmula.
+
+**La distancia va al cuadrado:** al doble de distancia, la fuerza es la cuarta parte; a un tercio, nueve veces mayor.
+
+</Explica>
+
+<Explica concepto="principio-de-superposicion">
+
+Si hay varias cargas, cada una actúa como si las demás no estuvieran. La fuerza total es la **suma de los vectores**: es el **principio de superposición**.
+
+**Ejemplo en una recta.** Una carga $q$ nota $3\ \text{N}$ hacia la derecha por una carga y $5\ \text{N}$ hacia la izquierda por otra. En total, $2\ \text{N}$ hacia la izquierda. Si no van en la misma recta, se suman por componentes, como en el tema 1.
+
+</Explica>
+
+## El campo eléctrico
+
+<Explica concepto="campo-electrico">
+
+¿Cómo se entera una carga de que hay otra lejos? Se dice que una carga crea a su alrededor un **campo eléctrico** $\vec E$, y que el campo empuja a las cargas que se pongan en él. El campo en un punto es la fuerza que notaría allí cada culombio:
+
+$$
+\vec E = \frac{\vec F}{q} \qquad \vec F = q\,\vec E
+$$
+
+Se mide en `N/C`. Existe aunque no haya ninguna carga para notarlo.
+
+- Una carga **positiva** es empujada **a favor** del campo.
+- Una **negativa**, **en contra**.
+
+</Explica>
+
+<Explica concepto="campo-de-una-carga-puntual">
+
+Dividiendo la fuerza de Coulomb entre la carga que la nota queda el campo que crea una carga $Q$ a una distancia $r$:
+
+$$
+E = K\,\frac{|Q|}{r^2}
+$$
+
+Apunta **hacia fuera si $Q$ es positiva** y **hacia ella si es negativa**. Con varias cargas, los campos se suman como vectores.
+
+**Ejemplo.** La carga $q_1 = 10\ \text{nC}$ está $30\ \text{cm}$ a la izquierda de $P$, y $q_2 = -7{,}5\ \text{nC}$, $30\ \text{cm}$ por encima. ¿Qué campo hay en $P$?
+
+<Diagrama nombre="tema-2/dos-cargas" />
+
+- $E_1 = 9 \cdot 10^9 \cdot \dfrac{10^{-8}}{0{,}3^2} = 1000$ `N/C`, hacia la derecha: se aleja de $q_1$.
+- $E_2 = 9 \cdot 10^9 \cdot \dfrac{7{,}5 \cdot 10^{-9}}{0{,}3^2} = 750$ `N/C`, hacia arriba: va hacia $q_2$.
+
+Son perpendiculares, así que $E = \sqrt{1000^2 + 750^2} = 1250$ `N/C`, con un ángulo de $\operatorname{arctg}(0{,}75) \approx 36{,}9^\circ $.
+
+</Explica>
+
+<Explica concepto="lineas-de-campo">
+
+Las **líneas de campo** son curvas que en cada punto llevan la dirección del campo.
+
+- Salen de las cargas positivas y llegan a las negativas (o se van al infinito).
+- Donde están **más juntas**, el campo es **más intenso**.
+- **Nunca se cruzan**: en un punto, el campo tiene una sola dirección.
+
+<Diagrama nombre="tema-2/lineas" />
+
+</Explica>
+
+<Explica concepto="dipolo-electrico">
+
+Dos cargas iguales y de signo contrario, muy cerca, forman un **dipolo eléctrico**. Las líneas salen de la positiva y se curvan hasta la negativa.
+
+<Diagrama nombre="tema-2/dipolo" />
+
+Muchos objetos neutros se vuelven dipolos al acercarles una carga: la carga atrae a las contrarias, que se acercan un poco, y repele a las iguales, que se alejan. Se llama **polarización**. Como las atraídas quedan más cerca, gana la atracción: por eso un plástico cargado atrae papelitos **neutros**.
+
+</Explica>
+
+## Campo uniforme
+
+<Explica concepto="campo-uniforme">
+
+Entre dos placas grandes con cargas opuestas, el campo es el mismo en todos los puntos (menos cerca de los bordes): un **campo uniforme**, con líneas paralelas y a la misma distancia. Va de la placa positiva a la negativa.
+
+<Diagrama nombre="tema-2/placas" />
+
+</Explica>
+
+<Explica concepto="carga-en-un-campo-uniforme">
+
+En un campo uniforme la fuerza sobre una carga no cambia. Una fuerza $F$ sobre una masa $m$ produce una aceleración $a = F/m$ (la segunda ley de Newton), así que
+
+$$
+a = \frac{|q|\,E}{m}
+$$
+
+Si parte parada, al cabo de un tiempo $t$ lleva una velocidad $v = a\,t$ y ha recorrido $d = \frac{1}{2} a\,t^2$. Despejando $t$ de la primera y poniéndolo en la segunda sale $v = \sqrt{2\,a\,d}$.
+
+**Ejemplo.** Un electrón ($m = 9{,}11 \cdot 10^{-31}\ \text{kg}$) parte parado en un campo de $1000$ `N/C`.
+
+- $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1000\ \text{N}/\text{C} = 1{,}6 \cdot 10^{-16}\ \text{N}$
+- $a = \dfrac{1{,}6 \cdot 10^{-16}\ \text{N}}{9{,}11 \cdot 10^{-31}\ \text{kg}} \approx 1{,}76 \cdot 10^{14}\ \text{m}/\text{s}^2$
+- Tras $1\ \text{cm}$: $v = \sqrt{2 \cdot 1{,}76 \cdot 10^{14}\ \text{m}/\text{s}^2 \cdot 0{,}01\ \text{m}} \approx 1{,}88 \cdot 10^6\ \text{m}/\text{s}$
+
+La fuerza es diminuta, pero el electrón es tan ligero que en un centímetro alcanza casi dos millones de metros por segundo. Su peso, $9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2 \approx 8{,}93 \cdot 10^{-30}\ \text{N}$, se puede olvidar.
+
+</Explica>
+
+## Cargas repartidas
+
+<Explica concepto="densidad-de-carga">
+
+Cuando la carga está repartida se usa la **densidad de carga**: cuánta hay en cada metro, metro cuadrado o metro cúbico.
+
+| Reparto | Densidad | Unidad |
+|---|---|---|
+| En una línea | $λ = Q/L$ | `C/m` |
+| En una superficie | $σ = Q/S$ | `C/m²` |
+| En un volumen | $ρ = Q/V$ | `C/m³` |
+
+(Si la carga se reparte por igual.)
+
+</Explica>
+
+<Explica concepto="campo-de-una-carga-repartida">
+
+Para hallar el campo se trocea la carga en trocitos $dq$, tan pequeños que cada uno es una carga puntual, y se suman sus campos. Sumar infinitos trocitos es una **integral**.
+
+**Ejemplo.** Una varilla de longitud $L$ con una carga $Q$ positiva repartida por igual. ¿Qué campo crea en un punto de su misma recta, a una distancia $d$ de su extremo?
+
+<Diagrama nombre="tema-2/varilla" />
+
+Un trocito de longitud $dx$ a una distancia $x$ de $P$ tiene una carga $dq = λ\,dx$. Las distancias van de $d$ a $d + L$, y todos los campos apuntan hacia el mismo lado:
+
+$$
+E = \int_d^{d+L} \frac{K λ}{x^2}\,dx = K λ \left( \frac{1}{d} - \frac{1}{d+L} \right) = \frac{K\,Q}{d\,(d+L)}
+$$
+
+Con $Q = 2\ \text{nC}$ y $L = d = 10\ \text{cm}$: $E = \dfrac{9 \cdot 10^9 \cdot 2 \cdot 10^{-9}}{0{,}1 \cdot 0{,}2} = 900$ `N/C`. Muy lejos ($d$ mucho mayor que $L$) queda $K Q / d^2$: la varilla parece una carga puntual.
+
+</Explica>
+
+La integral solo sale fácil en unos pocos casos. En el tema siguiente verás un atajo, la ley de Gauss, para cuando hay simetría.
+
+## El móvil: por qué se pega el plástico
+
+Al despegarlo, el plástico y la pantalla se quedan con cargas contrarias, porque unos electrones pasan de uno a otra. Al ser aislante, el plástico no pierde la suya. Al acercarle los dedos, que son neutros, los polariza y se atraen.
+
+¿Puede con su peso? Un plástico de $0{,}2\ \text{g}$ pesa $2 \cdot 10^{-4}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2 = 1{,}96 \cdot 10^{-3}\ \text{N}$. Dos cargas de solo $30\ \text{nC}$ a $5\ \text{cm}$ se atraen con
+
+$$
+9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \frac{(3 \cdot 10^{-8}\ \text{C})^2}{(0{,}05\ \text{m})^2} = 3{,}24 \cdot 10^{-3}\ \text{N}
+$$
+
+Más que el peso. Son números redondos, y tratar el plástico como un punto es una simplificación, pero dan la idea: con muy poca carga basta.
+
+## Para practicar
+
+- ¿Cuántos electrones le faltan a un cuerpo con una carga de $8\ \text{nC}$?
+- Dos cargas se atraen con $0{,}9\ \text{N}$. ¿Con qué fuerza se atraerían al triple de distancia?
+- Dos cargas iguales y positivas están a $20\ \text{cm}$. ¿Qué campo hay justo en medio? ¿Y si una fuera negativa?
+- ¿Qué campo sostiene en el aire una gota de $2 \cdot 10^{-15}\ \text{kg}$ a la que le sobran 5 electrones? ¿Hacia dónde tiene que apuntar?

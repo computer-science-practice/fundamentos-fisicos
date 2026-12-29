@@ -1,0 +1,8 @@
+nombre: { es: "Campo de una carga repartida", en: "Field of a spread-out charge" }
+tipo: metodo
+definicion:
+  es: "Se trocea la carga en trocitos $dq$, cada uno como una carga puntual, y se suman sus campos con una integral."
+  en: "The charge is cut into pieces $dq$, each like a point charge, and their fields are added with an integral."
+formula: "$E = \\displaystyle\\int \\dfrac{K\\,dq}{r^2}$ (si todos los campos apuntan hacia el mismo lado) || $E = \\displaystyle\\int \\dfrac{K\\,dq}{r^2}$ (if all the fields point the same way)"
+alias: { es: ["distribución continua de carga", "campo de una varilla", "integrar el campo"], en: ["continuous charge distribution", "field of a rod", "integrating the field"] }
+relacionados: [densidad-de-carga, campo-de-una-carga-puntual, { id: calculo/integral-definida, nombre: { es: "Integral definida", en: "Definite integral" } }]

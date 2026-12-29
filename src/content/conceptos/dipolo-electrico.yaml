@@ -1,0 +1,7 @@
+nombre: { es: "Dipolo eléctrico", en: "Electric dipole" }
+tipo: definicion
+definicion:
+  es: "Dos cargas iguales y de signo contrario, muy cerca. Un cuerpo neutro se convierte en uno al acercarle una carga: se polariza."
+  en: "Two equal charges of opposite sign, very close. A neutral body becomes one when a charge comes near: it is polarised."
+alias: { es: ["polarización", "dipolo"], en: ["polarisation", "dipole"] }
+relacionados: [lineas-de-campo, carga-electrica]

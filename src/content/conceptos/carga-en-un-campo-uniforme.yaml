@@ -1,0 +1,11 @@
+nombre: { es: "Carga en un campo uniforme", en: "Charge in a uniform field" }
+tipo: metodo
+definicion:
+  es: "La fuerza no cambia, así que la aceleración tampoco. Las fórmulas de $v$ y $d$ valen si parte parada."
+  en: "The force does not change, so neither does the acceleration. The formulas for $v$ and $d$ hold if it starts at rest."
+formula: "$a = \\dfrac{|q|\\,E}{m} \\qquad v = a\\,t \\qquad d = \\dfrac{1}{2} a\\,t^2 \\qquad v = \\sqrt{2\\,a\\,d}$"
+alias: { es: ["aceleración de un electrón", "segunda ley de Newton"], en: ["acceleration of an electron", "Newton's second law"] }
+relacionados: [campo-uniforme, campo-electrico]
+errores:
+  - es: "Mover el electrón a favor del campo: es negativo y va en contra."
+    en: "Moving the electron along the field: it is negative and goes against it."

@@ -1,0 +1,10 @@
+nombre: { es: "Conservación de la carga", en: "Conservation of charge" }
+tipo: teorema
+definicion:
+  es: "La carga total no cambia: solo pasa de unos cuerpos a otros. Lo que se mueve son los electrones."
+  en: "Total charge does not change: it only moves from some bodies to others. What moves are the electrons."
+alias: { es: ["cargar por frotamiento", "electricidad estática"], en: ["charging by rubbing", "static electricity"] }
+relacionados: [carga-electrica, conductor-y-aislante]
+errores:
+  - es: "Pensar que un cuerpo se vuelve positivo porque gana protones: lo que hace es perder electrones."
+    en: "Thinking that a body becomes positive because it gains protons: what it does is lose electrons."

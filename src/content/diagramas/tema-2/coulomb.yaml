@@ -1,0 +1,67 @@
+tipo: campo
+descripcion: Arriba, dos cargas positivas se empujan hacia fuera. Abajo, una positiva y una negativa tiran
+  una de la otra. En los dos casos las dos fuerzas miden lo mismo|Above, two positive charges push each
+  other outwards. Below, a positive and a negative one pull each other. In both cases the two forces have
+  the same size
+x:
+- -4.6
+- 4.6
+y:
+- -3.4
+- 1.2
+cargas:
+- en:
+  - -2
+  - 0
+  q: 1
+  nombre: q_1
+  lado: s
+- en:
+  - 2
+  - 0
+  q: 1
+  nombre: q_2
+  lado: s
+- en:
+  - -2
+  - -2.2
+  q: 1
+  nombre: q_1
+  lado: s
+- en:
+  - 2
+  - -2.2
+  q: -1
+  nombre: q_2
+  lado: s
+vectores:
+- en:
+  - -2.3
+  - 0
+  v:
+  - -1.5
+  - 0
+  nombre: F
+- en:
+  - 2.3
+  - 0
+  v:
+  - 1.5
+  - 0
+  nombre: F
+- en:
+  - -1.7
+  - -2.2
+  v:
+  - 1.3
+  - 0
+  nombre: F
+  lado: n
+- en:
+  - 1.7
+  - -2.2
+  v:
+  - -1.3
+  - 0
+  nombre: F
+  lado: n

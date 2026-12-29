@@ -1,0 +1,8 @@
+nombre: { es: "Carga elemental", en: "Elementary charge" }
+tipo: definicion
+definicion:
+  es: "La carga del protón. La del electrón es la misma con signo menos, y toda carga es un número entero de veces esta."
+  en: "The charge of the proton. The electron's is the same with a minus sign, and every charge is a whole number of times this one."
+formula: "$e = 1{,}6 \\cdot 10^{-19}\\ \\text{C} \\qquad q = n\\,e$"
+alias: { es: ["carga del electrón", "carga del protón", "número de electrones"], en: ["electron charge", "proton charge", "number of electrons"] }
+relacionados: [carga-electrica, conservacion-de-la-carga]

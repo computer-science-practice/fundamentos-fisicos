@@ -1,0 +1,10 @@
+nombre: { es: "Conductor y aislante", en: "Conductor and insulator" }
+tipo: definicion
+definicion:
+  es: "En un conductor hay electrones que se mueven por todo el material; en un aislante están atados a sus átomos."
+  en: "In a conductor there are electrons that move throughout the material; in an insulator they are tied to their atoms."
+ejemplo:
+  es: "Conductores: cobre, aluminio, agua con sales. Aislantes: plástico, vidrio, aire seco."
+  en: "Conductors: copper, aluminium, salty water. Insulators: plastic, glass, dry air."
+alias: { es: ["metal", "plástico", "electrones libres"], en: ["metal", "plastic", "free electrons"] }
+relacionados: [carga-electrica, conservacion-de-la-carga]

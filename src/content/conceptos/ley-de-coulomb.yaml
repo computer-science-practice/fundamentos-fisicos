@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Coulomb", en: "Coulomb's law" }
+tipo: teorema
+definicion:
+  es: "La fuerza entre dos cargas puntuales es proporcional a las dos cargas e inversamente proporcional al cuadrado de la distancia. Va en la recta que las une."
+  en: "The force between two point charges is proportional to both charges and inversely proportional to the square of the distance. It lies on the line joining them."
+formula: "$F = K\\,\\dfrac{|q_1|\\,|q_2|}{r^2} \\qquad K = \\dfrac{1}{4 \\pi ε_0} = 9 \\cdot 10^9\\ \\text{N}\\cdot \\text{m}^2/\\text{C}^2$"
+alias: { es: ["fuerza eléctrica", "constante de Coulomb", "permitividad del vacío"], en: ["electric force", "Coulomb constant", "permittivity of free space"] }
+relacionados: [campo-electrico, principio-de-superposicion]
+errores:
+  - es: "No elevar la distancia al cuadrado, o usar los centímetros sin pasarlos a metros."
+    en: "Not squaring the distance, or using centimetres without converting them to metres."

@@ -1,0 +1,67 @@
+tipo: campo
+descripcion: Entre una placa positiva arriba y una negativa abajo, las líneas de campo son paralelas y
+  van hacia abajo. Una carga positiva nota una fuerza hacia abajo y una negativa, hacia arriba|Between
+  a positive plate above and a negative plate below, the field lines are parallel and go down. A positive
+  charge feels a downward force and a negative one, upward
+x:
+- -4
+- 4
+y:
+- -2.2
+- 2.2
+placas:
+- de:
+  - -3
+  - 1.6
+  a:
+  - 3
+  - 1.6
+  signo: +
+- de:
+  - -3
+  - -1.6
+  a:
+  - 3
+  - -1.6
+  signo: '-'
+  fuera: -1
+uniforme:
+  angulo: -90
+  region:
+  - -2.8
+  - -1.5
+  - 2.8
+  - 1.5
+  separacion: 0.8
+  nombre: E
+  rotulo:
+  - 3.5
+  - 0
+cargas:
+- en:
+  - -1.6
+  - 0.3
+  q: 1
+- en:
+  - 1.6
+  - -0.3
+  q: -1
+vectores:
+- en:
+  - -1.6
+  - 0.05
+  v:
+  - 0
+  - -0.95
+  nombre: F
+  color: c
+  lado: o
+- en:
+  - 1.6
+  - -0.05
+  v:
+  - 0
+  - 0.95
+  nombre: F
+  color: c
+  lado: o

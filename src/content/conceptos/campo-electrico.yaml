@@ -1,0 +1,11 @@
+nombre: { es: "Campo eléctrico", en: "Electric field" }
+tipo: definicion
+definicion:
+  es: "Lo que crea una carga a su alrededor y empuja a las demás. En un punto, es la fuerza que notaría allí cada culombio. Se mide en `N/C`."
+  en: "What a charge creates around it and pushes the others. At a point, it is the force each coulomb would feel there. It is measured in `N/C`."
+formula: "$\\vec E = \\dfrac{\\vec F}{q} \\qquad \\vec F = q\\,\\vec E$"
+alias: { es: ["E", "intensidad de campo", "newton por culombio"], en: ["E", "field strength", "newton per coulomb"] }
+relacionados: [campo-de-una-carga-puntual, lineas-de-campo, campo-uniforme]
+errores:
+  - es: "Creer que la fuerza siempre va a favor del campo: sobre una carga negativa va en contra."
+    en: "Believing that the force always goes along the field: on a negative charge it goes against it."

@@ -1,0 +1,16 @@
+tipo: campo
+descripcion: Las líneas de una carga positiva salen de ella en todas las direcciones; las de una negativa
+  llegan a ella|The lines of a positive charge leave it in all directions; those of a negative one arrive
+  at it
+x:
+- -2
+- 2
+y:
+- -2
+- 2
+cargas:
+- en:
+  - 0
+  - 0
+  q: 1
+lineas: 12
