@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: A un metal con función de trabajo $W = 2{,}7\ \text{eV}$ le llegan fotones de $4\ \text{eV}$. ¿Con
+    qué energía salen, como mucho, los electrones?
+  en: Photons of $4\ \text{eV}$ reach a metal with a work function $W = 2{,}7\ \text{eV}$. With what energy,
+    at most, do electrons come out?
+respuesta: 1,3 eV
+etiqueta:
+  es: $E_c =$
+  en: $E_c =$
+pistas:
+- es: $E_c = h\,f - W$.
+  en: $E_c = h\,f - W$.
+explicacion:
+  es: $4\ \text{eV} - 2{,}7\ \text{eV} = 1{,}3\ \text{eV}$ ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: $4\ \text{eV} - 2{,}7\ \text{eV} = 1{,}3\ \text{eV}$ ([[efecto-fotoelectrico|photoelectric effect]]).

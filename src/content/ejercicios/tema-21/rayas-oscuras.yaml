@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- absorcion-y-emision
+enunciado:
+  es: Se hace pasar luz blanca por un gas frío y después por un prisma. ¿Qué se ve?
+  en: White light is sent through a cold gas and then through a prism. What is seen?
+opciones:
+- texto:
+    es: Solo unas rayas de colores sobre fondo negro
+    en: Just some coloured lines on a black background
+  porque:
+    es: Eso se ve con el gas caliente y sin luz detrás.
+    en: That is seen with hot gas and no light behind.
+- texto:
+    es: Todos los colores, igual que sin el gas
+    en: All the colours, the same as without the gas
+  porque:
+    es: El gas absorbe algunos.
+    en: The gas absorbs some.
+- texto:
+    es: Todos los colores, con unas rayas oscuras
+    en: All the colours, with some dark lines
+  correcta: true
+  porque:
+    es: Faltan los que el gas absorbe; los devuelve hacia todos lados.
+    en: Those the gas absorbs are missing; it sends them back every way.
+- texto:
+    es: Nada, porque el gas absorbe toda la luz
+    en: Nothing, because the gas absorbs all the light
+  porque:
+    es: Solo la que encaja con sus niveles.
+    en: Only what fits its levels.
+pistas:
+- es: ¿Qué fotones absorbe un átomo?
+  en: Which photons does an atom absorb?
+- es: Los vuelve a emitir, pero ¿en qué dirección?
+  en: It emits them again, but in which direction?
+explicacion:
+  es: 'Se quedan sin luz justo los colores de sus saltos: la misma huella, en negativo ([[absorcion-y-emision|absorción]]).'
+  en: 'Exactly the colours of its jumps lose their light: the same fingerprint, in negative ([[absorcion-y-emision|absorption]]).'

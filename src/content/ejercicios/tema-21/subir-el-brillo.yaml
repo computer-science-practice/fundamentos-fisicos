@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-de-fotones
+- foton
+enunciado:
+  es: Se sube el brillo de una luz verde. ¿Qué cambia?
+  en: A green light is made brighter. What changes?
+opciones:
+- texto:
+    es: Los fotones van más deprisa que antes
+    en: Photons go faster than before
+  porque:
+    es: Van a la velocidad de la luz.
+    en: They go at the speed of light.
+- texto:
+    es: Llegan más fotones, todos iguales que antes
+    en: More photons arrive, all the same as before
+  correcta: true
+  porque:
+    es: La energía de cada uno depende del color.
+    en: The energy of each depends on the colour.
+- texto:
+    es: Cada fotón lleva más energía que antes
+    en: Each photon carries more energy than before
+  porque:
+    es: Cambiaría el color.
+    en: The colour would change.
+- texto:
+    es: Los fotones son de mayor frecuencia
+    en: Photons have a higher frequency
+  porque:
+    es: Sería otro color.
+    en: It would be another colour.
+pistas:
+- es: ¿De qué depende la energía de un fotón?
+  en: What does the energy of a photon depend on?
+explicacion:
+  es: Más intensidad son más fotones por segundo ([[flujo-de-fotones|fotones por segundo]]).
+  en: More intensity means more photons per second ([[flujo-de-fotones|photons per second]]).

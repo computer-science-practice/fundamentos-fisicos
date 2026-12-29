@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- absorcion-y-emision
+- niveles-de-energia
+enunciado:
+  es: Un hidrógeno en su estado fundamental absorbe un fotón y sube a $n = 3$. Después baja en dos etapas.
+    ¿Qué longitud de onda tiene cada uno de los tres fotones?
+  en: A hydrogen atom in its ground state absorbs a photon and goes up to $n = 3$. Then it comes down
+    in two stages. What is the wavelength of each of the three photons?
+casillas:
+- nombre:
+    es: absorbido
+    en: absorbed
+  respuesta: 103 nm
+  tolerancia: 0.02
+- nombre:
+    es: primera bajada
+    en: first drop
+  respuesta: 656 nm
+  tolerancia: 0.02
+- nombre:
+    es: segunda bajada
+    en: second drop
+  respuesta: 122 nm
+  tolerancia: 0.02
+pistas:
+- es: Los niveles son $-13{,}6$, $-3{,}4$ y $-1{,}51$ electronvoltios.
+  en: The levels are $-13{,}6$, $-3{,}4$ and $-1{,}51$ electronvolts.
+- es: Baja de $3$ a $2$ y de $2$ a $1$.
+  en: It goes down from $3$ to $2$ and from $2$ to $1$.
+explicacion:
+  es: Las diferencias son $12{,}09$, $1{,}89$ y $10{,}2$ electronvoltios, y las dos últimas suman la primera.
+    Dan $\dfrac{1240}{12{,}09} = 103$, $\dfrac{1240}{1{,}89} = 656$ y $\dfrac{1240}{10{,}2} = 122$ nanómetros
+    ([[absorcion-y-emision|absorción y emisión]]).
+  en: The differences are $12{,}09$, $1{,}89$ and $10{,}2$ electronvolts, and the last two add up to the
+    first. They give $\dfrac{1240}{12{,}09} = 103$, $\dfrac{1240}{1{,}89} = 656$ and $\dfrac{1240}{10{,}2}
+    = 122$ nanometres ([[absorcion-y-emision|absorption and emission]]).

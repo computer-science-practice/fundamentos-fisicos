@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-fotoelectrico
+- foton
+enunciado:
+  es: La función de trabajo de un metal es $4{,}5\ \text{eV}$. ¿Cuál es la mayor longitud de onda que
+    le arranca electrones?
+  en: The work function of a metal is $4{,}5\ \text{eV}$. What is the longest wavelength that knocks electrons
+    out of it?
+respuesta: 276 nm
+tolerancia: 0.02
+pistas:
+- es: En el límite, el fotón lleva justo $W$.
+  en: At the limit, the photon carries exactly $W$.
+- es: $λ = \dfrac{1240}{W}$, en nanómetros.
+  en: $λ = \dfrac{1240}{W}$, in nanometres.
+explicacion:
+  es: $\dfrac{1240}{4{,}5} = 276$ nanómetros. Con luz más larga, cada fotón lleva menos y no sale ninguno
+    ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: $\dfrac{1240}{4{,}5} = 276$ nanometres. With longer light, each photon carries less and none comes
+    out ([[efecto-fotoelectrico|photoelectric effect]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- niveles-de-energia
+- foton
+enunciado:
+  es: ¿Desde qué nivel, **como mínimo**, puede arrancar el electrón del hidrógeno un fotón de $1240\ \text{nm}$?
+  en: From which level, **at least**, can a photon of $1240\ \text{nm}$ pull out the electron of hydrogen?
+respuesta: '4'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: El fotón lleva $1\ \text{eV}$.
+  en: The photon carries $1\ \text{eV}$.
+- es: Hace falta $\dfrac{13{,}6}{n^2} \leq 1$.
+  en: $\dfrac{13{,}6}{n^2} \leq 1$ is needed.
+explicacion:
+  es: $n \geq \sqrt{13{,}6} \approx 3{,}69$. Con $n = 3$ harían falta $1{,}51\ \text{eV}$; con $n = 4$
+    bastan $0{,}85\ \text{eV}$ ([[niveles-de-energia|niveles]]).
+  en: $n \geq \sqrt{13{,}6} \approx 3{,}69$. With $n = 3$ it would take $1{,}51\ \text{eV}$; with $n =
+    4$, $0{,}85\ \text{eV}$ is enough ([[niveles-de-energia|levels]]).

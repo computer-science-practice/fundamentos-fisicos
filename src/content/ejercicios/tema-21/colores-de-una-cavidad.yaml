@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- laser
+- onda-estacionaria
+- indice-de-refraccion
+enunciado:
+  es: La cavidad de un láser de chip mide $0{,}3\ \text{mm}$, con índice $n = 3{,}5$. Solo valen las frecuencias
+    cuyas medias ondas encajan. ¿Qué diferencia de frecuencia hay entre dos que valen y van seguidas?
+  en: The cavity of a chip laser is $0{,}3\ \text{mm}$ long, with index $n = 3{,}5$. Only frequencies
+    whose half waves fit are allowed. What is the frequency difference between two allowed ones in a row?
+respuesta: 143 GHz
+tolerancia: 0.02
+pistas:
+- es: $L = m\,\dfrac{λ}{2}$ y, dentro, $λ = \dfrac{c}{n\,f}$.
+  en: $L = m\,\dfrac{λ}{2}$ and, inside, $λ = \dfrac{c}{n\,f}$.
+- es: Despeja $f$ y mira qué cambia al sumar $1$ a $m$.
+  en: Solve for $f$ and see what changes on adding $1$ to $m$.
+explicacion:
+  es: $f = m\,\dfrac{c}{2\,n\,L}$, así que van de $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2 \cdot 3{,}5
+    \cdot 0{,}3\ \text{mm}} = 143\ \text{GHz}$ en $143\ \text{GHz}$ ([[laser|láser]]).
+  en: $f = m\,\dfrac{c}{2\,n\,L}$, so they go in steps of $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2 \cdot
+    3{,}5 \cdot 0{,}3\ \text{mm}} = 143\ \text{GHz}$ ([[laser|laser]]).

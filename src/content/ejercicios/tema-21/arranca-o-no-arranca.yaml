@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- laser
+enunciado:
+  es: Los espejos de un láser reflejan el $100$ % y el $80$ % de la luz, y no hay más pérdidas. ¿Por cuánto
+    tiene que multiplicar la luz el medio, **como mínimo**, en cada ida y vuelta para que el láser arranque?
+  en: The mirrors of a laser reflect $100$% and $80$% of the light, and there are no other losses. By
+    how much must the medium multiply the light, **at least**, in each round trip for the laser to start?
+respuesta: 1,25
+pistas:
+- es: En cada vuelta solo queda el $80$ %.
+  en: In each round trip only $80$% is left.
+- es: 'Lo que se gana tiene que compensar lo que se pierde: $G \cdot 0{,}8 = 1$.'
+  en: 'What is gained must make up for what is lost: $G \cdot 0{,}8 = 1$.'
+explicacion:
+  es: '$G = \dfrac{1}{0{,}8} = 1{,}25$. Un $20$ % de más no bastaría: $1{,}2 \cdot 0{,}8 = 0{,}96$ ([[laser|láser]]).'
+  en: '$G = \dfrac{1}{0{,}8} = 1{,}25$. A $20$% increase would not be enough: $1{,}2 \cdot 0{,}8 = 0{,}96$
+    ([[laser|laser]]).'

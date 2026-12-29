@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- flujo-de-fotones
+enunciado:
+  es: Un receptor de fibra necesita $1000$ fotones de $1550\ \text{nm}$ por cada bit **a uno**. A $10$
+    mil millones de bits por segundo, ¿qué potencia tiene que llegarle mientras recibe unos seguidos?
+  en: A fibre receiver needs $1000$ photons of $1550\ \text{nm}$ for each **one** bit. At $10$ billion
+    bits per second, what power must reach it while it gets ones in a row?
+respuesta: 1,28 µW
+tolerancia: 0.02
+pistas:
+- es: Un fotón de $1550\ \text{nm}$ lleva $0{,}8\ \text{eV}$.
+  en: A photon of $1550\ \text{nm}$ carries $0{,}8\ \text{eV}$.
+- es: Multiplica por los fotones que llegan en un segundo.
+  en: Multiply by the photons arriving in one second.
+explicacion:
+  es: Cada bit lleva $1000 \cdot 0{,}8 \cdot 1{,}6 \cdot 10^{-19} = 1{,}28 \cdot 10^{-16}$ julios, y $1{,}28
+    \cdot 10^{-16}\ \text{J} \cdot 10^{10}\ \text{Hz} = 1{,}28\ \mu \text{W}$ ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: Each bit carries $1000 \cdot 0{,}8 \cdot 1{,}6 \cdot 10^{-19} = 1{,}28 \cdot 10^{-16}$ joules, and
+    $1{,}28 \cdot 10^{-16}\ \text{J} \cdot 10^{10}\ \text{Hz} = 1{,}28\ \mu \text{W}$ ([[flujo-de-fotones|photons
+    per second]]).

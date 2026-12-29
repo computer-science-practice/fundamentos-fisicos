@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- onda-de-materia
+- foton
+enunciado:
+  es: Se quieren ver átomos, y hace falta una onda de $0{,}1\ \text{nm}$. ¿Qué energía necesita un fotón
+    con esa onda? ¿Y un electrón?
+  en: Atoms are to be seen, and a wave of $0{,}1\ \text{nm}$ is needed. What energy does a photon with
+    that wave need? And an electron?
+casillas:
+- nombre:
+    es: fotón
+    en: photon
+  respuesta: 12,4 keV
+  tolerancia: 0.02
+- nombre:
+    es: electrón
+    en: electron
+  respuesta: 151 eV
+  tolerancia: 0.02
+pistas:
+- es: Para el fotón, $\dfrac{1240}{λ}$.
+  en: For the photon, $\dfrac{1240}{λ}$.
+- es: Para el electrón, halla $v$ con $λ = \dfrac{h}{m\,v}$ y después $\frac{1}{2}\,m\,v^2$.
+  en: For the electron, find $v$ from $λ = \dfrac{h}{m\,v}$ and then $\frac{1}{2}\,m\,v^2$.
+explicacion:
+  es: 'El fotón: $\dfrac{1240}{0{,}1} = 12400$ electronvoltios, un rayo X. El electrón: $v = \dfrac{6{,}63
+    \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^{-10}\ \text{m}}
+    = 7{,}28 \cdot 10^6\ \text{m}/\text{s}$ y $\frac{1}{2}\,m\,v^2 = 2{,}41 \cdot 10^{-17}\ \text{J}$,
+    unos $151\ \text{eV}$: ochenta veces menos ([[onda-de-materia|onda de materia]]).'
+  en: 'The photon: $\dfrac{1240}{0{,}1} = 12400$ electronvolts, an X-ray. The electron: $v = \dfrac{6{,}63
+    \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^{-10}\ \text{m}}
+    = 7{,}28 \cdot 10^6\ \text{m}/\text{s}$ and $\frac{1}{2}\,m\,v^2 = 2{,}41 \cdot 10^{-17}\ \text{J}$,
+    about $151\ \text{eV}$: eighty times less ([[onda-de-materia|matter wave]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- laser
+enunciado:
+  es: ¿Qué es la **inversión de población**?
+  en: What is **population inversion**?
+opciones:
+- texto:
+    es: Que los átomos sueltan electrones en vez de fotones
+    en: That atoms give off electrons instead of photons
+  porque:
+    es: No se arrancan electrones.
+    en: No electrons are knocked out.
+- texto:
+    es: Que hay más fotones rojos que azules en la cavidad
+    en: That there are more red photons than blue ones in the cavity
+  porque:
+    es: Se habla de átomos.
+    en: It is about atoms.
+- texto:
+    es: Que hay más átomos en el nivel alto que en el bajo
+    en: That there are more atoms in the high level than in the low one
+  correcta: true
+  porque:
+    es: Lo normal es lo contrario.
+    en: Normally it is the other way round.
+- texto:
+    es: Que los dos espejos se cambian de sitio entre sí
+    en: That the two mirrors swap places
+  porque:
+    es: No tiene que ver con los espejos.
+    en: It has nothing to do with the mirrors.
+pistas:
+- es: La "población" es la de cada nivel.
+  en: The "population" is that of each level.
+explicacion:
+  es: Hace falta para que salga más luz de la que se absorbe ([[laser|láser]]).
+  en: It is needed for more light to come out than is absorbed ([[laser|laser]]).

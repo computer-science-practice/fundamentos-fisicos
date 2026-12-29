@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: Un fotón lleva $2{,}5\ \text{eV}$. ¿Cuál es su longitud de onda?
+  en: A photon carries $2{,}5\ \text{eV}$. What is its wavelength?
+respuesta: 496 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: Despeja $λ$ de $E \approx \dfrac{1240}{λ}$.
+  en: Solve $E \approx \dfrac{1240}{λ}$ for $λ$.
+explicacion:
+  es: $λ = \dfrac{1240}{2{,}5} = 496$ nanómetros ([[foton|fotón]]).
+  en: $λ = \dfrac{1240}{2{,}5} = 496$ nanometres ([[foton|photon]]).

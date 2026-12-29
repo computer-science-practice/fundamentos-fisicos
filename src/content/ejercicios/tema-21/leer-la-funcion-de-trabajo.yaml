@@ -1,0 +1,47 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: La gráfica da la energía de los electrones que salen de un metal según la energía de los fotones.
+    ¿Cuál es su función de trabajo?
+  en: The graph gives the energy of the electrons leaving a metal against the energy of the photons. What
+    is its work function?
+figura:
+  grafica:
+    descripcion: Una recta de pendiente 1 que sale del eje horizontal en 2,5 y llega a 3,5 cuando los
+      fotones llevan 6 electronvoltios.|A straight line of slope 1 that leaves the horizontal axis at
+      2.5 and reaches 3.5 when the photons carry 6 electronvolts.
+    x:
+    - 0
+    - 6
+    y:
+    - 0
+    - 4
+    paso:
+    - 1
+    - 1
+    ejes:
+    - hf (eV)
+    - E (eV)
+    curvas:
+    - f: x-2.5
+      desde: 2.5
+      hasta: 6
+    puntos:
+    - en:
+      - 4.5
+      - 2
+      etiqueta: A
+      lado: 'no'
+respuesta: 2,5 eV
+pistas:
+- es: ¿Qué energía de fotón deja los electrones justo sin moverse?
+  en: Which photon energy leaves the electrons just at rest?
+- es: 'También vale el punto A: $h\,f - E_c$.'
+  en: 'Point A works too: $h\,f - E_c$.'
+explicacion:
+  es: 'La recta corta el eje en $W$: $4{,}5\ \text{eV} - 2\ \text{eV} = 2{,}5\ \text{eV}$ ([[efecto-fotoelectrico|efecto
+    fotoeléctrico]]).'
+  en: 'The line cuts the axis at $W$: $4{,}5\ \text{eV} - 2\ \text{eV} = 2{,}5\ \text{eV}$ ([[efecto-fotoelectrico|photoelectric
+    effect]]).'

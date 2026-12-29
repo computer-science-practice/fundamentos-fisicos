@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-de-materia
+enunciado:
+  es: ¿Qué longitud de onda tiene un electrón de $9{,}11 \cdot 10^{-31}\ \text{kg}$ que va a $2 \cdot
+    10^{6}\ \text{m}/\text{s}$?
+  en: What is the wavelength of an electron of $9{,}11 \cdot 10^{-31}\ \text{kg}$ moving at $2 \cdot 10^{6}\
+    \text{m}/\text{s}$?
+respuesta: 364 pm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $λ = \dfrac{h}{m\,v}$.
+  en: $λ = \dfrac{h}{m\,v}$.
+- es: $h = 6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$.
+  en: $h = 6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$.
+explicacion:
+  es: $\dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 2
+    \cdot 10^{6}\ \text{m}/\text{s}} = 364\ \text{pm}$ ([[onda-de-materia|onda de materia]]).
+  en: $\dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 2
+    \cdot 10^{6}\ \text{m}/\text{s}} = 364\ \text{pm}$ ([[onda-de-materia|matter wave]]).

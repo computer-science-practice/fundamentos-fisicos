@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: Un electrón sale de un metal con $2\ \text{eV}$. ¿A qué velocidad va?
+  en: An electron leaves a metal with $2\ \text{eV}$. How fast is it going?
+respuesta: 8,38·10^5 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+tolerancia: 0.02
+pistas:
+- es: Pasa la energía a julios.
+  en: Turn the energy into joules.
+- es: $E_c = \frac{1}{2}\,m\,v^2$.
+  en: $E_c = \frac{1}{2}\,m\,v^2$.
+explicacion:
+  es: $2\ \text{eV} = 3{,}2 \cdot 10^{-19}\ \text{J}$ y $v = \sqrt{\dfrac{2 \cdot 3{,}2 \cdot 10^{-19}\
+    \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} = 8{,}38 \cdot 10^5\ \text{m}/\text{s}$ ([[efecto-fotoelectrico|efecto
+    fotoeléctrico]]).
+  en: $2\ \text{eV} = 3{,}2 \cdot 10^{-19}\ \text{J}$ and $v = \sqrt{\dfrac{2 \cdot 3{,}2 \cdot 10^{-19}\
+    \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}} = 8{,}38 \cdot 10^5\ \text{m}/\text{s}$ ([[efecto-fotoelectrico|photoelectric
+    effect]]).

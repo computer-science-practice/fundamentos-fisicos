@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: Una luz de $200\ \text{nm}$ da en un metal con $W = 4{,}7\ \text{eV}$. ¿A qué velocidad salen los
+    electrones más rápidos?
+  en: Light of $200\ \text{nm}$ hits a metal with $W = 4{,}7\ \text{eV}$. How fast are the fastest electrons
+    that come out?
+respuesta: 7,26·10^5 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+tolerancia: 0.03
+pistas:
+- es: Calcula lo que le sobra al electrón, y pásalo a julios.
+  en: Work out what the electron has left, and turn it into joules.
+- es: $v = \sqrt{\dfrac{2\,E_c}{m}}$.
+  en: $v = \sqrt{\dfrac{2\,E_c}{m}}$.
+explicacion:
+  es: $E_c = \dfrac{1240}{200} - 4{,}7 = 1{,}5$ electronvoltios, que son $2{,}4 \cdot 10^{-19}\ \text{J}$.
+    Entonces $v = \sqrt{\dfrac{2 \cdot 2{,}4 \cdot 10^{-19}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}}
+    = 7{,}26 \cdot 10^{5}\ \text{m}/\text{s}$ ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: $E_c = \dfrac{1240}{200} - 4{,}7 = 1{,}5$ electronvolts, which is $2{,}4 \cdot 10^{-19}\ \text{J}$.
+    Then $v = \sqrt{\dfrac{2 \cdot 2{,}4 \cdot 10^{-19}\ \text{J}}{9{,}11 \cdot 10^{-31}\ \text{kg}}}
+    = 7{,}26 \cdot 10^{5}\ \text{m}/\text{s}$ ([[efecto-fotoelectrico|photoelectric effect]]).

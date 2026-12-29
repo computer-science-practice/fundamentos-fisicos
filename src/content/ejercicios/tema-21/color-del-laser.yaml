@@ -1,0 +1,47 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- laser
+- absorcion-y-emision
+enunciado:
+  es: El láser del dibujo se bombea con luz de $4\ \text{eV}$ y pierde $2{,}2\ \text{eV}$ en la bajada
+    rápida, sin dar luz. ¿Qué longitud de onda tiene la luz que da?
+  en: The laser in the drawing is pumped with $4\ \text{eV}$ light and loses $2{,}2\ \text{eV}$ in the
+    fast drop, without giving light. What is the wavelength of the light it gives?
+figura:
+  diagrama:
+    tipo: niveles
+    niveles:
+    - id: a
+      energia: 0
+      nombre: E_1
+      valor: '0'
+    - id: b
+      energia: 1.8
+      nombre: E_2
+    - id: c
+      energia: 4
+      nombre: E_3
+      valor: 4 eV
+    transiciones:
+    - de: a
+      a: c
+      nombre: bombeo|pump
+    - de: c
+      a: b
+      nombre: rápida|fast
+    - de: b
+      a: a
+      nombre: láser|laser
+respuesta: 689 nm
+tolerancia: 0.02
+pistas:
+- es: ¿Qué energía queda en $E_2$?
+  en: What energy is left at $E_2$?
+- es: $λ = \dfrac{1240}{E}$, en nanómetros.
+  en: $λ = \dfrac{1240}{E}$, in nanometres.
+explicacion:
+  es: $4\ \text{eV} - 2{,}2\ \text{eV} = 1{,}8\ \text{eV}$, y $\dfrac{1240}{1{,}8} = 689$ nanómetros,
+    rojo ([[laser|láser]]).
+  en: $4\ \text{eV} - 2{,}2\ \text{eV} = 1{,}8\ \text{eV}$, and $\dfrac{1240}{1{,}8} = 689$ nanometres,
+    red ([[laser|laser]]).

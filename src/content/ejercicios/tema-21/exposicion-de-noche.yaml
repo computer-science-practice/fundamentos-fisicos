@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ruido-de-fotones
+- flujo-de-fotones
+enunciado:
+  es: A cada punto de un sensor le llegan $2000$ fotones por segundo. ¿Cuánto tiempo hay que exponer para
+    que el ruido sea del $5$ %?
+  en: Each dot of a sensor gets $2000$ photons per second. How long must the exposure be for the noise
+    to be $5$%?
+respuesta: 200 ms
+pistas:
+- es: ¿Cuántos fotones hacen falta? $\dfrac{1}{\sqrt{N}} = 0{,}05$.
+  en: How many photons are needed? $\dfrac{1}{\sqrt{N}} = 0{,}05$.
+- es: Divide entre los que llegan por segundo.
+  en: Divide by those arriving per second.
+explicacion:
+  es: $\sqrt{N} = 20$ y $N = 400$. A $2000$ por segundo, son $\dfrac{400}{2000} = 0{,}2$ segundos ([[ruido-de-fotones|ruido
+    de fotones]]).
+  en: $\sqrt{N} = 20$ and $N = 400$. At $2000$ per second, that is $\dfrac{400}{2000} = 0{,}2$ seconds
+    ([[ruido-de-fotones|photon noise]]).

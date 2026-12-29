@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ruido-de-fotones
+enunciado:
+  es: De noche, un punto del sensor recibe de media $100$ fotones de una pared gris y su vecino, $105$
+    de otra algo más clara. ¿Se distinguen en una foto?
+  en: At night, a dot of the sensor gets $100$ photons on average from a grey wall and its neighbour,
+    $105$ from a slightly lighter one. Can they be told apart in one photo?
+opciones:
+- texto:
+    es: 'No: el azar cambia más que la diferencia'
+    en: 'No: chance changes more than the difference'
+  correcta: true
+  porque:
+    es: Cada uno varía unos $10$.
+    en: Each varies by about $10$.
+- texto:
+    es: 'No: el sensor no puede contar más de $100$ fotones'
+    en: 'No: the sensor cannot count more than $100$ photons'
+  porque:
+    es: Puede contar miles.
+    en: It can count thousands.
+- texto:
+    es: 'Sí: la diferencia es de un $5$ %, que se ve bien'
+    en: 'Yes: the difference is $5$%, which is easily seen'
+  porque:
+    es: El ruido es de un $10$ %.
+    en: The noise is $10$%.
+- texto:
+    es: 'Sí: $105$ siempre es más que $100$'
+    en: 'Yes: $105$ is always more than $100$'
+  porque:
+    es: Son medias; una vez puede salir $108$ y $97$.
+    en: They are averages; once it may be $108$ and $97$.
+pistas:
+- es: ¿Cuánto varía cada uno por azar?
+  en: How much does each vary by chance?
+- es: Compáralo con la diferencia.
+  en: Compare it with the difference.
+explicacion:
+  es: $\sqrt{100} = 10$ y la diferencia es de $5$. Con cien veces más luz serían $10\,000 \pm 100$ y $10\,500$,
+    y ya se distinguirían ([[ruido-de-fotones|ruido de fotones]]).
+  en: $\sqrt{100} = 10$ and the difference is $5$. With a hundred times more light it would be $10\,000
+    \pm 100$ and $10\,500$, and they could be told apart ([[ruido-de-fotones|photon noise]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: Con luz de $248\ \text{nm}$ salen de un metal electrones de hasta $0{,}4\ \text{eV}$. ¿Cuál es su
+    función de trabajo?
+  en: With $248\ \text{nm}$ light, electrons of up to $0{,}4\ \text{eV}$ come out of a metal. What is
+    its work function?
+respuesta: 4,6 eV
+etiqueta:
+  es: $W =$
+  en: $W =$
+tolerancia: 0.02
+pistas:
+- es: Calcula primero lo que lleva un fotón.
+  en: First work out what a photon carries.
+- es: $W = h\,f - E_c$.
+  en: $W = h\,f - E_c$.
+explicacion:
+  es: 'El fotón lleva $\dfrac{1240}{248} = 5$ electronvoltios: $5\ \text{eV} - 0{,}4\ \text{eV} = 4{,}6\
+    \text{eV}$ ([[efecto-fotoelectrico|efecto fotoeléctrico]]).'
+  en: 'The photon carries $\dfrac{1240}{248} = 5$ electronvolts: $5\ \text{eV} - 0{,}4\ \text{eV} = 4{,}6\
+    \text{eV}$ ([[efecto-fotoelectrico|photoelectric effect]]).'

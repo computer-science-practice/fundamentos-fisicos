@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: Al iluminar un metal con luz de $1{,}2 \cdot 10^{15}\ \text{Hz}$ salen electrones de hasta $0{,}87\
+    \text{eV}$, y con $1{,}5 \cdot 10^{15}\ \text{Hz}$, de hasta $2{,}11\ \text{eV}$. ¿Qué valor sale
+    para la constante $h$, en $J \cdot s$? Escribe solo el número.
+  en: When a metal is lit with $1{,}2 \cdot 10^{15}\ \text{Hz}$ light, electrons of up to $0{,}87\ \text{eV}$
+    come out, and with $1{,}5 \cdot 10^{15}\ \text{Hz}$, of up to $2{,}11\ \text{eV}$. What value comes
+    out for the constant $h$, in $J \cdot s$? Write only the number.
+respuesta: 6,61·10^-34
+etiqueta:
+  es: $h =$
+  en: $h =$
+tolerancia: 0.02
+pistas:
+- es: 'Escribe $E_c = h\,f - W$ dos veces y resta: $W$ desaparece.'
+  en: 'Write $E_c = h\,f - W$ twice and subtract: $W$ vanishes.'
+- es: Pasa la diferencia de energía a julios.
+  en: Turn the energy difference into joules.
+explicacion:
+  es: La diferencia es $2{,}11\ \text{eV} - 0{,}87\ \text{eV} = 1{,}24\ \text{eV}$, es decir, $1{,}98
+    \cdot 10^{-19}\ \text{J}$. Dividida entre $3 \cdot 10^{14}\ \text{Hz}$ da $6{,}61 \cdot 10^{-34}$,
+    casi el valor conocido ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: The difference is $2{,}11\ \text{eV} - 0{,}87\ \text{eV} = 1{,}24\ \text{eV}$, that is, $1{,}98
+    \cdot 10^{-19}\ \text{J}$. Divided by $3 \cdot 10^{14}\ \text{Hz}$ it gives $6{,}61 \cdot 10^{-34}$,
+    almost the known value ([[efecto-fotoelectrico|photoelectric effect]]).

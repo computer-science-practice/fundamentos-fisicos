@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ruido-de-fotones
+enunciado:
+  es: ¿Cuántos fotones tiene que recoger un punto de un sensor para que el ruido sea del $0{,}5$ %?
+  en: How many photons must a dot of a sensor collect for the noise to be $0{,}5$%?
+respuesta: '40000'
+pistas:
+- es: El ruido relativo es $\dfrac{1}{\sqrt{N}}$.
+  en: The relative noise is $\dfrac{1}{\sqrt{N}}$.
+- es: $\sqrt{N} = \dfrac{1}{0{,}005}$.
+  en: $\sqrt{N} = \dfrac{1}{0{,}005}$.
+explicacion:
+  es: $\sqrt{N} = \dfrac{1}{0{,}005} = 200$, y $N = 200^2 = 40000$ ([[ruido-de-fotones|ruido de fotones]]).
+  en: $\sqrt{N} = \dfrac{1}{0{,}005} = 200$, and $N = 200^2 = 40000$ ([[ruido-de-fotones|photon noise]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-de-fotones
+- foton
+enunciado:
+  es: El láser de una fibra da $2\ \text{mW}$ de luz de $1550\ \text{nm}$. ¿Cuántos fotones salen en un
+    segundo?
+  en: The laser of a fibre gives $2\ \text{mW}$ of light of $1550\ \text{nm}$. How many photons leave
+    in one second?
+respuesta: 1,56·10^16
+tolerancia: 0.02
+pistas:
+- es: Calcula la energía de un fotón en julios.
+  en: Work out the energy of a photon in joules.
+- es: Divide la energía de un segundo entre la de un fotón.
+  en: Divide the energy of one second by that of a photon.
+explicacion:
+  es: Cada uno lleva $\dfrac{1240}{1550} = 0{,}8$ electronvoltios, que son $1{,}28 \cdot 10^{-19}\ \text{J}$.
+    Salen $\dfrac{0{,}002\ \text{J}}{1{,}28 \cdot 10^{-19}\ \text{J}} = 1{,}56 \cdot 10^{16}$ ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: Each carries $\dfrac{1240}{1550} = 0{,}8$ electronvolts, which is $1{,}28 \cdot 10^{-19}\ \text{J}$.
+    $\dfrac{0{,}002\ \text{J}}{1{,}28 \cdot 10^{-19}\ \text{J}} = 1{,}56 \cdot 10^{16}$ leave ([[flujo-de-fotones|photons
+    per second]]).

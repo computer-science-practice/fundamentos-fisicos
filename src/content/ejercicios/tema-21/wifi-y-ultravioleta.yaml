@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: ¿Por qué la luz ultravioleta daña la piel y las ondas de la radio no?
+  en: Why does ultraviolet light damage skin while radio waves do not?
+opciones:
+- texto:
+    es: Cada fotón ultravioleta lleva energía para romper moléculas
+    en: Each ultraviolet photon has enough energy to break molecules
+  correcta: true
+  porque:
+    es: Uno de radio lleva millones de veces menos.
+    en: A radio one carries millions of times less.
+- texto:
+    es: La luz ultravioleta viaja mucho más deprisa por el aire
+    en: Ultraviolet light travels much faster through air
+  porque:
+    es: Van igual.
+    en: They go the same.
+- texto:
+    es: Las ondas de radio no llevan ninguna energía
+    en: Radio waves carry no energy at all
+  porque:
+    es: Sí llevan, en fotones muy pequeños.
+    en: They do, in very small photons.
+- texto:
+    es: Las ondas de radio no llegan nunca a tocar la piel
+    en: Radio waves never get to touch the skin
+  porque:
+    es: Llegan y la atraviesan.
+    en: They do, and go through it.
+pistas:
+- es: Compara lo que lleva **un** fotón.
+  en: Compare what **one** photon carries.
+explicacion:
+  es: $E = h\,f$, y la frecuencia ultravioleta es enorme ([[foton|fotón]]).
+  en: $E = h\,f$, and the ultraviolet frequency is huge ([[foton|photon]]).

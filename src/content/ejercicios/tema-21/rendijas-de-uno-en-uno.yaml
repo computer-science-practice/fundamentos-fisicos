@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- foton
+enunciado:
+  es: Se mandan fotones de uno en uno por dos rendijas, y se apunta dónde da cada uno. ¿Qué se ve al cabo
+    de miles?
+  en: Photons are sent one at a time through two slits, and where each one lands is noted. What is seen
+    after thousands?
+opciones:
+- texto:
+    es: Dos manchas, una detrás de cada rendija
+    en: Two patches, one behind each slit
+  porque:
+    es: Eso harían unas canicas.
+    en: That is what marbles would do.
+- texto:
+    es: Una mancha igual por toda la pantalla
+    en: An even patch over the whole screen
+  porque:
+    es: Hay sitios a los que no llega ninguno.
+    en: Some spots get none.
+- texto:
+    es: Puntos sueltos que, juntos, dibujan franjas
+    en: Single dots that together draw fringes
+  correcta: true
+  porque:
+    es: La onda da la probabilidad de cada sitio.
+    en: The wave gives the probability of each spot.
+- texto:
+    es: Todos los puntos en el mismo sitio
+    en: All the dots at the same spot
+  porque:
+    es: No se puede predecir dónde cae cada uno.
+    en: Where each lands cannot be predicted.
+pistas:
+- es: Cada fotón llega como un trozo entero.
+  en: Each photon arrives as a whole piece.
+- es: Pero se reparten como dice la onda.
+  en: But they spread as the wave says.
+explicacion:
+  es: Onda para repartirse, partícula para llegar ([[foton|fotón]]).
+  en: A wave in how they spread, a particle in how they arrive ([[foton|photon]]).

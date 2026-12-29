@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- onda-de-materia
+- poder-de-resolucion
+enunciado:
+  es: ¿Por qué un microscopio electrónico distingue detalles que uno de luz no puede?
+  en: Why does an electron microscope show details that a light one cannot?
+opciones:
+- texto:
+    es: La onda de los electrones es mucho más corta
+    en: The wave of electrons is much shorter
+  correcta: true
+  porque:
+    es: Se distinguen detalles del tamaño de la onda.
+    en: Details as small as the wave can be told apart.
+- texto:
+    es: Los electrones no se difractan
+    en: Electrons are not diffracted
+  porque:
+    es: También se difractan, pero menos.
+    en: They are too, but less.
+- texto:
+    es: Los electrones son más pequeños que los fotones
+    en: Electrons are smaller than photons
+  porque:
+    es: Lo que cuenta es la longitud de onda.
+    en: What matters is the wavelength.
+- texto:
+    es: Los electrones van más deprisa que la luz
+    en: Electrons go faster than light
+  porque:
+    es: Nada va más deprisa.
+    en: Nothing goes faster.
+pistas:
+- es: El límite de la luz es la difracción.
+  en: The limit of light is diffraction.
+- es: '$θ = 1{,}22\,\dfrac{λ}{D}$: ¿qué conviene que sea $λ$?'
+  en: '$θ = 1{,}22\,\dfrac{λ}{D}$: what should $λ$ be like?'
+explicacion:
+  es: $λ = \dfrac{h}{m\,v}$ sale miles de veces menor que la de la luz ([[onda-de-materia|onda de materia]]).
+  en: $λ = \dfrac{h}{m\,v}$ is thousands of times smaller than that of light ([[onda-de-materia|matter
+    wave]]).

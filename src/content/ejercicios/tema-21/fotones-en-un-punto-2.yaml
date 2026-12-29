@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-de-fotones
+- ruido-de-fotones
+enunciado:
+  es: A un sensor le llega luz verde ($3{,}62 \cdot 10^{-19}\ \text{J}$ por fotón) de $500\ \text{mW}/\text{m}^2$
+    durante $4\ \text{ms}$. ¿Cuántos fotones recoge un punto cuadrado de $1\ \mu \text{m}$ de lado?
+  en: A sensor gets green light ($3{,}62 \cdot 10^{-19}\ \text{J}$ per photon) of $500\ \text{mW}/\text{m}^2$
+    for $4\ \text{ms}$. How many photons does a square dot $1\ \mu \text{m}$ on a side collect?
+respuesta: '5520'
+tolerancia: 0.02
+pistas:
+- es: La energía es intensidad por superficie por tiempo.
+  en: The energy is intensity times area times time.
+- es: Divídela entre la de un fotón.
+  en: Divide it by that of a photon.
+explicacion:
+  es: Llegan $500\ \text{mW}/\text{m}^2 \cdot (1\ \mu \text{m})^2 \cdot 4\ \text{ms} = 2 \cdot 10^{-15}\
+    \text{J}$, y $\dfrac{2 \cdot 10^{-15}\ \text{J}}{3{,}62 \cdot 10^{-19}\ \text{J}} = 5520$ ([[flujo-de-fotones|fotones]]).
+  en: $500\ \text{mW}/\text{m}^2 \cdot (1\ \mu \text{m})^2 \cdot 4\ \text{ms} = 2 \cdot 10^{-15}\ \text{J}$
+    arrive, and $\dfrac{2 \cdot 10^{-15}\ \text{J}}{3{,}62 \cdot 10^{-19}\ \text{J}} = 5520$ ([[flujo-de-fotones|photons]]).

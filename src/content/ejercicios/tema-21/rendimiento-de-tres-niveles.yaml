@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- laser
+enunciado:
+  es: Un amplificador se bombea con luz de $980\ \text{nm}$ y da luz de $1550\ \text{nm}$. Si cada fotón
+    de bombeo produjera uno de salida, ¿qué porcentaje de la potencia se aprovecharía?
+  en: An amplifier is pumped with $980\ \text{nm}$ light and gives $1550\ \text{nm}$ light. If each pump
+    photon produced one output photon, what percentage of the power would be used?
+respuesta: 63,2 %
+tolerancia: 0.02
+pistas:
+- es: Compara la energía de un fotón de cada clase.
+  en: Compare the energy of a photon of each kind.
+- es: El resto se pierde en la bajada rápida.
+  en: The rest is lost in the fast drop.
+explicacion:
+  es: 'Entran $\dfrac{1240}{980} = 1{,}265$ electronvoltios y salen $\dfrac{1240}{1550} = 0{,}8$: $\dfrac{0{,}8}{1{,}265}
+    = 0{,}632$ ([[laser|láser]]).'
+  en: '$\dfrac{1240}{980} = 1{,}265$ electronvolts go in and $\dfrac{1240}{1550} = 0{,}8$ come out: $\dfrac{0{,}8}{1{,}265}
+    = 0{,}632$ ([[laser|laser]]).'

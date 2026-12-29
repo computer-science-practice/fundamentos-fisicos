@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- flujo-de-fotones
+- efecto-fotoelectrico
+enunciado:
+  es: Dos luces de **la misma potencia**, una de $300\ \text{nm}$ y otra de $400\ \text{nm}$, arrancan
+    electrones de un metal, uno por fotón. ¿Con cuál salen más electrones?
+  en: Two lights of **the same power**, one of $300\ \text{nm}$ and one of $400\ \text{nm}$, knock electrons
+    out of a metal, one per photon. With which do more electrons come out?
+opciones:
+- texto:
+    es: Con las dos salen los mismos
+    en: The same number with both
+  porque:
+    es: La misma potencia no son los mismos fotones.
+    en: The same power does not mean the same photons.
+- texto:
+    es: Con la de $300\ \text{nm}$, y más rápidos
+    en: With the $300\ \text{nm}$ one, and faster
+  porque:
+    es: Son más rápidos, pero hay menos fotones.
+    en: They are faster, but there are fewer photons.
+- texto:
+    es: Con la de $400\ \text{nm}$, y más rápidos
+    en: With the $400\ \text{nm}$ one, and faster
+  porque:
+    es: Cada fotón lleva menos.
+    en: Each photon carries less.
+- texto:
+    es: Con la de $400\ \text{nm}$, pero más lentos
+    en: With the $400\ \text{nm}$ one, but slower
+  correcta: true
+  porque:
+    es: Sus fotones son más pequeños, así que hay más.
+    en: Its photons are smaller, so there are more.
+pistas:
+- es: ¿Cuántos fotones por segundo hay en cada luz?
+  en: How many photons per second are there in each light?
+- es: $\dfrac{N}{t} = \dfrac{P}{E}$ y $E_c = h\,f - W$.
+  en: $\dfrac{N}{t} = \dfrac{P}{E}$ and $E_c = h\,f - W$.
+explicacion:
+  es: $\dfrac{400}{300} = 1{,}33$ veces más fotones, cada uno con menos energía ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: $\dfrac{400}{300} = 1{,}33$ times more photons, each with less energy ([[flujo-de-fotones|photons
+    per second]]).

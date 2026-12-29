@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-de-fotones
+- foton
+enunciado:
+  es: Un lector de discos da $5\ \text{mW}$ de luz de $780\ \text{nm}$. ¿Cuántos fotones salen en un segundo?
+  en: A disc reader gives $5\ \text{mW}$ of light of $780\ \text{nm}$. How many photons leave in one second?
+respuesta: 1,97·10^16
+tolerancia: 0.02
+pistas:
+- es: Calcula la energía de un fotón en julios.
+  en: Work out the energy of a photon in joules.
+- es: Divide la energía de un segundo entre la de un fotón.
+  en: Divide the energy of one second by that of a photon.
+explicacion:
+  es: Cada uno lleva $\dfrac{1240}{780} = 1{,}59$ electronvoltios, que son $2{,}54 \cdot 10^{-19}\ \text{J}$.
+    Salen $\dfrac{0{,}005\ \text{J}}{2{,}544 \cdot 10^{-19}\ \text{J}} = 1{,}97 \cdot 10^{16}$ ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: Each carries $\dfrac{1240}{780} = 1{,}59$ electronvolts, which is $2{,}54 \cdot 10^{-19}\ \text{J}$.
+    $\dfrac{0{,}005\ \text{J}}{2{,}544 \cdot 10^{-19}\ \text{J}} = 1{,}97 \cdot 10^{16}$ leave ([[flujo-de-fotones|photons
+    per second]]).

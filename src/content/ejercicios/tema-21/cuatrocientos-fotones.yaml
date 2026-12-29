@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ruido-de-fotones
+enunciado:
+  es: A un punto de un sensor le llegan $400$ fotones de media. ¿Qué variación es normal, más o menos?
+  en: A dot of a sensor gets $400$ photons on average. What variation is normal, give or take?
+opciones:
+- texto:
+    es: De unos $20$ fotones
+    en: About $20$ photons
+  correcta: true
+  porque:
+    es: $\sqrt{400}$.
+    en: $\sqrt{400}$.
+- texto:
+    es: De unos $4$ fotones
+    en: About $4$ photons
+  porque:
+    es: Eso es el $1$ %.
+    en: That is $1$%.
+- texto:
+    es: De ninguno
+    en: None
+  porque:
+    es: Llegan al azar.
+    en: They arrive at random.
+- texto:
+    es: De unos $200$ fotones
+    en: About $200$ photons
+  porque:
+    es: Eso es la mitad, no la raíz.
+    en: That is half, not the root.
+pistas:
+- es: La variación es $\sqrt{N}$.
+  en: The variation is $\sqrt{N}$.
+explicacion:
+  es: $\sqrt{400} = 20$, un $5$ % ([[ruido-de-fotones|ruido de fotones]]).
+  en: $\sqrt{400} = 20$, or $5$% ([[ruido-de-fotones|photon noise]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-de-materia
+enunciado:
+  es: ¿A qué velocidad va un electrón cuya onda mide $500\ \text{nm}$, como la de la luz verde?
+  en: How fast is an electron going if its wave measures $500\ \text{nm}$, like that of green light?
+respuesta: 1460 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+tolerancia: 0.02
+pistas:
+- es: Despeja $v$ de $λ = \dfrac{h}{m\,v}$.
+  en: Solve $λ = \dfrac{h}{m\,v}$ for $v$.
+- es: La masa del electrón es $9{,}11 \cdot 10^{-31}\ \text{kg}$.
+  en: The mass of the electron is $9{,}11 \cdot 10^{-31}\ \text{kg}$.
+explicacion:
+  es: '$v = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot
+    500\ \text{nm}} = 1460\ \text{m}/\text{s}$. Es muy poco para un electrón: los rápidos tienen ondas
+    mucho más cortas ([[onda-de-materia|onda de materia]]).'
+  en: '$v = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot
+    500\ \text{nm}} = 1460\ \text{m}/\text{s}$. That is very little for an electron: fast ones have much
+    shorter waves ([[onda-de-materia|matter wave]]).'

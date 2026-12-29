@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: ¿Cuántos electronvoltios lleva un fotón de una luz infrarroja, la de las fibras, de $1550\ \text{nm}$?
+  en: How many electronvolts does a photon of infrared (that of fibres) light of $1550\ \text{nm}$ carry?
+respuesta: 0,8 eV
+etiqueta:
+  es: $E =$
+  en: $E =$
+tolerancia: 0.02
+pistas:
+- es: En electronvoltios, $E \approx \dfrac{1240}{λ}$, con $λ$ en nanómetros.
+  en: In electronvolts, $E \approx \dfrac{1240}{λ}$, with $λ$ in nanometres.
+explicacion:
+  es: $\dfrac{1240}{1550} = 0{,}8$ electronvoltios ([[foton|fotón]]).
+  en: $\dfrac{1240}{1550} = 0{,}8$ electronvolts ([[foton|photon]]).

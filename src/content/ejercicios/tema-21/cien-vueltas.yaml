@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- laser
+- emision-estimulada
+enunciado:
+  es: En la cavidad de un láser, cada ida y vuelta multiplica la luz por $1{,}05$ al amplificarla y por
+    $0{,}98$ al reflejarse. ¿Por cuánto se ha multiplicado tras $100$ vueltas?
+  en: In the cavity of a laser, each round trip multiplies the light by $1{,}05$ on amplifying it and
+    by $0{,}98$ on reflection. By how much has it been multiplied after $100$ round trips?
+respuesta: 17,4
+tolerancia: 0.02
+pistas:
+- es: ¿Por cuánto se multiplica en una vuelta?
+  en: By how much is it multiplied in one round trip?
+- es: Eleva a cien.
+  en: Raise it to one hundred.
+explicacion:
+  es: $1{,}05 \cdot 0{,}98 = 1{,}029$ y $1{,}029^{100} = 17{,}4$. Sigue creciendo hasta que se gastan
+    los átomos excitados ([[laser|láser]]).
+  en: $1{,}05 \cdot 0{,}98 = 1{,}029$ and $1{,}029^{100} = 17{,}4$. It keeps growing until the excited
+    atoms run out ([[laser|laser]]).

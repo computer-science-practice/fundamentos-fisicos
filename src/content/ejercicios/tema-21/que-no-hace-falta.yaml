@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- laser
+enunciado:
+  es: ¿Qué **no** necesita un láser?
+  en: What does a laser **not** need?
+opciones:
+- texto:
+    es: Una lente que junte la luz
+    en: A lens to gather the light
+  correcta: true
+  porque:
+    es: El rayo ya sale estrecho de la cavidad.
+    en: The beam already leaves the cavity narrow.
+- texto:
+    es: Una cavidad con dos espejos
+    en: A cavity with two mirrors
+  porque:
+    es: Hace que la luz pase muchas veces.
+    en: It makes light go through many times.
+- texto:
+    es: Energía de fuera, el bombeo
+    en: Energy from outside, the pump
+  porque:
+    es: Mantiene los átomos excitados.
+    en: It keeps the atoms excited.
+- texto:
+    es: Un medio con niveles adecuados
+    en: A medium with suitable levels
+  porque:
+    es: Es lo que amplifica.
+    en: It is what amplifies.
+pistas:
+- es: 'Son tres ingredientes: medio, bombeo y…'
+  en: 'There are three ingredients: medium, pump and…'
+explicacion:
+  es: Medio, bombeo y cavidad ([[laser|láser]]).
+  en: Medium, pump and cavity ([[laser|laser]]).

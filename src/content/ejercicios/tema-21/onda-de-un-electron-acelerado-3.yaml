@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-de-materia
+enunciado:
+  es: En un microscopio electrónico, los electrones se aceleran con $5\ \text{kV}$ desde el reposo. ¿Cuál
+    es su longitud de onda?
+  en: In an electron microscope, electrons are accelerated from rest through $5\ \text{kV}$. What is their
+    wavelength?
+respuesta: 17,4 pm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: 'Ganan la energía $q\,V$, que pasa a movimiento: $\frac{1}{2}\,m\,v^2 = e\,V$.'
+  en: 'They gain the energy $q\,V$, which becomes motion: $\frac{1}{2}\,m\,v^2 = e\,V$.'
+- es: $λ = \dfrac{h}{m\,v}$.
+  en: $λ = \dfrac{h}{m\,v}$.
+explicacion:
+  es: $v = \sqrt{\dfrac{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{kV}}{9{,}11 \cdot 10^{-31}\
+    \text{kg}}} = 4{,}19 \cdot 10^{7}\ \text{m}/\text{s}$ y $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot
+    \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 4{,}191 \cdot 10^{7}\ \text{m}/\text{s}} = 17{,}4\
+    \text{pm}$ ([[onda-de-materia|onda de materia]]).
+  en: $v = \sqrt{\dfrac{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{kV}}{9{,}11 \cdot 10^{-31}\
+    \text{kg}}} = 4{,}19 \cdot 10^{7}\ \text{m}/\text{s}$ and $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot
+    \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 4{,}191 \cdot 10^{7}\ \text{m}/\text{s}} = 17{,}4\
+    \text{pm}$ ([[onda-de-materia|matter wave]]).

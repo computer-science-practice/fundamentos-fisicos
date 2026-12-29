@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- ruido-de-fotones
+enunciado:
+  es: El modo noche suma $16$ fotos iguales. ¿Cuánto baja el ruido relativo respecto a una sola?
+  en: Night mode adds up $16$ equal photos. How much does the relative noise drop compared with a single
+    one?
+opciones:
+- texto:
+    es: Se queda igual
+    en: It stays the same
+  porque:
+    es: Hay más fotones.
+    en: There are more photons.
+- texto:
+    es: Se queda en la mitad
+    en: It drops to a half
+  porque:
+    es: Eso, con $4$ fotos.
+    en: That is with $4$ photos.
+- texto:
+    es: Se queda en la cuarta parte
+    en: It drops to a quarter
+  correcta: true
+  porque:
+    es: $\sqrt{16} = 4$.
+    en: $\sqrt{16} = 4$.
+- texto:
+    es: Se queda en $\frac{1}{16}$
+    en: It drops to $\frac{1}{16}$
+  porque:
+    es: Va con la raíz.
+    en: It goes with the root.
+pistas:
+- es: Se recogen $16$ veces más fotones.
+  en: $16$ times more photons are collected.
+- es: El ruido relativo es $\dfrac{1}{\sqrt{N}}$.
+  en: The relative noise is $\dfrac{1}{\sqrt{N}}$.
+explicacion:
+  es: $\dfrac{1}{\sqrt{16}} = \dfrac{1}{4}$ ([[ruido-de-fotones|ruido de fotones]]).
+  en: $\dfrac{1}{\sqrt{16}} = \dfrac{1}{4}$ ([[ruido-de-fotones|photon noise]]).

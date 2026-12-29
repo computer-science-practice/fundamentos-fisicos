@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- onda-de-materia
+enunciado:
+  es: Un aislante de $1\ \text{nm}$ deja pasar algunos electrones de $λ = 0{,}7\ \text{nm}$, y uno de
+    $10\ \text{nm}$, casi ninguno. ¿Por qué?
+  en: An insulator $1\ \text{nm}$ thick lets through some electrons of $λ = 0{,}7\ \text{nm}$, and one
+    of $10\ \text{nm}$, hardly any. Why?
+opciones:
+- texto:
+    es: Los electrones saltan por encima del aislante si es bastante fino
+    en: Electrons jump over the insulator if it is thin enough
+  porque:
+    es: No tienen energía para pasar por encima.
+    en: They do not have the energy to go over.
+- texto:
+    es: Los electrones rompen el aislante fino y el grueso les resiste
+    en: Electrons break the thin insulator and the thick one resists them
+  porque:
+    es: No se rompe nada.
+    en: Nothing is broken.
+- texto:
+    es: El aislante de $1\ \text{nm}$ tiene agujeros por los que caben los electrones
+    en: The $1\ \text{nm}$ insulator has holes that electrons fit through
+  porque:
+    es: Pasan aunque sea perfecto.
+    en: They get through even if it is perfect.
+- texto:
+    es: La onda se apaga dentro del aislante, pero en $1\ \text{nm}$ aún queda algo
+    en: The wave dies away inside the insulator, but after $1\ \text{nm}$ some is left
+  correcta: true
+  porque:
+    es: Es el efecto túnel.
+    en: It is the tunnel effect.
+pistas:
+- es: Piensa en el electrón como en una onda.
+  en: Think of the electron as a wave.
+- es: Compara el grosor con $λ$.
+  en: Compare the thickness with $λ$.
+explicacion:
+  es: Donde la onda no es cero, hay alguna probabilidad de encontrar al electrón ([[onda-de-materia|onda
+    de materia]]).
+  en: Wherever the wave is not zero, there is some probability of finding the electron ([[onda-de-materia|matter
+    wave]]).

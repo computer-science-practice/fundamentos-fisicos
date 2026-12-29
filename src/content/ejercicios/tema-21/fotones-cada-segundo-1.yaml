@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-de-fotones
+- foton
+enunciado:
+  es: Un puntero verde da $1\ \text{mW}$ de luz de $532\ \text{nm}$. ¿Cuántos fotones salen en un segundo?
+  en: A green pointer gives $1\ \text{mW}$ of light of $532\ \text{nm}$. How many photons leave in one
+    second?
+respuesta: 2,68·10^15
+tolerancia: 0.02
+pistas:
+- es: Calcula la energía de un fotón en julios.
+  en: Work out the energy of a photon in joules.
+- es: Divide la energía de un segundo entre la de un fotón.
+  en: Divide the energy of one second by that of a photon.
+explicacion:
+  es: Cada uno lleva $\dfrac{1240}{532} = 2{,}33$ electronvoltios, que son $3{,}73 \cdot 10^{-19}\ \text{J}$.
+    Salen $\dfrac{0{,}001\ \text{J}}{3{,}729 \cdot 10^{-19}\ \text{J}} = 2{,}68 \cdot 10^{15}$ ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: Each carries $\dfrac{1240}{532} = 2{,}33$ electronvolts, which is $3{,}73 \cdot 10^{-19}\ \text{J}$.
+    $\dfrac{0{,}001\ \text{J}}{3{,}729 \cdot 10^{-19}\ \text{J}} = 2{,}68 \cdot 10^{15}$ leave ([[flujo-de-fotones|photons
+    per second]]).

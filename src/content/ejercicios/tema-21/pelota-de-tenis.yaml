@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- onda-de-materia
+enunciado:
+  es: ¿Por qué no se nota la onda de una pelota de tenis?
+  en: Why is the wave of a tennis ball not noticed?
+opciones:
+- texto:
+    es: Su longitud de onda es demasiado grande
+    en: Its wavelength is too large
+  porque:
+    es: Más masa, onda más corta.
+    en: More mass, shorter wave.
+- texto:
+    es: Su longitud de onda es ridículamente pequeña
+    en: Its wavelength is ridiculously small
+  correcta: true
+  porque:
+    es: $λ = \dfrac{h}{m\,v}$, con una masa enorme.
+    en: $λ = \dfrac{h}{m\,v}$, with a huge mass.
+- texto:
+    es: Va demasiado despacio
+    en: It goes too slowly
+  porque:
+    es: Más deprisa sería más corta aún.
+    en: Faster, it would be even shorter.
+- texto:
+    es: Las cosas grandes no tienen onda
+    en: Large things have no wave
+  porque:
+    es: La tienen.
+    en: They do.
+pistas:
+- es: $h$ es diminuta y la masa está en el denominador.
+  en: $h$ is tiny and the mass is in the denominator.
+explicacion:
+  es: Sale del orden de $10^{-34}\ \text{m}$ ([[onda-de-materia|onda de materia]]).
+  en: It is of the order of $10^{-34}\ \text{m}$ ([[onda-de-materia|matter wave]]).

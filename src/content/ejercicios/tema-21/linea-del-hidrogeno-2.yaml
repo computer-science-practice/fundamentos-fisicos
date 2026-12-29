@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- absorcion-y-emision
+- niveles-de-energia
+enunciado:
+  es: ¿Qué longitud de onda emite el hidrógeno al pasar de $n = 2$ a $n = 1$?
+  en: What wavelength does hydrogen emit on going from $n = 2$ to $n = 1$?
+respuesta: 122 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $E_n = -\dfrac{13{,}6}{n^2}$ en los dos niveles; el fotón se lleva la diferencia.
+  en: $E_n = -\dfrac{13{,}6}{n^2}$ at both levels; the photon takes the difference.
+- es: $λ = \dfrac{1240}{E}$, en nanómetros.
+  en: $λ = \dfrac{1240}{E}$, in nanometres.
+explicacion:
+  es: $-3{,}4 - (-13{,}6) = 10{,}2$ electronvoltios, y $\dfrac{1240}{10{,}2} = 122$ nanómetros ([[absorcion-y-emision|emisión]]).
+  en: $-3{,}4 - (-13{,}6) = 10{,}2$ electronvolts, and $\dfrac{1240}{10{,}2} = 122$ nanometres ([[absorcion-y-emision|emission]]).

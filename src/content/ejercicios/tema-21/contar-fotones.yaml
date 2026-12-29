@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- flujo-de-fotones
+enunciado:
+  es: Un láser da $2\ \text{W}$ y cada uno de sus fotones lleva $4 \cdot 10^{-19}\ \text{J}$. ¿Cuántos
+    fotones salen en un segundo?
+  en: A laser gives $2\ \text{W}$ and each of its photons carries $4 \cdot 10^{-19}\ \text{J}$. How many
+    photons leave in one second?
+respuesta: 5·10^18
+pistas:
+- es: En un segundo salen $2\ \text{J}$.
+  en: $2\ \text{J}$ leave in one second.
+explicacion:
+  es: $\dfrac{2\ \text{J}}{4 \cdot 10^{-19}\ \text{J}} = 5 \cdot 10^{18}$ ([[flujo-de-fotones|fotones
+    por segundo]]).
+  en: $\dfrac{2\ \text{J}}{4 \cdot 10^{-19}\ \text{J}} = 5 \cdot 10^{18}$ ([[flujo-de-fotones|photons
+    per second]]).

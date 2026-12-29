@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- laser
+- onda-estacionaria
+enunciado:
+  es: La cavidad de un láser mide $0{,}5\ \text{mm}$, y dentro la luz tiene una longitud de onda de $250\
+    \text{nm}$. ¿Cuántas **medias** ondas caben entre los espejos?
+  en: The cavity of a laser is $0{,}5\ \text{mm}$ long, and inside it the light has a wavelength of $250\
+    \text{nm}$. How many **half** waves fit between the mirrors?
+respuesta: '4000'
+pistas:
+- es: $L = m\,\dfrac{λ}{2}$.
+  en: $L = m\,\dfrac{λ}{2}$.
+- es: Pasa todo a la misma unidad.
+  en: Turn everything into the same unit.
+explicacion:
+  es: $\dfrac{0{,}5\ \text{mm}}{125\ \text{nm}} = 4000$ ([[laser|láser]]).
+  en: $\dfrac{0{,}5\ \text{mm}}{125\ \text{nm}} = 4000$ ([[laser|laser]]).

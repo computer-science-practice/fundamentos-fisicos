@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- laser
+- intensidad-de-una-onda
+enunciado:
+  es: Un puntero de $1\ \text{mW}$ hace un punto de $1\ \text{mm}^2$. Compara su intensidad con la de
+    la luz del sol, de $1000\ \text{W}/\text{m}^2$.
+  en: A $1\ \text{mW}$ pointer makes a $1\ \text{mm}^2$ dot. Compare its intensity with that of sunlight,
+    of $1000\ \text{W}/\text{m}^2$.
+opciones:
+- texto:
+    es: Unas mil veces menos intenso
+    en: About a thousand times less intense
+  porque:
+    es: Va todo a un punto.
+    en: It all goes to one dot.
+- texto:
+    es: Es igual de intenso
+    en: It is just as intense
+  correcta: true
+  porque:
+    es: Y al ojo le llega concentrado.
+    en: And it reaches the eye concentrated.
+- texto:
+    es: Unas mil veces más intenso
+    en: About a thousand times more intense
+  porque:
+    es: $1\ \text{mm}^2$ son $10^{-6}\ \text{m}^2$.
+    en: $1\ \text{mm}^2$ is $10^{-6}\ \text{m}^2$.
+- texto:
+    es: Un millón de veces menos intenso
+    en: A million times less intense
+  porque:
+    es: Hay que dividir entre la superficie.
+    en: You must divide by the area.
+pistas:
+- es: $I = \dfrac{P}{S}$.
+  en: $I = \dfrac{P}{S}$.
+- es: $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+  en: $1\ \text{mm}^2 = 10^{-6}\ \text{m}^2$.
+explicacion:
+  es: '$\dfrac{10^{-3}\ \text{W}}{10^{-6}\ \text{m}^2} = 1000\ \text{W}/\text{m}^2$, con solo una milésima
+    de vatio: por eso no hay que mirarlo ([[laser|láser]]).'
+  en: '$\dfrac{10^{-3}\ \text{W}}{10^{-6}\ \text{m}^2} = 1000\ \text{W}/\text{m}^2$, with just a thousandth
+    of a watt: that is why you must not look into it ([[laser|laser]]).'

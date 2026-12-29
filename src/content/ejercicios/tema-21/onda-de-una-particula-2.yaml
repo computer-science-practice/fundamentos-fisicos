@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-de-materia
+enunciado:
+  es: ¿Qué longitud de onda tiene un protón de $1{,}67 \cdot 10^{-27}\ \text{kg}$ que va a $30000\ \text{m}/\text{s}$?
+  en: What is the wavelength of a proton of $1{,}67 \cdot 10^{-27}\ \text{kg}$ moving at $30000\ \text{m}/\text{s}$?
+respuesta: 13,2 pm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $λ = \dfrac{h}{m\,v}$.
+  en: $λ = \dfrac{h}{m\,v}$.
+- es: $h = 6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$.
+  en: $h = 6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$.
+explicacion:
+  es: $\dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 30000\
+    \text{m}/\text{s}} = 13{,}2\ \text{pm}$ ([[onda-de-materia|onda de materia]]).
+  en: $\dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 30000\
+    \text{m}/\text{s}} = 13{,}2\ \text{pm}$ ([[onda-de-materia|matter wave]]).

@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- absorcion-y-emision
+enunciado:
+  es: Muchos átomos están en el cuarto nivel y van bajando, de una vez o por etapas. ¿Cuántas energías
+    de fotón distintas pueden salir, si todas las diferencias son distintas?
+  en: Many atoms are in the fourth level and come down, at once or in stages. How many different photon
+    energies can come out, if all the differences are different?
+respuesta: '6'
+pistas:
+- es: Cuenta las parejas de niveles.
+  en: Count the pairs of levels.
+- es: Desde el 4 hay tres bajadas; desde el 3, dos…
+  en: From 4 there are three ways down; from 3, two…
+explicacion:
+  es: $3 + 2 + 1 = 6$ ([[absorcion-y-emision|emisión]]).
+  en: $3 + 2 + 1 = 6$ ([[absorcion-y-emision|emission]]).

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: A un metal con función de trabajo $W = 2{,}1\ \text{eV}$ le llegan fotones de $3{,}5\ \text{eV}$.
+    ¿Con qué energía salen, como mucho, los electrones?
+  en: Photons of $3{,}5\ \text{eV}$ reach a metal with a work function $W = 2{,}1\ \text{eV}$. With what
+    energy, at most, do electrons come out?
+respuesta: 1,4 eV
+etiqueta:
+  es: $E_c =$
+  en: $E_c =$
+pistas:
+- es: $E_c = h\,f - W$.
+  en: $E_c = h\,f - W$.
+explicacion:
+  es: $3{,}5\ \text{eV} - 2{,}1\ \text{eV} = 1{,}4\ \text{eV}$ ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: $3{,}5\ \text{eV} - 2{,}1\ \text{eV} = 1{,}4\ \text{eV}$ ([[efecto-fotoelectrico|photoelectric effect]]).

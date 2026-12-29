@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- absorcion-y-emision
+- niveles-de-energia
+enunciado:
+  es: ¿Cómo se sabe qué gases hay en una estrella sin ir a ella?
+  en: How do we know what gases there are in a star without going there?
+opciones:
+- texto:
+    es: Por la dirección de la que viene
+    en: From the direction it comes from
+  porque:
+    es: No dice nada del gas.
+    en: It says nothing about the gas.
+- texto:
+    es: Por lo que tarda en llegar su luz
+    en: From how long its light takes to arrive
+  porque:
+    es: Solo da la distancia.
+    en: It only gives the distance.
+- texto:
+    es: Por los colores exactos de su luz
+    en: From the exact colours in its light
+  correcta: true
+  porque:
+    es: Cada elemento tiene sus niveles.
+    en: Each element has its levels.
+- texto:
+    es: Por la intensidad total de su luz
+    en: From the total intensity of its light
+  porque:
+    es: Eso depende del tamaño y la distancia.
+    en: That depends on size and distance.
+pistas:
+- es: Un átomo solo emite y absorbe ciertas energías.
+  en: An atom only emits and absorbs certain energies.
+explicacion:
+  es: Los saltos entre niveles son la huella de cada elemento ([[absorcion-y-emision|absorción y emisión]]).
+  en: The jumps between levels are the fingerprint of each element ([[absorcion-y-emision|absorption and
+    emission]]).

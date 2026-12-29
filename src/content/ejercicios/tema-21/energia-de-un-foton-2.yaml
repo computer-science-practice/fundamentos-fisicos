@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: ¿Cuántos electronvoltios lleva un fotón de una luz violeta de $400\ \text{nm}$?
+  en: How many electronvolts does a photon of violet light of $400\ \text{nm}$ carry?
+respuesta: 3,1 eV
+etiqueta:
+  es: $E =$
+  en: $E =$
+tolerancia: 0.02
+pistas:
+- es: En electronvoltios, $E \approx \dfrac{1240}{λ}$, con $λ$ en nanómetros.
+  en: In electronvolts, $E \approx \dfrac{1240}{λ}$, with $λ$ in nanometres.
+explicacion:
+  es: $\dfrac{1240}{400} = 3{,}1$ electronvoltios ([[foton|fotón]]).
+  en: $\dfrac{1240}{400} = 3{,}1$ electronvolts ([[foton|photon]]).

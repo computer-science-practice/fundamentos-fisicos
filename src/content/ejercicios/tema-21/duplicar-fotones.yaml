@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- emision-estimulada
+enunciado:
+  es: Un fotón se duplica $8$ veces seguidas por emisión estimulada, sin pérdidas. ¿Cuántos fotones hay
+    al final?
+  en: A photon is doubled $8$ times in a row by stimulated emission, with no losses. How many photons
+    are there in the end?
+respuesta: '256'
+pistas:
+- es: Cada vez hay el doble.
+  en: Each time there are twice as many.
+explicacion:
+  es: $2^8 = 256$ ([[emision-estimulada|emisión estimulada]]).
+  en: $2^8 = 256$ ([[emision-estimulada|stimulated emission]]).

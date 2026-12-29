@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- niveles-de-energia
+enunciado:
+  es: ¿Qué energía hace falta para arrancar el electrón de un átomo de hidrógeno en su estado fundamental?
+  en: How much energy does it take to pull the electron out of a hydrogen atom in its ground state?
+respuesta: 13,6 eV
+tolerancia: 0.02
+pistas:
+- es: El estado fundamental es $n = 1$, y hay que llegar a energía cero.
+  en: The ground state is $n = 1$, and zero energy must be reached.
+explicacion:
+  es: $0 - (-13{,}6\ \text{eV}) = 13{,}6\ \text{eV}$ ([[niveles-de-energia|niveles]]).
+  en: $0 - (-13{,}6\ \text{eV}) = 13{,}6\ \text{eV}$ ([[niveles-de-energia|levels]]).

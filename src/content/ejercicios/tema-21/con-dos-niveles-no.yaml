@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- laser
+- emision-estimulada
+enunciado:
+  es: ¿Por qué no se puede hacer un láser bombeando con luz un medio de solo dos niveles?
+  en: Why can a laser not be made by pumping with light a medium with just two levels?
+opciones:
+- texto:
+    es: Con dos niveles no se emite ningún fotón
+    en: With two levels no photon is emitted
+  porque:
+    es: Se emiten al bajar.
+    en: They are emitted on coming down.
+- texto:
+    es: Con dos niveles los átomos no absorben la luz
+    en: With two levels atoms do not absorb the light
+  porque:
+    es: La absorben si encaja.
+    en: They do if it fits.
+- texto:
+    es: La luz del bombeo también hace bajar a los átomos
+    en: The pump light also brings atoms down
+  correcta: true
+  porque:
+    es: Como mucho se queda en la mitad arriba y la mitad abajo.
+    en: At best it stops at half up and half down.
+- texto:
+    es: Con dos niveles la luz sale de todos los colores
+    en: With two levels light of all colours comes out
+  porque:
+    es: Sale de uno.
+    en: One colour comes out.
+pistas:
+- es: ¿Qué hace un fotón de bombeo con un átomo que ya está arriba?
+  en: What does a pump photon do to an atom that is already up?
+- es: Hace falta que haya **más** arriba que abajo.
+  en: '**More** must be up than down.'
+explicacion:
+  es: 'El mismo fotón que sube a uno baja a otro: no hay inversión ([[laser|láser]]).'
+  en: 'The same photon that takes one up brings another down: no inversion ([[laser|laser]]).'

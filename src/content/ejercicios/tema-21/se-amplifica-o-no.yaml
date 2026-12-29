@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- emision-estimulada
+- laser
+enunciado:
+  es: En un medio hay $300$ átomos en el nivel alto y $700$ en el bajo. Llega luz con justo la diferencia
+    de energía. ¿Qué le pasa?
+  en: In a medium there are $300$ atoms in the high level and $700$ in the low one. Light with exactly
+    the difference in energy arrives. What happens to it?
+opciones:
+- texto:
+    es: Sale más fuerte
+    en: It comes out stronger
+  porque:
+    es: Haría falta inversión de población.
+    en: Population inversion would be needed.
+- texto:
+    es: Sale más débil
+    en: It comes out weaker
+  correcta: true
+  porque:
+    es: Hay más átomos que absorben que átomos que copian.
+    en: More atoms absorb than copy.
+- texto:
+    es: Sale igual de fuerte
+    en: It comes out just as strong
+  porque:
+    es: Eso, con $500$ y $500$.
+    en: That is with $500$ and $500$.
+- texto:
+    es: Sale de otro color
+    en: It comes out in another colour
+  porque:
+    es: El salto es el mismo.
+    en: The jump is the same.
+pistas:
+- es: Los de arriba copian fotones y los de abajo se los quedan.
+  en: Those up copy photons and those down keep them.
+- es: ¿De cuáles hay más?
+  en: Which are there more of?
+explicacion:
+  es: '$700$ contra $300$: gana la absorción ([[emision-estimulada|emisión estimulada]]).'
+  en: '$700$ against $300$: absorption wins ([[emision-estimulada|stimulated emission]]).'

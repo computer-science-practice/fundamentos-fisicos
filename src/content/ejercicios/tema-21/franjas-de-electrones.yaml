@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-de-materia
+- doble-rendija
+enunciado:
+  es: Unos electrones a $4 \cdot 10^6\ \text{m}/\text{s}$ pasan por dos rendijas separadas $200\ \text{nm}$,
+    a $1\ \text{m}$ de una pantalla. ¿Qué distancia hay entre dos franjas seguidas?
+  en: Electrons at $4 \cdot 10^6\ \text{m}/\text{s}$ go through two slits $200\ \text{nm}$ apart, $1\
+    \text{m}$ from a screen. What is the distance between two fringes in a row?
+respuesta: 0,91 mm
+tolerancia: 0.02
+pistas:
+- es: Calcula primero la longitud de onda de los electrones.
+  en: First work out the wavelength of the electrons.
+- es: La interfranja es $\dfrac{λ\,L}{d}$, como con la luz.
+  en: The fringe spacing is $\dfrac{λ\,L}{d}$, as with light.
+explicacion:
+  es: $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot
+    4 \cdot 10^6\ \text{m}/\text{s}} = 0{,}182\ \text{nm}$, y $\dfrac{0{,}182\ \text{nm} \cdot 1\ \text{m}}{200\
+    \text{nm}} = 0{,}91\ \text{mm}$ ([[onda-de-materia|onda de materia]]).
+  en: $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot
+    4 \cdot 10^6\ \text{m}/\text{s}} = 0{,}182\ \text{nm}$, and $\dfrac{0{,}182\ \text{nm} \cdot 1\ \text{m}}{200\
+    \text{nm}} = 0{,}91\ \text{mm}$ ([[onda-de-materia|matter wave]]).

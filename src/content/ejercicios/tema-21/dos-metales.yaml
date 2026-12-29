@@ -1,0 +1,83 @@
+tipo: test
+dificultad: alta
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: La gráfica da la energía de los electrones que salen de dos metales, A y B, según la energía de
+    los fotones. ¿Por qué las dos rectas son paralelas?
+  en: The graph gives the energy of the electrons leaving two metals, A and B, against the energy of the
+    photons. Why are the two lines parallel?
+figura:
+  grafica:
+    descripcion: 'Dos rectas paralelas: la A sale del eje horizontal en 2 y la B, en 4.|Two parallel lines:
+      A leaves the horizontal axis at 2 and B at 4.'
+    x:
+    - 0
+    - 7
+    y:
+    - 0
+    - 5
+    paso:
+    - 1
+    - 1
+    ejes:
+    - hf (eV)
+    - E (eV)
+    curvas:
+    - f: x-2
+      desde: 2
+      hasta: 7
+      color: 0
+    - f: x-4
+      desde: 4
+      hasta: 7
+      color: 1
+    puntos:
+    - en:
+      - 4
+      - 2
+      etiqueta: A
+      lado: 'no'
+      color: 0
+    - en:
+      - 6
+      - 2
+      etiqueta: B
+      lado: se
+      color: 1
+opciones:
+- texto:
+    es: De los dos metales sale el mismo número de electrones
+    en: The same number of electrons leaves both metals
+  porque:
+    es: La gráfica no dice cuántos salen.
+    en: The graph does not say how many leave.
+- texto:
+    es: A los dos les llega una luz de la misma intensidad
+    en: Both get light of the same intensity
+  porque:
+    es: La intensidad no cambia la energía de cada electrón.
+    en: Intensity does not change the energy of each electron.
+- texto:
+    es: En los dos, lo que gana el fotón pasa entero al electrón
+    en: In both, whatever the photon gains goes fully to the electron
+  correcta: true
+  porque:
+    es: Un electronvoltio más de fotón es uno más de electrón.
+    en: One more electronvolt of photon is one more of electron.
+- texto:
+    es: Los dos metales tienen la misma función de trabajo
+    en: Both metals have the same work function
+  porque:
+    es: Es de $2\ \text{eV}$ y de $4\ \text{eV}$.
+    en: It is $2\ \text{eV}$ and $4\ \text{eV}$.
+pistas:
+- es: $E_c = h\,f - W$ es una recta. ¿Qué es $W$ en ella?
+  en: $E_c = h\,f - W$ is a straight line. What is $W$ in it?
+- es: ¿Cuál es su pendiente?
+  en: What is its slope?
+explicacion:
+  es: Cambia $W$, que mueve la recta, y no la pendiente, que es $1$ para todos los metales ([[efecto-fotoelectrico|efecto
+    fotoeléctrico]]).
+  en: $W$ changes, which shifts the line, and not the slope, which is $1$ for all metals ([[efecto-fotoelectrico|photoelectric
+    effect]]).

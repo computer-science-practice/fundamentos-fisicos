@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- niveles-de-energia
+enunciado:
+  es: ¿Qué energía tiene el nivel $n = 4$ del hidrógeno?
+  en: What is the energy of the $n = 4$ level of hydrogen?
+respuesta: -0,85 eV
+etiqueta:
+  es: $E_{4} =$
+  en: $E_{4} =$
+tolerancia: 0.02
+pistas:
+- es: $E_n = -\dfrac{13{,}6}{n^2}$, en electronvoltios.
+  en: $E_n = -\dfrac{13{,}6}{n^2}$, in electronvolts.
+explicacion:
+  es: $-\dfrac{13{,}6}{4^2} = -0{,}85$ electronvoltios ([[niveles-de-energia|niveles]]).
+  en: $-\dfrac{13{,}6}{4^2} = -0{,}85$ electronvolts ([[niveles-de-energia|levels]]).

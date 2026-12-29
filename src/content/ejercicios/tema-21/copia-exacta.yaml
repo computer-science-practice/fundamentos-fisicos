@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- emision-estimulada
+enunciado:
+  es: En la emisión estimulada, el fotón que sale y el que llegó tienen…
+  en: In stimulated emission, the photon that leaves and the one that arrived have…
+opciones:
+- texto:
+    es: frecuencias distintas y la misma fase
+    en: different frequencies and the same phase
+  porque:
+    es: La frecuencia es la misma.
+    en: The frequency is the same.
+- texto:
+    es: la misma dirección, pero la mitad de energía
+    en: the same direction, but half the energy
+  porque:
+    es: Los dos llevan toda la diferencia.
+    en: Both carry the whole difference.
+- texto:
+    es: la misma frecuencia, pero direcciones al azar
+    en: the same frequency, but random directions
+  porque:
+    es: Eso es la espontánea.
+    en: That is spontaneous emission.
+- texto:
+    es: la misma frecuencia, fase y dirección
+    en: the same frequency, phase and direction
+  correcta: true
+  porque:
+    es: Son idénticos.
+    en: They are identical.
+pistas:
+- es: Por eso la luz del láser es coherente.
+  en: That is why laser light is coherent.
+explicacion:
+  es: Sale una copia ([[emision-estimulada|emisión estimulada]]).
+  en: A copy comes out ([[emision-estimulada|stimulated emission]]).

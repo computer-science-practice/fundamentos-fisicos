@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- absorcion-y-emision
+- niveles-de-energia
+enunciado:
+  es: Un hidrógeno emite luz de $410\ \text{nm}$ al bajar a $n = 2$. ¿De qué nivel venía?
+  en: A hydrogen atom emits light of $410\ \text{nm}$ on coming down to $n = 2$. Which level did it come
+    from?
+respuesta: '6'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Suma la energía del fotón a la del nivel al que llega.
+  en: Add the energy of the photon to that of the level it reaches.
+- es: Despeja $n$ de $E_n = -\dfrac{13{,}6}{n^2}$ y redondea.
+  en: Solve $E_n = -\dfrac{13{,}6}{n^2}$ for $n$ and round.
+explicacion:
+  es: El fotón lleva $\dfrac{1240}{410} = 3{,}024$ electronvoltios, así que venía de $-3{,}4 + 3{,}024
+    = -0{,}376$. Entonces $n = \sqrt{\dfrac{13{,}6}{0{,}376}} \approx 6$ ([[absorcion-y-emision|emisión]]).
+  en: The photon carries $\dfrac{1240}{410} = 3{,}024$ electronvolts, so it came from $-3{,}4 + 3{,}024
+    = -0{,}376$. Then $n = \sqrt{\dfrac{13{,}6}{0{,}376}} \approx 6$ ([[absorcion-y-emision|emission]]).

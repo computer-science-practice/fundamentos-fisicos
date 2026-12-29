@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- niveles-de-energia
+enunciado:
+  es: ¿Qué energía mínima arranca el electrón de un hidrógeno que está en $n = 3$?
+  en: What is the least energy that pulls the electron out of a hydrogen atom in $n = 3$?
+respuesta: 1,51 eV
+tolerancia: 0.02
+pistas:
+- es: Calcula $E_3$.
+  en: Work out $E_3$.
+- es: Libre es energía cero.
+  en: Free means zero energy.
+explicacion:
+  es: '$E_3 = -\dfrac{13{,}6}{9} = -1{,}51$ electronvoltios: le faltan $1{,}51\ \text{eV}$ para llegar
+    a cero ([[niveles-de-energia|niveles]]).'
+  en: '$E_3 = -\dfrac{13{,}6}{9} = -1{,}51$ electronvolts: it is $1{,}51\ \text{eV}$ short of zero ([[niveles-de-energia|levels]]).'

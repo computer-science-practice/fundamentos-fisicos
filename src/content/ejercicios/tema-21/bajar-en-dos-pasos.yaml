@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- absorcion-y-emision
+- foton
+enunciado:
+  es: Un átomo absorbe un fotón de $310\ \text{nm}$ y suelta esa energía en dos fotones. El primero es
+    de $620\ \text{nm}$. ¿Cuál es la longitud de onda del segundo?
+  en: An atom absorbs a photon of $310\ \text{nm}$ and gives off that energy as two photons. The first
+    is of $620\ \text{nm}$. What is the wavelength of the second?
+respuesta: 620 nm
+tolerancia: 0.02
+pistas:
+- es: Pasa las dos a electronvoltios.
+  en: Turn both into electronvolts.
+- es: Se suman las energías, no las longitudes de onda.
+  en: Energies add up, not wavelengths.
+explicacion:
+  es: $4\ \text{eV} - 2\ \text{eV} = 2\ \text{eV}$, y $\dfrac{1240}{2} = 620$ nanómetros ([[absorcion-y-emision|emisión]]).
+  en: $4\ \text{eV} - 2\ \text{eV} = 2\ \text{eV}$, and $\dfrac{1240}{2} = 620$ nanometres ([[absorcion-y-emision|emission]]).

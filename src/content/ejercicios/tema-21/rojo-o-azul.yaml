@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: ¿Qué fotón lleva más energía?
+  en: Which photon carries more energy?
+opciones:
+- texto:
+    es: Uno verde
+    en: A green one
+  porque:
+    es: El azul tiene más frecuencia.
+    en: Blue has a higher frequency.
+- texto:
+    es: Uno azul
+    en: A blue one
+  correcta: true
+  porque:
+    es: Es el de mayor frecuencia.
+    en: It has the highest frequency.
+- texto:
+    es: Uno rojo
+    en: A red one
+  porque:
+    es: Es el de menor frecuencia de los tres.
+    en: It has the lowest frequency of the three.
+- texto:
+    es: Los tres igual
+    en: All three the same
+  porque:
+    es: Depende del color.
+    en: It depends on the colour.
+pistas:
+- es: $E = h\,f$.
+  en: $E = h\,f$.
+explicacion:
+  es: El azul tiene la longitud de onda más corta y la frecuencia más alta ([[foton|fotón]]).
+  en: Blue has the shortest wavelength and the highest frequency ([[foton|photon]]).

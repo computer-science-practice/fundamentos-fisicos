@@ -47,3 +47,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 18. [Ondas y espectro electromagnético](tema-18/) · [examen](tema-18/examen/)
 19. [Reflexión, refracción y fibra óptica](tema-19/) · [examen](tema-19/examen/)
 20. [Interferencia y difracción](tema-20/) · [examen](tema-20/examen/)
+21. [Fotones, emisión de luz y láser](tema-21/) · [examen](tema-21/examen/)

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-fotoelectrico
+- flujo-de-fotones
+enunciado:
+  es: Una luz ultravioleta arranca electrones de un metal. Se dobla su intensidad. ¿Qué pasa?
+  en: An ultraviolet light knocks electrons out of a metal. Its intensity is doubled. What happens?
+opciones:
+- texto:
+    es: Salen el doble de electrones, con la misma energía
+    en: Twice as many electrons come out, with the same energy
+  correcta: true
+  porque:
+    es: El doble de fotones, iguales.
+    en: Twice as many photons, all the same.
+- texto:
+    es: Salen los mismos electrones, con el doble de energía
+    en: The same electrons come out, with twice the energy
+  porque:
+    es: Cada fotón es igual que antes.
+    en: Each photon is the same as before.
+- texto:
+    es: Salen el doble de electrones, con el doble de energía
+    en: Twice as many electrons come out, with twice the energy
+  porque:
+    es: La energía no cambia.
+    en: The energy does not change.
+- texto:
+    es: No cambia nada, porque la luz es del mismo color
+    en: Nothing changes, because the light has the same colour
+  porque:
+    es: Hay más fotones.
+    en: There are more photons.
+pistas:
+- es: ¿Qué cambia en los fotones?
+  en: What changes in the photons?
+- es: Cada uno arranca un electrón.
+  en: Each knocks out one electron.
+explicacion:
+  es: Cambia el número y no la energía ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: The number changes, not the energy ([[efecto-fotoelectrico|photoelectric effect]]).

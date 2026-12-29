@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- laser
+- flujo-de-fotones
+enunciado:
+  es: Un láser de $800\ \text{nm}$ da $10000$ pulsos por segundo, de $5\ \text{ns}$ cada uno. Su potencia
+    media es de $500\ \text{mW}$. Calcula la potencia **durante** un pulso y cuántos fotones lleva cada
+    pulso.
+  en: A $800\ \text{nm}$ laser gives $10000$ pulses per second, of $5\ \text{ns}$ each. Its average power
+    is $500\ \text{mW}$. Work out the power **during** a pulse and how many photons each pulse carries.
+casillas:
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 10 kW
+  tolerancia: 0.02
+- nombre:
+    es: fotones
+    en: photons
+  respuesta: 2,02·10^14
+  tolerancia: 0.02
+pistas:
+- es: La energía de un segundo se reparte entre los pulsos.
+  en: The energy of one second is shared among the pulses.
+- es: Potencia es energía entre lo que dura; los fotones, energía entre la de uno.
+  en: Power is energy over duration; photons, energy over that of one.
+explicacion:
+  es: Cada pulso lleva $\dfrac{500\ \text{mW}}{10000\ \text{Hz}} = 50\ \mu \text{J}$. Su potencia es $\dfrac{50\
+    \mu \text{J}}{5\ \text{ns}} = 10\ \text{kW}$. Un fotón lleva $2{,}48 \cdot 10^{-19}\ \text{J}$, y
+    salen $\dfrac{50\ \mu \text{J}}{2{,}48 \cdot 10^{-19}\ \text{J}} = 2{,}02 \cdot 10^{14}$ ([[laser|láser]]).
+  en: Each pulse carries $\dfrac{500\ \text{mW}}{10000\ \text{Hz}} = 50\ \mu \text{J}$. Its power is $\dfrac{50\
+    \mu \text{J}}{5\ \text{ns}} = 10\ \text{kW}$. A photon carries $2{,}48 \cdot 10^{-19}\ \text{J}$,
+    and that makes $\dfrac{50\ \mu \text{J}}{2{,}48 \cdot 10^{-19}\ \text{J}} = 2{,}02 \cdot 10^{14}$
+    ([[laser|laser]]).

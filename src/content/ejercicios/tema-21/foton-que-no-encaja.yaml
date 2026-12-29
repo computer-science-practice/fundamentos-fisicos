@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- absorcion-y-emision
+- niveles-de-energia
+enunciado:
+  es: A un átomo de hidrógeno en su estado fundamental le llega un fotón de $11\ \text{eV}$. ¿Qué ocurre?
+  en: A photon of $11\ \text{eV}$ reaches a hydrogen atom in its ground state. What happens?
+opciones:
+- texto:
+    es: Pasa de largo
+    en: It goes straight past
+  correcta: true
+  porque:
+    es: Ningún nivel está $11\ \text{eV}$ por encima.
+    en: No level is $11\ \text{eV}$ above.
+- texto:
+    es: El átomo sube a $n = 3$
+    en: The atom goes up to $n = 3$
+  porque:
+    es: Harían falta $12{,}1\ \text{eV}$.
+    en: That would take $12{,}1\ \text{eV}$.
+- texto:
+    es: El átomo sube a $n = 2$ y se queda lo que sobra
+    en: The atom goes up to $n = 2$ and keeps what is left
+  porque:
+    es: Hacen falta $10{,}2\ \text{eV}$ justos.
+    en: Exactly $10{,}2\ \text{eV}$ are needed.
+- texto:
+    es: El átomo pierde el electrón
+    en: The atom loses its electron
+  porque:
+    es: Harían falta $13{,}6\ \text{eV}$.
+    en: That would take $13{,}6\ \text{eV}$.
+pistas:
+- es: Calcula lo que hay de $n = 1$ a $n = 2$ y a $n = 3$.
+  en: Work out the gap from $n = 1$ to $n = 2$ and to $n = 3$.
+- es: Tiene que coincidir justo.
+  en: It has to match exactly.
+explicacion:
+  es: 'Hay $10{,}2\ \text{eV}$ y $12{,}1\ \text{eV}$: con $11\ \text{eV}$ no encaja ([[absorcion-y-emision|absorción]]).'
+  en: 'The gaps are $10{,}2\ \text{eV}$ and $12{,}1\ \text{eV}$: $11\ \text{eV}$ does not fit ([[absorcion-y-emision|absorption]]).'

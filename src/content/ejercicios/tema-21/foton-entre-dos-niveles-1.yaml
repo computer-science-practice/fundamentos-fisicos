@@ -1,0 +1,31 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- absorcion-y-emision
+enunciado:
+  es: Un átomo tiene los dos niveles del dibujo. ¿Qué energía lleva el fotón que suelta al bajar?
+  en: An atom has the two levels in the drawing. What energy does the photon it gives off on coming down
+    carry?
+figura:
+  diagrama:
+    tipo: niveles
+    niveles:
+    - id: a
+      energia: -5.2
+      nombre: E_1
+      valor: −5,2 eV
+    - id: b
+      energia: -3.1
+      nombre: E_2
+      valor: −3,1 eV
+    transiciones:
+    - de: b
+      a: a
+    alto: 110
+respuesta: 2,1 eV
+pistas:
+- es: El fotón se lleva justo la diferencia.
+  en: The photon takes exactly the difference.
+explicacion:
+  es: $-3{,}1\ \text{eV} - (-5{,}2\ \text{eV}) = 2{,}1\ \text{eV}$ ([[absorcion-y-emision|emisión]]).
+  en: $-3{,}1\ \text{eV} - (-5{,}2\ \text{eV}) = 2{,}1\ \text{eV}$ ([[absorcion-y-emision|emission]]).

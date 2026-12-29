@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- efecto-fotoelectrico
+enunciado:
+  es: La luz roja no arranca electrones de cierto metal. ¿Y si se pone una luz roja mil veces más intensa?
+  en: Red light does not knock electrons out of a certain metal. What if a red light a thousand times
+    more intense is used?
+opciones:
+- texto:
+    es: Tampoco sale ninguno
+    en: None comes out either
+  correcta: true
+  porque:
+    es: Cada fotón sigue sin llegar a $W$.
+    en: Each photon still falls short of $W$.
+- texto:
+    es: Salen mil veces más
+    en: A thousand times more come out
+  porque:
+    es: Antes no salía ninguno.
+    en: None came out before.
+- texto:
+    es: Salen, pero muy despacio
+    en: They come out, but very slowly
+  porque:
+    es: No sale ninguno.
+    en: None comes out.
+- texto:
+    es: Salen al cabo de un rato
+    en: They come out after a while
+  porque:
+    es: La energía de varios fotones no se acumula.
+    en: The energy of several photons does not build up.
+pistas:
+- es: Cada electrón recibe **un** fotón.
+  en: Each electron gets **one** photon.
+explicacion:
+  es: Si $h\,f < W$, da igual cuántos lleguen ([[efecto-fotoelectrico|efecto fotoeléctrico]]).
+  en: If $h\,f < W$, it does not matter how many arrive ([[efecto-fotoelectrico|photoelectric effect]]).

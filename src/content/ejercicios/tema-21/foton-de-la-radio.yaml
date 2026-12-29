@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- foton
+enunciado:
+  es: ¿Qué energía lleva un fotón de una emisora de $100\ \text{MHz}$, en electronvoltios?
+  en: What energy does a photon from a $100\ \text{MHz}$ radio station carry, in electronvolts?
+respuesta: 4,14·10^-7 eV
+tolerancia: 0.02
+pistas:
+- es: $E = h\,f$, en julios.
+  en: $E = h\,f$, in joules.
+- es: Un electronvoltio son $1{,}6 \cdot 10^{-19}\ \text{J}$.
+  en: An electronvolt is $1{,}6 \cdot 10^{-19}\ \text{J}$.
+explicacion:
+  es: $6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s} \cdot 10^8\ \text{Hz} = 6{,}63 \cdot 10^{-26}\ \text{J}$,
+    y $\dfrac{6{,}63 \cdot 10^{-26}}{1{,}6 \cdot 10^{-19}} = 4{,}14 \cdot 10^{-7}$ electronvoltios ([[foton|fotón]]).
+  en: $6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s} \cdot 10^8\ \text{Hz} = 6{,}63 \cdot 10^{-26}\ \text{J}$,
+    and $\dfrac{6{,}63 \cdot 10^{-26}}{1{,}6 \cdot 10^{-19}} = 4{,}14 \cdot 10^{-7}$ electronvolts ([[foton|photon]]).

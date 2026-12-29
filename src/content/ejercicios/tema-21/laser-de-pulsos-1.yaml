@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- laser
+- flujo-de-fotones
+enunciado:
+  es: Un láser de $1000\ \text{nm}$ da $1000$ pulsos por segundo, de $10\ \text{ns}$ cada uno. Su potencia
+    media es de $2\ \text{W}$. Calcula la potencia **durante** un pulso y cuántos fotones lleva cada pulso.
+  en: A $1000\ \text{nm}$ laser gives $1000$ pulses per second, of $10\ \text{ns}$ each. Its average power
+    is $2\ \text{W}$. Work out the power **during** a pulse and how many photons each pulse carries.
+casillas:
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 200 kW
+  tolerancia: 0.02
+- nombre:
+    es: fotones
+    en: photons
+  respuesta: 1,01·10^16
+  tolerancia: 0.02
+pistas:
+- es: La energía de un segundo se reparte entre los pulsos.
+  en: The energy of one second is shared among the pulses.
+- es: Potencia es energía entre lo que dura; los fotones, energía entre la de uno.
+  en: Power is energy over duration; photons, energy over that of one.
+explicacion:
+  es: Cada pulso lleva $\dfrac{2\ \text{W}}{1000\ \text{Hz}} = 2\ \text{mJ}$. Su potencia es $\dfrac{2\
+    \text{mJ}}{10\ \text{ns}} = 200\ \text{kW}$. Un fotón lleva $1{,}98 \cdot 10^{-19}\ \text{J}$, y salen
+    $\dfrac{2\ \text{mJ}}{1{,}984 \cdot 10^{-19}\ \text{J}} = 1{,}01 \cdot 10^{16}$ ([[laser|láser]]).
+  en: Each pulse carries $\dfrac{2\ \text{W}}{1000\ \text{Hz}} = 2\ \text{mJ}$. Its power is $\dfrac{2\
+    \text{mJ}}{10\ \text{ns}} = 200\ \text{kW}$. A photon carries $1{,}98 \cdot 10^{-19}\ \text{J}$, and
+    that makes $\dfrac{2\ \text{mJ}}{1{,}984 \cdot 10^{-19}\ \text{J}} = 1{,}01 \cdot 10^{16}$ ([[laser|laser]]).

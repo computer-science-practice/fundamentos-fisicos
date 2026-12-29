@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- foton
+enunciado:
+  es: Un fotón lleva $1{,}6\ \text{eV}$. ¿Cuál es su longitud de onda?
+  en: A photon carries $1{,}6\ \text{eV}$. What is its wavelength?
+respuesta: 775 nm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: Despeja $λ$ de $E \approx \dfrac{1240}{λ}$.
+  en: Solve $E \approx \dfrac{1240}{λ}$ for $λ$.
+explicacion:
+  es: $λ = \dfrac{1240}{1{,}6} = 775$ nanómetros ([[foton|fotón]]).
+  en: $λ = \dfrac{1240}{1{,}6} = 775$ nanometres ([[foton|photon]]).

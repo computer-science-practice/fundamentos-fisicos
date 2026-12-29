@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- niveles-de-energia
+enunciado:
+  es: ¿Qué energía tiene el nivel $n = 2$ del hidrógeno?
+  en: What is the energy of the $n = 2$ level of hydrogen?
+respuesta: -3,4 eV
+etiqueta:
+  es: $E_{2} =$
+  en: $E_{2} =$
+tolerancia: 0.02
+pistas:
+- es: $E_n = -\dfrac{13{,}6}{n^2}$, en electronvoltios.
+  en: $E_n = -\dfrac{13{,}6}{n^2}$, in electronvolts.
+explicacion:
+  es: $-\dfrac{13{,}6}{2^2} = -3{,}4$ electronvoltios ([[niveles-de-energia|niveles]]).
+  en: $-\dfrac{13{,}6}{2^2} = -3{,}4$ electronvolts ([[niveles-de-energia|levels]]).

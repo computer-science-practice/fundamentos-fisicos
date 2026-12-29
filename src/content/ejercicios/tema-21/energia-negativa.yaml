@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-de-energia
+enunciado:
+  es: ¿Qué significa que la energía de un electrón en un átomo sea **negativa**?
+  en: What does it mean that the energy of an electron in an atom is **negative**?
+opciones:
+- texto:
+    es: Que su carga es negativa
+    en: That its charge is negative
+  porque:
+    es: No tiene que ver con el signo de la carga.
+    en: It has nothing to do with the sign of the charge.
+- texto:
+    es: Que ha perdido un fotón
+    en: That it has lost a photon
+  porque:
+    es: Un electrón en reposo y libre tiene cero.
+    en: A free electron at rest has zero.
+- texto:
+    es: Que está atrapado en el átomo
+    en: That it is trapped in the atom
+  correcta: true
+  porque:
+    es: Hay que darle energía para soltarlo.
+    en: It takes energy to set it free.
+- texto:
+    es: Que se mueve hacia atrás
+    en: That it moves backwards
+  porque:
+    es: La energía no da el sentido.
+    en: Energy does not give the direction.
+pistas:
+- es: Con energía cero ya está libre.
+  en: With zero energy it is already free.
+explicacion:
+  es: Le falta energía para escapar ([[niveles-de-energia|niveles]]).
+  en: It lacks energy to escape ([[niveles-de-energia|levels]]).

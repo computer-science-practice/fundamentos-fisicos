@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- emision-estimulada
+enunciado:
+  es: Un amplificador de fibra no tiene espejos. ¿Por qué?
+  en: A fibre amplifier has no mirrors. Why?
+opciones:
+- texto:
+    es: La luz se amplifica sola al recorrer cualquier fibra
+    en: Light is amplified on its own along any fibre
+  porque:
+    es: Se debilita.
+    en: It gets weaker.
+- texto:
+    es: La fibra no tiene átomos que se puedan excitar
+    en: The fibre has no atoms that can be excited
+  porque:
+    es: Sin ellos no amplificaría.
+    en: It would not amplify without them.
+- texto:
+    es: Solo tiene que reforzar la luz que llega, en una pasada
+    en: It only has to boost the light that arrives, in one pass
+  correcta: true
+  porque:
+    es: Con espejos sería un láser y daría luz propia.
+    en: With mirrors it would be a laser and give light of its own.
+- texto:
+    es: Los espejos no reflejan la luz infrarroja de las fibras
+    en: Mirrors do not reflect the infrared light of fibres
+  porque:
+    es: Sí la reflejan.
+    en: They do.
+pistas:
+- es: ¿Para qué sirve la cavidad de un láser?
+  en: What is the cavity of a laser for?
+- es: 'El destello lleva información: hay que copiarlo tal cual.'
+  en: 'The flash carries information: it must be copied as it is.'
+explicacion:
+  es: La emisión estimulada copia los fotones que llegan ([[emision-estimulada|emisión estimulada]]).
+  en: Stimulated emission copies the photons that arrive ([[emision-estimulada|stimulated emission]]).

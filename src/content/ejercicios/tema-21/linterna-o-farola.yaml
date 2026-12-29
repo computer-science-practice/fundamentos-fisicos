@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- absorcion-y-emision
+enunciado:
+  es: Una lámpara de sodio da casi solo luz amarilla. Con ella, un coche azul se ve casi negro. ¿Por qué?
+  en: A sodium lamp gives almost only yellow light. Under it, a blue car looks almost black. Why?
+opciones:
+- texto:
+    es: La lámpara da muy poca luz para ver colores
+    en: The lamp gives too little light to see colours
+  porque:
+    es: Con más luz amarilla sería igual.
+    en: With more yellow light it would be the same.
+- texto:
+    es: La luz amarilla borra la pintura azul
+    en: Yellow light wipes out blue paint
+  porque:
+    es: La pintura no cambia.
+    en: The paint does not change.
+- texto:
+    es: No hay luz azul que el coche pueda reflejar
+    en: There is no blue light for the car to reflect
+  correcta: true
+  porque:
+    es: El sodio solo emite los colores de sus saltos.
+    en: Sodium only emits the colours of its jumps.
+- texto:
+    es: El azul absorbe toda la luz, sea del color que sea
+    en: Blue absorbs all light, whatever its colour
+  porque:
+    es: Refleja la azul.
+    en: It reflects blue light.
+pistas:
+- es: ¿Qué colores emiten los átomos de un gas?
+  en: What colours do the atoms of a gas emit?
+- es: ¿Qué luz refleja una pintura azul?
+  en: What light does blue paint reflect?
+explicacion:
+  es: Un gas solo da los colores de sus niveles; sin azul en la luz, el coche no tiene nada que devolver
+    ([[absorcion-y-emision|emisión]]).
+  en: A gas only gives the colours of its levels; with no blue in the light, the car has nothing to send
+    back ([[absorcion-y-emision|emission]]).
