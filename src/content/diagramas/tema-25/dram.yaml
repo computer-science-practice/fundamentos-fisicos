@@ -1,0 +1,32 @@
+tipo: electrico
+piezas:
+- tipo: nmos
+  en:
+  - 2
+  - 1
+- tipo: condensador
+  de:
+  - 2
+  - 2
+  a:
+  - 2
+  - 3
+  nombre: C
+  lado: e
+nudos:
+- en:
+  - 2
+  - 0
+  nombre: línea de bit|bit line
+  lado: n
+  terminal: true
+- en:
+  - 1
+  - 1
+  nombre: selección|select
+  lado: o
+  terminal: true
+- en:
+  - 2
+  - 3
+  tierra: true

@@ -1,0 +1,7 @@
+nombre: { es: "Retardo de una puerta", en: "Gate delay" }
+tipo: regla
+definicion:
+  es: "Lo que tarda la salida en llegar a la mitad: carga o descarga las puertas siguientes."
+  en: "The time the output takes to get halfway: it charges or discharges the next gates."
+formula: "$t \\approx 0{,}69\\,R_{on}\\,C$"
+relacionados: [transistor-como-interruptor, inversor-cmos]

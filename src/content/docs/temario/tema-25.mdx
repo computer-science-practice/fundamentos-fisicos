@@ -1,0 +1,181 @@
+---
+title: 'Tema 25. De los transistores a las puertas lógicas y las memorias'
+description: 'Los niveles lógicos, el inversor CMOS, las puertas NAND y NOR con transistores, la celda SRAM, la DRAM y la memoria flash.'
+sidebar:
+  label: '25. De los transistores a las puertas lógicas y las memorias'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Apagas el móvil a mitad de escribir un mensaje. Al encenderlo, el mensaje se ha perdido, pero las fotos siguen ahí. Las dos cosas estaban guardadas en transistores. ¿Por qué unas memorias olvidan y otras no?
+
+Con este tema se cierra el camino que empezó con la carga eléctrica: de los transistores a los unos y los ceros.
+
+## Ceros y unos
+
+<Explica concepto="niveles-logicos">
+
+En un chip digital solo importan dos tensiones: cerca de $0\ \text{V}$ es un **0**, y cerca de la alimentación, $V_{DD}$, es un **1**. En medio queda una franja que no significa nada y por la que se pasa deprisa.
+
+Cada puerta recibe una tensión aproximada y entrega una casi perfecta. Así el ruido **no se acumula**, aunque la señal pase por mil puertas.
+
+**Ejemplo.** Con $V_{DD} = 1\ \text{V}$, una entrada de $0{,}1\ \text{V}$ se toma por un 0. La salida será de $0\ \text{V}$ o de $1\ \text{V}$, sin rastro de esa décima.
+
+</Explica>
+
+Es la gran ventaja de lo digital. En una señal analógica, cada copia añade su ruido.
+
+## El inversor
+
+<Explica concepto="inversor-cmos">
+
+La puerta más sencilla da la vuelta a la entrada: es la puerta **NOT** o **inversor**. Se hace con un transistor de canal p arriba y uno de canal n abajo, con las puertas unidas.
+
+<Diagrama nombre="tema-25/inversor" />
+
+- Con $A = 0$ conduce el de arriba: la salida queda unida a $V_{DD}$, un 1.
+- Con $A = 1$ conduce el de abajo: la salida queda unida a tierra, un 0.
+
+**Ejemplo.** Con $V_{DD} = 1\ \text{V}$ y $A$ a $0\ \text{V}$, la salida está a $1\ \text{V}$.
+
+</Explica>
+
+Esta forma de usar parejas de los dos tipos se llama **CMOS** (la C es de "complementario"). Con la entrada quieta, uno de los dos está siempre cortado: no hay camino de $V_{DD}$ a tierra y **no se gasta** nada, salvo las fugas. Solo se gasta al cambiar (tema 24).
+
+## NAND y NOR
+
+<Explica concepto="puertas-cmos">
+
+Una puerta CMOS son dos redes de transistores:
+
+- **La de abajo**, de canal n, une la salida a tierra: da los **ceros**.
+- **La de arriba**, de canal p, une la salida a $V_{DD}$: da los **unos**.
+
+En cada caso conduce solo una. Por eso, lo que abajo está en **serie**, arriba está en **paralelo**, y al revés.
+
+La **NAND** da 0 solo cuando las dos entradas son 1:
+
+<Diagrama nombre="tema-25/nand" />
+
+| A | B | Abajo (serie) | Arriba (paralelo) | Y |
+|---|---|---|---|---|
+| 0 | 0 | Abierta | Conducen A y B | 1 |
+| 0 | 1 | Abierta | Conduce A | 1 |
+| 1 | 0 | Abierta | Conduce B | 1 |
+| 1 | 1 | Conduce | Abierta | 0 |
+
+**Ejemplo.** En la **NOR**, los de abajo van en paralelo y los de arriba, en serie: da 1 solo si las dos entradas son 0.
+
+</Explica>
+
+Todas estas puertas **invierten**: un 1 en la entrada enciende un transistor de abajo, que lleva la salida a 0. Para una AND hace falta una NAND seguida de un inversor: seis transistores.
+
+Con puertas NAND se puede hacer cualquier función lógica. De ahí en adelante, el camino sigue en Fundamentos de Computadores: [las puertas lógicas](https://computer-science-practice.github.io/fundamentos-computadores/temario/tema-8/) y todo lo que se construye con ellas.
+
+<Explica concepto="retardo-de-una-puerta">
+
+La salida tarda un poco en cambiar, porque hay que cargar o descargar las puertas siguientes a través del canal:
+
+$$
+t \approx 0{,}69\,R_{on}\,C
+$$
+
+Es lo que tarda en llegar a la mitad (tema 14).
+
+**Ejemplo.** Con $R_{on} = 5\ \text{k}\Omega $ y $C = 0{,}4\ \text{fF}$, $t = 0{,}69 \cdot 5\ \text{k}\Omega \cdot 0{,}4\ \text{fF} = 1{,}38\ \text{ps}$. En un ciclo de $3\ \text{GHz}$, de $333\ \text{ps}$, caben unas $240$ puertas seguidas.
+
+</Explica>
+
+En un chip real caben bastantes menos, unas pocas decenas: los cables que unen las puertas tienen mucha más capacidad que ellas.
+
+## Recordar con dos inversores
+
+<Explica concepto="celula-sram">
+
+Si la salida de un inversor entra en otro, y la de ese vuelve al primero, los dos se sostienen: uno da 1, el otro da 0, y así se quedan. Hay **dos** estados estables: es un bit.
+
+Con dos transistores más, que hacen de llave para leer y escribir, sale una celda de **SRAM**: **seis** transistores.
+
+- Es **rápida**: la propia celda empuja la salida.
+- Ocupa mucho sitio.
+- Al quitar la alimentación, los inversores dejan de sostenerse y el bit se pierde.
+
+**Ejemplo.** Una memoria de $1 MB$ (ocho millones de bits) de SRAM tiene unos $48$ millones de transistores.
+
+</Explica>
+
+Es la memoria pequeña que está dentro del procesador, la caché. Este tipo de circuito que recuerda se estudia en [Fundamentos de Computadores](https://computer-science-practice.github.io/fundamentos-computadores/temario/tema-12/).
+
+## Recordar con un condensador
+
+<Explica concepto="celula-dram">
+
+La **DRAM** usa mucho menos: **un transistor y un condensador**. Cargado es un 1; descargado, un 0. El transistor es la llave.
+
+<Diagrama nombre="tema-25/dram" />
+
+Tiene dos inconvenientes:
+
+- El condensador se **descarga solo** por las fugas. Hay que leer y reescribir cada celda decenas de veces por segundo: es el **refresco**.
+- Al **leer**, la carga se reparte con la línea y se pierde: hay que volver a escribirla.
+
+**Ejemplo.** Con $C = 20\ \text{fF}$ a $1\ \text{V}$ hay $2 \cdot 10^{-14}\ \text{C}$, unos $125\,000$ electrones. Si se fugan $100\ \text{fA}$, en $64\ \text{ms}$ se van $6{,}4 \cdot 10^{-15}\ \text{C}$, un $32$ %: a tiempo de refrescar.
+
+</Explica>
+
+Es la memoria RAM del móvil: varios miles de millones de bytes en un par de chips, imposibles con seis transistores por bit.
+
+## Recordar sin alimentación
+
+<Explica concepto="memoria-flash">
+
+La **memoria flash** guarda el bit en el propio transistor. Entre la puerta y el canal tiene otra puerta, rodeada de óxido por todas partes: la **puerta flotante**. No está conectada a nada.
+
+<Diagrama nombre="tema-25/flash" />
+
+- **Escribir:** con una tensión alta, unos electrones atraviesan el óxido por **efecto túnel** (tema 21) y quedan atrapados.
+- **Leer:** esos electrones tapan el campo de la puerta y **suben la tensión umbral**. Se pone en la puerta una tensión intermedia: si conduce, no hay carga; si no, la hay.
+- **Borrar:** una tensión alta al revés los saca.
+
+La umbral sube
+
+$$
+ΔV_T = \frac{Q}{C}
+$$
+
+**Ejemplo.** $250$ electrones y $C = 0{,}02\ \text{fF}$: $ΔV_T = \dfrac{250 \cdot 1{,}6 \cdot 10^{-19}\ \text{C}}{0{,}02\ \text{fF}} = 2\ \text{V}$.
+
+</Explica>
+
+Los electrones se quedan ahí **años**, con alimentación o sin ella. A cambio, escribir es lento, se borra por bloques enteros y cada pasada estropea un poco el óxido: aguanta unos miles de borrados.
+
+Además, no hace falta que la carga sea todo o nada. Distinguiendo $8$ cantidades de carga caben $3$ bits en cada transistor, porque $2^3 = 8$.
+
+| | SRAM | DRAM | Flash |
+|---|---|---|---|
+| Qué guarda el bit | Dos inversores | Un condensador | Carga atrapada |
+| Por celda | 6 transistores | 1 transistor y 1 condensador | 1 transistor |
+| Sin alimentación | Se pierde | Se pierde | Se conserva |
+| Velocidad | La mayor | Media | La menor |
+| En el móvil | Caché del procesador | Memoria RAM | Fotos y aplicaciones |
+
+## El móvil: el mensaje y las fotos
+
+El **mensaje** a medio escribir estaba en la RAM: carga en condensadores que hay que rellenar cada $64\ \text{ms}$. Sin batería, en unos segundos no queda nada.
+
+Las **fotos** están en la flash: electrones encerrados en óxido, sin ningún sitio al que ir. Una foto de $3 MB$ son $24$ millones de bits, que con $3$ bits por transistor ocupan ocho millones de transistores.
+
+¿Y por qué no usar flash para todo? Porque es miles de veces más lenta y se gastaría en poco tiempo. Por eso hay tres memorias, y los datos van pasando de una a otra.
+
+(Los números son de este orden, pero cambian con cada chip).
+
+Y así acaba el viaje de la foto. La luz entró por la lente y se convirtió en electrones; los transistores los contaron y los guardaron; un circuito que oscila los volvió ondas; un láser los llevó por la fibra. En todos los pasos había cargas, campos y corrientes.
+
+## Para practicar
+
+- ¿Por qué una puerta CMOS quieta casi no gasta?
+- En una NOR, ¿cómo están conectados los transistores de abajo?
+- ¿Por qué hay que refrescar una DRAM y no una SRAM?
+- ¿Cómo se sabe si hay carga en la puerta flotante sin sacarla?

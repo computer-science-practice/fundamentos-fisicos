@@ -1,0 +1,7 @@
+nombre: { es: "Celda SRAM", en: "SRAM cell" }
+tipo: definicion
+definicion:
+  es: "Dos inversores en círculo que se sostienen y dos transistores de acceso. Guarda un bit mientras hay alimentación."
+  en: "Two inverters in a loop holding each other up, and two access transistors. It keeps a bit while there is power."
+alias: { es: ["memoria estática", "caché"], en: ["static memory", "cache"] }
+relacionados: [inversor-cmos, celula-dram, memoria-flash]

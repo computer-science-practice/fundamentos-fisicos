@@ -1,0 +1,10 @@
+nombre: { es: "Celda DRAM", en: "DRAM cell" }
+tipo: definicion
+definicion:
+  es: "Un transistor y un condensador. El bit es la carga, que se fuga y hay que refrescar."
+  en: "One transistor and one capacitor. The bit is the charge, which leaks and must be refreshed."
+alias: { es: ["memoria dinámica", "refresco", "memoria RAM"], en: ["dynamic memory", "refresh", "RAM"] }
+relacionados: [energia-de-un-condensador, transistor-como-interruptor, celula-sram]
+errores:
+  - es: "Creer que leerla no cambia el bit: hay que reescribirlo."
+    en: "Believing that reading it does not change the bit: it must be rewritten."

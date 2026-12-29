@@ -1,0 +1,8 @@
+nombre: { es: "Memoria flash", en: "Flash memory" }
+tipo: definicion
+definicion:
+  es: "Un MOSFET con una puerta flotante en la que se atrapan electrones. Conserva el bit sin alimentación."
+  en: "A MOSFET with a floating gate in which electrons are trapped. It keeps the bit with no power."
+formula: "$ΔV_T = \\dfrac{Q}{C}$"
+alias: { es: ["puerta flotante"], en: ["floating gate"] }
+relacionados: [tension-umbral, mosfet, onda-de-materia]

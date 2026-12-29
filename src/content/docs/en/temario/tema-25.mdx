@@ -1,0 +1,181 @@
+---
+title: 'Topic 25. From transistors to logic gates and memories'
+description: 'Logic levels, the CMOS inverter, NAND and NOR gates made of transistors, the SRAM cell, DRAM and flash memory.'
+sidebar:
+  label: '25. From transistors to logic gates and memories'
+  order: 25
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+You switch off the phone halfway through writing a message. When you switch it on, the message is lost, but the photos are still there. Both were stored in transistors. Why do some memories forget and others not?
+
+This topic closes the road that began with electric charge: from transistors to ones and zeros.
+
+## Zeros and ones
+
+<Explica concepto="niveles-logicos">
+
+In a digital chip only two voltages matter: close to $0\ \text{V}$ is a **0**, and close to the supply, $V_{DD}$, is a **1**. In between there is a strip that means nothing and is crossed quickly.
+
+Each gate receives an approximate voltage and delivers an almost perfect one. So noise **does not build up**, even if the signal goes through a thousand gates.
+
+**Example.** With $V_{DD} = 1\ \text{V}$, an input of $0{,}1\ \text{V}$ is taken as a 0. The output will be $0\ \text{V}$ or $1\ \text{V}$, with no trace of that tenth.
+
+</Explica>
+
+It is the great advantage of digital. In an analogue signal, each copy adds its own noise.
+
+## The inverter
+
+<Explica concepto="inversor-cmos">
+
+The simplest gate turns the input round: it is the **NOT** gate or **inverter**. It is made with a p-channel transistor on top and an n-channel one at the bottom, with their gates joined.
+
+<Diagrama nombre="tema-25/inversor" />
+
+- With $A = 0$ the top one conducts: the output is connected to $V_{DD}$, a 1.
+- With $A = 1$ the bottom one conducts: the output is connected to ground, a 0.
+
+**Example.** With $V_{DD} = 1\ \text{V}$ and $A$ at $0\ \text{V}$, the output is at $1\ \text{V}$.
+
+</Explica>
+
+This way of using pairs of both types is called **CMOS** (the C stands for "complementary"). With the input still, one of the two is always off: there is no path from $V_{DD}$ to ground and **nothing is used**, except leakage. Energy is only used when changing (topic 24).
+
+## NAND and NOR
+
+<Explica concepto="puertas-cmos">
+
+A CMOS gate is two networks of transistors:
+
+- **The bottom one**, n-channel, connects the output to ground: it gives the **zeros**.
+- **The top one**, p-channel, connects the output to $V_{DD}$: it gives the **ones**.
+
+In each case only one conducts. That is why whatever is in **series** at the bottom is in **parallel** at the top, and the other way round.
+
+The **NAND** gives 0 only when both inputs are 1:
+
+<Diagrama nombre="tema-25/nand" />
+
+| A | B | Bottom (series) | Top (parallel) | Y |
+|---|---|---|---|---|
+| 0 | 0 | Open | A and B conduct | 1 |
+| 0 | 1 | Open | A conducts | 1 |
+| 1 | 0 | Open | B conducts | 1 |
+| 1 | 1 | Conducts | Open | 0 |
+
+**Example.** In the **NOR**, the bottom ones are in parallel and the top ones in series: it gives 1 only if both inputs are 0.
+
+</Explica>
+
+All these gates **invert**: a 1 at the input switches on a bottom transistor, which takes the output to 0. An AND needs a NAND followed by an inverter: six transistors.
+
+Any logic function can be made with NAND gates. From there on, the road continues in Computer Fundamentals: [logic gates](https://computer-science-practice.github.io/fundamentos-computadores/en/temario/tema-8/) and everything built with them.
+
+<Explica concepto="retardo-de-una-puerta">
+
+The output takes a little while to change, because the next gates must be charged or discharged through the channel:
+
+$$
+t \approx 0{,}69\,R_{on}\,C
+$$
+
+It is the time it takes to get halfway (topic 14).
+
+**Example.** With $R_{on} = 5 kΩ$ and $C = 0,4 fF$, $t = 0,69 · 5 kΩ · 0,4 fF = 1,38 ps$. In a $3 GHz$ cycle, of $333 ps$, some $240$ gates in a row fit.
+
+</Explica>
+
+In a real chip far fewer fit, a few dozen: the wires joining the gates have much more capacitance than the gates themselves.
+
+## Remembering with two inverters
+
+<Explica concepto="celula-sram">
+
+If the output of one inverter goes into another, and that one's output goes back to the first, they hold each other up: one gives 1, the other gives 0, and they stay that way. There are **two** stable states: it is a bit.
+
+With two more transistors, acting as a key for reading and writing, we get an **SRAM** cell: **six** transistors.
+
+- It is **fast**: the cell itself pushes the output.
+- It takes up a lot of room.
+- When the supply is removed, the inverters stop holding each other up and the bit is lost.
+
+**Example.** A $1 MB$ memory (eight million bits) of SRAM has some $48$ million transistors.
+
+</Explica>
+
+It is the small memory inside the processor, the cache. This kind of circuit that remembers is studied in [Computer Fundamentals](https://computer-science-practice.github.io/fundamentos-computadores/en/temario/tema-12/).
+
+## Remembering with a capacitor
+
+<Explica concepto="celula-dram">
+
+**DRAM** uses much less: **one transistor and one capacitor**. Charged is a 1; discharged, a 0. The transistor is the key.
+
+<Diagrama nombre="tema-25/dram" />
+
+It has two drawbacks:
+
+- The capacitor **discharges on its own** through leakage. Each cell must be read and rewritten dozens of times per second: this is **refresh**.
+- On **reading**, the charge is shared with the line and lost: it must be written again.
+
+**Example.** With $C = 20 fF$ at $1 V$ there are $2·10⁻¹⁴ C$, some $125\,000$ electrons. If $100 fA$ leaks, in $64 ms$ $6,4·10⁻¹⁵ C$ is gone, $32$%: in time to refresh.
+
+</Explica>
+
+It is the phone's RAM: several billion bytes in a couple of chips, impossible with six transistors per bit.
+
+## Remembering with no power
+
+<Explica concepto="memoria-flash">
+
+**Flash memory** keeps the bit in the transistor itself. Between the gate and the channel it has another gate, surrounded by oxide on all sides: the **floating gate**. It is connected to nothing.
+
+<Diagrama nombre="tema-25/flash" />
+
+- **Writing:** with a high voltage, some electrons go through the oxide by the **tunnel effect** (topic 21) and get trapped.
+- **Reading:** those electrons shield the field of the gate and **raise the threshold voltage**. An intermediate voltage is applied to the gate: if it conducts, there is no charge; if not, there is.
+- **Erasing:** a high voltage the other way round takes them out.
+
+The threshold rises by
+
+$$
+ΔV_T = \frac{Q}{C}
+$$
+
+**Example.** $250$ electrons and $C = 0{,}02\ \text{fF}$: $ΔV_T = \dfrac{250 \cdot 1{,}6 \cdot 10^{-19}\ \text{C}}{0{,}02\ \text{fF}} = 2\ \text{V}$.
+
+</Explica>
+
+Electrons stay there for **years**, with power or without it. In return, writing is slow, erasing is done in whole blocks and each pass damages the oxide a little: it withstands a few thousand erasures.
+
+Besides, the charge need not be all or nothing. By telling apart $8$ amounts of charge, $3$ bits fit in each transistor, because $2^3 = 8$.
+
+| | SRAM | DRAM | Flash |
+|---|---|---|---|
+| What keeps the bit | Two inverters | A capacitor | Trapped charge |
+| Per cell | 6 transistors | 1 transistor and 1 capacitor | 1 transistor |
+| With no power | It is lost | It is lost | It is kept |
+| Speed | The highest | Medium | The lowest |
+| In the phone | Processor cache | RAM | Photos and apps |
+
+## The phone: the message and the photos
+
+The half-written **message** was in RAM: charge in capacitors that must be topped up every $64\ \text{ms}$. With no battery, within a few seconds nothing is left.
+
+The **photos** are in flash: electrons locked in oxide, with nowhere to go. A $3 MB$ photo is $24$ million bits, which at $3$ bits per transistor take up eight million transistors.
+
+And why not use flash for everything? Because it is thousands of times slower and would soon wear out. That is why there are three memories, and data goes from one to another.
+
+(The numbers are of this order, but they change with each chip.)
+
+And so the photo's journey ends. Light came in through the lens and turned into electrons; transistors counted and stored them; an oscillating circuit turned them into waves; a laser took them along the fibre. At every step there were charges, fields and currents.
+
+## Practice
+
+- Why does a CMOS gate that stays still use hardly anything?
+- In a NOR, how are the bottom transistors connected?
+- Why must a DRAM be refreshed and an SRAM not?
+- How can one tell whether there is charge in the floating gate without taking it out?

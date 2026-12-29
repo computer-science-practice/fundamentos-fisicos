@@ -1,0 +1,7 @@
+nombre: { es: "Niveles lógicos", en: "Logic levels" }
+tipo: definicion
+definicion:
+  es: "Las dos franjas de tensión que valen como 0 y como 1. Cada puerta devuelve una tensión limpia."
+  en: "The two voltage ranges that count as 0 and as 1. Each gate gives back a clean voltage."
+alias: { es: ["cero y uno", "señal digital"], en: ["zero and one", "digital signal"] }
+relacionados: [inversor-cmos, puertas-cmos]

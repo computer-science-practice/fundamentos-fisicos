@@ -1,0 +1,10 @@
+nombre: { es: "Puertas NAND y NOR con transistores", en: "NAND and NOR gates with transistors" }
+tipo: definicion
+definicion:
+  es: "Una red de canal n da los ceros y otra de canal p, los unos. Lo que en una está en serie, en la otra está en paralelo."
+  en: "An n-channel network gives the zeros and a p-channel one the ones. Whatever is in series in one is in parallel in the other."
+alias: { es: ["NAND", "NOR", "puerta lógica"], en: ["NAND", "NOR", "logic gate"] }
+relacionados: [inversor-cmos, potencia-de-conmutacion]
+errores:
+  - es: "Creer que una AND se hace con cuatro transistores: son seis."
+    en: "Believing that an AND takes four transistors: it takes six."

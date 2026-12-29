@@ -1,0 +1,46 @@
+tipo: electrico
+piezas:
+- tipo: pmos
+  en:
+  - 2
+  - 1
+- tipo: nmos
+  en:
+  - 2
+  - 3
+cables:
+- - - 1
+    - 1
+  - - 1
+    - 3
+- - - 0
+    - 2
+  - - 1
+    - 2
+- - - 2
+    - 2
+  - - 3
+    - 2
+nudos:
+- en:
+  - 2
+  - 0
+  nombre: V_{DD}
+  lado: n
+  terminal: true
+- en:
+  - 2
+  - 4
+  tierra: true
+- en:
+  - 0
+  - 2
+  nombre: A
+  lado: o
+  terminal: true
+- en:
+  - 3
+  - 2
+  nombre: Y
+  lado: e
+  terminal: true

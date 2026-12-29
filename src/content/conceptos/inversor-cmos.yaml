@@ -1,0 +1,7 @@
+nombre: { es: "Inversor CMOS", en: "CMOS inverter" }
+tipo: definicion
+definicion:
+  es: "Un transistor de canal p y uno de canal n con las puertas unidas. Da 1 si entra 0, y 0 si entra 1."
+  en: "A p-channel transistor and an n-channel one with their gates joined. It gives 1 for a 0 input, and 0 for a 1 input."
+alias: { es: ["puerta NOT", "CMOS"], en: ["NOT gate", "CMOS"] }
+relacionados: [mosfet-de-canal-p, tension-umbral, puertas-cmos]
