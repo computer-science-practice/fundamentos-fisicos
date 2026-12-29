@@ -1,0 +1,11 @@
+nombre: { es: "Divisor de tensión", en: "Voltage divider" }
+tipo: metodo
+definicion:
+  es: "Dos resistencias en serie se reparten la tensión en proporción a su valor."
+  en: "Two resistors in series share the voltage in proportion to their values."
+formula: "$V_2 = V\\,\\dfrac{R_2}{R_1 + R_2}$"
+alias: { es: ["potenciómetro", "termistor", "sensor"], en: ["potentiometer", "thermistor", "sensor"] }
+relacionados: [resistencias-en-serie, divisor-de-corriente]
+errores:
+  - es: "Usarlo cuando se saca corriente del punto de en medio."
+    en: "Using it when current is taken from the point in the middle."

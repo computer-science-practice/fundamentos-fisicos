@@ -1,0 +1,11 @@
+nombre: { es: "Ley de mallas de Kirchhoff", en: "Kirchhoff's voltage law" }
+tipo: teorema
+definicion:
+  es: "Al recorrer un camino cerrado, las subidas y las bajadas de potencial se compensan."
+  en: "Going round a closed path, the rises and falls in potential cancel out."
+formula: "$\\sum V = 0$"
+alias: { es: ["segunda ley de Kirchhoff", "ley de tensiones"], en: ["Kirchhoff's second law", "KVL"] }
+relacionados: [ley-de-nudos, conservacion-de-la-energia]
+errores:
+  - es: "Poner el signo de una resistencia sin mirar hacia dónde va su corriente."
+    en: "Choosing the sign of a resistor without checking which way its current goes."

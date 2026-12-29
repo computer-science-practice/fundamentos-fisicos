@@ -1,0 +1,11 @@
+nombre: { es: "Resistencias en paralelo", en: "Resistors in parallel" }
+tipo: metodo
+definicion:
+  es: "Unidas a los mismos dos nudos. Tienen la misma tensión, y el total es menor que la más pequeña."
+  en: "Joined to the same two nodes. They have the same voltage, and the total is smaller than the smallest."
+formula: "$\\dfrac{1}{R} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2} + \\dots \\qquad R_1 ∥ R_2 = \\dfrac{R_1 R_2}{R_1 + R_2}$"
+alias: { es: ["resistencia equivalente", "asociación de resistencias"], en: ["equivalent resistance", "combining resistors"] }
+relacionados: [resistencias-en-serie, divisor-de-corriente]
+errores:
+  - es: "Usar $\\dfrac{R_1 R_2}{R_1 + R_2}$ con tres resistencias a la vez: solo vale de dos en dos."
+    en: "Using $\\dfrac{R_1 R_2}{R_1 + R_2}$ with three resistors at once: it only works two at a time."

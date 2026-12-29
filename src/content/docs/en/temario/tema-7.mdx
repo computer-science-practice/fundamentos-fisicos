@@ -1,0 +1,171 @@
+---
+title: 'Topic 7. Kirchhoff''s laws and combining resistors'
+description: 'Nodes, branches and loops, Kirchhoff''s two laws, resistors in series and in parallel, voltage and current dividers, and how to reduce a circuit step by step.'
+sidebar:
+  label: '7. Kirchhoff''s laws and combining resistors'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+If you leave the phone in the sun, it warns you that it is too hot and stops charging. Inside the battery there is a resistor that changes with temperature. But the processor cannot measure resistances, only voltages. How does it turn one into the other? With two resistors, one after the other.
+
+## The two laws
+
+<Explica concepto="nudo-rama-malla">
+
+Three words are needed to talk about a circuit:
+
+- **Node:** a point where **three or more** wires meet. Everything joined by a wire with nothing in between is the same node.
+- **Branch:** a path between two nodes. The same current flows along the whole branch.
+- **Mesh:** a closed path with no other one inside.
+
+<Diagrama nombre="tema-7/nudos" />
+
+Here there are two nodes (A and B), three branches (the one with the battery and $R_1$, that of $R_2$ and that of $R_3$) and two meshes.
+
+</Explica>
+
+<Explica concepto="ley-de-nudos">
+
+**Kirchhoff's first law.** At a node, the current coming in equals the current going out:
+
+$$
+\sum I_{\text{in}} = \sum I_{\text{out}}
+$$
+
+It is the conservation of charge: it does not pile up at a point. At node A in the drawing, $I_1 = I_2 + I_3$.
+
+If you do not know which way a current goes, **choose a direction**. If it comes out negative, it goes the other way.
+
+</Explica>
+
+<Explica concepto="ley-de-mallas">
+
+**Kirchhoff's second law.** Going all the way round a closed path, what the potential rises equals what it falls:
+
+$$
+\sum V = 0
+$$
+
+It is the conservation of energy: back at the same point, the potential is the same. The signs come from checking whether it rises or falls:
+
+| Going through… | The potential |
+|---|---|
+| a battery from $-$ to $+$ | rises by $V$ |
+| a battery from $+$ to $-$ | falls by $V$ |
+| a resistor along the current | falls by $I\,R$ |
+| a resistor against the current | rises by $I\,R$ |
+
+<Diagrama nombre="tema-7/malla" />
+
+**Example.** Going round from the bottom left, in the direction of the current: $12 V - 100 Ω · I - 200 Ω · I = 0$. So $I = \dfrac{12 V}{300 Ω} = 40 mA$, with $V_1 = 4 V$ and $V_2 = 8 V$.
+
+</Explica>
+
+## Combining resistors
+
+<Explica concepto="resistencias-en-serie">
+
+**In series** they go one after the other, with no node in between: the **same current** flows through all of them. The voltages add up, and so do the resistances:
+
+$$
+R = R_1 + R_2 + \dots
+$$
+
+The total is larger than any of them. If one breaks, everything is cut.
+
+</Explica>
+
+<Explica concepto="resistencias-en-paralelo">
+
+**In parallel** they are connected to the same two nodes: they have the **same voltage**. The currents add up:
+
+$$
+\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + \dots \qquad \text{with two:} \quad R = \frac{R_1\,R_2}{R_1 + R_2}
+$$
+
+The total is **smaller than the smallest one**: each one opens another path. With $n$ equal ones the result is $R/n$. The things in a house are in parallel: all at $230\ \text{V}$, and each is switched on by itself.
+
+It is the opposite of capacitors.
+
+</Explica>
+
+They are often written like this: $R_1 ∥ R_2$ means "$R_1$ in parallel with $R_2$".
+
+Two resistors being drawn side by side says nothing. What counts is which **nodes** each one is joined to:
+
+- Do they share **both** ends? In parallel.
+- Do they share **only one**, and nothing else leaves from there? In series.
+- Otherwise, neither.
+
+## Dividers
+
+<Explica concepto="divisor-de-tension">
+
+With two resistors in series, each one takes a part of the voltage, **proportional to its resistance**:
+
+$$
+V_2 = V\,\frac{R_2}{R_1 + R_2}
+$$
+
+<Diagrama nombre="tema-7/divisor" />
+
+**Example.** $V_2 = 5 V · \dfrac{4 kΩ}{1 kΩ + 4 kΩ} = 4 V$.
+
+It only holds if **no current is taken** from the point in the middle. If something is connected there, it ends up in parallel with $R_2$ and the voltage falls. That is why a divider is good for measuring, but not for powering a device.
+
+</Explica>
+
+<Explica concepto="divisor-de-corriente">
+
+With two resistors in parallel, the current is shared, and **more flows through the smaller one**:
+
+$$
+I_1 = I\,\frac{R_2}{R_1 + R_2}
+$$
+
+The **other** resistance goes on top. **Example.** $6\ \text{mA}$ reach $R_1 = 1\ \text{k}\Omega $ and $R_2 = 2\ \text{k}\Omega $ in parallel: $I_1 = 6\ \text{mA} \cdot \dfrac{2\ \text{k}\Omega }{1\ \text{k}\Omega  + 2\ \text{k}\Omega } = 4\ \text{mA}$, and the other $2\ \text{mA}$ go through $R_2$.
+
+</Explica>
+
+## Reducing a circuit
+
+<Explica concepto="reducir-un-circuito">
+
+With a single battery, many circuits are solved by combining resistors:
+
+1. Replace each group in series or in parallel with a single one, until one is left.
+2. With it, work out the current of the battery.
+3. Retrace your steps: in a group **in series** the current is kept; in one **in parallel**, the voltage.
+
+**Example.** In the first drawing, $R_1 = 100\ \Omega $ and $R_2 = R_3 = 200\ \Omega $, with $12\ \text{V}$.
+
+1. $R_2 ∥ R_3 = \dfrac{200\ \Omega }{2} = 100\ \Omega $. In series with $R_1$: $100\ \Omega  + 100\ \Omega  = 200\ \Omega $.
+2. $I_1 = \dfrac{12\ \text{V}}{200\ \Omega } = 60\ \text{mA}$.
+3. $R_1$ takes $60\ \text{mA} \cdot 100\ \Omega  = 6\ \text{V}$. The others are left with $12\ \text{V} - 6\ \text{V} = 6\ \text{V}$, and $\dfrac{6\ \text{V}}{200\ \Omega } = 30\ \text{mA}$ flow through each.
+
+Check: $30\ \text{mA} + 30\ \text{mA} = 60\ \text{mA}$. The **power** also matches: what the battery gives, $12\ \text{V} \cdot 60\ \text{mA} = 0{,}72\ \text{W}$, is what the three use.
+
+Two shortcuts: a resistor with both ends joined by a wire does not count (it has no voltage), and neither does one ending in a cut wire (it has no current).
+
+</Explica>
+
+Not every circuit can be reduced: with two batteries, or with a bridge between two branches, there may be nothing in series or in parallel. Topic 8 is for those.
+
+## The phone: how it knows it is hot
+
+Inside the battery there is a **thermistor**, a resistor made of a semiconductor material that falls when heated: $10\ \text{k}\Omega $ at 25 °C and $4{,}4\ \text{k}\Omega $ at 45 °C. It is in series with a fixed $10\ \text{k}\Omega $ resistor, and the pair is fed with $1{,}8\ \text{V}$. It is a voltage divider, and the processor measures the voltage of the thermistor:
+
+- at 25 °C: $V = 1{,}8\ \text{V} \cdot \dfrac{10\ \text{k}\Omega }{10\ \text{k}\Omega  + 10\ \text{k}\Omega } = 0{,}9\ \text{V}$;
+- at 45 °C: $V = 1{,}8\ \text{V} \cdot \dfrac{4{,}4\ \text{k}\Omega }{10\ \text{k}\Omega  + 4{,}4\ \text{k}\Omega } = 0{,}55\ \text{V}$.
+
+If the voltage falls below $0{,}55\ \text{V}$, the phone stops charging. The same trick is used to measure light, the position of a joystick or how hard something is pressed: all it takes is a resistor that changes. (The numbers are made up, of the same size as the real ones.)
+
+## Practice
+
+- Why do all the lights in an old Christmas string go out when one burns out?
+- With three $30\ \Omega $ resistors, which values can be made using all three?
+- We want $3{,}3\ \text{V}$ from $5\ \text{V}$ with two resistors. If one is $10\ \text{k}\Omega $, what is the other?
+- What happens to the total current of a house each time something else is switched on?

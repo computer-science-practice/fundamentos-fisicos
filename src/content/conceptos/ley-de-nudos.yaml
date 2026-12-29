@@ -1,0 +1,8 @@
+nombre: { es: "Ley de nudos de Kirchhoff", en: "Kirchhoff's current law" }
+tipo: teorema
+definicion:
+  es: "En un nudo, la suma de las corrientes que entran es igual a la de las que salen."
+  en: "At a node, the sum of the currents coming in equals the sum of those going out."
+formula: "$\\sum I_{\\text{entran}} = \\sum I_{\\text{salen}}$ || $\\sum I_{\\text{in}} = \\sum I_{\\text{out}}$"
+alias: { es: ["primera ley de Kirchhoff", "ley de corrientes"], en: ["Kirchhoff's first law", "KCL"] }
+relacionados: [ley-de-mallas, conservacion-de-la-carga, nudo-rama-malla]

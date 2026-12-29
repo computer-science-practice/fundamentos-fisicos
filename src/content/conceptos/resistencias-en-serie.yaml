@@ -1,0 +1,8 @@
+nombre: { es: "Resistencias en serie", en: "Resistors in series" }
+tipo: metodo
+definicion:
+  es: "Una detrás de otra, sin nudos en medio. Pasa la misma corriente, y se suman."
+  en: "One after the other, with no nodes in between. The same current flows, and they add up."
+formula: "$R = R_1 + R_2 + \\dots$"
+alias: { es: ["resistencia equivalente", "asociación de resistencias"], en: ["equivalent resistance", "combining resistors"] }
+relacionados: [resistencias-en-paralelo, divisor-de-tension]

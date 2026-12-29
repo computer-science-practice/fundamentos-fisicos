@@ -1,0 +1,7 @@
+nombre: { es: "Reducir un circuito", en: "Reducing a circuit" }
+tipo: metodo
+definicion:
+  es: "Cambiar los grupos en serie y en paralelo por una sola resistencia, calcular la corriente de la pila y deshacer el camino."
+  en: "Replacing the groups in series and in parallel with a single resistor, working out the battery current and retracing the steps."
+alias: { es: ["circuito equivalente", "circuito mixto"], en: ["equivalent circuit", "mixed circuit"] }
+relacionados: [resistencias-en-serie, resistencias-en-paralelo, ley-de-nudos]

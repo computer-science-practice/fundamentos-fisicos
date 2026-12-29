@@ -1,0 +1,11 @@
+nombre: { es: "Divisor de corriente", en: "Current divider" }
+tipo: metodo
+definicion:
+  es: "Dos resistencias en paralelo se reparten la corriente: pasa más por la más pequeña."
+  en: "Two resistors in parallel share the current: more flows through the smaller one."
+formula: "$I_1 = I\\,\\dfrac{R_2}{R_1 + R_2}$"
+alias: { es: ["reparto de corriente"], en: ["current sharing"] }
+relacionados: [resistencias-en-paralelo, ley-de-nudos]
+errores:
+  - es: "Poner arriba la resistencia de la propia rama en vez de la otra."
+    en: "Putting the resistance of the branch itself on top instead of the other one."

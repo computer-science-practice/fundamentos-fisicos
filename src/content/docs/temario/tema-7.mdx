@@ -1,0 +1,171 @@
+---
+title: 'Tema 7. Leyes de Kirchhoff y asociación de resistencias'
+description: 'Nudos, ramas y mallas, las dos leyes de Kirchhoff, resistencias en serie y en paralelo, divisores de tensión y de corriente, y cómo reducir un circuito paso a paso.'
+sidebar:
+  label: '7. Leyes de Kirchhoff y asociación de resistencias'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Si dejas el móvil al sol, avisa de que está demasiado caliente y deja de cargarse. Dentro de la batería hay una resistencia que cambia con la temperatura. Pero el procesador no sabe medir resistencias, solo tensiones. ¿Cómo convierte una cosa en la otra? Con dos resistencias seguidas.
+
+## Las dos leyes
+
+<Explica concepto="nudo-rama-malla">
+
+Para hablar de un circuito hacen falta tres palabras:
+
+- **Nudo:** punto donde se juntan **tres o más** cables. Todo lo que une un cable sin nada en medio es el mismo nudo.
+- **Rama:** camino entre dos nudos. Por toda la rama pasa la misma corriente.
+- **Malla:** camino cerrado que no tiene otro dentro.
+
+<Diagrama nombre="tema-7/nudos" />
+
+Aquí hay dos nudos (A y B), tres ramas (la de la pila con $R_1$, la de $R_2$ y la de $R_3$) y dos mallas.
+
+</Explica>
+
+<Explica concepto="ley-de-nudos">
+
+**Primera ley de Kirchhoff.** En un nudo, la corriente que entra es igual a la que sale:
+
+$$
+\sum I_{\text{entran}} = \sum I_{\text{salen}}
+$$
+
+Es la conservación de la carga: en un punto no se amontona. En el nudo A del dibujo, $I_1 = I_2 + I_3$.
+
+Si no sabes hacia dónde va una corriente, **elige un sentido**. Si al final sale negativa, va al revés.
+
+</Explica>
+
+<Explica concepto="ley-de-mallas">
+
+**Segunda ley de Kirchhoff.** Al dar una vuelta completa a un camino cerrado, lo que sube el potencial es igual a lo que baja:
+
+$$
+\sum V = 0
+$$
+
+Es la conservación de la energía: al volver al mismo punto, el potencial es el mismo. Los signos salen de mirar si se sube o se baja:
+
+| Al recorrer… | El potencial |
+|---|---|
+| una pila de $-$ a $+$ | sube $V$ |
+| una pila de $+$ a $-$ | baja $V$ |
+| una resistencia a favor de la corriente | baja $I\,R$ |
+| una resistencia en contra de la corriente | sube $I\,R$ |
+
+<Diagrama nombre="tema-7/malla" />
+
+**Ejemplo.** Dando la vuelta desde abajo a la izquierda, en el sentido de la corriente: $12\ \text{V} - 100\ \Omega \cdot I - 200\ \Omega \cdot I = 0$. Así, $I = \dfrac{12\ \text{V}}{300\ \Omega } = 40\ \text{mA}$, con $V_1 = 4\ \text{V}$ y $V_2 = 8\ \text{V}$.
+
+</Explica>
+
+## Juntar resistencias
+
+<Explica concepto="resistencias-en-serie">
+
+**En serie** van una detrás de otra, sin ningún nudo en medio: pasa la **misma corriente** por todas. Las tensiones se suman, y las resistencias también:
+
+$$
+R = R_1 + R_2 + \dots
+$$
+
+El total es mayor que cualquiera de ellas. Si una se rompe, se corta todo.
+
+</Explica>
+
+<Explica concepto="resistencias-en-paralelo">
+
+**En paralelo** están conectadas a los mismos dos nudos: tienen la **misma tensión**. Las corrientes se suman:
+
+$$
+\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2} + \dots \qquad \text{con dos:} \quad R = \frac{R_1\,R_2}{R_1 + R_2}
+$$
+
+El total es **menor que la más pequeña**: cada una abre otro camino. Con $n$ iguales queda $R/n$. Las cosas de una casa están en paralelo: todas a $230\ \text{V}$, y cada una se enciende por su cuenta.
+
+Es al revés que con los condensadores.
+
+</Explica>
+
+Se suelen escribir así: $R_1 ∥ R_2$ quiere decir "$R_1$ en paralelo con $R_2$".
+
+Que dos resistencias estén dibujadas una al lado de otra no dice nada. Lo que cuenta es a qué **nudos** está unida cada una:
+
+- ¿Comparten **los dos** extremos? En paralelo.
+- ¿Comparten **uno solo**, y de ahí no sale nada más? En serie.
+- Si no, ni una cosa ni la otra.
+
+## Divisores
+
+<Explica concepto="divisor-de-tension">
+
+Con dos resistencias en serie, cada una se queda con una parte de la tensión, **proporcional a su resistencia**:
+
+$$
+V_2 = V\,\frac{R_2}{R_1 + R_2}
+$$
+
+<Diagrama nombre="tema-7/divisor" />
+
+**Ejemplo.** $V_2 = 5\ \text{V} \cdot \dfrac{4\ \text{k}\Omega }{1\ \text{k}\Omega  + 4\ \text{k}\Omega } = 4\ \text{V}$.
+
+Vale solo si **no se saca corriente** del punto de en medio. Si se conecta algo ahí, queda en paralelo con $R_2$ y la tensión baja. Por eso un divisor sirve para medir, pero no para alimentar un aparato.
+
+</Explica>
+
+<Explica concepto="divisor-de-corriente">
+
+Con dos resistencias en paralelo, la corriente se reparte, y pasa **más por la más pequeña**:
+
+$$
+I_1 = I\,\frac{R_2}{R_1 + R_2}
+$$
+
+Arriba va la **otra** resistencia. **Ejemplo.** Llegan $6\ \text{mA}$ a $R_1 = 1\ \text{k}\Omega $ y $R_2 = 2\ \text{k}\Omega $ en paralelo: $I_1 = 6\ \text{mA} \cdot \dfrac{2\ \text{k}\Omega }{1\ \text{k}\Omega  + 2\ \text{k}\Omega } = 4\ \text{mA}$, y por $R_2$ van los otros $2\ \text{mA}$.
+
+</Explica>
+
+## Reducir un circuito
+
+<Explica concepto="reducir-un-circuito">
+
+Con una sola pila, muchos circuitos se resuelven juntando resistencias:
+
+1. Cambia cada grupo en serie o en paralelo por una sola, hasta que quede una.
+2. Con ella, calcula la corriente de la pila.
+3. Deshaz el camino: en un grupo **en serie** se conserva la corriente; en uno **en paralelo**, la tensión.
+
+**Ejemplo.** En el primer dibujo, $R_1 = 100\ \Omega $ y $R_2 = R_3 = 200\ \Omega $, con $12\ \text{V}$.
+
+1. $R_2 ∥ R_3 = \dfrac{200\ \Omega }{2} = 100\ \Omega $. En serie con $R_1$: $100\ \Omega  + 100\ \Omega  = 200\ \Omega $.
+2. $I_1 = \dfrac{12\ \text{V}}{200\ \Omega } = 60\ \text{mA}$.
+3. $R_1$ se queda con $60\ \text{mA} \cdot 100\ \Omega  = 6\ \text{V}$. A las otras les quedan $12\ \text{V} - 6\ \text{V} = 6\ \text{V}$, y pasan $\dfrac{6\ \text{V}}{200\ \Omega } = 30\ \text{mA}$ por cada una.
+
+Comprobación: $30\ \text{mA} + 30\ \text{mA} = 60\ \text{mA}$. También cuadra la **potencia**: la que da la pila, $12\ \text{V} \cdot 60\ \text{mA} = 0{,}72\ \text{W}$, es la que gastan las tres.
+
+Dos atajos: una resistencia con los dos extremos unidos por un cable no cuenta (no tiene tensión), y una que acaba en un cable cortado, tampoco (no tiene corriente).
+
+</Explica>
+
+No todos los circuitos se dejan reducir: con dos pilas, o con un puente entre dos ramas, puede no haber nada en serie ni en paralelo. Para esos está el tema 8.
+
+## El móvil: cómo sabe que está caliente
+
+Dentro de la batería hay un **termistor**, una resistencia de un material semiconductor que baja al calentarse: $10\ \text{k}\Omega $ a 25 °C y $4{,}4\ \text{k}\Omega $ a 45 °C. Está en serie con una resistencia fija de $10\ \text{k}\Omega $, y al conjunto le llegan $1{,}8\ \text{V}$. Es un divisor de tensión, y el procesador mide la tensión del termistor:
+
+- a 25 °C: $V = 1{,}8\ \text{V} \cdot \dfrac{10\ \text{k}\Omega }{10\ \text{k}\Omega  + 10\ \text{k}\Omega } = 0{,}9\ \text{V}$;
+- a 45 °C: $V = 1{,}8\ \text{V} \cdot \dfrac{4{,}4\ \text{k}\Omega }{10\ \text{k}\Omega  + 4{,}4\ \text{k}\Omega } = 0{,}55\ \text{V}$.
+
+Si la tensión baja de $0{,}55\ \text{V}$, el móvil deja de cargarse. El mismo truco sirve para medir la luz, la posición de un mando o cuánto se aprieta algo: basta una resistencia que cambie. (Los números son inventados, del tamaño de los de verdad).
+
+## Para practicar
+
+- ¿Por qué se apagan todas las luces de una tira antigua de Navidad cuando se funde una?
+- Con tres resistencias de $30\ \Omega $, ¿qué valores se pueden conseguir usando las tres?
+- Se quieren $3{,}3\ \text{V}$ a partir de $5\ \text{V}$ con dos resistencias. Si una es de $10\ \text{k}\Omega $, ¿cuánto vale la otra?
+- ¿Qué pasa con la corriente total de una casa cada vez que se enciende algo más?

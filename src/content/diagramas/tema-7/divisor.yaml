@@ -1,0 +1,35 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V
+  valor: 5 V
+- tipo: resistencia
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R_1
+  valor: 1 kΩ
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: R_2
+  valor: 4 kΩ
+  tension: V_2
+cables:
+- - - 2
+    - 2
+  - - 0
+    - 2

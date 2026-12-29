@@ -1,0 +1,10 @@
+nombre: { es: "Nudo, rama y malla", en: "Node, branch and mesh" }
+tipo: definicion
+definicion:
+  es: "Nudo, donde se juntan tres o más cables; rama, el camino entre dos nudos; malla, un camino cerrado sin otro dentro."
+  en: "Node, where three or more wires meet; branch, the path between two nodes; mesh, a closed path with no other inside."
+alias: { es: ["nodo", "lazo"], en: ["junction", "loop"] }
+relacionados: [ley-de-nudos, ley-de-mallas]
+errores:
+  - es: "Contar como nudos distintos dos puntos unidos por un cable."
+    en: "Counting two points joined by a wire as different nodes."
