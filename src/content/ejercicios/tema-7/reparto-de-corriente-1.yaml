@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- divisor-de-corriente
+enunciado:
+  es: A un nudo llegan $9\ \text{mA}$ y se reparten entre $R_1 = 400\ \Omega $ y $R_2 = 500\ \Omega $,
+    en paralelo. ¿Cuánta corriente va por cada una?
+  en: $9\ \text{mA}$ reach a node and split between $R_1 = 400\ \Omega $ and $R_2 = 500\ \Omega $, in
+    parallel. How much current goes through each?
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 5 mA
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 4 mA
+pistas:
+- es: Por la más pequeña tiene que pasar más.
+  en: More must flow through the smaller one.
+- es: En $I_1$, arriba va la **otra** resistencia.
+  en: In $I_1$, the **other** resistance goes on top.
+explicacion:
+  es: '$I_1 = 9\ \text{mA} \cdot \dfrac{500\ \Omega }{400\ \Omega  + 500\ \Omega } = 5\ \text{mA}$, y
+    por la otra va el resto: $9\ \text{mA} - 5\ \text{mA} = 4\ \text{mA}$ ([[divisor-de-corriente|divisor
+    de corriente]]).'
+  en: '$I_1 = 9\ \text{mA} \cdot \dfrac{500\ \Omega }{400\ \Omega  + 500\ \Omega } = 5\ \text{mA}$, and
+    the rest goes through the other: $9\ \text{mA} - 5\ \text{mA} = 4\ \text{mA}$ ([[divisor-de-corriente|current
+    divider]]).'

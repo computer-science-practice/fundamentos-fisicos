@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- divisor-de-corriente
+enunciado:
+  es: A un nudo llegan $2\ \text{mA}$ y se reparten entre $R_1 = 3\ \Omega $ y $R_2 = 7\ \Omega $, en
+    paralelo. ¿Cuánta corriente va por cada una?
+  en: $2\ \text{mA}$ reach a node and split between $R_1 = 3\ \Omega $ and $R_2 = 7\ \Omega $, in parallel.
+    How much current goes through each?
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 1,4 mA
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 0,6 mA
+pistas:
+- es: Por la más pequeña tiene que pasar más.
+  en: More must flow through the smaller one.
+- es: En $I_1$, arriba va la **otra** resistencia.
+  en: In $I_1$, the **other** resistance goes on top.
+explicacion:
+  es: '$I_1 = 2\ \text{mA} \cdot \dfrac{7\ \Omega }{3\ \Omega  + 7\ \Omega } = 1{,}4\ \text{mA}$, y por
+    la otra va el resto: $2\ \text{mA} - 1{,}4\ \text{mA} = 0{,}6\ \text{mA}$ ([[divisor-de-corriente|divisor
+    de corriente]]).'
+  en: '$I_1 = 2\ \text{mA} \cdot \dfrac{7\ \Omega }{3\ \Omega  + 7\ \Omega } = 1{,}4\ \text{mA}$, and
+    the rest goes through the other: $2\ \text{mA} - 1{,}4\ \text{mA} = 0{,}6\ \text{mA}$ ([[divisor-de-corriente|current
+    divider]]).'

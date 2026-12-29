@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-nudos
+enunciado:
+  es: Al resolver un circuito, una corriente sale $-3\ \text{mA}$. ¿Qué quiere decir?
+  en: When solving a circuit, a current comes out as $-3\ \text{mA}$. What does it mean?
+opciones:
+- texto:
+    es: Es de electrones y no de cargas positivas
+    en: It is of electrons and not of positive charges
+  porque:
+    es: Las corrientes positivas también son de electrones.
+    en: Positive currents are of electrons too.
+- texto:
+    es: Hay un error en las cuentas
+    en: There is a mistake in the calculations
+  porque:
+    es: Es un resultado normal.
+    en: It is a normal result.
+- texto:
+    es: La resistencia es negativa
+    en: The resistance is negative
+  porque:
+    es: No hay resistencias negativas.
+    en: There are no negative resistors.
+- texto:
+    es: Va al revés de como se dibujó la flecha
+    en: It goes opposite to the arrow drawn
+  correcta: true
+  porque:
+    es: El sentido se elige, y el signo lo corrige.
+    en: The direction is chosen, and the sign corrects it.
+pistas:
+- es: ¿Quién decidió el sentido de la flecha?
+  en: Who decided the direction of the arrow?
+explicacion:
+  es: La flecha se pone al azar; si sale negativa, son $3\ \text{mA}$ hacia el otro lado ([[ley-de-nudos|ley
+    de nudos]]).
+  en: The arrow is placed at random; if negative, it is $3\ \text{mA}$ the other way ([[ley-de-nudos|current
+    law]]).

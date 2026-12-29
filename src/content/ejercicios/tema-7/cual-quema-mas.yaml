@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencias-en-paralelo
+- efecto-joule
+enunciado:
+  es: Dos resistencias, una de $10\ \Omega $ y otra de $50\ \Omega $, están en paralelo. ¿Cuál se calienta
+    más?
+  en: Two resistors, one of $10\ \Omega $ and one of $50\ \Omega $, are in parallel. Which heats up more?
+opciones:
+- texto:
+    es: La de $10\ \Omega $, cinco veces más
+    en: The $10\ \Omega $ one, five times more
+  correcta: true
+  porque:
+    es: Con la misma tensión, $P = V^2/R$.
+    en: With the same voltage, $P = V^2/R$.
+- texto:
+    es: La de $50\ \Omega $, cinco veces más
+    en: The $50\ \Omega $ one, five times more
+  porque:
+    es: Sería así en serie.
+    en: It would be so in series.
+- texto:
+    es: Las dos igual
+    en: Both the same
+  porque:
+    es: La tensión es igual, pero las corrientes no.
+    en: The voltage is equal, but the currents are not.
+- texto:
+    es: La de $10\ \Omega $, 25 veces más
+    en: The $10\ \Omega $ one, 25 times more
+  porque:
+    es: La resistencia no está elevada al cuadrado.
+    en: The resistance is not squared.
+pistas:
+- es: ¿Qué tienen igual en paralelo?
+  en: What do they have in common in parallel?
+- es: Elige la fórmula de la potencia que lo lleve.
+  en: Choose the power formula that contains it.
+explicacion:
+  es: '$P = \dfrac{V^2}{R}$, con $V$ igual: la de menos resistencia gasta $\dfrac{50}{10} = 5$ veces más
+    ([[resistencias-en-paralelo|en paralelo]]).'
+  en: '$P = \dfrac{V^2}{R}$, with equal $V$: the one with less resistance uses $\dfrac{50}{10} = 5$ times
+    more ([[resistencias-en-paralelo|in parallel]]).'

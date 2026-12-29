@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- divisor-de-corriente
+enunciado:
+  es: Una resistencia de $100\ \Omega $ y otra de $300\ \Omega $ están en paralelo. ¿Por cuál pasa más
+    corriente?
+  en: A $100\ \Omega $ resistor and a $300\ \Omega $ one are in parallel. Which carries more current?
+opciones:
+- texto:
+    es: Solo pasa por la de $100\ \Omega $
+    en: Only through the $100\ \Omega $ one
+  porque:
+    es: Por la otra pasa menos, pero pasa.
+    en: Less flows through the other, but some does.
+- texto:
+    es: Por las dos igual
+    en: The same through both
+  porque:
+    es: Lo que tienen igual es la tensión.
+    en: What they have in common is the voltage.
+- texto:
+    es: Por la de $100\ \Omega $, el triple
+    en: The $100\ \Omega $ one, three times as much
+  correcta: true
+  porque:
+    es: Misma tensión y un tercio de resistencia.
+    en: Same voltage and a third of the resistance.
+- texto:
+    es: Por la de $300\ \Omega $, el triple
+    en: The $300\ \Omega $ one, three times as much
+  porque:
+    es: La que más resiste deja pasar menos.
+    en: The one that resists more lets less through.
+pistas:
+- es: 'Las dos tienen la misma tensión: $I = V/R$.'
+  en: 'Both have the same voltage: $I = V/R$.'
+explicacion:
+  es: Con la misma tensión, la corriente va al revés que la resistencia ([[divisor-de-corriente|divisor
+    de corriente]]).
+  en: With the same voltage, the current goes inversely with the resistance ([[divisor-de-corriente|current
+    divider]]).

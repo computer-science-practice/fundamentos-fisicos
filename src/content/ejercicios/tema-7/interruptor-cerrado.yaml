@@ -1,0 +1,71 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- cortocircuito-y-circuito-abierto
+- resistencias-en-serie
+enunciado:
+  es: El interruptor está **cerrado**. ¿Qué corriente da la pila?
+  en: The switch is **closed**. What current does the battery give?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 50 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 150 Ω
+    - tipo: interruptor
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: S
+      cerrado: true
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 200 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Un interruptor cerrado es un cable. ¿A qué dos puntos une?
+  en: A closed switch is a wire. Which two points does it join?
+- es: $R_2$ tiene los dos extremos unidos por un cable.
+  en: $R_2$ has both ends joined by a wire.
+explicacion:
+  es: 'El interruptor [[cortocircuito-y-circuito-abierto|cortocircuita]] $R_2$, que deja de contar: $I
+    = \dfrac{10\ \text{V}}{50\ \Omega } = 200\ \text{mA}$.'
+  en: 'The switch [[cortocircuito-y-circuito-abierto|short-circuits]] $R_2$, which no longer counts: $I
+    = \dfrac{10\ \text{V}}{50\ \Omega } = 200\ \text{mA}$.'

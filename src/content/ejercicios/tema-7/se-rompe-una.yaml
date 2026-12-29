@@ -1,0 +1,92 @@
+tipo: test
+dificultad: media
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: $R_3$ se rompe y deja de conducir. ¿Qué les pasa a las corrientes de $R_1$ y $R_2$?
+  en: $R_3$ breaks and stops conducting. What happens to the currents of $R_1$ and $R_2$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 200 Ω
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: Baja la de $R_1$ y sube la de $R_2$
+    en: That of $R_1$ falls and that of $R_2$ rises
+  correcta: true
+  porque:
+    es: La resistencia total sube, pero $R_2$ se queda con toda la corriente.
+    en: The total resistance rises, but $R_2$ takes the whole current.
+- texto:
+    es: No cambian
+    en: They do not change
+  porque:
+    es: '$R_1$ está en serie con el grupo: lo nota.'
+    en: '$R_1$ is in series with the group: it is affected.'
+- texto:
+    es: Bajan las dos
+    en: Both fall
+  porque:
+    es: En $R_1$ hay menos caída, así que a $R_2$ le llega más tensión.
+    en: $R_1$ drops less, so $R_2$ gets more voltage.
+- texto:
+    es: Suben las dos
+    en: Both rise
+  porque:
+    es: Con un camino menos, la pila da menos corriente.
+    en: With one path fewer, the battery gives less current.
+pistas:
+- es: ¿Qué le pasa a la resistencia total?
+  en: What happens to the total resistance?
+- es: Con menos corriente, $R_1$ se queda con menos tensión. ¿Y $R_2$?
+  en: With less current, $R_1$ takes less voltage. What about $R_2$?
+explicacion:
+  es: Antes, $I_1 = 60\ \text{mA}$ e $I_2 = 30\ \text{mA}$. Ahora $I_1 = I_2 = \dfrac{12\ \text{V}}{300\
+    \Omega } = 40\ \text{mA}$ ([[reducir-un-circuito|reducir un circuito]]).
+  en: Before, $I_1 = 60\ \text{mA}$ and $I_2 = 30\ \text{mA}$. Now $I_1 = I_2 = \dfrac{12\ \text{V}}{300\
+    \Omega } = 40\ \text{mA}$ ([[reducir-un-circuito|reducing a circuit]]).

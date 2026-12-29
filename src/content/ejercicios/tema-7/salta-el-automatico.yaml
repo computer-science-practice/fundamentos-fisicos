@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-nudos
+- potencia-electrica
+enunciado:
+  es: En una regleta de $230\ \text{V}$ se enchufan un calefactor de $2000\ \text{W}$, un hervidor de
+    $1840\ \text{W}$ y un portátil de $69\ \text{W}$. ¿Qué corriente pasa por el cable de la regleta?
+  en: A $2000\ \text{W}$ heater, an $1840\ \text{W}$ kettle and a $69\ \text{W}$ laptop are plugged into
+    a $230\ \text{V}$ power strip. What current goes through the cable of the strip?
+respuesta: 17 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: 'Están en paralelo: cada uno a $230\ \text{V}$.'
+  en: 'They are in parallel: each at $230\ \text{V}$.'
+- es: Las corrientes, o las potencias, se suman.
+  en: The currents, or the powers, add up.
+explicacion:
+  es: '$\dfrac{2000\ \text{W} + 1840\ \text{W} + 69\ \text{W}}{230\ \text{V}} = 17\ \text{A}$: es más
+    de los $16\ \text{A}$ que aguantan las regletas normales ([[ley-de-nudos|ley de nudos]]).'
+  en: '$\dfrac{2000\ \text{W} + 1840\ \text{W} + 69\ \text{W}}{230\ \text{V}} = 17\ \text{A}$: more than
+    the $16\ \text{A}$ ordinary strips withstand ([[ley-de-nudos|current law]]).'

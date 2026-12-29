@@ -1,0 +1,80 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-serie
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Cómo están $R_1$ y $R_2$?
+  en: How are $R_1$ and $R_2$ connected?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2
+      nombre: R_1
+      lado: o
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: En paralelo
+    en: In parallel
+  correcta: true
+  porque:
+    es: Las dos van del cable de arriba al de abajo.
+    en: Both go from the top wire to the bottom one.
+- texto:
+    es: Ni en serie ni en paralelo
+    en: Neither in series nor in parallel
+  porque:
+    es: Comparten los dos extremos.
+    en: They share both ends.
+- texto:
+    es: Depende de sus valores
+    en: It depends on their values
+  porque:
+    es: Solo cuenta a qué están unidas.
+    en: Only what they are joined to counts.
+- texto:
+    es: En serie, porque la pila está en medio
+    en: In series, because the battery is in the middle
+  porque:
+    es: El sitio del dibujo no cuenta.
+    en: Position in the drawing does not count.
+pistas:
+- es: Mira a qué nudos está unida cada una.
+  en: Look at which nodes each one is joined to.
+explicacion:
+  es: Comparten los dos nudos, así que están [[resistencias-en-paralelo|en paralelo]] entre sí (y con
+    la pila).
+  en: They share both nodes, so they are [[resistencias-en-paralelo|in parallel]] with each other (and
+    with the battery).

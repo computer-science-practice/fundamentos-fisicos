@@ -1,0 +1,65 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- resistencias-en-serie
+- efecto-joule
+enunciado:
+  es: ¿Qué potencia gasta cada resistencia?
+  en: How much power does each resistor use?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 100 Ω
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $P_1$
+    en: $P_1$
+  respuesta: 180 mW
+- nombre:
+    es: $P_2$
+    en: $P_2$
+  respuesta: 90 mW
+pistas:
+- es: Por las dos pasa la misma corriente.
+  en: The same current goes through both.
+- es: $P = I^2 R$.
+  en: $P = I^2 R$.
+explicacion:
+  es: $I = \dfrac{9\ \text{V}}{200\ \Omega  + 100\ \Omega } = 30\ \text{mA}$. $P_1 = (30\ \text{mA})^2
+    \cdot 200\ \Omega  = 180\ \text{mW}$ y $P_2 = (30\ \text{mA})^2 \cdot 100\ \Omega  = 90\ \text{mW}$.
+    En [[resistencias-en-serie|serie]] gasta más la mayor.
+  en: $I = \dfrac{9\ \text{V}}{200\ \Omega  + 100\ \Omega } = 30\ \text{mA}$. $P_1 = (30\ \text{mA})^2
+    \cdot 200\ \Omega  = 180\ \text{mW}$ and $P_2 = (30\ \text{mA})^2 \cdot 100\ \Omega  = 90\ \text{mW}$.
+    In [[resistencias-en-serie|series]] the larger one uses more.

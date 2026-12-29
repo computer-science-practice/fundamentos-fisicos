@@ -24,3 +24,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Direct current circuits
 
 6. [Current, resistance, Ohm's law and power](tema-6/) · [exam](tema-6/examen/)
+7. [Kirchhoff's laws and combining resistors](tema-7/) · [exam](tema-7/examen/)

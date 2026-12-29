@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: Se quieren $5\ \text{V}$ a partir de $12\ \text{V}$ con un divisor. La resistencia de la que se
+    toma la salida es $R_2 = 1\ \text{k}\Omega $. ¿Cuánto tiene que valer la otra?
+  en: We want $5\ \text{V}$ from $12\ \text{V}$ with a divider. The resistor the output is taken from
+    is $R_2 = 1\ \text{k}\Omega $. What must the other one be?
+respuesta: 1,4 kΩ
+etiqueta:
+  es: $R_1 =$
+  en: $R_1 =$
+pistas:
+- es: ¿Qué tensión se queda $R_1$?
+  en: What voltage does $R_1$ take?
+- es: 'Por las dos pasa la misma corriente: $\dfrac{R_1}{R_2} = \dfrac{V_1}{V_2}$.'
+  en: 'The same current goes through both: $\dfrac{R_1}{R_2} = \dfrac{V_1}{V_2}$.'
+explicacion:
+  es: $R_1$ se queda con $12\ \text{V} - 5\ \text{V} = 7\ \text{V}$. Con la misma corriente, $R_1 = 1000\
+    \Omega \cdot \dfrac{7\ \text{V}}{5\ \text{V}} = 1{,}4\ \text{k}\Omega $ ([[divisor-de-tension|divisor
+    de tensión]]).
+  en: $R_1$ takes $12\ \text{V} - 5\ \text{V} = 7\ \text{V}$. With the same current, $R_1 = 1000\ \Omega
+    \cdot \dfrac{7\ \text{V}}{5\ \text{V}} = 1{,}4\ \text{k}\Omega $ ([[divisor-de-tension|voltage divider]]).

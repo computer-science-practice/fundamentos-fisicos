@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistencias-en-serie
+- resistencias-en-paralelo
+- efecto-joule
+enunciado:
+  es: Una estufa tiene dos resistencias iguales. Con una sola da $800\ \text{W}$. ¿Cuánto da con las dos
+    en **serie**?
+  en: A heater has two equal resistors. With just one it gives $800\ \text{W}$. How much does it give
+    with both in **series**?
+respuesta: 400 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+pistas:
+- es: La tensión del enchufe es la misma.
+  en: The socket voltage is the same.
+- es: $P = V^2/R$, con el doble de resistencia.
+  en: $P = V^2/R$, with twice the resistance.
+explicacion:
+  es: 'Con el doble de resistencia y la misma tensión, la mitad: $400\ \text{W}$ entre las dos. En paralelo
+    daría $1600\ \text{W}$: así se hacen los tres niveles ([[efecto-joule|efecto Joule]]).'
+  en: 'With twice the resistance and the same voltage, half: $400\ \text{W}$ between the two. In parallel
+    it would give $1600\ \text{W}$: that is how the three levels are made ([[efecto-joule|Joule heating]]).'

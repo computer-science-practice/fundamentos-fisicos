@@ -1,0 +1,104 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- divisor-de-tension
+- reducir-un-circuito
+enunciado:
+  es: ¿Qué corriente da la pila?
+  en: What current does the battery give?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 400 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+      valor: 330 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+respuesta: 60 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Quita $R_5$ y calcula los potenciales de A y B.
+  en: Remove $R_5$ and work out the potentials of A and B.
+- es: 'Si son iguales, por $R_5$ no pasa corriente: se puede quitar.'
+  en: 'If they are equal, no current goes through $R_5$: it can be removed.'
+explicacion:
+  es: 'Sin $R_5$, los dos divisores reparten igual ($\dfrac{100}{200} = \dfrac{200}{400}$): A y B están
+    a $8\ \text{V}$, y por $R_5$ no pasa nada. Quedan $300\ \Omega $ y $600\ \Omega $ en paralelo: $200\
+    \Omega $, e $I = \dfrac{12\ \text{V}}{200\ \Omega } = 60\ \text{mA}$. Es un puente equilibrado, y
+    sirve para medir resistencias con mucha precisión ([[divisor-de-tension|divisor de tensión]]).'
+  en: 'Without $R_5$, both dividers share equally ($\dfrac{100}{200} = \dfrac{200}{400}$): A and B are
+    at $8\ \text{V}$, and nothing goes through $R_5$. $300\ \Omega $ and $600\ \Omega $ are left in parallel:
+    $200\ \Omega $, and $I = \dfrac{12\ \text{V}}{200\ \Omega } = 60\ \text{mA}$. It is a balanced bridge,
+    used to measure resistances very precisely ([[divisor-de-tension|voltage divider]]).'

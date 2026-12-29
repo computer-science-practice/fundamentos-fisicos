@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-mallas
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: Tres bombillas iguales están en serie con una pila de $9\ \text{V}$. Una se funde y corta el camino.
+    ¿Qué tensión hay entre los dos extremos de la **fundida**?
+  en: Three equal bulbs are in series with a $9\ \text{V}$ battery. One burns out and cuts the path. What
+    is the voltage between the two ends of the **burnt** one?
+respuesta: 9 V
+pistas:
+- es: ¿Qué corriente pasa por las otras dos? ¿Y qué tensión tienen?
+  en: What current goes through the other two? And what voltage do they have?
+- es: Aplica la ley de mallas.
+  en: Apply the voltage law.
+explicacion:
+  es: Sin corriente, las otras dos no tienen tensión, y los $9\ \text{V}$ enteros quedan en el corte.
+    Así se encuentra la fundida con un voltímetro ([[ley-de-mallas|ley de mallas]]).
+  en: With no current, the other two have no voltage, and the full $9\ \text{V}$ are across the cut. That
+    is how the burnt one is found with a voltmeter ([[ley-de-mallas|voltage law]]).

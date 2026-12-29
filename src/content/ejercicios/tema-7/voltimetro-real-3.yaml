@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- divisor-de-tension
+- simbolos-de-un-circuito
+enunciado:
+  es: Dos resistencias de $20\ \text{k}\Omega $ están en serie con una pila de $24\ \text{V}$. Se mide
+    la tensión de una con un voltímetro que tiene una resistencia de $10\ \text{k}\Omega $. ¿Qué marca?
+  en: Two $20\ \text{k}\Omega $ resistors are in series with a $24\ \text{V}$ battery. The voltage of
+    one is measured with a voltmeter whose resistance is $10\ \text{k}\Omega $. What does it read?
+respuesta: 6 V
+pistas:
+- es: El voltímetro es una resistencia más, en paralelo con la que se mide.
+  en: The voltmeter is one more resistor, in parallel with the one being measured.
+- es: Con ella, el divisor ya no es de dos iguales.
+  en: With it, the divider is no longer of two equal ones.
+explicacion:
+  es: '$\dfrac{20\ \text{k}\Omega \cdot 10\ \text{k}\Omega }{20\ \text{k}\Omega  + 10\ \text{k}\Omega
+    } = 6{,}667\ \text{k}\Omega $, y marca $24\ \text{V} \cdot \dfrac{6{,}667\ \text{k}\Omega }{20\ \text{k}\Omega  +
+    6{,}667\ \text{k}\Omega } = 6\ \text{V}$, en vez de los $12\ \text{V}$ que había. Al medir se cambia
+    lo medido: la resistencia del voltímetro tiene que ser mucho mayor ([[divisor-de-tension|divisor de
+    tensión]]).'
+  en: '$\dfrac{20\ \text{k}\Omega \cdot 10\ \text{k}\Omega }{20\ \text{k}\Omega  + 10\ \text{k}\Omega
+    } = 6{,}667\ \text{k}\Omega $, and it reads $24\ \text{V} \cdot \dfrac{6{,}667\ \text{k}\Omega }{20\
+    \text{k}\Omega  + 6{,}667\ \text{k}\Omega } = 6\ \text{V}$, instead of the $12\ \text{V}$ there were.
+    Measuring changes what is measured: the voltmeter''s resistance must be much larger ([[divisor-de-tension|voltage
+    divider]]).'

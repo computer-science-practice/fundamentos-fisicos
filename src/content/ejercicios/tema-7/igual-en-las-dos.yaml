@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-serie
+enunciado:
+  es: Una resistencia de $10\ \Omega $ y otra de $90\ \Omega $ están en serie. ¿Qué tienen igual?
+  en: A $10\ \Omega $ resistor and a $90\ \Omega $ one are in series. What do they have in common?
+opciones:
+- texto:
+    es: Nada
+    en: Nothing
+  porque:
+    es: La carga que pasa por una pasa por la otra.
+    en: The charge going through one goes through the other.
+- texto:
+    es: La potencia
+    en: The power
+  porque:
+    es: Con la misma corriente, gasta más la mayor.
+    en: With the same current, the larger one uses more.
+- texto:
+    es: La corriente
+    en: The current
+  correcta: true
+  porque:
+    es: No hay ningún nudo entre ellas.
+    en: There is no node between them.
+- texto:
+    es: La tensión
+    en: The voltage
+  porque:
+    es: La de $90\ \Omega $ tiene nueve veces más.
+    en: The $90\ \Omega $ one has nine times as much.
+pistas:
+- es: La carga que sale de una, ¿adónde va?
+  en: Where does the charge leaving one go?
+explicacion:
+  es: '[[resistencias-en-serie|En serie]] pasa la misma corriente por todas.'
+  en: '[[resistencias-en-serie|In series]] the same current flows through all of them.'

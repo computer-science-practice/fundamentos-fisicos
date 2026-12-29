@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-mallas
+- ley-de-nudos
+enunciado:
+  es: ¿Qué se consigue al poner dos pilas iguales de $1{,}5\ \text{V}$ en **paralelo**, polo $+$ con polo
+    $+$?
+  en: What is gained by placing two equal $1{,}5\ \text{V}$ batteries in **parallel**, $+$ to $+$?
+opciones:
+- texto:
+    es: Que duran más, con $1{,}5\ \text{V}$
+    en: They last longer, at $1{,}5\ \text{V}$
+  correcta: true
+  porque:
+    es: Cada una da la mitad de la corriente.
+    en: Each one gives half the current.
+- texto:
+    es: 'Nada: se anulan una a otra'
+    en: 'Nothing: they cancel each other out'
+  porque:
+    es: Se anularían en serie y enfrentadas.
+    en: They would cancel in series and facing each other.
+- texto:
+    es: Una tensión de $0{,}75\ \text{V}$
+    en: A voltage of $0{,}75\ \text{V}$
+  porque:
+    es: La tensión no se reparte entre las pilas.
+    en: The voltage is not split between the batteries.
+- texto:
+    es: Una tensión de $3\ \text{V}$
+    en: A voltage of $3\ \text{V}$
+  porque:
+    es: Eso es en serie.
+    en: That is in series.
+pistas:
+- es: Las dos están unidas a los mismos dos nudos.
+  en: Both are joined to the same two nodes.
+- es: ¿Cómo se reparte la corriente que pide el aparato?
+  en: How is the current the device takes shared?
+explicacion:
+  es: 'En paralelo comparten la tensión, $1{,}5\ \text{V}$, y la corriente sale a medias de cada una ([[ley-de-nudos|ley
+    de nudos]]). En serie se sumarían: $3\ \text{V}$.'
+  en: 'In parallel they share the voltage, $1{,}5\ \text{V}$, and each gives half the current ([[ley-de-nudos|current
+    law]]). In series they would add up: $3\ \text{V}$.'

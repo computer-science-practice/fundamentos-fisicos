@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+- resistencias-en-serie
+enunciado:
+  es: Una bombilla de $40\ \text{W}$ y otra de $100\ \text{W}$, las dos para $230\ \text{V}$, se conectan
+    **en serie** a $230\ \text{V}$. ¿Cuál brilla más? (Toma sus resistencias como fijas).
+  en: A $40\ \text{W}$ bulb and a $100\ \text{W}$ one, both for $230\ \text{V}$, are connected **in series**
+    to $230\ \text{V}$. Which is brighter? (Take their resistances as fixed.)
+opciones:
+- texto:
+    es: 'Ninguna: no pasa corriente'
+    en: 'Neither: no current flows'
+  porque:
+    es: El camino está cerrado.
+    en: The path is closed.
+- texto:
+    es: La de $100\ \text{W}$
+    en: The $100\ \text{W}$ one
+  porque:
+    es: Sería así en paralelo.
+    en: It would be so in parallel.
+- texto:
+    es: La de $40\ \text{W}$
+    en: The $40\ \text{W}$ one
+  correcta: true
+  porque:
+    es: Tiene más resistencia, y por las dos pasa la misma corriente.
+    en: It has more resistance, and the same current goes through both.
+- texto:
+    es: Las dos igual
+    en: Both the same
+  porque:
+    es: La corriente es igual, pero las resistencias no.
+    en: The current is equal, but the resistances are not.
+pistas:
+- es: ¿Cuál tiene más resistencia? $R = V^2/P$.
+  en: Which has more resistance? $R = V^2/P$.
+- es: En serie, compara $I^2 R$.
+  en: In series, compare $I^2 R$.
+explicacion:
+  es: La de $40\ \text{W}$ se fabrica con más resistencia ($R = V^2/P$). Con la misma corriente, $I^2
+    R$ es mayor en ella ([[resistencias-en-serie|en serie]]).
+  en: The $40\ \text{W}$ one is made with more resistance ($R = V^2/P$). With the same current, $I^2 R$
+    is larger in it ([[resistencias-en-serie|in series]]).

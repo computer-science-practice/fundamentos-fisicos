@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: La palanca de un mando mueve un contacto sobre una resistencia de $10\ \text{k}\Omega $ conectada
+    a $3{,}3\ \text{V}$, y la parte en dos. Se mide la tensión entre el contacto y el extremo de $0\ \text{V}$.
+    Si de ese lado quedan $3\ \text{k}\Omega $, ¿qué se mide?
+  en: The stick of a game controller slides a contact along a $10\ \text{k}\Omega $ resistor connected
+    to $3{,}3\ \text{V}$, splitting it in two. The voltage between the contact and the $0\ \text{V}$ end
+    is measured. If $3\ \text{k}\Omega $ are left on that side, what is measured?
+respuesta: 0,99 V
+pistas:
+- es: Los dos trozos son dos resistencias en serie.
+  en: The two pieces are two resistors in series.
+- es: Suman siempre $10\ \text{k}\Omega $.
+  en: They always add up to $10\ \text{k}\Omega $.
+explicacion:
+  es: 'Es un [[divisor-de-tension|divisor]] de $7\ \text{k}\Omega $ y $3\ \text{k}\Omega $: $3{,}3\ \text{V}
+    \cdot \dfrac{3\ \text{k}\Omega }{10\ \text{k}\Omega } = 0{,}99\ \text{V}$.'
+  en: 'It is a [[divisor-de-tension|divider]] of $7\ \text{k}\Omega $ and $3\ \text{k}\Omega $: $3{,}3\
+    \text{V} \cdot \dfrac{3\ \text{k}\Omega }{10\ \text{k}\Omega } = 0{,}99\ \text{V}$.'

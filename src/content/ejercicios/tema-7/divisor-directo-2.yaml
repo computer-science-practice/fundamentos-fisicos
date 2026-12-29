@@ -1,0 +1,56 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: ¿Cuánto vale $V_2$?
+  en: What is $V_2$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 3,3 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 1 kΩ
+      tension: V_2
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+respuesta: 1,1 V
+etiqueta:
+  es: $V_2 =$
+  en: $V_2 =$
+pistas:
+- es: Cada una se queda con una parte proporcional a su resistencia.
+  en: Each takes a part proportional to its resistance.
+explicacion:
+  es: $V_2 = 3{,}3\ \text{V} \cdot \dfrac{1000\ \Omega }{2000\ \Omega  + 1000\ \Omega } = 1{,}1\ \text{V}$
+    ([[divisor-de-tension|divisor de tensión]]).
+  en: $V_2 = 3{,}3\ \text{V} \cdot \dfrac{1000\ \Omega }{2000\ \Omega  + 1000\ \Omega } = 1{,}1\ \text{V}$
+    ([[divisor-de-tension|voltage divider]]).

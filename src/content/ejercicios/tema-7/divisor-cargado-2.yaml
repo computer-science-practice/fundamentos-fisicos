@@ -1,0 +1,76 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- divisor-de-tension
+- resistencias-en-paralelo
+enunciado:
+  es: Un divisor está formado por $R_1$ y $R_2$. En su salida se conecta un aparato, $R_3$. ¿Qué tensión
+    le llega?
+  en: A divider is made of $R_1$ and $R_2$. A device, $R_3$, is connected to its output. What voltage
+    reaches it?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 300 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 600 Ω
+      tension: V_3
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 2,5 V
+etiqueta:
+  es: $V_3 =$
+  en: $V_3 =$
+pistas:
+- es: $R_3$ queda en paralelo con $R_2$.
+  en: $R_3$ ends up in parallel with $R_2$.
+- es: Júntalas y vuelve a usar el divisor.
+  en: Combine them and use the divider again.
+explicacion:
+  es: $R_2 ∥ R_3 = \dfrac{300\ \Omega \cdot 600\ \Omega }{300\ \Omega  + 600\ \Omega } = 200\ \Omega $,
+    y $V_3 = 5\ \text{V} \cdot \dfrac{200\ \Omega }{200\ \Omega  + 200\ \Omega } = 2{,}5\ \text{V}$. Sin
+    nada conectado serían $3\ \text{V}$ ([[divisor-de-tension|divisor de tensión]]).
+  en: $R_2 ∥ R_3 = \dfrac{300\ \Omega \cdot 600\ \Omega }{300\ \Omega  + 600\ \Omega } = 200\ \Omega $,
+    and $V_3 = 5\ \text{V} \cdot \dfrac{200\ \Omega }{200\ \Omega  + 200\ \Omega } = 2{,}5\ \text{V}$.
+    With nothing connected it would be $3\ \text{V}$ ([[divisor-de-tension|voltage divider]]).

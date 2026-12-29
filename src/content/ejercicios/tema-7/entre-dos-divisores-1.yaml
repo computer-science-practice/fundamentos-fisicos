@@ -1,0 +1,92 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: ¿Qué tensión hay entre A y B? (Con su signo).
+  en: What is the voltage between A and B? (With its sign.)
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 300 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 100 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+respuesta: 5 V
+etiqueta:
+  es: $V_{AB} =$
+  en: $V_{AB} =$
+pistas:
+- es: Toma como $0\ \text{V}$ el cable de abajo.
+  en: Take the bottom wire as $0\ \text{V}$.
+- es: 'Son dos divisores independientes: calcula el potencial de A y el de B, y resta.'
+  en: 'They are two independent dividers: work out the potential of A and that of B, and subtract.'
+explicacion:
+  es: Con el cable de abajo a $0\ \text{V}$, $V_A = 12\ \text{V} \cdot \dfrac{200\ \Omega }{300\ \Omega
+    } = 8\ \text{V}$ y $V_B = 12\ \text{V} \cdot \dfrac{100\ \Omega }{400\ \Omega } = 3\ \text{V}$. $V_{AB}
+    = 8\ \text{V} - 3\ \text{V} = 5\ \text{V}$ ([[divisor-de-tension|divisor de tensión]]).
+  en: With the bottom wire at $0\ \text{V}$, $V_A = 12\ \text{V} \cdot \dfrac{200\ \Omega }{300\ \Omega
+    } = 8\ \text{V}$ and $V_B = 12\ \text{V} \cdot \dfrac{100\ \Omega }{400\ \Omega } = 3\ \text{V}$.
+    $V_{AB} = 8\ \text{V} - 3\ \text{V} = 5\ \text{V}$ ([[divisor-de-tension|voltage divider]]).

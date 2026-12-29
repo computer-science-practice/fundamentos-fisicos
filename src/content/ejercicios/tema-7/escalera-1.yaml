@@ -1,0 +1,86 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: ¿Qué corriente da la pila y qué tensión tiene $R_4$?
+  en: What current does the battery give and what is the voltage of $R_4$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 24 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 12 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_3
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_4
+      valor: 4 Ω
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 3 A
+- nombre:
+    es: $V_4$
+    en: $V_4$
+  respuesta: 8 V
+pistas:
+- es: 'Empieza por el extremo más lejano a la pila: $R_3$ y $R_4$ están en serie.'
+  en: 'Start at the end furthest from the battery: $R_3$ and $R_4$ are in series.'
+- es: Con la corriente, calcula la tensión de $R_2$. Después, un divisor entre $R_3$ y $R_4$.
+  en: With the current, work out the voltage of $R_2$. Then, a divider between $R_3$ and $R_4$.
+explicacion:
+  es: $R_3 + R_4 = 6\ \Omega $, y con $R_2$ en paralelo, $\dfrac{12\ \Omega \cdot 6\ \Omega }{12\ \Omega  +
+    6\ \Omega } = 4\ \Omega $. La pila ve $4\ \Omega  + 4\ \Omega  = 8\ \Omega $ y da $\dfrac{24\ \text{V}}{8\
+    \Omega } = 3\ \text{A}$. $R_2$ tiene $3\ \text{A} \cdot 4\ \Omega  = 12\ \text{V}$, y de ahí $V_4
+    = 12\ \text{V} \cdot \dfrac{4\ \Omega }{6\ \Omega } = 8\ \text{V}$ ([[reducir-un-circuito|reducir
+    un circuito]]).
+  en: $R_3 + R_4 = 6\ \Omega $, and with $R_2$ in parallel, $\dfrac{12\ \Omega \cdot 6\ \Omega }{12\ \Omega  +
+    6\ \Omega } = 4\ \Omega $. The battery sees $4\ \Omega  + 4\ \Omega  = 8\ \Omega $ and gives $\dfrac{24\
+    \text{V}}{8\ \Omega } = 3\ \text{A}$. $R_2$ has $3\ \text{A} \cdot 4\ \Omega  = 12\ \text{V}$, and
+    from there $V_4 = 12\ \text{V} \cdot \dfrac{4\ \Omega }{6\ \Omega } = 8\ \text{V}$ ([[reducir-un-circuito|reducing
+    a circuit]]).

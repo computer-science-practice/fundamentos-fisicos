@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencias-en-serie
+- resistencias-en-paralelo
+enunciado:
+  es: Hay tres resistencias de $30\ \Omega $ y se usan las tres. ¿Qué valor **no** se puede conseguir?
+  en: There are three $30\ \Omega $ resistors and all three are used. Which value **cannot** be obtained?
+opciones:
+- texto:
+    es: Uno de $45\ \Omega $
+    en: One of $45\ \Omega $
+  porque:
+    es: Dos en paralelo, y la otra en serie con ellas.
+    en: Two in parallel, and the other in series with them.
+- texto:
+    es: Uno de $10\ \Omega $
+    en: One of $10\ \Omega $
+  porque:
+    es: Las tres en paralelo.
+    en: All three in parallel.
+- texto:
+    es: Uno de $60\ \Omega $
+    en: One of $60\ \Omega $
+  correcta: true
+  porque:
+    es: Harían falta solo dos, en serie.
+    en: Only two would be needed, in series.
+- texto:
+    es: Uno de $20\ \Omega $
+    en: One of $20\ \Omega $
+  porque:
+    es: Dos en serie, y la otra en paralelo con ellas.
+    en: Two in series, and the other in parallel with them.
+pistas:
+- es: Hay cuatro formas de juntarlas.
+  en: There are four ways of combining them.
+- es: 'Calcula las dos mezclas: dos en paralelo más una, y dos en serie con otra en paralelo.'
+  en: 'Work out the two mixtures: two in parallel plus one, and two in series with another in parallel.'
+explicacion:
+  es: 'Salen $10\ \Omega $, $20\ \Omega $, $45\ \Omega $ y $90\ \Omega $: $\dfrac{60\ \Omega \cdot 30\
+    \Omega }{60\ \Omega  + 30\ \Omega } = 20\ \Omega $ y $15\ \Omega  + 30\ \Omega  = 45\ \Omega $ ([[reducir-un-circuito|reducir]]).'
+  en: 'They give $10\ \Omega $, $20\ \Omega $, $45\ \Omega $ and $90\ \Omega $: $\dfrac{60\ \Omega \cdot
+    30\ \Omega }{60\ \Omega  + 30\ \Omega } = 20\ \Omega $ and $15\ \Omega  + 30\ \Omega  = 45\ \Omega
+    $ ([[reducir-un-circuito|reducing]]).'

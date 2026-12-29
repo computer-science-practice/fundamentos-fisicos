@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nudo-rama-malla
+enunciado:
+  es: ¿Verdadero o falso? Dos puntos unidos por un cable, por lejos que estén en el dibujo, son el mismo
+    nudo.
+  en: True or false? Two points joined by a wire, however far apart in the drawing, are the same node.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué tensión hay entre ellos?
+  en: What is the voltage between them?
+explicacion:
+  es: 'Un cable no tiene resistencia: los dos puntos están al mismo potencial, y se tratan como un solo
+    [[nudo-rama-malla|nudo]].'
+  en: 'A wire has no resistance: both points are at the same potential, and are treated as a single [[nudo-rama-malla|node]].'

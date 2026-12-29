@@ -1,0 +1,90 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-mallas
+enunciado:
+  es: ¿Qué ecuación es la de la malla de la **izquierda**, recorrida en el sentido de las agujas del reloj?
+  en: Which is the equation of the **left** mesh, going round clockwise?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      corriente: I_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      corriente: I_2
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      corriente: I_3
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: La de $V - I_1 R_1 + I_2 R_2 = 0$
+    en: That of $V - I_1 R_1 + I_2 R_2 = 0$
+  porque:
+    es: '$R_2$ se cruza a favor de $I_2$: es una bajada.'
+    en: '$R_2$ is crossed along $I_2$: it is a fall.'
+- texto:
+    es: La de $V - I_1 R_1 - I_3 R_3 = 0$
+    en: That of $V - I_1 R_1 - I_3 R_3 = 0$
+  porque:
+    es: Es cierta, pero es la vuelta por fuera.
+    en: It is true, but it is the outer loop.
+- texto:
+    es: La de $I_1 R_1 + I_2 R_2 = 0$
+    en: That of $I_1 R_1 + I_2 R_2 = 0$
+  porque:
+    es: Falta la pila.
+    en: The battery is missing.
+- texto:
+    es: La de $V - I_1 R_1 - I_2 R_2 = 0$
+    en: That of $V - I_1 R_1 - I_2 R_2 = 0$
+  correcta: true
+  porque:
+    es: Una subida y dos bajadas a favor de la corriente.
+    en: One rise and two falls along the current.
+pistas:
+- es: La malla de la izquierda tiene la pila, $R_1$ y $R_2$.
+  en: The left mesh has the battery, $R_1$ and $R_2$.
+- es: A favor de la corriente, una resistencia baja el potencial.
+  en: Along the current, a resistor lowers the potential.
+explicacion:
+  es: Se sube $V$ en la pila y se baja $I_1 R_1$ y después $I_2 R_2$ ([[ley-de-mallas|ley de mallas]]).
+  en: It rises by $V$ in the battery and falls by $I_1 R_1$ and then $I_2 R_2$ ([[ley-de-mallas|voltage
+    law]]).

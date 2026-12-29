@@ -1,0 +1,78 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- divisor-de-tension
+- ley-de-mallas
+enunciado:
+  es: ¿Qué tensión hay entre A y B?
+  en: What is the voltage between A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 18 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 200 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 300 Ω
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: s
+respuesta: 15 V
+etiqueta:
+  es: $V_{AB} =$
+  en: $V_{AB} =$
+pistas:
+- es: ¿Qué hay entre A y B?
+  en: What is there between A and B?
+- es: $R_2$ y $R_3$ cuentan juntas.
+  en: $R_2$ and $R_3$ count together.
+explicacion:
+  es: 'Entre A y B están $R_2$ y $R_3$, que suman $500\ \Omega $ de los $600\ \Omega $: $18\ \text{V}
+    \cdot \dfrac{500\ \Omega }{600\ \Omega } = 15\ \text{V}$ ([[divisor-de-tension|divisor de tensión]]).'
+  en: 'Between A and B are $R_2$ and $R_3$, which add up to $500\ \Omega $ of the $600\ \Omega $: $18\
+    \text{V} \cdot \dfrac{500\ \Omega }{600\ \Omega } = 15\ \text{V}$ ([[divisor-de-tension|voltage divider]]).'

@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistencia-interna
+- ley-de-nudos
+enunciado:
+  es: $2$ baterías iguales, de $ε = 1{,}5\ \text{V}$ y $r = 0{,}6\ \Omega $ cada una, se ponen en paralelo
+    y alimentan una resistencia de $2{,}7\ \Omega $. ¿Qué corriente da **cada** batería?
+  en: $2$ equal batteries, with $ε = 1{,}5\ \text{V}$ and $r = 0{,}6\ \Omega $ each, are placed in parallel
+    and feed a $2{,}7\ \Omega $ resistor. What current does **each** battery give?
+respuesta: 0,25 A
+pistas:
+- es: 'Al ser iguales, todas dan lo mismo: la corriente total es $2 I$.'
+  en: 'Being equal, they all give the same: the total current is $2 I$.'
+- es: 'Ley de mallas en una vuelta por una batería y la resistencia: $ε - I\,r - 2 I\,R = 0$.'
+  en: 'Voltage law round one battery and the resistor: $ε - I\,r - 2 I\,R = 0$.'
+explicacion:
+  es: 'Cada una da $I$, y por la resistencia pasan $2 I$. En una vuelta: $ε - I\,r - 2 I\,R = 0$, así
+    que $I = \dfrac{1{,}5\ \text{V}}{0{,}6\ \Omega  + 2 \cdot 2{,}7\ \Omega } = 0{,}25\ \text{A}$ ([[ley-de-nudos|ley
+    de nudos]] y [[ley-de-mallas|de mallas]]).'
+  en: 'Each gives $I$, and $2 I$ go through the resistor. Going round: $ε - I\,r - 2 I\,R = 0$, so $I
+    = \dfrac{1{,}5\ \text{V}}{0{,}6\ \Omega  + 2 \cdot 2{,}7\ \Omega } = 0{,}25\ \text{A}$ ([[ley-de-nudos|current
+    law]] and [[ley-de-mallas|voltage law]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: En una casa se enciende un aparato más. ¿Qué pasa con la resistencia y la corriente totales?
+  en: One more appliance is switched on in a house. What happens to the total resistance and current?
+opciones:
+- texto:
+    es: Suben las dos
+    en: Both rise
+  porque:
+    es: Con la tensión fija, no pueden subir a la vez.
+    en: At fixed voltage, they cannot both rise.
+- texto:
+    es: Sube la resistencia y baja la corriente
+    en: Resistance rises and current falls
+  porque:
+    es: Eso sería en serie.
+    en: That would be in series.
+- texto:
+    es: Baja la resistencia y sube la corriente
+    en: Resistance falls and current rises
+  correcta: true
+  porque:
+    es: Se abre un camino más.
+    en: One more path opens.
+- texto:
+    es: No cambia ninguna
+    en: Neither changes
+  porque:
+    es: 'El contador gira más deprisa: algo cambia.'
+    en: 'The meter runs faster: something changes.'
+pistas:
+- es: Están en paralelo.
+  en: They are in parallel.
+explicacion:
+  es: Otro camino en [[resistencias-en-paralelo|paralelo]] baja la resistencia total, y con los mismos
+    $230\ \text{V}$ pasa más corriente.
+  en: Another path in [[resistencias-en-paralelo|parallel]] lowers the total resistance, and with the
+    same $230\ \text{V}$ more current flows.

@@ -1,0 +1,34 @@
+tipo: test
+dificultad: alta
+conceptos:
+- efecto-joule
+- reducir-un-circuito
+enunciado:
+  es: ¿Verdadero o falso? En cualquier circuito de resistencias con una pila, la potencia que da la pila
+    es la suma de las que gastan todas, estén como estén.
+  en: True or false? In any circuit of resistors with one battery, the power given by the battery is the
+    sum of what they all use, however they are connected.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Adónde podría ir la energía que faltara?
+  en: Where could any missing energy go?
+- es: Pruébalo con dos en serie y con dos en paralelo.
+  en: Try it with two in series and with two in parallel.
+explicacion:
+  es: Es la conservación de la energía. En serie, $V I = (V_1 + V_2) I$; en paralelo, $V I = V (I_1 +
+    I_2)$. Sirve para comprobar cualquier solución ([[reducir-un-circuito|reducir un circuito]]).
+  en: It is the conservation of energy. In series, $V I = (V_1 + V_2) I$; in parallel, $V I = V (I_1 +
+    I_2)$. It is useful to check any solution ([[reducir-un-circuito|reducing a circuit]]).

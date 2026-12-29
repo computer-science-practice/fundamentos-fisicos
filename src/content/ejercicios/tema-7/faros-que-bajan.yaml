@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencia-interna
+- resistencias-en-paralelo
+enunciado:
+  es: Al arrancar un coche viejo, los faros pierden brillo un momento. ¿Por qué?
+  en: When starting an old car, the headlights dim for a moment. Why?
+opciones:
+- texto:
+    es: Los faros están en serie con el motor de arranque
+    en: The headlights are in series with the starter motor
+  porque:
+    es: 'Están en paralelo: funcionan sin él.'
+    en: 'They are in parallel: they work without it.'
+- texto:
+    es: El motor de arranque quita electrones a los faros
+    en: The starter motor takes electrons from the headlights
+  porque:
+    es: Cada rama tiene su corriente.
+    en: Each branch has its own current.
+- texto:
+    es: El motor pide mucha corriente y baja la tensión de la batería
+    en: The motor takes a lot of current and the battery voltage falls
+  correcta: true
+  porque:
+    es: En la resistencia interna se pierde $I\,r$.
+    en: $I\,r$ is lost in the internal resistance.
+- texto:
+    es: La batería se da la vuelta para arrancar
+    en: The battery reverses to start the engine
+  porque:
+    es: Sus polos no cambian.
+    en: Its terminals do not change.
+pistas:
+- es: Con una batería ideal, ¿se notaría?
+  en: With an ideal battery, would it be noticeable?
+- es: $V = ε - I\,r$, con una $I$ enorme.
+  en: $V = ε - I\,r$, with a huge $I$.
+explicacion:
+  es: El motor pide cientos de amperios, y $V = ε - I\,r$ baja para todo lo que está en paralelo ([[resistencia-interna|resistencia
+    interna]]).
+  en: The motor takes hundreds of amperes, and $V = ε - I\,r$ falls for everything in parallel ([[resistencia-interna|internal
+    resistance]]).

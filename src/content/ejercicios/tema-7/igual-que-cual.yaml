@@ -1,0 +1,90 @@
+tipo: test
+dificultad: baja
+conceptos:
+- nudo-rama-malla
+enunciado:
+  es: ¿Por qué dos piezas pasa seguro la **misma** corriente?
+  en: Which two parts certainly carry the **same** current?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_4
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+opciones:
+- texto:
+    es: Por $R_2$ y $R_3$
+    en: $R_2$ and $R_3$
+  porque:
+    es: Son dos ramas distintas que salen del mismo nudo.
+    en: They are two different branches leaving the same node.
+- texto:
+    es: Por $R_1$ y $R_2$
+    en: $R_1$ and $R_2$
+  porque:
+    es: Entre ellas hay un nudo, y parte se va por $R_3$.
+    en: There is a node between them, and part leaves through $R_3$.
+- texto:
+    es: Por $R_3$ y $R_4$
+    en: $R_3$ and $R_4$
+  correcta: true
+  porque:
+    es: 'Entre ellas no hay ningún nudo: son la misma rama.'
+    en: 'There is no node between them: they are the same branch.'
+- texto:
+    es: Por $R_1$ y $R_4$
+    en: $R_1$ and $R_4$
+  porque:
+    es: Por $R_1$ pasa la corriente de las dos ramas.
+    en: $R_1$ carries the current of both branches.
+pistas:
+- es: Busca dos sin ningún nudo en medio.
+  en: Look for two with no node in between.
+explicacion:
+  es: 'Una [[nudo-rama-malla|rama]] va de nudo a nudo, y por toda ella pasa la misma corriente: aquí,
+    la pila con $R_1$, y $R_3$ con $R_4$.'
+  en: 'A [[nudo-rama-malla|branch]] goes from node to node, and the same current flows along all of it:
+    here, the battery with $R_1$, and $R_3$ with $R_4$.'

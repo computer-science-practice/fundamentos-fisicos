@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- divisor-de-tension
+- efecto-joule
+enunciado:
+  es: Un sensor a pilas mide su propia tensión con un divisor siempre conectado. ¿Qué se gana y qué se
+    pierde usando resistencias mil veces mayores?
+  en: A battery-powered sensor measures its own voltage with a divider that is always connected. What
+    is gained and lost by using resistors a thousand times larger?
+opciones:
+- texto:
+    es: 'Nada: solo cuenta el cociente entre las dos'
+    en: 'Nothing: only the ratio between the two counts'
+  porque:
+    es: Para la tensión sin carga, sí; para el gasto, no.
+    en: For the unloaded voltage, yes; for the consumption, no.
+- texto:
+    es: Gasta menos y da una tensión mil veces menor
+    en: It uses less and gives a voltage a thousand times smaller
+  porque:
+    es: La fracción es la misma.
+    en: The fraction is the same.
+- texto:
+    es: Gasta más, pero la medida es más exacta
+    en: It uses more, but the reading is more accurate
+  porque:
+    es: Más resistencia, a la misma tensión, es menos corriente.
+    en: More resistance, at the same voltage, is less current.
+- texto:
+    es: Gasta menos, pero lo que se conecte altera más la medida
+    en: It uses less, but whatever is connected alters the reading more
+  correcta: true
+  porque:
+    es: La corriente es mil veces menor; el aparato de medir ya no es despreciable.
+    en: The current is a thousand times smaller; the measuring device is no longer negligible.
+pistas:
+- es: ¿Qué corriente pasa siempre por el divisor?
+  en: What current always flows through the divider?
+- es: Lo que mide queda en paralelo con una de las dos.
+  en: Whatever measures ends up in parallel with one of the two.
+explicacion:
+  es: La fracción no cambia, y la potencia $\dfrac{V^2}{R_1 + R_2}$ es mil veces menor. A cambio, la resistencia
+    de lo que mide se parece más a la del divisor, y la tensión baja al conectarlo ([[divisor-de-tension|divisor
+    de tensión]]).
+  en: The fraction does not change, and the power $\dfrac{V^2}{R_1 + R_2}$ is a thousand times smaller.
+    In exchange, the resistance of the measuring device is closer to that of the divider, and the voltage
+    falls when it is connected ([[divisor-de-tension|voltage divider]]).

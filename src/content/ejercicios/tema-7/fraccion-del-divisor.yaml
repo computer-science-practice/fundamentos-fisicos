@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: En un divisor, $R_2$ es el triple que $R_1$. ¿Qué fracción de la tensión se queda $R_2$?
+  en: In a divider, $R_2$ is three times $R_1$. What fraction of the voltage does $R_2$ take?
+respuesta:
+  valor: 3/4
+pistas:
+- es: 'Reparte la tensión en partes: una para $R_1$ y tres para $R_2$.'
+  en: 'Split the voltage into parts: one for $R_1$ and three for $R_2$.'
+explicacion:
+  es: $\dfrac{3}{1 + 3} = \dfrac{3}{4}$ ([[divisor-de-tension|divisor de tensión]]).
+  en: $\dfrac{3}{1 + 3} = \dfrac{3}{4}$ ([[divisor-de-tension|voltage divider]]).

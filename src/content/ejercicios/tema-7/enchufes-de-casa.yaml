@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Cómo están conectados los aparatos de una casa?
+  en: How are the appliances in a house connected?
+opciones:
+- texto:
+    es: En paralelo
+    en: In parallel
+  correcta: true
+  porque:
+    es: Todos tienen la misma tensión y se encienden por separado.
+    en: All have the same voltage and are switched on separately.
+- texto:
+    es: En serie
+    en: In series
+  porque:
+    es: Al apagar uno se apagarían todos.
+    en: Switching one off would switch them all off.
+- texto:
+    es: Cada uno con un cable propio hasta la central
+    en: Each with its own wire to the power station
+  porque:
+    es: Comparten los cables de la calle.
+    en: They share the wires in the street.
+- texto:
+    es: En serie los grandes y en paralelo los pequeños
+    en: Large ones in series and small ones in parallel
+  porque:
+    es: Todos necesitan los $230\ \text{V}$ enteros.
+    en: They all need the full $230\ \text{V}$.
+pistas:
+- es: Si apagas la tele, ¿se apaga la nevera?
+  en: If you switch off the TV, does the fridge go off?
+explicacion:
+  es: '[[resistencias-en-paralelo|En paralelo]], cada uno tiene los $230\ \text{V}$ y su propio camino.'
+  en: '[[resistencias-en-paralelo|In parallel]], each has the $230\ \text{V}$ and its own path.'

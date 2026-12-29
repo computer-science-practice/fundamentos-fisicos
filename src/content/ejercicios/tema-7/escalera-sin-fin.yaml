@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: 'Una escalera infinita está hecha de tramos iguales: una resistencia de $1\ \Omega $ en serie y
+    otra de $1\ \Omega $ en paralelo, una y otra vez. ¿Cuántos ohmios se ven desde la entrada?'
+  en: 'An infinite ladder is made of equal sections: a $1\ \Omega $ resistor in series and another $1\
+    \Omega $ one in parallel, over and over. How many ohms are seen from the input?'
+respuesta:
+  valor: (1 + raiz(5))/2
+pistas:
+- es: 'Si quitas el primer tramo, lo que queda sigue siendo infinito: vale lo mismo.'
+  en: 'If you remove the first section, what is left is still infinite: it has the same value.'
+- es: $x = 1 + \dfrac{x}{1 + x}$.
+  en: $x = 1 + \dfrac{x}{1 + x}$.
+explicacion:
+  es: 'Quitar un tramo no cambia nada, así que $x = 1 + \dfrac{1 \cdot x}{1 + x}$, es decir, $x^2 - x
+    - 1 = 0$. La solución positiva es $x = \dfrac{1 + \sqrt{5}}{2}$, el número áureo: unos 1,62 ohmios
+    ([[reducir-un-circuito|reducir un circuito]]).'
+  en: 'Removing one section changes nothing, so $x = 1 + \dfrac{1 \cdot x}{1 + x}$, that is, $x^2 - x
+    - 1 = 0$. The positive solution is $x = \dfrac{1 + \sqrt{5}}{2}$, the golden ratio: about 1,62 ohms
+    ([[reducir-un-circuito|reducing a circuit]]).'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: Una resistencia que **baja** con la luz está arriba, unida a $5\ \text{V}$, y una fija abajo, unida
+    a $0\ \text{V}$. Se mide el punto de en medio. ¿Qué pasa al anochecer?
+  en: A resistor that **falls** with light is at the top, joined to $5\ \text{V}$, and a fixed one at
+    the bottom, joined to $0\ \text{V}$. The point in the middle is measured. What happens at nightfall?
+opciones:
+- texto:
+    es: Pasa a ser de $5\ \text{V}$
+    en: It becomes $5\ \text{V}$
+  porque:
+    es: Eso sería si la de arriba valiera cero.
+    en: That would be if the top one were zero.
+- texto:
+    es: No cambia, porque la de abajo es fija
+    en: It does not change, because the bottom one is fixed
+  porque:
+    es: Pasa menos corriente por ella.
+    en: Less current goes through it.
+- texto:
+    es: La tensión medida baja
+    en: The measured voltage falls
+  correcta: true
+  porque:
+    es: La de arriba sube y se queda con más.
+    en: The top one rises and takes more.
+- texto:
+    es: La tensión medida sube
+    en: The measured voltage rises
+  porque:
+    es: Eso pasaría con el sensor abajo.
+    en: That would happen with the sensor at the bottom.
+pistas:
+- es: Con menos luz, ¿sube o baja la resistencia de arriba?
+  en: With less light, does the top resistance rise or fall?
+- es: Lo que se mide es la tensión de la fija.
+  en: What is measured is the voltage of the fixed one.
+explicacion:
+  es: Sin luz, la de arriba crece, baja la corriente y con ella la tensión de la fija. El aparato enciende
+    la farola cuando baja de cierto valor ([[divisor-de-tension|divisor de tensión]]).
+  en: Without light, the top one grows, the current falls and with it the voltage of the fixed one. The
+    device switches the street lamp on when it falls below a certain value ([[divisor-de-tension|voltage
+    divider]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Cuántas resistencias de $60\ \Omega $ hay que poner en paralelo para que por el conjunto pasen
+    $3\ \text{A}$ con $12\ \text{V}$?
+  en: How many $60\ \Omega $ resistors must be placed in parallel so that $3\ \text{A}$ flow through the
+    group at $12\ \text{V}$?
+respuesta:
+  valor: '15'
+pistas:
+- es: ¿Qué resistencia total hace falta?
+  en: What total resistance is needed?
+- es: 'O mejor: ¿cuánta corriente pasa por cada una?'
+  en: 'Or better: how much current goes through each?'
+explicacion:
+  es: Por cada una pasan $\dfrac{12\ \text{V}}{60\ \Omega } = 0{,}2\ \text{A}$, y hacen falta $\dfrac{3\
+    \text{A}}{0{,}2\ \text{A}} = 15$ ([[resistencias-en-paralelo|en paralelo]]).
+  en: $\dfrac{12\ \text{V}}{60\ \Omega } = 0{,}2\ \text{A}$ go through each, and $\dfrac{3\ \text{A}}{0{,}2\
+    \text{A}} = 15$ are needed ([[resistencias-en-paralelo|in parallel]]).

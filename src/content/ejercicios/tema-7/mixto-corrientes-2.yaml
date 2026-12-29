@@ -1,0 +1,88 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: ¿Qué corriente pasa por cada resistencia?
+  en: What current goes through each resistor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 500 Ω
+      corriente: I_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 1 kΩ
+      corriente: I_2
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 1 kΩ
+      corriente: I_3
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 10 mA
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 5 mA
+- nombre:
+    es: $I_3$
+    en: $I_3$
+  respuesta: 5 mA
+pistas:
+- es: Junta $R_2$ y $R_3$, y el resultado con $R_1$.
+  en: Combine $R_2$ and $R_3$, and the result with $R_1$.
+- es: Con $I_1$ sale la tensión de $R_1$; lo que falta hasta la de la pila lo tienen las otras dos.
+  en: $I_1$ gives the voltage of $R_1$; the other two have what is missing to reach that of the battery.
+explicacion:
+  es: $R_2 ∥ R_3 = \dfrac{1000\ \Omega \cdot 1000\ \Omega }{1000\ \Omega  + 1000\ \Omega } = 500\ \Omega
+    $, y en serie con $R_1$, $1000\ \Omega $. $I_1 = \dfrac{10\ \text{V}}{1000\ \Omega } = 10\ \text{mA}$.
+    Las otras tienen $10\ \text{mA} \cdot 500\ \Omega  = 5\ \text{V}$, así que $I_2 = \dfrac{5\ \text{V}}{1000\
+    \Omega } = 5\ \text{mA}$ e $I_3 = \dfrac{5\ \text{V}}{1000\ \Omega } = 5\ \text{mA}$, que suman $I_1$
+    ([[reducir-un-circuito|reducir un circuito]]).
+  en: $R_2 ∥ R_3 = \dfrac{1000\ \Omega \cdot 1000\ \Omega }{1000\ \Omega  + 1000\ \Omega } = 500\ \Omega
+    $, and in series with $R_1$, $1000\ \Omega $. $I_1 = \dfrac{10\ \text{V}}{1000\ \Omega } = 10\ \text{mA}$.
+    The others have $10\ \text{mA} \cdot 500\ \Omega  = 5\ \text{V}$, so $I_2 = \dfrac{5\ \text{V}}{1000\
+    \Omega } = 5\ \text{mA}$ and $I_3 = \dfrac{5\ \text{V}}{1000\ \Omega } = 5\ \text{mA}$, which add
+    up to $I_1$ ([[reducir-un-circuito|reducing a circuit]]).

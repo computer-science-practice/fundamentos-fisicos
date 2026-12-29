@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ley-de-nudos
+- reducir-un-circuito
+enunciado:
+  es: Las 12 aristas de un cubo son resistencias iguales $R$. ¿Cuántas veces $R$ es la resistencia entre
+    dos vértices **opuestos** (los más alejados)?
+  en: The 12 edges of a cube are equal resistors $R$. How many times $R$ is the resistance between two
+    **opposite** vertices (the furthest apart)?
+respuesta:
+  valor: 5/6
+pistas:
+- es: 'Mete una corriente $I$ por un vértice: por simetría, se reparte en tres partes iguales.'
+  en: 'Send a current $I$ in at one vertex: by symmetry, it splits into three equal parts.'
+- es: Cada una se divide después en dos, y al final se juntan otra vez de tres en tres.
+  en: Each then splits in two, and at the end they come together again in threes.
+explicacion:
+  es: Un camino de un vértice al opuesto cruza tres aristas, con corrientes $\dfrac{I}{3}$, $\dfrac{I}{6}$
+    e $\dfrac{I}{3}$. La tensión es $V = I R \left(\dfrac{1}{3} + \dfrac{1}{6} + \dfrac{1}{3}\right) =
+    \dfrac{5}{6}\,I R$ ([[ley-de-nudos|ley de nudos]]).
+  en: A path from one vertex to the opposite one crosses three edges, with currents $\dfrac{I}{3}$, $\dfrac{I}{6}$
+    and $\dfrac{I}{3}$. The voltage is $V = I R \left(\dfrac{1}{3} + \dfrac{1}{6} + \dfrac{1}{3}\right)
+    = \dfrac{5}{6}\,I R$ ([[ley-de-nudos|current law]]).

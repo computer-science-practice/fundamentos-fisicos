@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-mallas
+enunciado:
+  es: Se recorre un circuito cerrado y se vuelve al punto de salida. ¿Cuánto ha cambiado el potencial
+    en total?
+  en: You go round a closed circuit and return to the starting point. How much has the potential changed
+    in total?
+opciones:
+- texto:
+    es: La suma de las caídas de las resistencias
+    en: The sum of the drops across the resistors
+  porque:
+    es: Esa suma se compensa con la pila.
+    en: That sum is cancelled by the battery.
+- texto:
+    es: Lo que marque la pila
+    en: As much as the battery gives
+  porque:
+    es: Lo que sube en la pila baja en las resistencias.
+    en: What rises in the battery falls in the resistors.
+- texto:
+    es: Nada
+    en: Nothing
+  correcta: true
+  porque:
+    es: 'Es el mismo punto: tiene el mismo potencial.'
+    en: 'It is the same point: it has the same potential.'
+- texto:
+    es: Depende de lo largo que sea el camino
+    en: It depends on how long the path is
+  porque:
+    es: En cualquier vuelta sale cero.
+    en: It is zero for any loop.
+pistas:
+- es: ¿Puede un punto tener dos potenciales?
+  en: Can one point have two potentials?
+explicacion:
+  es: 'Las subidas y las bajadas se compensan: [[ley-de-mallas|ley de mallas]].'
+  en: 'The rises and falls cancel out: [[ley-de-mallas|voltage law]].'

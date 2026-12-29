@@ -1,0 +1,65 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- resistencias-en-serie
+- efecto-joule
+enunciado:
+  es: ¿Qué potencia gasta cada resistencia?
+  en: How much power does each resistor use?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 4 Ω
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $P_1$
+    en: $P_1$
+  respuesta: 8 W
+- nombre:
+    es: $P_2$
+    en: $P_2$
+  respuesta: 16 W
+pistas:
+- es: Por las dos pasa la misma corriente.
+  en: The same current goes through both.
+- es: $P = I^2 R$.
+  en: $P = I^2 R$.
+explicacion:
+  es: $I = \dfrac{12\ \text{V}}{2\ \Omega  + 4\ \Omega } = 2\ \text{A}$. $P_1 = (2\ \text{A})^2 \cdot
+    2\ \Omega  = 8\ \text{W}$ y $P_2 = (2\ \text{A})^2 \cdot 4\ \Omega  = 16\ \text{W}$. En [[resistencias-en-serie|serie]]
+    gasta más la mayor.
+  en: $I = \dfrac{12\ \text{V}}{2\ \Omega  + 4\ \Omega } = 2\ \text{A}$. $P_1 = (2\ \text{A})^2 \cdot
+    2\ \Omega  = 8\ \text{W}$ and $P_2 = (2\ \text{A})^2 \cdot 4\ \Omega  = 16\ \text{W}$. In [[resistencias-en-serie|series]]
+    the larger one uses more.

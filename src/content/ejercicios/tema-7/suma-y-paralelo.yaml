@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resistencias-en-serie
+- resistencias-en-paralelo
+enunciado:
+  es: Dos resistencias dan $50\ \Omega $ en serie y $12\ \Omega $ en paralelo. ¿Cuánto valen, en ohmios?
+  en: Two resistors give $50\ \Omega $ in series and $12\ \Omega $ in parallel. What are they, in ohms?
+respuesta:
+  soluciones:
+  - '20'
+  - '30'
+pistas:
+- es: $R_1 + R_2 = 50$ y $\dfrac{R_1 R_2}{50} = 12$.
+  en: $R_1 + R_2 = 50$ and $\dfrac{R_1 R_2}{50} = 12$.
+- es: Busca dos números que sumen 50 y cuyo producto sea 600.
+  en: Look for two numbers that add up to 50 and whose product is 600.
+explicacion:
+  es: 'El producto es $12 \cdot 50 = 600$, así que son las soluciones de $x^2 - 50x + 600 = 0$: $20$ y
+    $30$ ([[resistencias-en-paralelo|en paralelo]]).'
+  en: 'The product is $12 \cdot 50 = 600$, so they are the solutions of $x^2 - 50x + 600 = 0$: $20$ and
+    $30$ ([[resistencias-en-paralelo|in parallel]]).'

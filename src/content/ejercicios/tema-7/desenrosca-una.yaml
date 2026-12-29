@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+- efecto-joule
+enunciado:
+  es: Una bombilla A está en serie con otras dos, B y C, que están en paralelo. Las tres son iguales.
+    Se desenrosca C. ¿Qué pasa con el brillo de A y de B?
+  en: Bulb A is in series with two others, B and C, which are in parallel. All three are equal. C is unscrewed.
+    What happens to the brightness of A and B?
+opciones:
+- texto:
+    es: A y B brillan más
+    en: A and B are brighter
+  porque:
+    es: Con un camino menos, la pila da menos corriente.
+    en: With one path fewer, the battery gives less current.
+- texto:
+    es: A brilla más y B, menos
+    en: A is brighter and B, dimmer
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: A brilla menos y B, más
+    en: A is dimmer and B, brighter
+  correcta: true
+  porque:
+    es: La corriente total baja, pero toda pasa por B.
+    en: The total current falls, but it all goes through B.
+- texto:
+    es: A no cambia y B brilla más
+    en: A does not change and B is brighter
+  porque:
+    es: Por A pasa la corriente total, que baja.
+    en: The total current goes through A, and it falls.
+pistas:
+- es: Con $R$ para cada una, la resistencia total pasa de $1{,}5 R$ a $2 R$.
+  en: With $R$ for each, the total resistance goes from $1{,}5 R$ to $2 R$.
+- es: Compara la corriente de B antes y después.
+  en: Compare the current of B before and after.
+explicacion:
+  es: 'Antes, $I_A = \dfrac{V}{1{,}5 R}$ e $I_B = \dfrac{V}{3 R}$. Después, las dos tienen $\dfrac{V}{2
+    R}$: A baja y B sube ([[reducir-un-circuito|reducir un circuito]]).'
+  en: 'Before, $I_A = \dfrac{V}{1{,}5 R}$ and $I_B = \dfrac{V}{3 R}$. After, both have $\dfrac{V}{2 R}$:
+    A falls and B rises ([[reducir-un-circuito|reducing a circuit]]).'

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-nudos
+enunciado:
+  es: En un nudo con tres cables se dibujan las tres flechas hacia dentro. Se sabe que $I_1 = 4\ \text{mA}$
+    e $I_2 = -9\ \text{mA}$. ¿Cómo es la tercera?
+  en: At a node with three wires, all three arrows are drawn pointing in. It is known that $I_1 = 4\ \text{mA}$
+    and $I_2 = -9\ \text{mA}$. What is the third like?
+opciones:
+- texto:
+    es: Son $13\ \text{mA}$ que salen
+    en: It is $13\ \text{mA}$ going out
+  porque:
+    es: El menos de $I_2$ quiere decir que sale.
+    en: The minus in $I_2$ means it goes out.
+- texto:
+    es: Son $5\ \text{mA}$ que salen
+    en: It is $5\ \text{mA}$ going out
+  porque:
+    es: Entonces la suma daría $-10\ \text{mA}$.
+    en: Then the sum would be $-10\ \text{mA}$.
+- texto:
+    es: Son $5\ \text{mA}$ que entran
+    en: It is $5\ \text{mA}$ coming in
+  correcta: true
+  porque:
+    es: $4 - 9 + 5 = 0$.
+    en: $4 - 9 + 5 = 0$.
+- texto:
+    es: 'Es imposible: no pueden entrar las tres'
+    en: 'It is impossible: all three cannot come in'
+  porque:
+    es: Las flechas se eligen; los signos dicen la verdad.
+    en: Arrows are chosen; the signs tell the truth.
+pistas:
+- es: Con todas las flechas hacia dentro, la suma tiene que ser cero.
+  en: With all the arrows pointing in, the sum must be zero.
+- es: $4\ \text{mA} - 9\ \text{mA} + I_3 = 0$.
+  en: $4\ \text{mA} - 9\ \text{mA} + I_3 = 0$.
+explicacion:
+  es: $I_3 = 9\ \text{mA} - 4\ \text{mA} = 5\ \text{mA}$. Entran $4\ \text{mA} + 5\ \text{mA}$ y salen
+    $9\ \text{mA}$ ([[ley-de-nudos|ley de nudos]]).
+  en: $I_3 = 9\ \text{mA} - 4\ \text{mA} = 5\ \text{mA}$. $4\ \text{mA} + 5\ \text{mA}$ come in and $9\
+    \text{mA}$ go out ([[ley-de-nudos|current law]]).

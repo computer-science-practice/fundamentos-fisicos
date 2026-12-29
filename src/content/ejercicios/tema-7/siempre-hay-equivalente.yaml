@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: ¿Verdadero o falso? Un montón de resistencias con dos terminales equivale siempre a una sola, aunque
+    dentro no haya nada en serie ni en paralelo.
+  en: True or false? A bunch of resistors with two terminals is always equivalent to a single one, even
+    if nothing inside is in series or in parallel.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Si se duplica la tensión, ¿qué les pasa a todas las corrientes?
+  en: If the voltage doubles, what happens to all the currents?
+- es: ¿Cambia entonces $V/I$ en los terminales?
+  en: Does $V/I$ at the terminals change then?
+explicacion:
+  es: 'Al duplicar la tensión se duplican todas las corrientes, así que $V/I$ es siempre el mismo número:
+    esa es la resistencia equivalente. Lo que puede fallar es el método de [[reducir-un-circuito|reducir]]
+    por serie y paralelo, no que exista.'
+  en: 'Doubling the voltage doubles all the currents, so $V/I$ is always the same number: that is the
+    equivalent resistance. What may fail is the method of [[reducir-un-circuito|reducing]] by series and
+    parallel, not its existence.'

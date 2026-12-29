@@ -1,0 +1,76 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-mallas
+- divisor-de-tension
+enunciado:
+  es: El punto unido a tierra está a $0\ \text{V}$. ¿A qué potencial está B?
+  en: The point joined to ground is at $0\ \text{V}$. What is the potential of B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 2 kΩ
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    nudos:
+    - en:
+      - 3
+      - 0
+      tierra: true
+    - en:
+      - 0
+      - 2
+      nombre: B
+      lado: so
+respuesta: -8 V
+etiqueta:
+  es: $V_B =$
+  en: $V_B =$
+pistas:
+- es: La corriente no cambia por poner el cero en otro sitio.
+  en: The current does not change by placing the zero elsewhere.
+- es: De la tierra a B se cruza $R_2$ a favor de la corriente.
+  en: From ground to B, $R_2$ is crossed along the current.
+explicacion:
+  es: '$I = \dfrac{12\ \text{V}}{3\ \text{k}\Omega } = 4\ \text{mA}$. Desde $0\ \text{V}$ se bajan $4\
+    \text{mA} \cdot 2\ \text{k}\Omega  = 8\ \text{V}$: B está a $-8\ \text{V}$, y el polo $+$ de la pila,
+    a $4\ \text{V}$. Un potencial negativo solo quiere decir "por debajo del cero elegido" ([[ley-de-mallas|ley
+    de mallas]]).'
+  en: '$I = \dfrac{12\ \text{V}}{3\ \text{k}\Omega } = 4\ \text{mA}$. From $0\ \text{V}$ it falls by $4\
+    \text{mA} \cdot 2\ \text{k}\Omega  = 8\ \text{V}$: B is at $-8\ \text{V}$, and the $+$ terminal of
+    the battery, at $4\ \text{V}$. A negative potential only means "below the chosen zero" ([[ley-de-mallas|voltage
+    law]]).'

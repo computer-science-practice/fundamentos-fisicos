@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Verdadero o falso? Una resistencia de $10\ \Omega $ en paralelo con otra de $1000\ \Omega $ da
+    un total de **más** de $10\ \Omega $.
+  en: True or false? A $10\ \Omega $ resistor in parallel with a $1000\ \Omega $ one gives a total of
+    **more** than $10\ \Omega $.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Poner otra en paralelo, ¿facilita o dificulta el paso?
+  en: Does adding another in parallel make it easier or harder for current to flow?
+explicacion:
+  es: Abre otro camino, así que el total es algo **menor** que $10\ \Omega $ ([[resistencias-en-paralelo|en
+    paralelo]]).
+  en: It opens another path, so the total is slightly **less** than $10\ \Omega $ ([[resistencias-en-paralelo|in
+    parallel]]).

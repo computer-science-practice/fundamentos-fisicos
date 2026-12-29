@@ -45,7 +45,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Circuitos de corriente continua
 
 6. [Corriente, resistencia, ley de Ohm y potencia](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
-7. Leyes de Kirchhoff y asociación de resistencias
+7. [Leyes de Kirchhoff y asociación de resistencias](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. Mallas y nudos
 9. Superposición, Thévenin y Norton
 

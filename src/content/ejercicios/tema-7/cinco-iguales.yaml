@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: Cinco resistencias de $100\ \Omega $ se ponen en paralelo. ¿Qué resistencia tienen juntas?
+  en: Five $100\ \Omega $ resistors are placed in parallel. What is their combined resistance?
+respuesta: 20 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: Con $n$ iguales, el total es $R/n$.
+  en: With $n$ equal ones, the total is $R/n$.
+explicacion:
+  es: 'Hay cinco caminos iguales: $\dfrac{100\ \Omega }{5} = 20\ \Omega $ ([[resistencias-en-paralelo|en
+    paralelo]]).'
+  en: 'There are five equal paths: $\dfrac{100\ \Omega }{5} = 20\ \Omega $ ([[resistencias-en-paralelo|in
+    parallel]]).'

@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- divisor-de-tension
+- simbolos-de-un-circuito
+enunciado:
+  es: Dos resistencias de $100\ \text{k}\Omega $ están en serie con una pila de $10\ \text{V}$. Se mide
+    la tensión de una con un voltímetro que tiene una resistencia de $100\ \text{k}\Omega $. ¿Qué marca?
+  en: Two $100\ \text{k}\Omega $ resistors are in series with a $10\ \text{V}$ battery. The voltage of
+    one is measured with a voltmeter whose resistance is $100\ \text{k}\Omega $. What does it read?
+respuesta: 3,33 V
+pistas:
+- es: El voltímetro es una resistencia más, en paralelo con la que se mide.
+  en: The voltmeter is one more resistor, in parallel with the one being measured.
+- es: Con ella, el divisor ya no es de dos iguales.
+  en: With it, the divider is no longer of two equal ones.
+explicacion:
+  es: '$\dfrac{100\ \text{k}\Omega \cdot 100\ \text{k}\Omega }{100\ \text{k}\Omega  + 100\ \text{k}\Omega
+    } = 50\ \text{k}\Omega $, y marca $10\ \text{V} \cdot \dfrac{50\ \text{k}\Omega }{100\ \text{k}\Omega  +
+    50\ \text{k}\Omega } = 3{,}33\ \text{V}$, en vez de los $5\ \text{V}$ que había. Al medir se cambia
+    lo medido: la resistencia del voltímetro tiene que ser mucho mayor ([[divisor-de-tension|divisor de
+    tensión]]).'
+  en: '$\dfrac{100\ \text{k}\Omega \cdot 100\ \text{k}\Omega }{100\ \text{k}\Omega  + 100\ \text{k}\Omega
+    } = 50\ \text{k}\Omega $, and it reads $10\ \text{V} \cdot \dfrac{50\ \text{k}\Omega }{100\ \text{k}\Omega  +
+    50\ \text{k}\Omega } = 3{,}33\ \text{V}$, instead of the $5\ \text{V}$ there were. Measuring changes
+    what is measured: the voltmeter''s resistance must be much larger ([[divisor-de-tension|voltage divider]]).'

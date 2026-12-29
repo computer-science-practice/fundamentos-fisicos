@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-mallas
+enunciado:
+  es: Al recorrer una malla se cruza una pila de $6\ \text{V}$ entrando por el polo $+$ y saliendo por
+    el $-$. ¿Qué se escribe?
+  en: Going round a mesh, you cross a $6\ \text{V}$ battery entering through the $+$ terminal and leaving
+    through the $-$. What do you write?
+opciones:
+- texto:
+    es: Una bajada de $6\ \text{V}$
+    en: A fall of $6\ \text{V}$
+  correcta: true
+  porque:
+    es: El polo $-$ está a menos potencial.
+    en: The $-$ terminal is at a lower potential.
+- texto:
+    es: Nada, si no sabes la corriente
+    en: Nothing, unless you know the current
+  porque:
+    es: La tensión de una pila ideal no depende de ella.
+    en: The voltage of an ideal battery does not depend on it.
+- texto:
+    es: Una subida de $6\ \text{V}$
+    en: A rise of $6\ \text{V}$
+  porque:
+    es: Sería así al cruzarla de $-$ a $+$.
+    en: It would be so crossing it from $-$ to $+$.
+- texto:
+    es: 'Siempre una subida: es una pila'
+    en: 'Always a rise: it is a battery'
+  porque:
+    es: Depende de por dónde se entre.
+    en: It depends on which way you enter.
+pistas:
+- es: ¿Qué polo está a más potencial?
+  en: Which terminal is at a higher potential?
+explicacion:
+  es: 'De $+$ a $-$ el potencial baja: $-6\ \text{V}$, sea cual sea la corriente ([[ley-de-mallas|ley
+    de mallas]]).'
+  en: 'From $+$ to $-$ the potential falls: $-6\ \text{V}$, whatever the current ([[ley-de-mallas|voltage
+    law]]).'

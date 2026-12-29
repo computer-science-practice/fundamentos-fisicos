@@ -1,0 +1,117 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencias-en-serie
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Cómo están $R_1$ y $R_2$ entre sí?
+  en: How are $R_1$ and $R_2$ connected to each other?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 4
+      - 2
+      nombre: R_5
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+opciones:
+- texto:
+    es: En paralelo, porque están a la izquierda
+    en: In parallel, because they are on the left
+  porque:
+    es: La posición no cuenta.
+    en: Position does not count.
+- texto:
+    es: En serie si $R_5$ es pequeña
+    en: In series if $R_5$ is small
+  porque:
+    es: 'No depende del valor: lo que cuenta es si pasa corriente por $R_5$.'
+    en: 'It does not depend on the value: what counts is whether current flows through $R_5$.'
+- texto:
+    es: En serie, porque van una detrás de otra
+    en: In series, because one comes after the other
+  porque:
+    es: En A la corriente se puede ir por $R_5$.
+    en: At A the current can leave through $R_5$.
+- texto:
+    es: Ni en serie ni en paralelo
+    en: Neither in series nor in parallel
+  correcta: true
+  porque:
+    es: Entre ellas sale $R_5$, y no comparten los dos extremos.
+    en: $R_5$ leaves from between them, and they do not share both ends.
+pistas:
+- es: ¿Pasa la misma corriente por las dos?
+  en: Does the same current go through both?
+- es: Mira qué sale del punto A.
+  en: Look at what leaves point A.
+explicacion:
+  es: 'En A hay un nudo: parte de la corriente de $R_1$ se va por $R_5$. No es la misma en las dos, y
+    tampoco comparten los dos extremos. Este circuito no se puede [[reducir-un-circuito|reducir]] así.'
+  en: 'There is a node at A: part of the current of $R_1$ leaves through $R_5$. It is not the same in
+    both, and they do not share both ends either. This circuit cannot be [[reducir-un-circuito|reduced]]
+    like that.'

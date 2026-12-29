@@ -1,0 +1,76 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+- ley-de-nudos
+enunciado:
+  es: Por $R_1$ pasan $156{,}3\ \text{mA}$. ¿Cuánto vale $R_3$?
+  en: $156{,}3\ \text{mA}$ go through $R_1$. What is $R_3$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 8 Ω
+      corriente: I_1
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 40 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 60 Ω
+etiqueta:
+  es: $R_3 =$
+  en: $R_3 =$
+tolerancia: 0.02
+pistas:
+- es: Con $I_1$ sale la tensión de $R_1$, y con la ley de mallas, la de $R_3$.
+  en: $I_1$ gives the voltage of $R_1$, and the voltage law, that of $R_3$.
+- es: La corriente de $R_3$ es lo que falta en el nudo.
+  en: The current of $R_3$ is what is missing at the node.
+explicacion:
+  es: $R_1$ tiene $156{,}3\ \text{mA} \cdot 8\ \Omega  = 1{,}25\ \text{V}$; quedan $5\ \text{V} - 1{,}25\
+    \text{V} = 3{,}75\ \text{V}$ para las otras. Por $R_2$ van $\dfrac{3{,}75\ \text{V}}{40\ \Omega }
+    = 93{,}75\ \text{mA}$, y por $R_3$, $156{,}3\ \text{mA} - 93{,}75\ \text{mA} = 62{,}5\ \text{mA}$.
+    $R_3 = \dfrac{3{,}75\ \text{V}}{62{,}5\ \text{mA}} = 60\ \Omega $ ([[ley-de-nudos|ley de nudos]]).
+  en: $R_1$ has $156{,}3\ \text{mA} \cdot 8\ \Omega  = 1{,}25\ \text{V}$; $5\ \text{V} - 1{,}25\ \text{V}
+    = 3{,}75\ \text{V}$ are left for the others. $\dfrac{3{,}75\ \text{V}}{40\ \Omega } = 93{,}75\ \text{mA}$
+    go through $R_2$, and through $R_3$, $156{,}3\ \text{mA} - 93{,}75\ \text{mA} = 62{,}5\ \text{mA}$.
+    $R_3 = \dfrac{3{,}75\ \text{V}}{62{,}5\ \text{mA}} = 60\ \Omega $ ([[ley-de-nudos|current law]]).

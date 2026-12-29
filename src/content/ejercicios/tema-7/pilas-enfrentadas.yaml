@@ -1,0 +1,61 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-mallas
+enunciado:
+  es: ¿Cuánto vale la corriente $I$?
+  en: What is the current $I$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 10 Ω
+      corriente: I
+    - tipo: bateria
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 0
+      nombre: V_2
+      valor: 4,5 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 0
+      - 2
+      nombre: R_2
+      valor: 20 Ω
+respuesta: 250 mA
+pistas:
+- es: Da la vuelta en el sentido de $I$ y anota subidas y bajadas.
+  en: Go round in the direction of $I$ and write down rises and falls.
+- es: 'La segunda pila se cruza de $+$ a $-$: es una bajada.'
+  en: 'The second battery is crossed from $+$ to $-$: it is a fall.'
+explicacion:
+  es: $12\ \text{V} - 10\ \Omega \cdot I - 4{,}5\ \text{V} - 20\ \Omega \cdot I = 0$, así que $I = \dfrac{12\
+    \text{V} - 4{,}5\ \text{V}}{30\ \Omega } = 250\ \text{mA}$. La pila pequeña se está cargando ([[ley-de-mallas|ley
+    de mallas]]).
+  en: $12\ \text{V} - 10\ \Omega \cdot I - 4{,}5\ \text{V} - 20\ \Omega \cdot I = 0$, so $I = \dfrac{12\
+    \text{V} - 4{,}5\ \text{V}}{30\ \Omega } = 250\ \text{mA}$. The small battery is being charged ([[ley-de-mallas|voltage
+    law]]).

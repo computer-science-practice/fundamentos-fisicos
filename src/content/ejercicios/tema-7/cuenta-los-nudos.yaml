@@ -1,0 +1,60 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- nudo-rama-malla
+enunciado:
+  es: ¿Cuántos nudos tiene este circuito?
+  en: How many nodes does this circuit have?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+    - tipo: resistencia
+      de:
+      - 6
+      - 0
+      a:
+      - 6
+      - 2
+      nombre: R_3
+    cables:
+    - - - 0
+        - 0
+      - - 6
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+respuesta:
+  valor: '2'
+pistas:
+- es: Todo lo que une un cable sin nada en medio es el mismo nudo.
+  en: Everything joined by a wire with nothing in between is the same node.
+explicacion:
+  es: 'Todo el cable de arriba es un nudo y todo el de abajo, otro: $2$ ([[nudo-rama-malla|nudo]]).'
+  en: 'The whole top wire is one node and the whole bottom wire, another: $2$ ([[nudo-rama-malla|node]]).'

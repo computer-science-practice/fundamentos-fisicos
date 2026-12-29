@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Verdadero o falso? Con una pila **ideal**, al añadir una resistencia en paralelo no cambia la corriente
+    de las que ya estaban.
+  en: True or false? With an **ideal** battery, adding a resistor in parallel does not change the current
+    of those already there.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Qué tensión tenía cada una, y cuál tiene ahora?
+  en: What voltage did each have, and what does it have now?
+- es: Una pila ideal da siempre la misma.
+  en: An ideal battery always gives the same one.
+explicacion:
+  es: Cada rama sigue teniendo toda la tensión de la pila, así que su corriente es la misma. La pila da
+    más, eso sí ([[resistencias-en-paralelo|en paralelo]]).
+  en: Each branch still has the full battery voltage, so its current is the same. The battery does give
+    more ([[resistencias-en-paralelo|in parallel]]).

@@ -1,0 +1,59 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: ¿Qué resistencia tienen las dos juntas?
+  en: What is the resistance of the two together?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 60 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_2
+      valor: 30 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+respuesta: 20 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: El resultado tiene que ser menor que la más pequeña.
+  en: The result must be smaller than the smallest one.
+explicacion:
+  es: 'Comparten los dos extremos, así que están [[resistencias-en-paralelo|en paralelo]]: $R = \dfrac{60\
+    \Omega \cdot 30\ \Omega }{60\ \Omega  + 30\ \Omega } = 20\ \Omega $.'
+  en: 'They share both ends, so they are [[resistencias-en-paralelo|in parallel]]: $R = \dfrac{60\ \Omega
+    \cdot 30\ \Omega }{60\ \Omega  + 30\ \Omega } = 20\ \Omega $.'

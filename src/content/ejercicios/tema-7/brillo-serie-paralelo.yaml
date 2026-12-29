@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-joule
+- resistencias-en-serie
+enunciado:
+  es: Dos bombillas iguales se conectan a una pila ideal, primero en paralelo y luego en serie. ¿Cuándo
+    brillan más? (Toma su resistencia como fija).
+  en: Two equal bulbs are connected to an ideal battery, first in parallel and then in series. When are
+    they brighter? (Take their resistance as fixed.)
+opciones:
+- texto:
+    es: 'En paralelo: cada una tiene toda la tensión'
+    en: 'In parallel: each has the full voltage'
+  correcta: true
+  porque:
+    es: En serie tienen la mitad.
+    en: In series they have half.
+- texto:
+    es: 'En serie: pasa la misma corriente por las dos'
+    en: 'In series: the same current flows through both'
+  porque:
+    es: Es la misma en las dos, pero es menor.
+    en: It is the same in both, but it is smaller.
+- texto:
+    es: 'En serie: se ayudan una a otra'
+    en: 'In series: they help each other'
+  porque:
+    es: Se reparten la tensión.
+    en: They share the voltage.
+- texto:
+    es: Igual en los dos casos
+    en: The same in both cases
+  porque:
+    es: En serie, cada una gasta la cuarta parte.
+    en: In series, each uses a quarter.
+pistas:
+- es: ¿Qué tensión tiene cada bombilla en cada caso?
+  en: What voltage does each bulb have in each case?
+- es: $P = V^2/R$.
+  en: $P = V^2/R$.
+explicacion:
+  es: En paralelo, $P = \dfrac{V^2}{R}$; en serie, $\dfrac{(V/2)^2}{R}$, cuatro veces menos ([[efecto-joule|efecto
+    Joule]]).
+  en: In parallel, $P = \dfrac{V^2}{R}$; in series, $\dfrac{(V/2)^2}{R}$, four times less ([[efecto-joule|Joule
+    heating]]).

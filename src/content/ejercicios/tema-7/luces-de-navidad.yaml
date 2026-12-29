@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-serie
+enunciado:
+  es: En una tira antigua de luces se funde una bombilla y se apagan todas. ¿Cómo estaban conectadas?
+  en: In an old string of lights one bulb burns out and they all go out. How were they connected?
+opciones:
+- texto:
+    es: En serie
+    en: In series
+  correcta: true
+  porque:
+    es: Solo hay un camino, y se ha cortado.
+    en: There is only one path, and it has been cut.
+- texto:
+    es: Mitad en serie y mitad en paralelo
+    en: Half in series and half in parallel
+  porque:
+    es: Alguna seguiría encendida.
+    en: Some would stay lit.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Si se apagan todas, por todas pasaba la misma corriente.
+    en: If they all go out, the same current went through all of them.
+- texto:
+    es: En paralelo
+    en: In parallel
+  porque:
+    es: Las demás seguirían encendidas.
+    en: The others would stay lit.
+pistas:
+- es: ¿Cuántos caminos tiene la corriente?
+  en: How many paths does the current have?
+explicacion:
+  es: '[[resistencias-en-serie|En serie]] hay un solo camino: si se corta en un punto, no pasa corriente
+    por ninguno.'
+  en: '[[resistencias-en-serie|In series]] there is only one path: if it is cut at one point, no current
+    flows anywhere.'

@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistencia-interna
+- ley-de-nudos
+enunciado:
+  es: $3$ baterías iguales, de $ε = 12\ \text{V}$ y $r = 0{,}3\ \Omega $ cada una, se ponen en paralelo
+    y alimentan una resistencia de $1{,}9\ \Omega $. ¿Qué corriente da **cada** batería?
+  en: $3$ equal batteries, with $ε = 12\ \text{V}$ and $r = 0{,}3\ \Omega $ each, are placed in parallel
+    and feed a $1{,}9\ \Omega $ resistor. What current does **each** battery give?
+respuesta: 2 A
+pistas:
+- es: 'Al ser iguales, todas dan lo mismo: la corriente total es $3 I$.'
+  en: 'Being equal, they all give the same: the total current is $3 I$.'
+- es: 'Ley de mallas en una vuelta por una batería y la resistencia: $ε - I\,r - 3 I\,R = 0$.'
+  en: 'Voltage law round one battery and the resistor: $ε - I\,r - 3 I\,R = 0$.'
+explicacion:
+  es: 'Cada una da $I$, y por la resistencia pasan $3 I$. En una vuelta: $ε - I\,r - 3 I\,R = 0$, así
+    que $I = \dfrac{12\ \text{V}}{0{,}3\ \Omega  + 3 \cdot 1{,}9\ \Omega } = 2\ \text{A}$ ([[ley-de-nudos|ley
+    de nudos]] y [[ley-de-mallas|de mallas]]).'
+  en: 'Each gives $I$, and $3 I$ go through the resistor. Going round: $ε - I\,r - 3 I\,R = 0$, so $I
+    = \dfrac{12\ \text{V}}{0{,}3\ \Omega  + 3 \cdot 1{,}9\ \Omega } = 2\ \text{A}$ ([[ley-de-nudos|current
+    law]] and [[ley-de-mallas|voltage law]]).'

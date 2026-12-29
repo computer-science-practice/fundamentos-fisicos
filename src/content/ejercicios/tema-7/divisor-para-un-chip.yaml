@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: ¿Por qué **no** se alimenta un procesador de $1{,}2\ \text{V}$ con un divisor de tensión conectado
+    a la batería?
+  en: Why is a $1{,}2\ \text{V}$ processor **not** powered with a voltage divider connected to the battery?
+opciones:
+- texto:
+    es: Un divisor solo funciona con corriente alterna
+    en: A divider only works with alternating current
+  porque:
+    es: Funciona con continua.
+    en: It works with direct current.
+- texto:
+    es: Las resistencias subirían la tensión
+    en: The resistors would raise the voltage
+  porque:
+    es: Un divisor siempre la baja.
+    en: A divider always lowers it.
+- texto:
+    es: La tensión cambiaría con lo que gaste
+    en: The voltage would change with how much it uses
+  correcta: true
+  porque:
+    es: El procesador queda en paralelo con una de las dos, y su consumo varía sin parar.
+    en: The processor ends up in parallel with one of the two, and its consumption varies all the time.
+- texto:
+    es: Un divisor no puede bajar de $3\ \text{V}$
+    en: A divider cannot go below $3\ \text{V}$
+  porque:
+    es: Puede dar cualquier fracción.
+    en: It can give any fraction.
+pistas:
+- es: ¿Qué se conecta al punto de en medio?
+  en: What is connected to the point in the middle?
+- es: La fórmula del divisor vale si de ahí no se saca corriente.
+  en: The divider formula holds if no current is taken from there.
+explicacion:
+  es: Cuanta más corriente pide el chip, más baja la tensión de salida. Además, las resistencias gastarían
+    energía sin parar. Se usan reguladores ([[divisor-de-tension|divisor de tensión]]).
+  en: The more current the chip takes, the lower the output voltage. Besides, the resistors would waste
+    energy all the time. Regulators are used instead ([[divisor-de-tension|voltage divider]]).

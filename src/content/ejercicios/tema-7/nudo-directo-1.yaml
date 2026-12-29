@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-nudos
+enunciado:
+  es: En un nudo se juntan cuatro cables. Por dos **entran** $3\ \text{A}$ y $5\ \text{A}$, y por el tercero
+    **salen** $2\ \text{A}$. ¿Cuánta corriente sale por el cuarto?
+  en: Four wires meet at a node. $3\ \text{A}$ and $5\ \text{A}$ **come in** along two of them, and $2\
+    \text{A}$ **go out** along the third. How much current goes out along the fourth?
+respuesta: 6 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Lo que entra tiene que ser igual a lo que sale.
+  en: What comes in must equal what goes out.
+explicacion:
+  es: 'Entran $3\ \text{A} + 5\ \text{A} = 8\ \text{A}$, y tienen que salir los mismos: $8\ \text{A} -
+    2\ \text{A} = 6\ \text{A}$ ([[ley-de-nudos|ley de nudos]]).'
+  en: '$3\ \text{A} + 5\ \text{A} = 8\ \text{A}$ come in, and as many must go out: $8\ \text{A} - 2\ \text{A}
+    = 6\ \text{A}$ ([[ley-de-nudos|current law]]).'

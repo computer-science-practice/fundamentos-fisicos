@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- resistencias-en-paralelo
+enunciado:
+  es: Para tres resistencias de $6\ \Omega $ en paralelo alguien escribe $R = \dfrac{6 \cdot 6 \cdot 6}{6
+    + 6 + 6} = 12$. ¿Qué ha hecho mal?
+  en: For three $6\ \Omega $ resistors in parallel someone writes $R = \dfrac{6 \cdot 6 \cdot 6}{6 + 6
+    + 6} = 12$. What is wrong?
+opciones:
+- texto:
+    es: 'Había que sumarlas: son $18\ \Omega $'
+    en: 'They should be added: it is $18\ \Omega $'
+  porque:
+    es: Eso es en serie.
+    en: That is in series.
+- texto:
+    es: 'La cuenta: ese cociente da $6\ \Omega $'
+    en: 'The arithmetic: that quotient is $6\ \Omega $'
+  porque:
+    es: La cuenta está bien; lo que falla es la fórmula.
+    en: The arithmetic is right; the formula is what fails.
+- texto:
+    es: 'Esa fórmula solo vale para dos: son $2\ \Omega $'
+    en: 'That formula only works for two: it is $2\ \Omega $'
+  correcta: true
+  porque:
+    es: Con tres se aplica dos veces, o se usa $1/R$.
+    en: With three it is applied twice, or $1/R$ is used.
+- texto:
+    es: 'Nada: son $12\ \Omega $'
+    en: 'Nothing: it is $12\ \Omega $'
+  porque:
+    es: En paralelo no puede salir más que $6\ \Omega $.
+    en: In parallel the result cannot exceed $6\ \Omega $.
+pistas:
+- es: ¿Puede el total ser mayor que la más pequeña?
+  en: Can the total be larger than the smallest one?
+- es: 'Mira las unidades: $Ω³/Ω$ no son ohmios.'
+  en: 'Look at the units: $Ω³/Ω$ is not ohms.'
+explicacion:
+  es: '$\dfrac{1}{R} = \dfrac{3}{6\ \Omega }$, así que $R = 2\ \Omega $. Las unidades ya avisaban: $Ω³$
+    entre $Ω$ no da ohmios ([[resistencias-en-paralelo|en paralelo]]).'
+  en: '$\dfrac{1}{R} = \dfrac{3}{6\ \Omega }$, so $R = 2\ \Omega $. The units gave a warning: $Ω³$ over
+    $Ω$ is not ohms ([[resistencias-en-paralelo|in parallel]]).'

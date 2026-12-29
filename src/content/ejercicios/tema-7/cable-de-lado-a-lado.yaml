@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resistencias-en-paralelo
+- cortocircuito-y-circuito-abierto
+enunciado:
+  es: Se unen con un cable los dos extremos de una resistencia. ¿Qué corriente pasa ahora por ella?
+  en: The two ends of a resistor are joined with a wire. What current now flows through it?
+opciones:
+- texto:
+    es: El doble
+    en: Twice as much
+  porque:
+    es: El cable se la lleva toda.
+    en: The wire takes it all.
+- texto:
+    es: Ninguna
+    en: None
+  correcta: true
+  porque:
+    es: Entre sus extremos no hay tensión.
+    en: There is no voltage between its ends.
+- texto:
+    es: La misma que antes
+    en: The same as before
+  porque:
+    es: Toda se va por el cable.
+    en: It all goes through the wire.
+- texto:
+    es: La mitad
+    en: Half
+  porque:
+    es: Sería así con otra resistencia igual, no con un cable.
+    en: It would be so with another equal resistor, not with a wire.
+pistas:
+- es: ¿Qué tensión hay entre dos puntos unidos por un cable?
+  en: What is the voltage between two points joined by a wire?
+explicacion:
+  es: 'El cable pone los dos extremos al mismo potencial: $V = 0$ e $I = 0$ ([[cortocircuito-y-circuito-abierto|cortocircuito]]).'
+  en: 'The wire puts both ends at the same potential: $V = 0$ and $I = 0$ ([[cortocircuito-y-circuito-abierto|short
+    circuit]]).'

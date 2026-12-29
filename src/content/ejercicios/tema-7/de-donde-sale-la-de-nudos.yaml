@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-nudos
+enunciado:
+  es: ¿Qué conservación hay detrás de la ley de nudos?
+  en: Which conservation is behind the current law?
+opciones:
+- texto:
+    es: La de la carga
+    en: That of charge
+  correcta: true
+  porque:
+    es: La carga no se amontona en un punto.
+    en: Charge does not pile up at a point.
+- texto:
+    es: La de la energía
+    en: That of energy
+  porque:
+    es: Esa es la de la ley de mallas.
+    en: That is the one behind the voltage law.
+- texto:
+    es: La de la masa
+    en: That of mass
+  porque:
+    es: Aquí se cuentan culombios, no kilos.
+    en: Here coulombs are counted, not kilograms.
+- texto:
+    es: La de la tensión
+    en: That of voltage
+  porque:
+    es: 'La tensión no se conserva: sube en las pilas y baja en las resistencias.'
+    en: 'Voltage is not conserved: it rises in batteries and falls in resistors.'
+pistas:
+- es: Corriente es carga por segundo.
+  en: Current is charge per second.
+explicacion:
+  es: 'Entran tantos culombios por segundo como salen: [[ley-de-nudos|ley de nudos]].'
+  en: 'As many coulombs per second come in as go out: [[ley-de-nudos|current law]].'

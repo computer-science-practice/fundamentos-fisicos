@@ -1,0 +1,55 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- resistencias-en-serie
+enunciado:
+  es: ¿Qué resistencia tienen las dos juntas?
+  en: What is the resistance of the two together?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1,5 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 3,3 kΩ
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+respuesta: 4,8 kΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: ¿Hay algún nudo entre las dos?
+  en: Is there a node between them?
+explicacion:
+  es: 'No hay nudos en medio: están [[resistencias-en-serie|en serie]] y se suman, $1{,}5\ \text{k}\Omega  +
+    3{,}3\ \text{k}\Omega  = 4{,}8\ \text{k}\Omega $.'
+  en: 'There are no nodes in between: they are [[resistencias-en-serie|in series]] and add up, $1{,}5\
+    \text{k}\Omega  + 3{,}3\ \text{k}\Omega  = 4{,}8\ \text{k}\Omega $.'

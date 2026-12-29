@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: Un termistor que baja de resistencia al calentarse está en serie con una fija. ¿Qué pasa con la
+    tensión de la **fija** cuando sube la temperatura?
+  en: A thermistor whose resistance falls when heated is in series with a fixed one. What happens to the
+    voltage of the **fixed** one when the temperature rises?
+opciones:
+- texto:
+    es: No cambia, porque es fija
+    en: It does not change, because it is fixed
+  porque:
+    es: Su resistencia es fija, pero la corriente cambia.
+    en: Its resistance is fixed, but the current changes.
+- texto:
+    es: Se hace cero
+    en: It becomes zero
+  porque:
+    es: Pasa más corriente que antes.
+    en: More current flows than before.
+- texto:
+    es: Baja
+    en: It falls
+  porque:
+    es: La que baja es la del termistor.
+    en: The one that falls is that of the thermistor.
+- texto:
+    es: Sube
+    en: It rises
+  correcta: true
+  porque:
+    es: El termistor se queda con menos.
+    en: The thermistor takes less.
+pistas:
+- es: ¿Qué le pasa a la corriente?
+  en: What happens to the current?
+- es: La tensión de la fija es $I\,R$.
+  en: The voltage of the fixed one is $I\,R$.
+explicacion:
+  es: Baja la resistencia total, sube la corriente y, con ella, la tensión de la fija ([[divisor-de-tension|divisor
+    de tensión]]).
+  en: The total resistance falls, the current rises and, with it, the voltage of the fixed one ([[divisor-de-tension|voltage
+    divider]]).

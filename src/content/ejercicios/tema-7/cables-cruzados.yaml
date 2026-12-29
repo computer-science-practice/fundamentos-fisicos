@@ -1,0 +1,91 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- resistencias-en-paralelo
+- nudo-rama-malla
+enunciado:
+  es: ¿Qué resistencia ve la pila?
+  en: What resistance does the battery see?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: resistencia
+      de:
+      - 0
+      - 1
+      a:
+      - 2
+      - 1
+      nombre: R_1
+      valor: 30 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 1
+      a:
+      - 4
+      - 1
+      nombre: R_2
+      valor: 60 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 1
+      a:
+      - 6
+      - 1
+      nombre: R_3
+      valor: 20 Ω
+    - tipo: bateria
+      de:
+      - 6
+      - 3
+      a:
+      - 0
+      - 3
+      nombre: V
+      valor: 6 V
+    cables:
+    - - - 0
+        - 1
+      - - 0
+        - 0
+      - - 4
+        - 0
+      - - 4
+        - 1
+    - - - 2
+        - 1
+      - - 2
+        - 2
+      - - 6
+        - 2
+      - - 6
+        - 1
+    - - - 0
+        - 1
+      - - 0
+        - 3
+    - - - 6
+        - 2
+      - - 6
+        - 3
+respuesta: 10 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: Da un nombre a cada nudo, y el mismo a los puntos unidos por un cable.
+  en: Give each node a name, and the same one to points joined by a wire.
+- es: Solo hay dos nudos. ¿Entre cuáles está cada resistencia?
+  en: There are only two nodes. Which ones is each resistor between?
+explicacion:
+  es: 'El cable de arriba une el principio de $R_1$ con el final de $R_2$, y el de abajo, el principio
+    de $R_2$ con el final de $R_3$. Solo quedan dos [[nudo-rama-malla|nudos]], y las tres están entre
+    ellos: en paralelo. $\dfrac{1}{R} = \dfrac{1}{30\ \Omega } + \dfrac{1}{60\ \Omega } + \dfrac{1}{20\
+    \Omega }$, $R = 10\ \Omega $.'
+  en: 'The top wire joins the start of $R_1$ with the end of $R_2$, and the bottom one, the start of $R_2$
+    with the end of $R_3$. Only two [[nudo-rama-malla|nodes]] are left, and all three are between them:
+    in parallel. $\dfrac{1}{R} = \dfrac{1}{30\ \Omega } + \dfrac{1}{60\ \Omega } + \dfrac{1}{20\ \Omega
+    }$, $R = 10\ \Omega $.'

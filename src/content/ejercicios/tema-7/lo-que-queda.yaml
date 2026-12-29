@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-mallas
+enunciado:
+  es: Una pila de $9\ \text{V}$ alimenta tres resistencias en serie. Dos de ellas tienen $2{,}5\ \text{V}$
+    y $4\ \text{V}$. ¿Qué tensión tiene la tercera?
+  en: A $9\ \text{V}$ battery feeds three resistors in series. Two of them have $2{,}5\ \text{V}$ and
+    $4\ \text{V}$. What is the voltage of the third?
+respuesta: 2,5 V
+pistas:
+- es: Lo que sube en la pila baja entre las tres.
+  en: What rises in the battery falls across the three.
+explicacion:
+  es: $9\ \text{V} - 2{,}5\ \text{V} - 4\ \text{V} = 2{,}5\ \text{V}$ ([[ley-de-mallas|ley de mallas]]).
+  en: $9\ \text{V} - 2{,}5\ \text{V} - 4\ \text{V} = 2{,}5\ \text{V}$ ([[ley-de-mallas|voltage law]]).

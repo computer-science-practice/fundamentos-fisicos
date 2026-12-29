@@ -1,0 +1,66 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- resistencias-en-paralelo
+- ley-de-ohm
+enunciado:
+  es: ¿Qué marca el amperímetro?
+  en: What does the ammeter read?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 3
+      nombre: R_1
+      valor: 100 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 1.5
+      nombre: R_2
+      valor: 40 Ω
+    - tipo: amperimetro
+      de:
+      - 4
+      - 1.5
+      a:
+      - 4
+      - 3
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 3
+      - - 4
+        - 3
+respuesta: 150 mA
+pistas:
+- es: '¿Qué corriente lo atraviesa: la de toda la pila o la de una rama?'
+  en: 'Which current goes through it: that of the whole battery or that of one branch?'
+- es: $R_2$ tiene toda la tensión de la pila.
+  en: $R_2$ has the full battery voltage.
+explicacion:
+  es: 'Está en la rama de $R_2$, que tiene los $6\ \text{V}$: $\dfrac{6\ \text{V}}{40\ \Omega } = 150\
+    \text{mA}$. La otra rama no influye ([[resistencias-en-paralelo|en paralelo]]).'
+  en: 'It is in the branch of $R_2$, which has the $6\ \text{V}$: $\dfrac{6\ \text{V}}{40\ \Omega } =
+    150\ \text{mA}$. The other branch does not matter ([[resistencias-en-paralelo|in parallel]]).'

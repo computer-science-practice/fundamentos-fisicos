@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- divisor-de-corriente
+enunciado:
+  es: A un nudo llegan $60\ \text{mA}$ y se reparten entre $R_1 = 100\ \Omega $ y $R_2 = 20\ \Omega $,
+    en paralelo. ¿Cuánta corriente va por cada una?
+  en: $60\ \text{mA}$ reach a node and split between $R_1 = 100\ \Omega $ and $R_2 = 20\ \Omega $, in
+    parallel. How much current goes through each?
+casillas:
+- nombre:
+    es: $I_1$
+    en: $I_1$
+  respuesta: 10 mA
+- nombre:
+    es: $I_2$
+    en: $I_2$
+  respuesta: 50 mA
+pistas:
+- es: Por la más pequeña tiene que pasar más.
+  en: More must flow through the smaller one.
+- es: En $I_1$, arriba va la **otra** resistencia.
+  en: In $I_1$, the **other** resistance goes on top.
+explicacion:
+  es: '$I_1 = 60\ \text{mA} \cdot \dfrac{20\ \Omega }{100\ \Omega  + 20\ \Omega } = 10\ \text{mA}$, y
+    por la otra va el resto: $60\ \text{mA} - 10\ \text{mA} = 50\ \text{mA}$ ([[divisor-de-corriente|divisor
+    de corriente]]).'
+  en: '$I_1 = 60\ \text{mA} \cdot \dfrac{20\ \Omega }{100\ \Omega  + 20\ \Omega } = 10\ \text{mA}$, and
+    the rest goes through the other: $60\ \text{mA} - 10\ \text{mA} = 50\ \text{mA}$ ([[divisor-de-corriente|current
+    divider]]).'

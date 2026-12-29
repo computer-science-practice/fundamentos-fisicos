@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- divisor-de-tension
+enunciado:
+  es: Un sensor cambia entre $9\ \text{k}\Omega $ y $11\ \text{k}\Omega $, y se pone en serie con una
+    resistencia fija. ¿Con cuál cambia **más** la tensión que se mide?
+  en: A sensor varies between $9\ \text{k}\Omega $ and $11\ \text{k}\Omega $, and is placed in series
+    with a fixed resistor. With which one does the measured voltage change **most**?
+opciones:
+- texto:
+    es: Con una de $100\ \Omega $
+    en: With one of $100\ \Omega $
+  porque:
+    es: El sensor se queda siempre con casi todo.
+    en: The sensor always takes almost everything.
+- texto:
+    es: Con una de $10\ \text{k}\Omega $
+    en: With one of $10\ \text{k}\Omega $
+  correcta: true
+  porque:
+    es: 'Es parecida al sensor: la tensión pasa del 47 % al 52 %.'
+    en: 'It is similar to the sensor: the voltage goes from 47 % to 52 %.'
+- texto:
+    es: Con una de $1\ \text{M}\Omega $
+    en: With one of $1\ \text{M}\Omega $
+  porque:
+    es: El sensor se queda siempre con casi nada.
+    en: The sensor always takes almost nothing.
+- texto:
+    es: 'Con cualquiera: solo cuenta el sensor'
+    en: 'With any: only the sensor counts'
+  porque:
+    es: El reparto depende de las dos.
+    en: The split depends on both.
+pistas:
+- es: Prueba con una fija muy pequeña y con una muy grande.
+  en: Try a very small fixed one and a very large one.
+- es: Con $100\ \Omega $, el sensor va del 98,9 % al 99,1 %.
+  en: With $100\ \Omega $, the sensor goes from 98,9 % to 99,1 %.
+explicacion:
+  es: Si la fija es muy distinta del sensor, uno de los dos se queda con casi toda la tensión y el cambio
+    no se nota. Con una parecida, el cambio es el mayor posible ([[divisor-de-tension|divisor de tensión]]).
+  en: If the fixed one is very different from the sensor, one of the two takes almost all the voltage
+    and the change is not noticeable. With a similar one, the change is the largest possible ([[divisor-de-tension|voltage
+    divider]]).

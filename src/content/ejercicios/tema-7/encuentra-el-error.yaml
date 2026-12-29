@@ -1,0 +1,52 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reducir-un-circuito
+enunciado:
+  es: '$R_1 = 10\ \Omega $ está en serie con $R_2 = 30\ \Omega $ y $R_3 = 60\ \Omega $ en paralelo, a
+    $12\ \text{V}$. Alguien escribe: "(1) $R_2 ∥ R_3 = 20\ \Omega $. (2) $I_1 = \dfrac{12\ \text{V}}{30\
+    \Omega } = 0{,}4\ \text{A}$. (3) $I_2 = \dfrac{12\ \text{V}}{30\ \Omega } = 0{,}4\ \text{A}$, porque
+    $R_2$ es de $30\ \Omega $". ¿Dónde está el fallo?'
+  en: '$R_1 = 10\ \Omega $ is in series with $R_2 = 30\ \Omega $ and $R_3 = 60\ \Omega $ in parallel,
+    at $12\ \text{V}$. Someone writes: "(1) $R_2 ∥ R_3 = 20\ \Omega $. (2) $I_1 = \dfrac{12\ \text{V}}{30\
+    \Omega } = 0{,}4\ \text{A}$. (3) $I_2 = \dfrac{12\ \text{V}}{30\ \Omega } = 0{,}4\ \text{A}$, because
+    $R_2$ is $30\ \Omega $". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (3): $R_2$ no tiene los $12\ \text{V}$'
+    en: 'In (3): $R_2$ does not have the $12\ \text{V}$'
+  correcta: true
+  porque:
+    es: $R_1$ se queda con $4\ \text{V}$, así que le llegan $8\ \text{V}$.
+    en: $R_1$ takes $4\ \text{V}$, so it gets $8\ \text{V}$.
+- texto:
+    es: 'En ninguna: $I_1$ e $I_2$ son iguales'
+    en: 'Nowhere: $I_1$ and $I_2$ are equal'
+  porque:
+    es: Entonces por $R_3$ no pasaría nada.
+    en: Then nothing would go through $R_3$.
+- texto:
+    es: 'En (2): hay que dividir entre 10'
+    en: 'In (2): it must be divided by 10'
+  porque:
+    es: La pila ve las tres, $30\ \Omega $ en total.
+    en: The battery sees all three, $30\ \Omega $ in total.
+- texto:
+    es: 'En (1): son $90\ \Omega $'
+    en: 'In (1): it is $90\ \Omega $'
+  porque:
+    es: Eso sería en serie.
+    en: That would be in series.
+pistas:
+- es: ¿Cumplen esos números la ley de nudos?
+  en: Do those numbers satisfy the current law?
+- es: ¿Qué tensión tiene $R_1$?
+  en: What voltage does $R_1$ have?
+explicacion:
+  es: '$R_1$ tiene $0{,}4\ \text{A} \cdot 10\ \Omega  = 4\ \text{V}$, y a las otras les quedan $8\ \text{V}$:
+    $I_2 = \dfrac{8\ \text{V}}{30\ \Omega } = 0{,}267\ \text{A}$ e $I_3 = \dfrac{8\ \text{V}}{60\ \Omega
+    } = 0{,}133\ \text{A}$, que suman $0{,}4\ \text{A}$ ([[reducir-un-circuito|reducir un circuito]]).'
+  en: '$R_1$ has $0{,}4\ \text{A} \cdot 10\ \Omega  = 4\ \text{V}$, and $8\ \text{V}$ are left for the
+    others: $I_2 = \dfrac{8\ \text{V}}{30\ \Omega } = 0{,}267\ \text{A}$ and $I_3 = \dfrac{8\ \text{V}}{60\
+    \Omega } = 0{,}133\ \text{A}$, which add up to $0{,}4\ \text{A}$ ([[reducir-un-circuito|reducing a
+    circuit]]).'
