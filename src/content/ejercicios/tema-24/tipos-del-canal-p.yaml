@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet-de-canal-p
+enunciado:
+  es: El dibujo muestra un MOSFET que conduce. ¿De qué canal es, y qué se mueve por él?
+  en: The drawing shows a MOSFET that is conducting. What channel type is it, and what moves along it?
+figura:
+  diagrama:
+    tipo: mosfet
+    canal: p
+    formado: true
+opciones:
+- texto:
+    es: De canal n, con electrones
+    en: N-channel, with electrons
+  porque:
+    es: Las islas serían de tipo n.
+    en: The islands would be n-type.
+- texto:
+    es: De canal p, con electrones
+    en: P-channel, with electrons
+  porque:
+    es: En el tipo p conducen los huecos.
+    en: In p-type, holes conduct.
+- texto:
+    es: De canal p, con huecos
+    en: P-channel, with holes
+  correcta: true
+  porque:
+    es: Las dos islas son de tipo p.
+    en: Both islands are p-type.
+- texto:
+    es: De canal n, con huecos
+    en: N-channel, with holes
+  porque:
+    es: El canal es del tipo de las islas.
+    en: The channel is of the same type as the islands.
+pistas:
+- es: Mira de qué tipo son la fuente y el drenador.
+  en: See what type the source and drain are.
+explicacion:
+  es: El canal une dos islas p con una capa de huecos ([[mosfet-de-canal-p|canal p]]).
+  en: The channel joins two p islands with a layer of holes ([[mosfet-de-canal-p|p-channel]]).

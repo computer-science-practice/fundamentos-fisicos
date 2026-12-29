@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mosfet-de-canal-p
+- tension-umbral
+enunciado:
+  es: Una pareja n y p, con las puertas unidas, se alimenta a $1\ \text{V}$. El de canal n conduce con
+    la puerta por encima de $0{,}3\ \text{V}$, y el de canal p, por debajo de $0{,}7\ \text{V}$. ¿Qué
+    pasa mientras la puerta sube de $0\ \text{V}$ a $1\ \text{V}$?
+  en: An n and p pair, with their gates joined, is powered at $1\ \text{V}$. The n-channel one conducts
+    with the gate above $0{,}3\ \text{V}$, and the p-channel one below $0{,}7\ \text{V}$. What happens
+    while the gate rises from $0\ \text{V}$ to $1\ \text{V}$?
+opciones:
+- texto:
+    es: Entre $0{,}3\ \text{V}$ y $0{,}7\ \text{V}$ conducen los dos, y se gasta corriente de más
+    en: Between $0{,}3\ \text{V}$ and $0{,}7\ \text{V}$ both conduct, and extra current is used
+  correcta: true
+  porque:
+    es: Interesa pasar deprisa por ahí.
+    en: It is best to go through there fast.
+- texto:
+    es: Conducen los dos todo el tiempo, y por eso se calienta el chip
+    en: Both conduct all the time, and that is why the chip heats up
+  porque:
+    es: En los extremos, solo uno.
+    en: At the ends, just one.
+- texto:
+    es: Siempre conduce uno solo de los dos, y nunca hay corriente de más
+    en: Only one of the two ever conducts, and there is never any extra current
+  porque:
+    es: Mira qué pasa a $0{,}5\ \text{V}$.
+    en: See what happens at $0{,}5\ \text{V}$.
+- texto:
+    es: Entre $0{,}3\ \text{V}$ y $0{,}7\ \text{V}$ no conduce ninguno de los dos
+    en: Between $0{,}3\ \text{V}$ and $0{,}7\ \text{V}$ neither of them conducts
+  porque:
+    es: A $0{,}5\ \text{V}$ se cumplen las dos condiciones.
+    en: At $0{,}5\ \text{V}$ both conditions are met.
+pistas:
+- es: Prueba con $0\ \text{V}$, con $0{,}5\ \text{V}$ y con $1\ \text{V}$.
+  en: Try $0\ \text{V}$, $0{,}5\ \text{V}$ and $1\ \text{V}$.
+- es: ¿Cuándo hay camino directo de la alimentación a tierra?
+  en: When is there a direct path from supply to ground?
+explicacion:
+  es: 'A $0{,}5\ \text{V}$ los dos conducen: es otro gasto de cada cambio, además de $C\,V^2$ ([[mosfet-de-canal-p|canal
+    p]]).'
+  en: 'At $0{,}5\ \text{V}$ both conduct: another cost of each change, on top of $C\,V^2$ ([[mosfet-de-canal-p|p-channel]]).'

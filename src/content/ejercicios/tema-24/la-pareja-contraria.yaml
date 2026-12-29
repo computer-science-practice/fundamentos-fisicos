@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet-de-canal-p
+enunciado:
+  es: ¿Verdadero o falso? Un transistor de canal n (fuente a $0\ \text{V}$) y uno de canal p (fuente al
+    positivo) tienen las puertas unidas. Al poner las puertas al positivo, conduce solo el de canal n.
+  en: True or false? An n-channel transistor (source at $0\ \text{V}$) and a p-channel one (source at
+    the positive supply) have their gates joined. When the gates are set to the positive supply, only
+    the n-channel one conducts.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Cada uno compara la puerta con **su** fuente.
+  en: Each compares the gate with **its** source.
+explicacion:
+  es: 'El de canal p tiene la puerta igual que la fuente: cortado ([[mosfet-de-canal-p|canal p]]).'
+  en: 'The p-channel one has its gate at the same voltage as its source: off ([[mosfet-de-canal-p|p-channel]]).'

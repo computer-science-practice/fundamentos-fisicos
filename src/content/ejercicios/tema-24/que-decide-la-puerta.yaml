@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet
+enunciado:
+  es: ¿Qué hace la puerta de un MOSFET?
+  en: What does the gate of a MOSFET do?
+opciones:
+- texto:
+    es: Protege al transistor de las tensiones demasiado altas
+    en: It protects the transistor from voltages that are too high
+  porque:
+    es: Es lo más delicado.
+    en: It is the most delicate part.
+- texto:
+    es: Mide la corriente que pasa entre fuente y drenador
+    en: It measures the current flowing between source and drain
+  porque:
+    es: La controla, no la mide.
+    en: It controls it, it does not measure it.
+- texto:
+    es: Deja entrar la corriente que sale después por el drenador del transistor
+    en: It lets in the current that then leaves through the transistor's drain
+  porque:
+    es: 'Está aislada: por ella no pasa.'
+    en: 'It is insulated: none flows through it.'
+- texto:
+    es: Decide con su tensión si pasa corriente entre fuente y drenador
+    en: With its voltage it decides whether current flows between source and drain
+  correcta: true
+  porque:
+    es: Su campo forma el canal.
+    en: Its field forms the channel.
+pistas:
+- es: Entre la puerta y el silicio hay óxido.
+  en: There is oxide between gate and silicon.
+explicacion:
+  es: Es un mando por campo eléctrico ([[mosfet|MOSFET]]).
+  en: It is control by electric field ([[mosfet|MOSFET]]).

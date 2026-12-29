@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+- tension-umbral
+enunciado:
+  es: Un MOSFET de canal n con $V_T = 0{,}7\ \text{V}$ tiene $V_{GS} = 1{,}2\ \text{V}$ y $V_{DS} = 0{,}3\
+    \text{V}$. ¿En qué zona trabaja?
+  en: An n-channel MOSFET with $V_T = 0{,}7\ \text{V}$ has $V_{GS} = 1{,}2\ \text{V}$ and $V_{DS} = 0{,}3\
+    \text{V}$. Which region does it work in?
+opciones:
+- texto:
+    es: En la zona óhmica
+    en: In the ohmic region
+  correcta: true
+  porque:
+    es: La tensión de drenador es menor que lo que la puerta pasa de la umbral.
+    en: The drain voltage is less than the amount by which the gate exceeds threshold.
+- texto:
+    es: En corte
+    en: 'Off'
+  porque:
+    es: La puerta pasa de la umbral.
+    en: The gate is above threshold.
+- texto:
+    es: En saturación
+    en: In saturation
+  porque:
+    es: La tensión de drenador es pequeña.
+    en: The drain voltage is small.
+- texto:
+    es: Falta saber $k$
+    en: $k$ is needed
+  porque:
+    es: $k$ cambia la corriente, no la zona.
+    en: $k$ changes the current, not the region.
+pistas:
+- es: Primero, $V_{GS}$ frente a $V_T$.
+  en: First, $V_{GS}$ against $V_T$.
+- es: Después, $V_{DS}$ frente a $V_{GS} - V_T$.
+  en: Then, $V_{DS}$ against $V_{GS} - V_T$.
+explicacion:
+  es: $V_{GS} - V_T = 0{,}5\ \text{V}$ y $V_{DS}$ es menor ([[corriente-de-un-mosfet|zonas de un MOSFET]]).
+  en: $V_{GS} - V_T = 0{,}5\ \text{V}$ and $V_{DS}$ is smaller ([[corriente-de-un-mosfet|MOSFET regions]]).

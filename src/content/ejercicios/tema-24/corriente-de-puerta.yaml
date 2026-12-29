@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet
+enunciado:
+  es: Con la puerta de un MOSFET quieta a $1\ \text{V}$, ¿cuánta corriente entra por ella?
+  en: With the gate of a MOSFET held at $1\ \text{V}$, how much current goes into it?
+opciones:
+- texto:
+    es: Ninguna, o casi
+    en: None, or hardly any
+  correcta: true
+  porque:
+    es: Es la placa de un condensador ya cargado.
+    en: It is the plate of a capacitor already charged.
+- texto:
+    es: La mitad que por el drenador
+    en: Half of that through the drain
+  porque:
+    es: No se reparten.
+    en: They do not share it.
+- texto:
+    es: La misma que por el drenador
+    en: The same as through the drain
+  porque:
+    es: El óxido la aísla.
+    en: The oxide insulates it.
+- texto:
+    es: La que diga la ley de Ohm con $R_{on}$
+    en: That given by Ohm's law with $R_{on}$
+  porque:
+    es: $R_{on}$ es la del canal.
+    en: $R_{on}$ is that of the channel.
+pistas:
+- es: ¿Qué hay entre la puerta y el canal?
+  en: What is there between gate and channel?
+explicacion:
+  es: Solo pasa corriente mientras se carga o se descarga ([[mosfet|MOSFET]]).
+  en: Current flows only while it charges or discharges ([[mosfet|MOSFET]]).

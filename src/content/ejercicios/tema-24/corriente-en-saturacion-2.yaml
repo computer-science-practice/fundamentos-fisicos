@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET de canal n tiene $k = 0{,}5\ \text{mA}/\text{V}^2$ y $V_T = 0{,}4\ \text{V}$. ¿Qué corriente
+    pasa en saturación con $V_{GS} = 2{,}4\ \text{V}$?
+  en: An n-channel MOSFET has $k = 0{,}5\ \text{mA}/\text{V}^2$ and $V_T = 0{,}4\ \text{V}$. What current
+    flows in saturation with $V_{GS} = 2{,}4\ \text{V}$?
+respuesta: 1 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$.
+  en: $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$.
+explicacion:
+  es: $\dfrac{0{,}5\ \text{mA}/\text{V}^2}{2} \cdot (2{,}4\ \text{V} - 0{,}4\ \text{V})^2 = 1\ \text{mA}$
+    ([[corriente-de-un-mosfet|corriente]]).
+  en: $\dfrac{0{,}5\ \text{mA}/\text{V}^2}{2} \cdot (2{,}4\ \text{V} - 0{,}4\ \text{V})^2 = 1\ \text{mA}$
+    ([[corriente-de-un-mosfet|current]]).

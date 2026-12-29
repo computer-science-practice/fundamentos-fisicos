@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- transistor-como-interruptor
+enunciado:
+  es: Cuatro MOSFET iguales, de $R_{on} = 8\ \text{m}\Omega $, se ponen en paralelo para llevar $40\ \text{A}$.
+    ¿Cuánta potencia pierden en total? ¿Y uno solo, si llevara los $40\ \text{A}$?
+  en: Four equal MOSFETs, with $R_{on} = 8\ \text{m}\Omega $, are put in parallel to carry $40\ \text{A}$.
+    How much power do they lose in all? And a single one, if it carried the $40\ \text{A}$?
+casillas:
+- nombre:
+    es: cuatro
+    en: four
+  respuesta: 3,2 W
+- nombre:
+    es: uno
+    en: one
+  respuesta: 12,8 W
+pistas:
+- es: En paralelo, $\dfrac{R_{on}}{4}$.
+  en: In parallel, $\dfrac{R_{on}}{4}$.
+- es: $P = I^2\,R$.
+  en: $P = I^2\,R$.
+explicacion:
+  es: $(40\ \text{A})^2 \cdot 2\ \text{m}\Omega  = 3{,}2\ \text{W}$, repartidos entre los cuatro, frente
+    a $(40\ \text{A})^2 \cdot 8\ \text{m}\Omega  = 12{,}8\ \text{W}$ en uno solo ([[transistor-como-interruptor|interruptor]]).
+  en: $(40\ \text{A})^2 \cdot 2\ \text{m}\Omega  = 3{,}2\ \text{W}$, shared among the four, against $(40\
+    \text{A})^2 \cdot 8\ \text{m}\Omega  = 12{,}8\ \text{W}$ in a single one ([[transistor-como-interruptor|switch]]).

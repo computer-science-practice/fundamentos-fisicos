@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Se baja a la **mitad** la tensión de un chip, con la misma frecuencia. ¿Qué potencia de conmutación
+    gasta?
+  en: The voltage of a chip is **halved**, with the same frequency. What switching power does it use?
+opciones:
+- texto:
+    es: La mitad
+    en: Half
+  porque:
+    es: La tensión va al cuadrado.
+    en: Voltage goes squared.
+- texto:
+    es: El doble
+    en: Twice as much
+  porque:
+    es: Baja.
+    en: It drops.
+- texto:
+    es: La misma
+    en: The same
+  porque:
+    es: Depende de $V$.
+    en: It depends on $V$.
+- texto:
+    es: La cuarta parte
+    en: A quarter
+  correcta: true
+  porque:
+    es: Va con $V^2$.
+    en: It goes with $V^2$.
+pistas:
+- es: $P = C\,V^2\,f$.
+  en: $P = C\,V^2\,f$.
+explicacion:
+  es: $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$ ([[potencia-de-conmutacion|switching]]).

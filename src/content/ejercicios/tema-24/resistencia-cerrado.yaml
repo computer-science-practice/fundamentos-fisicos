@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- transistor-como-interruptor
+enunciado:
+  es: Un MOSFET de potencia tiene $k = 50\ \text{A}/\text{V}^2$, $V_T = 2\ \text{V}$ y $V_{GS} = 10\ \text{V}$.
+    ¿Cuál es su resistencia como interruptor cerrado?
+  en: A power MOSFET has $k = 50\ \text{A}/\text{V}^2$, $V_T = 2\ \text{V}$ and $V_{GS} = 10\ \text{V}$.
+    What is its resistance as a closed switch?
+respuesta: 2,5 mΩ
+etiqueta:
+  es: $R_{on} =$
+  en: $R_{on} =$
+pistas:
+- es: $R_{on} \approx \dfrac{1}{k\,(V_{GS} - V_T)}$.
+  en: $R_{on} \approx \dfrac{1}{k\,(V_{GS} - V_T)}$.
+explicacion:
+  es: $\dfrac{1}{50\ \text{A}/\text{V}^2 \cdot 8\ \text{V}} = 2{,}5\ \text{m}\Omega $ ([[transistor-como-interruptor|interruptor]]).
+  en: $\dfrac{1}{50\ \text{A}/\text{V}^2 \cdot 8\ \text{V}} = 2{,}5\ \text{m}\Omega $ ([[transistor-como-interruptor|switch]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- transistor-como-interruptor
+- mosfet
+enunciado:
+  es: Un transistor con $R_{on} = 2\ \text{k}\Omega $ carga las puertas de los siguientes, $0{,}5\ \text{fF}$
+    en total. ¿Cuánto tarda en llevarlas al $50$ %?
+  en: A transistor with $R_{on} = 2\ \text{k}\Omega $ charges the gates of the next ones, $0{,}5\ \text{fF}$
+    in all. How long does it take to bring them to $50$%?
+respuesta: 0,693 ps
+tolerancia: 0.02
+pistas:
+- es: 'Es la carga de un condensador: $τ = R\,C$.'
+  en: 'It is the charging of a capacitor: $τ = R\,C$.'
+- es: $1 - e^{-t/τ} = 0{,}5$.
+  en: $1 - e^{-t/τ} = 0{,}5$.
+explicacion:
+  es: $τ = 2\ \text{k}\Omega \cdot 0{,}5\ \text{fF} = 1\ \text{ps}$ y $t = τ \ln 2 = 0{,}693\ \text{ps}$.
+    En un ciclo de $3\ \text{GHz}$ caben cientos de esos cambios ([[transistor-como-interruptor|interruptor]]).
+  en: $τ = 2\ \text{k}\Omega \cdot 0{,}5\ \text{fF} = 1\ \text{ps}$ and $t = τ \ln 2 = 0{,}693\ \text{ps}$.
+    Hundreds of such changes fit in a $3\ \text{GHz}$ cycle ([[transistor-como-interruptor|switch]]).

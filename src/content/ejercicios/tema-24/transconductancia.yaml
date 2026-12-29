@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET en saturación tiene $k = 4\ \text{mA}/\text{V}^2$ y $V_T = 1\ \text{V}$. Se sube la puerta
+    de $2\ \text{V}$ a $2{,}1\ \text{V}$. ¿Cuánto sube la corriente?
+  en: A MOSFET in saturation has $k = 4\ \text{mA}/\text{V}^2$ and $V_T = 1\ \text{V}$. The gate goes
+    from $2\ \text{V}$ to $2{,}1\ \text{V}$. By how much does the current rise?
+respuesta: 0,42 mA
+tolerancia: 0.02
+pistas:
+- es: Calcula las dos corrientes.
+  en: Work out both currents.
+- es: $\dfrac{k}{2} = 2\ \text{mA}/\text{V}^2$.
+  en: $\dfrac{k}{2} = 2\ \text{mA}/\text{V}^2$.
+explicacion:
+  es: '$2\ \text{mA}/\text{V}^2 \cdot (1{,}1\ \text{V})^2 = 2{,}42\ \text{mA}$ y $2\ \text{mA}/\text{V}^2
+    \cdot (1\ \text{V})^2 = 2\ \text{mA}$: sube $0{,}42\ \text{mA}$. Con una resistencia de $5\ \text{k}\Omega
+    $, eso son $2{,}1\ \text{V}$ por solo $0{,}1\ \text{V}$: amplifica ([[corriente-de-un-mosfet|saturación]]).'
+  en: '$2\ \text{mA}/\text{V}^2 \cdot (1{,}1\ \text{V})^2 = 2{,}42\ \text{mA}$ and $2\ \text{mA}/\text{V}^2
+    \cdot (1\ \text{V})^2 = 2\ \text{mA}$: it rises by $0{,}42\ \text{mA}$. With a $5\ \text{k}\Omega
+    $ resistor, that is $2{,}1\ \text{V}$ from just $0{,}1\ \text{V}$: it amplifies ([[corriente-de-un-mosfet|saturation]]).'

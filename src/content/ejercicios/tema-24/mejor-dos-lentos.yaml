@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Una tarea se hace con un núcleo a $3\ \text{GHz}$ y $0{,}9\ \text{V}$ o con dos a $1{,}5\ \text{GHz}$
+    y $0{,}7\ \text{V}$, en el mismo tiempo. ¿Qué parte de la potencia gasta la segunda opción?
+  en: A task is done with one core at $3\ \text{GHz}$ and $0{,}9\ \text{V}$ or with two at $1{,}5\ \text{GHz}$
+    and $0{,}7\ \text{V}$, in the same time. What share of the power does the second option use?
+respuesta: 60,5 %
+tolerancia: 0.02
+pistas:
+- es: Dos núcleos son el doble de $C$.
+  en: Two cores mean twice the $C$.
+- es: La mitad de $f$ y menos $V$.
+  en: Half the $f$ and less $V$.
+explicacion:
+  es: '$2 \cdot \dfrac{1{,}5}{3} \cdot \left(\dfrac{0{,}7}{0{,}9}\right)^2 = 0{,}605$: solo cuenta la
+    tensión, que se ha podido bajar porque van más despacio ([[potencia-de-conmutacion|conmutación]]).'
+  en: '$2 \cdot \dfrac{1{,}5}{3} \cdot \left(\dfrac{0{,}7}{0{,}9}\right)^2 = 0{,}605$: only the voltage
+    counts, and it could be lowered because they go slower ([[potencia-de-conmutacion|switching]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Un móvil apagado de pantalla y sin hacer nada gasta algo de batería en su procesador. ¿Por qué?
+  en: A phone with its screen off and doing nothing uses some battery in its processor. Why?
+opciones:
+- texto:
+    es: Las puertas gastan corriente continua para seguir cargadas
+    en: Gates use direct current to stay charged
+  porque:
+    es: Están aisladas.
+    en: They are insulated.
+- texto:
+    es: El silicio se descarga solo, como una pila vieja
+    en: Silicon discharges on its own, like an old battery
+  porque:
+    es: No almacena energía.
+    en: It does not store energy.
+- texto:
+    es: Los transistores cortados dejan pasar una corriente mínima
+    en: Transistors that are off let a tiny current through
+  correcta: true
+  porque:
+    es: Son las fugas, y hay miles de millones.
+    en: These are leaks, and there are billions of them.
+- texto:
+    es: Los canales se quedan formados al apagar
+    en: Channels stay formed when switched off
+  porque:
+    es: Sin tensión de puerta no hay canal.
+    en: With no gate voltage there is no channel.
+pistas:
+- es: '"Cortado" no es del todo cero.'
+  en: '"Off" is not quite zero.'
+explicacion:
+  es: Con una umbral baja, las fugas crecen ([[potencia-de-conmutacion|fugas]]).
+  en: With a low threshold, leakage grows ([[potencia-de-conmutacion|leakage]]).

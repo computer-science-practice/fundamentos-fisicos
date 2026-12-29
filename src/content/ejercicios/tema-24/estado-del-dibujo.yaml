@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tension-umbral
+enunciado:
+  es: ¿En qué estado está el transistor del dibujo?
+  en: What state is the transistor in the drawing in?
+figura:
+  diagrama:
+    tipo: mosfet
+    formado: true
+opciones:
+- texto:
+    es: 'Cortado: la puerta está a $0\ \text{V}$'
+    en: 'Off: the gate is at $0\ \text{V}$'
+  porque:
+    es: Con $0\ \text{V}$ no hay electrones bajo el óxido.
+    en: With $0\ \text{V}$ there are no electrons under the oxide.
+- texto:
+    es: 'Cortado: $V_{GS}$ no llega a la umbral'
+    en: 'Off: $V_{GS}$ is below threshold'
+  porque:
+    es: Entonces no habría canal.
+    en: Then there would be no channel.
+- texto:
+    es: 'Roto: el óxido deja pasar electrones'
+    en: 'Broken: the oxide lets electrons through'
+  porque:
+    es: Los electrones están debajo, no dentro.
+    en: The electrons are below it, not inside.
+- texto:
+    es: 'Conduce: $V_{GS}$ pasa de la umbral'
+    en: 'It conducts: $V_{GS}$ is above threshold'
+  correcta: true
+  porque:
+    es: Hay canal entre las dos islas.
+    en: There is a channel between the two islands.
+pistas:
+- es: ¿Hay una capa de electrones que una las dos islas?
+  en: Is there a layer of electrons joining the two islands?
+explicacion:
+  es: El canal está formado ([[tension-umbral|tensión umbral]]).
+  en: The channel has formed ([[tension-umbral|threshold voltage]]).

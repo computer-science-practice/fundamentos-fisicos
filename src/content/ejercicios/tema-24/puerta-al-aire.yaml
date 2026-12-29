@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mosfet
+enunciado:
+  es: Se deja la puerta de un MOSFET sin conectar a nada. ¿Qué hace el transistor?
+  en: The gate of a MOSFET is left connected to nothing. What does the transistor do?
+opciones:
+- texto:
+    es: 'No se sabe: depende de la carga que haya quedado en la puerta'
+    en: 'It cannot be known: it depends on the charge left on the gate'
+  correcta: true
+  porque:
+    es: Es un condensador aislado.
+    en: It is an isolated capacitor.
+- texto:
+    es: Se corta siempre, porque a la puerta no le llega ninguna tensión
+    en: It always switches off, because no voltage reaches the gate
+  porque:
+    es: Sin conectar no es lo mismo que a $0\ \text{V}$.
+    en: Unconnected is not the same as at $0\ \text{V}$.
+- texto:
+    es: Se queda a medias, con la mitad de la corriente que podría dar
+    en: It stays halfway, with half the current it could give
+  porque:
+    es: Puede estar de cualquier manera.
+    en: It may be in any state.
+- texto:
+    es: Conduce siempre, porque nada frena a los electrones del canal
+    en: It always conducts, because nothing holds back the channel's electrons
+  porque:
+    es: Sin campo no hay canal.
+    en: With no field there is no channel.
+pistas:
+- es: ¿Por dónde se iría la carga de la puerta?
+  en: Where would the charge on the gate go?
+- es: Hasta acercar un dedo puede cambiarla.
+  en: Even bringing a finger close can change it.
+explicacion:
+  es: 'La carga se queda, y el estado también: así recuerda una memoria flash. En un circuito, nunca se
+    deja una puerta al aire ([[mosfet|MOSFET]]).'
+  en: 'The charge stays, and so does the state: that is how flash memory remembers. In a circuit, a gate
+    is never left floating ([[mosfet|MOSFET]]).'

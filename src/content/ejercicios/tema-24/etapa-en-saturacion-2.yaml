@@ -1,0 +1,78 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: En el circuito, el transistor tiene $k = 1\ \text{mA}/\text{V}^2$ y $V_T = 2\ \text{V}$. La puerta
+    está a $5\ \text{V}$. Suponiendo que está en saturación, calcula la corriente y $V_{DS}$, y comprueba
+    que lo está.
+  en: In the circuit, the transistor has $k = 1\ \text{mA}/\text{V}^2$ and $V_T = 2\ \text{V}$. The gate
+    is at $5\ \text{V}$. Assuming it is in saturation, work out the current and $V_{DS}$, and check that
+    it is.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 3
+      - 0
+      a:
+      - 3
+      - 1
+      nombre: R
+      valor: 2 kΩ
+      lado: e
+      corriente: I
+    - tipo: nmos
+      en:
+      - 3
+      - 2
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: 5 V
+      lado: o
+      terminal: true
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 4,5 mA
+  tolerancia: 0.02
+- nombre:
+    es: $V_{DS}$
+    en: $V_{DS}$
+  respuesta: 3 V
+  tolerancia: 0.02
+pistas:
+- es: $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$.
+  en: $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$.
+- es: $V_{DS}$ es lo que no se queda $R$. Tiene que salir al menos $V_{GS} - V_T$.
+  en: $V_{DS}$ is what $R$ does not take. It must be at least $V_{GS} - V_T$.
+explicacion:
+  es: '$I = \dfrac{1\ \text{mA}/\text{V}^2}{2} \cdot (3\ \text{V})^2 = 4{,}5\ \text{mA}$ y $V_{DS} = 12\
+    \text{V} - 2\ \text{k}\Omega \cdot 4{,}5\ \text{mA} = 3\ \text{V}$, no menos que $V_{GS} - V_T = 3\
+    \text{V}$: la suposición era buena ([[corriente-de-un-mosfet|saturación]]).'
+  en: '$I = \dfrac{1\ \text{mA}/\text{V}^2}{2} \cdot (3\ \text{V})^2 = 4{,}5\ \text{mA}$ and $V_{DS} =
+    12\ \text{V} - 2\ \text{k}\Omega \cdot 4{,}5\ \text{mA} = 3\ \text{V}$, not less than $V_{GS} - V_T
+    = 3\ \text{V}$: the assumption was right ([[corriente-de-un-mosfet|saturation]]).'

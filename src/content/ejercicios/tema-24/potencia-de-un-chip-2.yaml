@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: En cada ciclo, un chip carga y descarga $3\ \text{nF}$ en total, a $0{,}8\ \text{V}$ y $1{,}5\ \text{GHz}$.
+    ¿Qué potencia gasta?
+  en: In each cycle, a chip charges and discharges $3\ \text{nF}$ in all, at $0{,}8\ \text{V}$ and $1{,}5\
+    \text{GHz}$. What power does it use?
+respuesta: 2,88 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+tolerancia: 0.02
+pistas:
+- es: $P = C\,V^2\,f$.
+  en: $P = C\,V^2\,f$.
+explicacion:
+  es: $3\ \text{nF} \cdot (0{,}8\ \text{V})^2 \cdot 1{,}5\ \text{GHz} = 2{,}88\ \text{W}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $3\ \text{nF} \cdot (0{,}8\ \text{V})^2 \cdot 1{,}5\ \text{GHz} = 2{,}88\ \text{W}$ ([[potencia-de-conmutacion|switching]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- tension-umbral
+enunciado:
+  es: ¿Por qué se hace el óxido de la puerta tan **fino**?
+  en: Why is the gate oxide made so **thin**?
+opciones:
+- texto:
+    es: Para que la luz llegue al canal y cree más electrones libres
+    en: So that light reaches the channel and creates more free electrons
+  porque:
+    es: El transistor trabaja a oscuras.
+    en: The transistor works in the dark.
+- texto:
+    es: Con la misma tensión, el campo es mayor y atrae más electrones
+    en: With the same voltage, the field is larger and attracts more electrons
+  correcta: true
+  porque:
+    es: '$E = \dfrac{V}{d}$: más capacidad, más control.'
+    en: '$E = \dfrac{V}{d}$: more capacitance, more control.'
+- texto:
+    es: Para que los electrones pasen de la puerta al canal con facilidad
+    en: So that electrons can easily pass from the gate to the channel
+  porque:
+    es: Eso es justo lo que se quiere evitar.
+    en: That is exactly what is to be avoided.
+- texto:
+    es: Para gastar menos óxido, que es la parte más cara del chip
+    en: To use less oxide, which is the most expensive part of the chip
+  porque:
+    es: Es silicio y oxígeno.
+    en: It is silicon and oxygen.
+pistas:
+- es: 'Es un condensador: $C = ε\,\dfrac{S}{d}$.'
+  en: 'It is a capacitor: $C = ε\,\dfrac{S}{d}$.'
+- es: Los electrones del canal son la carga de una de sus placas.
+  en: The channel's electrons are the charge on one of its plates.
+explicacion:
+  es: Con menos $d$, más carga por voltio. El límite lo pone el efecto túnel ([[tension-umbral|canal]]).
+  en: With a smaller $d$, more charge per volt. The tunnel effect sets the limit ([[tension-umbral|channel]]).

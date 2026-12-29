@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+- energia-de-un-condensador
+enunciado:
+  es: Mandar un bit por un cable de $0{,}2\ \text{pF}$ dentro del chip, a $0{,}7\ \text{V}$, ¿cuántas
+    veces más energía cuesta que cambiar una puerta de $0{,}1\ \text{fF}$ a la misma tensión?
+  en: 'Sending a bit along a $0{,}2\ \text{pF}$ wire inside the chip, at $0{,}7\ \text{V}$: how many times
+    more energy does it take than changing a $0{,}1\ \text{fF}$ gate at the same voltage?'
+respuesta: '2000'
+pistas:
+- es: Los dos gastan $C\,V^2$.
+  en: Both use $C\,V^2$.
+- es: Pasa las capacidades a la misma unidad.
+  en: Turn both capacitances into the same unit.
+explicacion:
+  es: '$\dfrac{0{,}2\ \text{pF}}{0{,}1\ \text{fF}} = 2000$: en un procesador cuesta más llevar los datos
+    de un sitio a otro que hacer las cuentas ([[potencia-de-conmutacion|conmutación]]).'
+  en: '$\dfrac{0{,}2\ \text{pF}}{0{,}1\ \text{fF}} = 2000$: in a processor, taking data from one place
+    to another costs more than doing the sums ([[potencia-de-conmutacion|switching]]).'

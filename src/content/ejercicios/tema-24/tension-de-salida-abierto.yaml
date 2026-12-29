@@ -1,0 +1,87 @@
+tipo: test
+dificultad: media
+conceptos:
+- transistor-como-interruptor
+- tension-umbral
+enunciado:
+  es: En el circuito del dibujo, la puerta está a $0\ \text{V}$. ¿Qué tensión hay entre el drenador y
+    la fuente?
+  en: In the circuit in the drawing, the gate is at $0\ \text{V}$. What is the voltage between drain and
+    source?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 3
+      - 0
+      a:
+      - 3
+      - 1
+      nombre: R
+      valor: 4,9 kΩ
+      lado: e
+    - tipo: nmos
+      en:
+      - 3
+      - 2
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: 0 V
+      lado: o
+      terminal: true
+opciones:
+- texto:
+    es: '$0{,}7\ \text{V}$: la de un diodo que conduce'
+    en: '$0{,}7\ \text{V}$: that of a conducting diode'
+  porque:
+    es: No conduce ningún diodo.
+    en: No diode conducts.
+- texto:
+    es: '$2{,}5\ \text{V}$: la mitad en cada elemento'
+    en: '$2{,}5\ \text{V}$: half on each element'
+  porque:
+    es: Sin corriente, $R$ no se queda con nada.
+    en: With no current, $R$ takes nothing.
+- texto:
+    es: '$0\ \text{V}$: el transistor no conduce'
+    en: '$0\ \text{V}$: the transistor does not conduct'
+  porque:
+    es: No conducir no es cero voltios.
+    en: Not conducting does not mean zero volts.
+- texto:
+    es: '$5\ \text{V}$: no pasa corriente y en $R$ no cae nada'
+    en: '$5\ \text{V}$: no current flows and nothing drops across $R$'
+  correcta: true
+  porque:
+    es: Está abierto.
+    en: It is open.
+pistas:
+- es: ¿Hay canal?
+  en: Is there a channel?
+- es: Sin corriente, ¿cuánto vale $R\,I$?
+  en: With no current, what is $R\,I$?
+explicacion:
+  es: 'Puerta a cero, salida alta; puerta alta, salida casi a cero: la da la vuelta ([[transistor-como-interruptor|interruptor]]).'
+  en: 'Gate at zero, output high; gate high, output almost zero: it turns it round ([[transistor-como-interruptor|switch]]).'

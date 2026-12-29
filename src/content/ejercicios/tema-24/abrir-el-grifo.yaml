@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- transistor-como-interruptor
+enunciado:
+  es: Un MOSFET tiene que dejar pasar $30\ \text{A}$ perdiendo, como mucho, $1{,}8\ \text{W}$. ¿Cuál es
+    la mayor $R_{on}$ que puede tener?
+  en: A MOSFET must let $30\ \text{A}$ through losing, at most, $1{,}8\ \text{W}$. What is the largest
+    $R_{on}$ it can have?
+respuesta: 2 mΩ
+tolerancia: 0.02
+pistas:
+- es: $P = I^2\,R$.
+  en: $P = I^2\,R$.
+- es: Despeja $R$.
+  en: Solve for $R$.
+explicacion:
+  es: $\dfrac{1{,}8\ \text{W}}{(30\ \text{A})^2} = 2\ \text{m}\Omega $ ([[transistor-como-interruptor|interruptor]]).
+  en: $\dfrac{1{,}8\ \text{W}}{(30\ \text{A})^2} = 2\ \text{m}\Omega $ ([[transistor-como-interruptor|switch]]).

@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET de canal n tiene $k = 2\ \text{mA}/\text{V}^2$ y $V_T = 0{,}5\ \text{V}$. ¿Qué corriente
+    pasa con $V_{GS} = 1{,}5\ \text{V}$ y $V_{DS} = 0{,}4\ \text{V}$?
+  en: An n-channel MOSFET has $k = 2\ \text{mA}/\text{V}^2$ and $V_T = 0{,}5\ \text{V}$. What current
+    flows with $V_{GS} = 1{,}5\ \text{V}$ and $V_{DS} = 0{,}4\ \text{V}$?
+respuesta: 640 µA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: 'Compara $V_{DS}$ con $V_{GS} - V_T$: ¿en qué zona está?'
+  en: 'Compare $V_{DS}$ with $V_{GS} - V_T$: which region is it in?'
+- es: $I = k \left((V_{GS} - V_T)\,V_{DS} - \dfrac{V_{DS}^2}{2}\right)$.
+  en: $I = k \left((V_{GS} - V_T)\,V_{DS} - \dfrac{V_{DS}^2}{2}\right)$.
+explicacion:
+  es: '$V_{GS} - V_T = 1\ \text{V}$, mayor que $V_{DS}$: zona óhmica. $1 \cdot 0{,}4 - \dfrac{0{,}4^2}{2}
+    = 0{,}32$, y $2\ \text{mA}/\text{V}^2 \cdot 0{,}32\ \text{V}^2 = 640\ \mu \text{A}$ ([[corriente-de-un-mosfet|zona
+    óhmica]]).'
+  en: '$V_{GS} - V_T = 1\ \text{V}$, larger than $V_{DS}$: ohmic region. $1 \cdot 0{,}4 - \dfrac{0{,}4^2}{2}
+    = 0{,}32$, and $2\ \text{mA}/\text{V}^2 \cdot 0{,}32\ \text{V}^2 = 640\ \mu \text{A}$ ([[corriente-de-un-mosfet|ohmic
+    region]]).'

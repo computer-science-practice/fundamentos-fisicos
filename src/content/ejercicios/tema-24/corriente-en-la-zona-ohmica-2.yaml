@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET de canal n tiene $k = 10\ \text{mA}/\text{V}^2$ y $V_T = 1\ \text{V}$. ¿Qué corriente
+    pasa con $V_{GS} = 3\ \text{V}$ y $V_{DS} = 0{,}5\ \text{V}$?
+  en: An n-channel MOSFET has $k = 10\ \text{mA}/\text{V}^2$ and $V_T = 1\ \text{V}$. What current flows
+    with $V_{GS} = 3\ \text{V}$ and $V_{DS} = 0{,}5\ \text{V}$?
+respuesta: 8,75 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+tolerancia: 0.02
+pistas:
+- es: 'Compara $V_{DS}$ con $V_{GS} - V_T$: ¿en qué zona está?'
+  en: 'Compare $V_{DS}$ with $V_{GS} - V_T$: which region is it in?'
+- es: $I = k \left((V_{GS} - V_T)\,V_{DS} - \dfrac{V_{DS}^2}{2}\right)$.
+  en: $I = k \left((V_{GS} - V_T)\,V_{DS} - \dfrac{V_{DS}^2}{2}\right)$.
+explicacion:
+  es: '$V_{GS} - V_T = 2\ \text{V}$, mayor que $V_{DS}$: zona óhmica. $2 \cdot 0{,}5 - \dfrac{0{,}5^2}{2}
+    = 0{,}875$, y $10\ \text{mA}/\text{V}^2 \cdot 0{,}875\ \text{V}^2 = 8{,}75\ \text{mA}$ ([[corriente-de-un-mosfet|zona
+    óhmica]]).'
+  en: '$V_{GS} - V_T = 2\ \text{V}$, larger than $V_{DS}$: ohmic region. $2 \cdot 0{,}5 - \dfrac{0{,}5^2}{2}
+    = 0{,}875$, and $10\ \text{mA}/\text{V}^2 \cdot 0{,}875\ \text{V}^2 = 8{,}75\ \text{mA}$ ([[corriente-de-un-mosfet|ohmic
+    region]]).'

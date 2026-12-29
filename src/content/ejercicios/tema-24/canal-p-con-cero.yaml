@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet-de-canal-p
+enunciado:
+  es: Un MOSFET de canal p tiene la fuente a $1\ \text{V}$, la alimentación. ¿Cuándo conduce?
+  en: A p-channel MOSFET has its source at $1\ \text{V}$, the supply. When does it conduct?
+opciones:
+- texto:
+    es: Siempre
+    en: Always
+  porque:
+    es: También es un interruptor.
+    en: It is a switch too.
+- texto:
+    es: Con la puerta a $0\ \text{V}$
+    en: With the gate at $0\ \text{V}$
+  correcta: true
+  porque:
+    es: Está $1\ \text{V}$ por debajo de la fuente.
+    en: It is $1\ \text{V}$ below the source.
+- texto:
+    es: Nunca
+    en: Never
+  porque:
+    es: Conduce con la puerta baja.
+    en: It conducts with the gate low.
+- texto:
+    es: Con la puerta a $1\ \text{V}$
+    en: With the gate at $1\ \text{V}$
+  porque:
+    es: No hay tensión entre puerta y fuente.
+    en: There is no voltage between gate and source.
+pistas:
+- es: Hay que atraer huecos bajo la puerta.
+  en: Holes must be attracted under the gate.
+explicacion:
+  es: Una puerta negativa respecto a la fuente atrae huecos ([[mosfet-de-canal-p|canal p]]).
+  en: A gate that is negative relative to the source attracts holes ([[mosfet-de-canal-p|p-channel]]).

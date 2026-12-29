@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tension-umbral
+- mosfet
+enunciado:
+  es: La base de un MOSFET de canal n es de tipo p. ¿De qué está hecho el canal?
+  en: The body of an n-channel MOSFET is p-type. What is the channel made of?
+opciones:
+- texto:
+    es: De huecos
+    en: Holes
+  porque:
+    es: La puerta positiva los echa.
+    en: The positive gate drives them away.
+- texto:
+    es: De iones
+    en: Ions
+  porque:
+    es: No se mueven.
+    en: They do not move.
+- texto:
+    es: De electrones
+    en: Electrons
+  correcta: true
+  porque:
+    es: Los atrae la puerta positiva.
+    en: The positive gate attracts them.
+- texto:
+    es: De óxido
+    en: Oxide
+  porque:
+    es: Es aislante.
+    en: It is an insulator.
+pistas:
+- es: '"Canal n".'
+  en: '"N-channel".'
+explicacion:
+  es: Una capa finísima se comporta como tipo n ([[tension-umbral|canal]]).
+  en: An extremely thin layer behaves as if it were n-type ([[tension-umbral|channel]]).

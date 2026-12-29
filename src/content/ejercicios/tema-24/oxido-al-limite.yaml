@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- mosfet
+enunciado:
+  es: El óxido de silicio aguanta unos $10^9\ \text{V}/\text{m}$. ¿Qué tensión máxima soporta una puerta
+    con $2\ \text{nm}$ de óxido?
+  en: Silicon oxide withstands about $10^9\ \text{V}/\text{m}$. What is the largest voltage that a gate
+    with $2\ \text{nm}$ of oxide can take?
+respuesta: 2 V
+tolerancia: 0.02
+pistas:
+- es: $E = \dfrac{V}{d}$.
+  en: $E = \dfrac{V}{d}$.
+- es: Pasa los nanómetros a metros.
+  en: Turn nanometres into metres.
+explicacion:
+  es: '$10^9\ \text{V}/\text{m} \cdot 2\ \text{nm} = 2\ \text{V}$. Una chispa de un jersey tiene miles:
+    por eso los chips se cogen con cuidado y llevan diodos de protección ([[mosfet|MOSFET]]).'
+  en: '$10^9\ \text{V}/\text{m} \cdot 2\ \text{nm} = 2\ \text{V}$. A spark from a jumper has thousands:
+    that is why chips are handled with care and have protection diodes ([[mosfet|MOSFET]]).'

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- mosfet-de-canal-p
+- tension-umbral
+enunciado:
+  es: Un MOSFET de canal p tiene la fuente a $3\ \text{V}$ y necesita que la puerta esté al menos $0{,}8\
+    \text{V}$ por **debajo** de ella. ¿Hasta qué tensión de puerta conduce?
+  en: A p-channel MOSFET has its source at $3\ \text{V}$ and needs the gate to be at least $0{,}8\ \text{V}$
+    **below** it. Up to what gate voltage does it conduct?
+respuesta: 2,2 V
+pistas:
+- es: Cuenta desde la fuente, no desde cero.
+  en: Count from the source, not from zero.
+- es: La puerta tiene que estar por debajo.
+  en: The gate must be below.
+explicacion:
+  es: '$3\ \text{V} - 0{,}8\ \text{V} = 2{,}2\ \text{V}$: con menos conduce y con más se corta ([[mosfet-de-canal-p|canal
+    p]]).'
+  en: '$3\ \text{V} - 0{,}8\ \text{V} = 2{,}2\ \text{V}$: below it conducts and above it is off ([[mosfet-de-canal-p|p-channel]]).'

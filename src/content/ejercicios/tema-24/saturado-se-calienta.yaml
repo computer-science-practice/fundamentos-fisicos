@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- transistor-como-interruptor
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET deja pasar $10\ \text{A}$. ¿En qué caso se calienta más?
+  en: A MOSFET lets $10\ \text{A}$ through. In which case does it heat up more?
+opciones:
+- texto:
+    es: En la zona óhmica, con $R_{on} = 10\ \text{m}\Omega $
+    en: In the ohmic region, with $R_{on} = 10\ \text{m}\Omega $
+  porque:
+    es: $(10\ \text{A})^2 \cdot 10\ \text{m}\Omega  = 1\ \text{W}$.
+    en: $(10\ \text{A})^2 \cdot 10\ \text{m}\Omega  = 1\ \text{W}$.
+- texto:
+    es: 'En ninguno: un transistor no gasta potencia'
+    en: 'In neither: a transistor uses no power'
+  porque:
+    es: Tiene tensión y corriente.
+    en: It has voltage and current.
+- texto:
+    es: En saturación, con $V_{DS} = 6\ \text{V}$
+    en: In saturation, with $V_{DS} = 6\ \text{V}$
+  correcta: true
+  porque:
+    es: $60\ \text{W}$.
+    en: $60\ \text{W}$.
+- texto:
+    es: En los dos igual, porque la corriente es la misma
+    en: The same in both, because the current is the same
+  porque:
+    es: $P = V\,I$ depende también de $V$.
+    en: $P = V\,I$ also depends on $V$.
+pistas:
+- es: $P = V_{DS}\,I$.
+  en: $P = V_{DS}\,I$.
+- es: Calcula las dos potencias.
+  en: Work out both powers.
+explicacion:
+  es: $6\ \text{V} \cdot 10\ \text{A} = 60\ \text{W}$ frente a $1\ \text{W}$. Por eso un cargador pasa
+    de golpe de abierto a cerrado, sin quedarse en medio ([[transistor-como-interruptor|interruptor]]).
+  en: $6\ \text{V} \cdot 10\ \text{A} = 60\ \text{W}$ against $1\ \text{W}$. That is why a charger jumps
+    straight from open to closed, without staying in between ([[transistor-como-interruptor|switch]]).

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- mosfet-de-canal-p
+- corriente-de-un-mosfet
+enunciado:
+  es: Un transistor de canal n mide $100\ \text{nm}$ de ancho. ¿Qué ancho tiene que tener el de canal
+    p, de igual largo, para dar la misma corriente? Las movilidades son $0{,}135\ \text{m}^2/(\text{V}\cdot
+    \text{s})$ para los electrones y $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ para los huecos.
+  en: An n-channel transistor is $100\ \text{nm}$ wide. How wide must the p-channel one be, for the same
+    length, to give the same current? The mobilities are $0{,}135\ \text{m}^2/(\text{V}\cdot \text{s})$
+    for electrons and $0{,}048\ \text{m}^2/(\text{V}\cdot \text{s})$ for holes.
+respuesta: 281 nm
+tolerancia: 0.02
+pistas:
+- es: $k$ es proporcional a la movilidad por el ancho.
+  en: $k$ is proportional to mobility times width.
+- es: Iguala los dos productos.
+  en: Make both products equal.
+explicacion:
+  es: $100\ \text{nm} \cdot \dfrac{0{,}135}{0{,}048} = 281\ \text{nm}$. En la práctica se hace menor,
+    para ahorrar sitio ([[mosfet-de-canal-p|canal p]]).
+  en: $100\ \text{nm} \cdot \dfrac{0{,}135}{0{,}048} = 281\ \text{nm}$. In practice it is made smaller,
+    to save room ([[mosfet-de-canal-p|p-channel]]).

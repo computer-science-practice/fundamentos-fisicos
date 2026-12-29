@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tension-umbral
+- mosfet
+enunciado:
+  es: Una puerta de $0{,}1\ \text{fF}$ está a $0{,}3\ \text{V}$ **por encima** de la umbral. ¿Cuántos
+    electrones hay, más o menos, en el canal?
+  en: A $0{,}1\ \text{fF}$ gate is $0{,}3\ \text{V}$ **above** threshold. Roughly how many electrons are
+    there in the channel?
+opciones:
+- texto:
+    es: Unos $1{,}9$ millones
+    en: About $1{,}9$ million
+  porque:
+    es: Revisa las potencias de diez.
+    en: Check the powers of ten.
+- texto:
+    es: Unos $190$
+    en: About $190$
+  correcta: true
+  porque:
+    es: $\dfrac{0{,}1\ \text{fF} \cdot 0{,}3\ \text{V}}{e}$.
+    en: $\dfrac{0{,}1\ \text{fF} \cdot 0{,}3\ \text{V}}{e}$.
+- texto:
+    es: Uno solo
+    en: Just one
+  porque:
+    es: Todavía no se ha llegado a eso.
+    en: We have not got to that yet.
+- texto:
+    es: Unos $6 \cdot 10^{23}$, como en un mol
+    en: About $6 \cdot 10^{23}$, as in a mole
+  porque:
+    es: La carga es de $3 \cdot 10^{-17}\ \text{C}$.
+    en: The charge is $3 \cdot 10^{-17}\ \text{C}$.
+pistas:
+- es: 'Lo que pasa de la umbral es lo que carga el canal: $Q = C\,(V_{GS} - V_T)$.'
+  en: 'What exceeds threshold is what charges the channel: $Q = C\,(V_{GS} - V_T)$.'
+- es: Divide entre $e$.
+  en: Divide by $e$.
+explicacion:
+  es: $0{,}1\ \text{fF} \cdot 0{,}3\ \text{V} = 3 \cdot 10^{-17}\ \text{C}$ y $\dfrac{3 \cdot 10^{-17}\
+    \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 187{,}5$. Con tan pocos, el azar empieza a notarse ([[tension-umbral|canal]]).
+  en: $0{,}1\ \text{fF} \cdot 0{,}3\ \text{V} = 3 \cdot 10^{-17}\ \text{C}$ and $\dfrac{3 \cdot 10^{-17}\
+    \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 187{,}5$. With so few, chance starts to show ([[tension-umbral|channel]]).

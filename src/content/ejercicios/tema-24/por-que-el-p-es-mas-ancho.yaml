@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- mosfet-de-canal-p
+- movilidad
+enunciado:
+  es: En un chip, el transistor de canal p de cada pareja suele ser unas dos veces más ancho que el de
+    canal n. ¿Por qué?
+  en: In a chip, the p-channel transistor of each pair is usually about twice as wide as the n-channel
+    one. Why?
+opciones:
+- texto:
+    es: Los huecos son más grandes que los electrones y no cabrían
+    en: Holes are larger than electrons and would not fit
+  porque:
+    es: Un hueco es un enlace vacío.
+    en: A hole is an empty bond.
+- texto:
+    es: Los huecos se mueven peor, y así da una corriente parecida
+    en: Holes move worse, and this way it gives a similar current
+  correcta: true
+  porque:
+    es: Menos movilidad, más ancho.
+    en: Less mobility, more width.
+- texto:
+    es: El canal p gasta más, y así se reparte mejor el calor
+    en: The p-channel uses more, and this spreads heat better
+  porque:
+    es: No es por el calor.
+    en: It is not because of heat.
+- texto:
+    es: El canal p necesita más tensión, y así la soporta mejor
+    en: The p-channel needs more voltage, and this withstands it better
+  porque:
+    es: Trabajan con la misma.
+    en: They work with the same one.
+pistas:
+- es: $k$ es proporcional a la movilidad y al ancho.
+  en: $k$ is proportional to mobility and to width.
+- es: Compara $μ_n$ y $μ_p$.
+  en: Compare $μ_n$ and $μ_p$.
+explicacion:
+  es: Se compensa la movilidad con anchura ([[mosfet-de-canal-p|canal p]]).
+  en: Mobility is made up for with width ([[mosfet-de-canal-p|p-channel]]).

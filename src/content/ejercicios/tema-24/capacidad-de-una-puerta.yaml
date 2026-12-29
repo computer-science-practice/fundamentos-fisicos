@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- mosfet
+- condensador-de-placas
+enunciado:
+  es: La puerta de un transistor mide $1\ \mu \text{m}$ por $0{,}1\ \mu \text{m}$, y su óxido ($ε_r =
+    3{,}9$) tiene $2\ \text{nm}$ de grueso. ¿Qué capacidad tiene? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$).
+  en: The gate of a transistor is $1\ \mu \text{m}$ by $0{,}1\ \mu \text{m}$, and its oxide ($ε_r = 3{,}9$)
+    is $2\ \text{nm}$ thick. What is its capacitance? ($ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$).
+respuesta: 1,73 fF
+tolerancia: 0.02
+pistas:
+- es: Es un condensador de placas.
+  en: It is a parallel-plate capacitor.
+- es: $C = ε_r\,ε_0\,\dfrac{S}{d}$.
+  en: $C = ε_r\,ε_0\,\dfrac{S}{d}$.
+explicacion:
+  es: $3{,}9 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \dfrac{1\ \mu \text{m} \cdot 0{,}1\
+    \mu \text{m}}{2\ \text{nm}} = 1{,}73\ \text{fF}$ ([[mosfet|MOSFET]]).
+  en: $3{,}9 \cdot 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m} \cdot \dfrac{1\ \mu \text{m} \cdot 0{,}1\
+    \mu \text{m}}{2\ \text{nm}} = 1{,}73\ \text{fF}$ ([[mosfet|MOSFET]]).

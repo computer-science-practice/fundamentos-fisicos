@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Un procesador tiene $2 \cdot 10^{10}$ transistores con puertas de $0{,}08\ \text{fF}$. Trabaja a
+    $0{,}7\ \text{V}$ y $3{,}2\ \text{GHz}$, y en cada ciclo cambian el $0{,}05$ % de las puertas. ¿Qué
+    potencia de conmutación gasta?
+  en: A processor has $2 \cdot 10^{10}$ transistors with $0{,}08\ \text{fF}$ gates. It works at $0{,}7\
+    \text{V}$ and $3{,}2\ \text{GHz}$, and in each cycle $0{,}05$% of the gates change. What switching
+    power does it use?
+respuesta: 1,25 W
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas puertas cambian en cada ciclo?
+  en: How many gates change in each cycle?
+- es: $P = C\,V^2\,f$, con la capacidad de todas ellas.
+  en: $P = C\,V^2\,f$, with the capacitance of all of them.
+explicacion:
+  es: Cambian $2 \cdot 10^{10} \cdot 5 \cdot 10^{-4} = 10^{7}$ puertas, que suman $10^{7} \cdot 0{,}08\
+    \text{fF} = 800\ \text{pF}$. Entonces $P = 800\ \text{pF} \cdot (0{,}7\ \text{V})^2 \cdot 3{,}2\ \text{GHz}
+    = 1{,}25\ \text{W}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $2 \cdot 10^{10} \cdot 5 \cdot 10^{-4} = 10^{7}$ gates change, which add up to $10^{7} \cdot 0{,}08\
+    \text{fF} = 800\ \text{pF}$. Then $P = 800\ \text{pF} \cdot (0{,}7\ \text{V})^2 \cdot 3{,}2\ \text{GHz}
+    = 1{,}25\ \text{W}$ ([[potencia-de-conmutacion|switching]]).

@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencia-de-conmutacion
+- energia-de-un-condensador
+enunciado:
+  es: Cargar una puerta de $0{,}5\ \text{fF}$ a $0{,}8\ \text{V}$ y volver a descargarla, ¿cuánta energía
+    gasta en total?
+  en: 'Charging a $0{,}5\ \text{fF}$ gate to $0{,}8\ \text{V}$ and discharging it again: how much energy
+    does it use in all?'
+respuesta: 3,2·10^-16 J
+tolerancia: 0.02
+pistas:
+- es: El condensador guarda $\frac{1}{2}\,C\,V^2$, que se pierde al descargar.
+  en: The capacitor stores $\frac{1}{2}\,C\,V^2$, which is lost on discharging.
+- es: Al cargar se pierde otro tanto.
+  en: As much again is lost on charging.
+explicacion:
+  es: $C\,V^2 = 0{,}5\ \text{fF} \cdot (0{,}8\ \text{V})^2 = 3{,}2 \cdot 10^{-16}\ \text{J}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $C\,V^2 = 0{,}5\ \text{fF} \cdot (0{,}8\ \text{V})^2 = 3{,}2 \cdot 10^{-16}\ \text{J}$ ([[potencia-de-conmutacion|switching]]).

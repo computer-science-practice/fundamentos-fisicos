@@ -1,0 +1,91 @@
+tipo: test
+dificultad: alta
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Con $k = 2\ \text{mA}/\text{V}^2$, $V_T = 1\ \text{V}$, $V_{GS} = 4\ \text{V}$, una resistencia
+    de $1\ \text{k}\Omega $ y $5\ \text{V}$, alguien usa la fórmula de saturación y obtiene $9\ \text{mA}$.
+    ¿Cómo se ve que está mal?
+  en: With $k = 2\ \text{mA}/\text{V}^2$, $V_T = 1\ \text{V}$, $V_{GS} = 4\ \text{V}$, a $1\ \text{k}\Omega
+    $ resistor and $5\ \text{V}$, someone uses the saturation formula and gets $9\ \text{mA}$. How can
+    one tell it is wrong?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 3
+      - 0
+      a:
+      - 3
+      - 1
+      nombre: R
+      valor: 1 kΩ
+      lado: e
+      corriente: I
+    - tipo: nmos
+      en:
+      - 3
+      - 2
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: 4 V
+      lado: o
+      terminal: true
+opciones:
+- texto:
+    es: En la resistencia caerían $9\ \text{V}$, más de lo que da la pila
+    en: $9\ \text{V}$ would drop across the resistor, more than the battery gives
+  correcta: true
+  porque:
+    es: '$V_{DS}$ saldría negativa: está en la zona óhmica.'
+    en: '$V_{DS}$ would be negative: it is in the ohmic region.'
+- texto:
+    es: La corriente tendría que salir con signo negativo
+    en: The current should come out with a negative sign
+  porque:
+    es: El sentido es el normal.
+    en: The direction is the usual one.
+- texto:
+    es: Con $4\ \text{V}$ en la puerta el transistor tendría que estar cortado
+    en: With $4\ \text{V}$ at the gate the transistor should be off
+  porque:
+    es: $4\ \text{V}$ pasa de la umbral.
+    en: $4\ \text{V}$ is above threshold.
+- texto:
+    es: La corriente de un MOSFET no puede pasar nunca de $5\ \text{mA}$
+    en: The current of a MOSFET can never exceed $5\ \text{mA}$
+  porque:
+    es: Los hay de cientos de amperios.
+    en: There are some for hundreds of amperes.
+pistas:
+- es: Calcula la tensión en la resistencia.
+  en: Work out the voltage across the resistor.
+- es: ¿Se cumple $V_{DS} \geq V_{GS} - V_T$?
+  en: Is $V_{DS} \geq V_{GS} - V_T$ met?
+explicacion:
+  es: $1\ \text{k}\Omega \cdot 9\ \text{mA} = 9\ \text{V}$, imposible con $5\ \text{V}$. Hay que usar
+    la fórmula de la zona óhmica ([[corriente-de-un-mosfet|zonas]]).
+  en: $1\ \text{k}\Omega \cdot 9\ \text{mA} = 9\ \text{V}$, impossible with $5\ \text{V}$. The ohmic region
+    formula must be used ([[corriente-de-un-mosfet|regions]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Un chip de $10^{10}$ transistores a $0{,}8\ \text{V}$ tiene una fuga de $20\ \text{pA}$ en cada
+    uno. ¿Qué potencia gasta sin hacer nada?
+  en: A chip with $10^{10}$ transistors at $0{,}8\ \text{V}$ has a leakage of $20\ \text{pA}$ in each.
+    What power does it use while doing nothing?
+respuesta: 160 mW
+tolerancia: 0.02
+pistas:
+- es: 'Suma las corrientes: están en paralelo.'
+  en: 'Add up the currents: they are in parallel.'
+- es: $P = V\,I$.
+  en: $P = V\,I$.
+explicacion:
+  es: $10^{10} \cdot 20\ \text{pA} = 0{,}2\ \text{A}$ y $0{,}8\ \text{V} \cdot 0{,}2\ \text{A} = 160\
+    \text{mW}$. Por eso los chips cortan la alimentación de las partes que no se usan ([[potencia-de-conmutacion|fugas]]).
+  en: $10^{10} \cdot 20\ \text{pA} = 0{,}2\ \text{A}$ and $0{,}8\ \text{V} \cdot 0{,}2\ \text{A} = 160\
+    \text{mW}$. That is why chips cut the supply to unused parts ([[potencia-de-conmutacion|leakage]]).

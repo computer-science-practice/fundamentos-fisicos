@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transistor-como-interruptor
+enunciado:
+  es: Un MOSFET hace de interruptor **cerrado**. ¿En qué zona trabaja?
+  en: A MOSFET acts as a **closed** switch. In which region does it work?
+opciones:
+- texto:
+    es: En ruptura
+    en: Breakdown
+  porque:
+    es: Se estropearía.
+    en: It would be damaged.
+- texto:
+    es: En corte
+    en: 'Off'
+  porque:
+    es: Eso es abierto.
+    en: That is open.
+- texto:
+    es: En saturación
+    en: Saturation
+  porque:
+    es: Ahí tendría mucha tensión y se calentaría.
+    en: It would have a lot of voltage there and would heat up.
+- texto:
+    es: En la óhmica
+    en: Ohmic
+  correcta: true
+  porque:
+    es: Casi no tiene tensión entre drenador y fuente.
+    en: It has hardly any voltage between drain and source.
+pistas:
+- es: Un buen interruptor cerrado se parece a un cable.
+  en: A good closed switch is like a wire.
+explicacion:
+  es: '$V_{DS}$ pequeña: el canal es una resistencia pequeña ([[transistor-como-interruptor|interruptor]]).'
+  en: 'Small $V_{DS}$: the channel is a small resistance ([[transistor-como-interruptor|switch]]).'

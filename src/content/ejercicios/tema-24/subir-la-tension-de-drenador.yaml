@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET ya está en **saturación** y se sube $V_{DS}$. ¿Qué le pasa a la corriente?
+  en: A MOSFET is already in **saturation** and $V_{DS}$ is raised. What happens to the current?
+opciones:
+- texto:
+    es: Baja
+    en: It falls
+  porque:
+    es: No baja.
+    en: It does not fall.
+- texto:
+    es: Casi no cambia
+    en: It hardly changes
+  correcta: true
+  porque:
+    es: Solo manda la puerta.
+    en: Only the gate rules.
+- texto:
+    es: Se corta
+    en: It stops
+  porque:
+    es: El canal sigue ahí.
+    en: The channel is still there.
+- texto:
+    es: Sube en proporción
+    en: It rises in proportion
+  porque:
+    es: Eso, en la zona óhmica.
+    en: That is in the ohmic region.
+pistas:
+- es: Mira la parte plana de las curvas.
+  en: Look at the flat part of the curves.
+explicacion:
+  es: '$I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$: no aparece $V_{DS}$ ([[corriente-de-un-mosfet|saturación]]).'
+  en: '$I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$: $V_{DS}$ does not appear ([[corriente-de-un-mosfet|saturation]]).'

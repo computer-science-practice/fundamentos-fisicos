@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- mosfet
+enunciado:
+  es: ¿Qué pasaría si el óxido de la puerta tuviera un agujero?
+  en: What would happen if the gate oxide had a hole in it?
+opciones:
+- texto:
+    es: La puerta mandaría mejor, porque estaría más cerca
+    en: The gate would control better, because it would be closer
+  porque:
+    es: Al tocarse no hay campo.
+    en: When they touch there is no field.
+- texto:
+    es: No cambiaría nada, porque el óxido ya conduce algo
+    en: Nothing would change, because the oxide already conducts a little
+  porque:
+    es: Es un aislante.
+    en: It is an insulator.
+- texto:
+    es: La puerta daría corriente al silicio y dejaría de mandar
+    en: The gate would leak current into the silicon and lose control
+  correcta: true
+  porque:
+    es: Ya no sería un condensador.
+    en: It would no longer be a capacitor.
+- texto:
+    es: El transistor pasaría a ser de canal p, con huecos
+    en: The transistor would become p-channel, with holes
+  porque:
+    es: El tipo lo da el dopaje.
+    en: Doping sets the type.
+pistas:
+- es: El campo necesita dos placas separadas.
+  en: The field needs two separate plates.
+explicacion:
+  es: Es lo que hace una chispa de electricidad estática en un chip ([[mosfet|MOSFET]]).
+  en: That is what a spark of static electricity does to a chip ([[mosfet|MOSFET]]).

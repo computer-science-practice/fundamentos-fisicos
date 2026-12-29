@@ -1,0 +1,62 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- transistor-como-interruptor
+enunciado:
+  es: En el circuito del dibujo, el transistor cerrado tiene $R_{on} = 100\ \Omega $. ¿Qué tensión hay
+    entre el drenador y la fuente cuando conduce?
+  en: In the circuit in the drawing, the closed transistor has $R_{on} = 100\ \Omega $. What is the voltage
+    between drain and source when it conducts?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5 V
+    - tipo: resistencia
+      de:
+      - 3
+      - 0
+      a:
+      - 3
+      - 1
+      nombre: R
+      valor: 4,9 kΩ
+      lado: e
+    - tipo: nmos
+      en:
+      - 3
+      - 2
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: V_{GS}
+      lado: o
+      terminal: true
+respuesta: 100 mV
+tolerancia: 0.02
+pistas:
+- es: El canal y $R$ están en serie.
+  en: The channel and $R$ are in series.
+- es: Divisor de tensión.
+  en: Voltage divider.
+explicacion:
+  es: $5\ \text{V} \cdot \dfrac{100}{4900 + 100} = 100\ \text{mV}$, casi cero ([[transistor-como-interruptor|interruptor]]).
+  en: $5\ \text{V} \cdot \dfrac{100}{4900 + 100} = 100\ \text{mV}$, almost zero ([[transistor-como-interruptor|switch]]).

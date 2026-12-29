@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Un procesador tiene $8 \cdot 10^{9}$ transistores con puertas de $0{,}15\ \text{fF}$. Trabaja a
+    $0{,}75\ \text{V}$ y $2{,}8\ \text{GHz}$, y en cada ciclo cambian el $0{,}1$ % de las puertas. ¿Qué
+    potencia de conmutación gasta?
+  en: A processor has $8 \cdot 10^{9}$ transistors with $0{,}15\ \text{fF}$ gates. It works at $0{,}75\
+    \text{V}$ and $2{,}8\ \text{GHz}$, and in each cycle $0{,}1$% of the gates change. What switching
+    power does it use?
+respuesta: 1,89 W
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántas puertas cambian en cada ciclo?
+  en: How many gates change in each cycle?
+- es: $P = C\,V^2\,f$, con la capacidad de todas ellas.
+  en: $P = C\,V^2\,f$, with the capacitance of all of them.
+explicacion:
+  es: Cambian $8 \cdot 10^{9} \cdot 0{,}001 = 8 \cdot 10^{6}$ puertas, que suman $8 \cdot 10^{6} \cdot
+    0{,}15\ \text{fF} = 1{,}2\ \text{nF}$. Entonces $P = 1{,}2\ \text{nF} \cdot (0{,}75\ \text{V})^2 \cdot
+    2{,}8\ \text{GHz} = 1{,}89\ \text{W}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $8 \cdot 10^{9} \cdot 0{,}001 = 8 \cdot 10^{6}$ gates change, which add up to $8 \cdot 10^{6} \cdot
+    0{,}15\ \text{fF} = 1{,}2\ \text{nF}$. Then $P = 1{,}2\ \text{nF} \cdot (0{,}75\ \text{V})^2 \cdot
+    2{,}8\ \text{GHz} = 1{,}89\ \text{W}$ ([[potencia-de-conmutacion|switching]]).

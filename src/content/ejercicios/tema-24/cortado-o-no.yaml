@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tension-umbral
+enunciado:
+  es: Un MOSFET de canal n tiene $V_T = 0{,}6\ \text{V}$. ¿Con qué tensión de puerta (respecto a la fuente)
+    **no** conduce?
+  en: An n-channel MOSFET has $V_T = 0{,}6\ \text{V}$. With which gate voltage (relative to the source)
+    does it **not** conduct?
+opciones:
+- texto:
+    es: Con $0{,}8\ \text{V}$
+    en: With $0{,}8\ \text{V}$
+  porque:
+    es: La pasa.
+    en: It is above it.
+- texto:
+    es: Con $1{,}2\ \text{V}$
+    en: With $1{,}2\ \text{V}$
+  porque:
+    es: La pasa.
+    en: It is above it.
+- texto:
+    es: Con $0{,}4\ \text{V}$
+    en: With $0{,}4\ \text{V}$
+  correcta: true
+  porque:
+    es: No llega a la umbral.
+    en: It is below threshold.
+- texto:
+    es: Con $3\ \text{V}$
+    en: With $3\ \text{V}$
+  porque:
+    es: La pasa de sobra.
+    en: It is well above it.
+pistas:
+- es: Compara cada una con $V_T$.
+  en: Compare each with $V_T$.
+explicacion:
+  es: Con $V_{GS} < V_T$ no hay canal ([[tension-umbral|tensión umbral]]).
+  en: With $V_{GS} < V_T$ there is no channel ([[tension-umbral|threshold voltage]]).

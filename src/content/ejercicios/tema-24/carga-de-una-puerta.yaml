@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- mosfet
+- condensador-de-placas
+enunciado:
+  es: Una puerta tiene una capacidad de $0{,}2\ \text{fF}$ y se carga a $0{,}8\ \text{V}$. ¿Cuántos electrones
+    se mueven?
+  en: A gate has a capacitance of $0{,}2\ \text{fF}$ and is charged to $0{,}8\ \text{V}$. How many electrons
+    move?
+respuesta: '1000'
+pistas:
+- es: $Q = C\,V$, y divide entre $e$.
+  en: $Q = C\,V$, and divide by $e$.
+explicacion:
+  es: $0{,}2\ \text{fF} \cdot 0{,}8\ \text{V} = 1{,}6 \cdot 10^{-16}\ \text{C}$, y $\dfrac{1{,}6 \cdot
+    10^{-16}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 1000$ ([[mosfet|MOSFET]]).
+  en: $0{,}2\ \text{fF} \cdot 0{,}8\ \text{V} = 1{,}6 \cdot 10^{-16}\ \text{C}$, and $\dfrac{1{,}6 \cdot
+    10^{-16}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 1000$ ([[mosfet|MOSFET]]).

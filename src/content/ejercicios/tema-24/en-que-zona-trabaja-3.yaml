@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+- tension-umbral
+enunciado:
+  es: Un MOSFET de canal n con $V_T = 1\ \text{V}$ tiene $V_{GS} = 0{,}8\ \text{V}$ y $V_{DS} = 5\ \text{V}$.
+    ¿En qué zona trabaja?
+  en: An n-channel MOSFET with $V_T = 1\ \text{V}$ has $V_{GS} = 0{,}8\ \text{V}$ and $V_{DS} = 5\ \text{V}$.
+    Which region does it work in?
+opciones:
+- texto:
+    es: En la zona óhmica
+    en: In the ohmic region
+  porque:
+    es: No hay canal.
+    en: There is no channel.
+- texto:
+    es: En saturación
+    en: In saturation
+  porque:
+    es: No hay canal.
+    en: There is no channel.
+- texto:
+    es: En corte
+    en: 'Off'
+  correcta: true
+  porque:
+    es: La puerta no llega a la umbral.
+    en: The gate is below threshold.
+- texto:
+    es: Falta saber $k$
+    en: $k$ is needed
+  porque:
+    es: $k$ cambia la corriente, no la zona.
+    en: $k$ changes the current, not the region.
+pistas:
+- es: Primero, $V_{GS}$ frente a $V_T$.
+  en: First, $V_{GS}$ against $V_T$.
+- es: Después, $V_{DS}$ frente a $V_{GS} - V_T$.
+  en: Then, $V_{DS}$ against $V_{GS} - V_T$.
+explicacion:
+  es: '$0{,}8\ \text{V} < 1\ \text{V}$: no se forma el canal ([[corriente-de-un-mosfet|zonas de un MOSFET]]).'
+  en: '$0{,}8\ \text{V} < 1\ \text{V}$: no channel forms ([[corriente-de-un-mosfet|MOSFET regions]]).'

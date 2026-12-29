@@ -1,0 +1,52 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: La gráfica da la corriente de un MOSFET según $V_{DS}$, con $V_{GS} = 3\ \text{V}$. ¿Cuánto vale
+    su tensión umbral, si la curva se aplana justo en el punto A?
+  en: The graph gives the current of a MOSFET against $V_{DS}$, with $V_{GS} = 3\ \text{V}$. What is its
+    threshold voltage, if the curve flattens exactly at point A?
+figura:
+  grafica:
+    descripcion: Una curva que sube hasta 8 miliamperios en 2 voltios, el punto A, y después se queda
+      plana.|A curve that rises to 8 milliamperes at 2 volts, point A, and then stays flat.
+    x:
+    - 0
+    - 5
+    y:
+    - 0
+    - 10
+    paso:
+    - 1
+    - 2
+    ejes:
+    - V (V)
+    - I (mA)
+    curvas:
+    - f: 4*(2*x-x^2/2)
+      desde: 0
+      hasta: 2
+      color: 0
+    - f: '8'
+      desde: 2
+      hasta: 5
+      color: 0
+    puntos:
+    - en:
+      - 2
+      - 8
+      etiqueta: A
+      lado: n
+respuesta: 1 V
+etiqueta:
+  es: $V_T =$
+  en: $V_T =$
+pistas:
+- es: La saturación empieza en $V_{DS} = V_{GS} - V_T$.
+  en: Saturation starts at $V_{DS} = V_{GS} - V_T$.
+- es: En A, $V_{DS} = 2\ \text{V}$.
+  en: At A, $V_{DS} = 2\ \text{V}$.
+explicacion:
+  es: $2\ \text{V} = 3\ \text{V} - V_T$, así que $V_T = 3\ \text{V} - 2\ \text{V} = 1\ \text{V}$ ([[corriente-de-un-mosfet|saturación]]).
+  en: $2\ \text{V} = 3\ \text{V} - V_T$, so $V_T = 3\ \text{V} - 2\ \text{V} = 1\ \text{V}$ ([[corriente-de-un-mosfet|saturation]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: Hasta 2005, cada generación de procesadores subía mucho la frecuencia. Después se quedó en unos
+    pocos gigahercios. ¿Por qué?
+  en: Until 2005, each generation of processors raised the frequency a lot. Then it stayed at a few gigahertz.
+    Why?
+opciones:
+- texto:
+    es: Los programas dejaron de necesitar procesadores más rápidos
+    en: Programs stopped needing faster processors
+  porque:
+    es: Se pusieron más núcleos para compensarlo.
+    en: More cores were added to make up for it.
+- texto:
+    es: Los transistores dejaron de hacerse más pequeños en ese momento
+    en: Transistors stopped getting smaller at that time
+  porque:
+    es: Han seguido encogiendo.
+    en: They have kept shrinking.
+- texto:
+    es: La luz no puede cambiar más deprisa que unos pocos gigahercios
+    en: Light cannot change faster than a few gigahertz
+  porque:
+    es: La luz visible va a $5 \cdot 10^{14}\ \text{Hz}$.
+    en: Visible light is at $5 \cdot 10^{14}\ \text{Hz}$.
+- texto:
+    es: La tensión ya no se podía bajar más, y el calor subía con la frecuencia
+    en: Voltage could not be lowered any further, and heat rose with frequency
+  correcta: true
+  porque:
+    es: Cerca de la umbral aparecen fugas.
+    en: Close to threshold, leakage appears.
+pistas:
+- es: $P = C\,V^2\,f$.
+  en: $P = C\,V^2\,f$.
+- es: ¿Qué impide seguir bajando $V$?
+  en: What prevents $V$ from going lower?
+explicacion:
+  es: Sin poder bajar $V$, más $f$ es más calor. Desde entonces se añaden núcleos ([[potencia-de-conmutacion|conmutación]]).
+  en: If $V$ cannot go lower, more $f$ means more heat. Since then cores have been added ([[potencia-de-conmutacion|switching]]).

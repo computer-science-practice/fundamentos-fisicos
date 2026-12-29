@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- corriente-de-un-mosfet
+- tension-umbral
+enunciado:
+  es: Un MOSFET en saturación da $2\ \text{mA}$ con $V_{GS} = 2\ \text{V}$ y $8\ \text{mA}$ con $V_{GS}
+    = 3\ \text{V}$. ¿Cuánto valen $V_T$ y $k$ (en $mA/V²$, solo el número)?
+  en: A MOSFET in saturation gives $2\ \text{mA}$ with $V_{GS} = 2\ \text{V}$ and $8\ \text{mA}$ with
+    $V_{GS} = 3\ \text{V}$. What are $V_T$ and $k$ (in $mA/V²$, only the number)?
+casillas:
+- nombre:
+    es: $V_T$
+    en: $V_T$
+  respuesta: 1 V
+- nombre:
+    es: $k$
+    en: $k$
+  respuesta: '4'
+pistas:
+- es: 'Divide las dos ecuaciones: $k$ desaparece.'
+  en: 'Divide the two equations: $k$ vanishes.'
+- es: $\dfrac{3 - V_T}{2 - V_T} = \sqrt{4}$.
+  en: $\dfrac{3 - V_T}{2 - V_T} = \sqrt{4}$.
+explicacion:
+  es: $3 - V_T = 2\,(2 - V_T)$ da $V_T = 1\ \text{V}$, y $k = \dfrac{2 \cdot 2\ \text{mA}}{(1\ \text{V})^2}
+    = 4\ \text{mA}/\text{V}^2$ ([[corriente-de-un-mosfet|corriente]]).
+  en: $3 - V_T = 2\,(2 - V_T)$ gives $V_T = 1\ \text{V}$, and $k = \dfrac{2 \cdot 2\ \text{mA}}{(1\ \text{V})^2}
+    = 4\ \text{mA}/\text{V}^2$ ([[corriente-de-un-mosfet|current]]).

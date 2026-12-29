@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Se hace el canal de un MOSFET el doble de **ancho**. A igual tensión, ¿qué corriente pasa?
+  en: The channel of a MOSFET is made twice as **wide**. At the same voltages, what current flows?
+opciones:
+- texto:
+    es: La misma
+    en: The same
+  porque:
+    es: El tamaño cuenta.
+    en: Size matters.
+- texto:
+    es: Cuatro veces más
+    en: Four times more
+  porque:
+    es: Va con el ancho, no con su cuadrado.
+    en: It goes with the width, not its square.
+- texto:
+    es: La mitad
+    en: Half
+  porque:
+    es: Eso, si fuera el doble de largo.
+    en: That is if it were twice as long.
+- texto:
+    es: El doble
+    en: Twice as much
+  correcta: true
+  porque:
+    es: $k$ se dobla.
+    en: $k$ doubles.
+pistas:
+- es: Es como poner dos transistores en paralelo.
+  en: It is like putting two transistors in parallel.
+explicacion:
+  es: $k$ es proporcional al ancho entre el largo ([[corriente-de-un-mosfet|corriente]]).
+  en: $k$ is proportional to width over length ([[corriente-de-un-mosfet|current]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- mosfet-de-canal-p
+- tension-umbral
+enunciado:
+  es: Se quiere encender una lámpara cortando el cable del **positivo** ($5\ \text{V}$), con señales de
+    $0\ \text{V}$ y $5\ \text{V}$. ¿Por qué se prefiere un MOSFET de canal p?
+  en: A lamp is to be switched by cutting the **positive** wire ($5\ \text{V}$), with signals of $0\ \text{V}$
+    and $5\ \text{V}$. Why is a p-channel MOSFET preferred?
+opciones:
+- texto:
+    es: Uno de canal n solo deja pasar corriente en alterna
+    en: An n-channel one only lets alternating current through
+  porque:
+    es: Sirve en continua.
+    en: It works with direct current.
+- texto:
+    es: Uno de canal p tiene menos resistencia a igual tamaño
+    en: A p-channel one has less resistance for the same size
+  porque:
+    es: 'Tiene más: los huecos van peor.'
+    en: 'It has more: holes move worse.'
+- texto:
+    es: Uno de canal n se quedaría con $V_T$ y no daría los $5\ \text{V}$
+    en: An n-channel one would keep $V_T$ and not give the full $5\ \text{V}$
+  correcta: true
+  porque:
+    es: Al subir su fuente, $V_{GS}$ baja y se corta.
+    en: As its source rises, $V_{GS}$ drops and it switches off.
+- texto:
+    es: Uno de canal p gasta corriente por la puerta y la mide
+    en: A p-channel one uses gate current and measures it
+  porque:
+    es: La puerta está aislada en los dos.
+    en: The gate is insulated in both.
+pistas:
+- es: En el de canal n, la fuente estaría en la lámpara.
+  en: In the n-channel one, the source would be at the lamp.
+- es: ¿Cuánto valdría $V_{GS}$ si la lámpara llegara a $5\ \text{V}$?
+  en: What would $V_{GS}$ be if the lamp reached $5\ \text{V}$?
+explicacion:
+  es: El de canal n sube la lámpara solo hasta $5\ \text{V} - V_T$; el de canal p, con la fuente fija
+    en $5\ \text{V}$, llega hasta arriba ([[mosfet-de-canal-p|canal p]]).
+  en: The n-channel one only takes the lamp up to $5\ \text{V} - V_T$; the p-channel one, with its source
+    fixed at $5\ \text{V}$, goes all the way ([[mosfet-de-canal-p|p-channel]]).

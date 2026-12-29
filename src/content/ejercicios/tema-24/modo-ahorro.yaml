@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: En modo ahorro, un procesador baja de $3\ \text{GHz}$ a $1{,}5\ \text{GHz}$ y de $0{,}9\ \text{V}$
+    a $0{,}6\ \text{V}$. ¿Qué porcentaje de la potencia de conmutación sigue gastando?
+  en: In power-saving mode, a processor goes from $3\ \text{GHz}$ to $1{,}5\ \text{GHz}$ and from $0{,}9\
+    \text{V}$ to $0{,}6\ \text{V}$. What percentage of the switching power does it still use?
+respuesta: 22,2 %
+tolerancia: 0.02
+pistas:
+- es: $P = C\,V^2\,f$, con la misma $C$.
+  en: $P = C\,V^2\,f$, with the same $C$.
+- es: Multiplica lo que baja cada factor.
+  en: Multiply the drop in each factor.
+explicacion:
+  es: '$\dfrac{1{,}5}{3} \cdot \left(\dfrac{0{,}6}{0{,}9}\right)^2 = 0{,}222$: va a la mitad de velocidad
+    y gasta menos de la cuarta parte ([[potencia-de-conmutacion|conmutación]]).'
+  en: '$\dfrac{1{,}5}{3} \cdot \left(\dfrac{0{,}6}{0{,}9}\right)^2 = 0{,}222$: it goes at half speed and
+    uses less than a quarter ([[potencia-de-conmutacion|switching]]).'

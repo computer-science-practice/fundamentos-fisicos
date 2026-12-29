@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- potencia-de-conmutacion
+- mosfet
+enunciado:
+  es: ¿Por qué son más rápidos los transistores más **pequeños**?
+  en: Why are **smaller** transistors faster?
+opciones:
+- texto:
+    es: El silicio conduce mejor cuando se corta en trozos pequeños
+    en: Silicon conducts better when cut into small pieces
+  porque:
+    es: El material es el mismo.
+    en: The material is the same.
+- texto:
+    es: Hay menos carga que poner en la puerta y el canal es más corto
+    en: There is less charge to put on the gate and the channel is shorter
+  correcta: true
+  porque:
+    es: Menos $C$ y más corriente.
+    en: Less $C$ and more current.
+- texto:
+    es: Los electrones se mueven más deprisa que la luz en canales cortos
+    en: Electrons move faster than light in short channels
+  porque:
+    es: Nada va más deprisa.
+    en: Nothing goes faster.
+- texto:
+    es: Los transistores pequeños no se calientan y no hay que frenarlos
+    en: Small transistors do not heat up and need no slowing down
+  porque:
+    es: Juntos se calientan mucho.
+    en: Together they get very hot.
+pistas:
+- es: Cambiar de estado es cargar un condensador a través de una resistencia.
+  en: Changing state is charging a capacitor through a resistor.
+- es: ¿Qué le pasa a $R\,C$?
+  en: What happens to $R\,C$?
+explicacion:
+  es: Baja la constante de tiempo $R\,C$ ([[mosfet|MOSFET]]).
+  en: The time constant $R\,C$ drops ([[mosfet|MOSFET]]).

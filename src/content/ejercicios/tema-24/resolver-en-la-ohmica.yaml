@@ -1,0 +1,65 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET con $k = 1\ \text{mA}/\text{V}^2$ y $V_T = 1\ \text{V}$ tiene $V_{GS} = 5\ \text{V}$ y
+    una resistencia de $1\ \text{k}\Omega $ hasta $5{,}5\ \text{V}$. ¿Cuánto vale $V_{DS}$?
+  en: A MOSFET with $k = 1\ \text{mA}/\text{V}^2$ and $V_T = 1\ \text{V}$ has $V_{GS} = 5\ \text{V}$ and
+    a $1\ \text{k}\Omega $ resistor to $5{,}5\ \text{V}$. What is $V_{DS}$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 5,5 V
+    - tipo: resistencia
+      de:
+      - 3
+      - 0
+      a:
+      - 3
+      - 1
+      nombre: R
+      valor: 1 kΩ
+      lado: e
+      corriente: I
+    - tipo: nmos
+      en:
+      - 3
+      - 2
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: 5 V
+      lado: o
+      terminal: true
+respuesta: 1,26 V
+tolerancia: 0.02
+pistas:
+- es: 'En miliamperios: $5{,}5 - V_{DS} = 4\,V_{DS} - \dfrac{V_{DS}^2}{2}$.'
+  en: 'In milliamperes: $5{,}5 - V_{DS} = 4\,V_{DS} - \dfrac{V_{DS}^2}{2}$.'
+- es: De las dos soluciones vale la menor que $V_{GS} - V_T = 4\ \text{V}$.
+  en: Of the two solutions, the one below $V_{GS} - V_T = 4\ \text{V}$ is right.
+explicacion:
+  es: 'Queda $V_{DS}^2 - 10\,V_{DS} + 11 = 0$, con soluciones $5 \pm \sqrt{14}$: $1{,}26\ \text{V}$ y
+    $8{,}74\ \text{V}$. La segunda pasa de la pila ([[corriente-de-un-mosfet|zona óhmica]]).'
+  en: 'This leaves $V_{DS}^2 - 10\,V_{DS} + 11 = 0$, with solutions $5 \pm \sqrt{14}$: $1{,}26\ \text{V}$
+    and $8{,}74\ \text{V}$. The second exceeds the battery ([[corriente-de-un-mosfet|ohmic region]]).'

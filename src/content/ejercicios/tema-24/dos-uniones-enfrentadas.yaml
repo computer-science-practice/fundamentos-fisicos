@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- mosfet
+- diodo
+enunciado:
+  es: Sin tensión en la puerta, ¿por qué no conduce un MOSFET aunque se pongan $5\ \text{V}$ entre el
+    drenador y la fuente?
+  en: With no gate voltage, why does a MOSFET not conduct even if $5\ \text{V}$ is applied between drain
+    and source?
+opciones:
+- texto:
+    es: La puerta absorbe toda la corriente
+    en: The gate absorbs all the current
+  porque:
+    es: Está aislada.
+    en: It is insulated.
+- texto:
+    es: El óxido corta el paso entre fuente y drenador
+    en: The oxide blocks the way between source and drain
+  porque:
+    es: El óxido está encima, no en medio.
+    en: The oxide is on top, not in between.
+- texto:
+    es: Una de las dos uniones p-n queda en inversa
+    en: One of the two p-n junctions is reverse biased
+  correcta: true
+  porque:
+    es: Hay dos, enfrentadas.
+    en: There are two, facing opposite ways.
+- texto:
+    es: La base de tipo p no tiene ningún portador
+    en: The p-type body has no carriers
+  porque:
+    es: Tiene huecos.
+    en: It has holes.
+pistas:
+- es: El camino es n - p - n.
+  en: The path is n - p - n.
+- es: ¿Cómo está cada unión?
+  en: How is each junction biased?
+explicacion:
+  es: Son como dos diodos espalda contra espalda ([[mosfet|MOSFET]]).
+  en: They are like two diodes back to back ([[mosfet|MOSFET]]).

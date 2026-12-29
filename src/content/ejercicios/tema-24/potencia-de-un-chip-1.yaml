@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- potencia-de-conmutacion
+enunciado:
+  es: En cada ciclo, un chip carga y descarga $1\ \text{nF}$ en total, a $1\ \text{V}$ y $2\ \text{GHz}$.
+    ¿Qué potencia gasta?
+  en: In each cycle, a chip charges and discharges $1\ \text{nF}$ in all, at $1\ \text{V}$ and $2\ \text{GHz}$.
+    What power does it use?
+respuesta: 2 W
+etiqueta:
+  es: $P =$
+  en: $P =$
+tolerancia: 0.02
+pistas:
+- es: $P = C\,V^2\,f$.
+  en: $P = C\,V^2\,f$.
+explicacion:
+  es: $1\ \text{nF} \cdot (1\ \text{V})^2 \cdot 2\ \text{GHz} = 2\ \text{W}$ ([[potencia-de-conmutacion|conmutación]]).
+  en: $1\ \text{nF} \cdot (1\ \text{V})^2 \cdot 2\ \text{GHz} = 2\ \text{W}$ ([[potencia-de-conmutacion|switching]]).

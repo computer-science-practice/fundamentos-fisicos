@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- transistor-como-interruptor
+- potencia-electrica
+enunciado:
+  es: Un MOSFET con $R_{on} = 5\ \text{m}\Omega $ hace de interruptor en un motor que gasta $20\ \text{A}$.
+    ¿Cuánta potencia pierde el transistor?
+  en: A MOSFET with $R_{on} = 5\ \text{m}\Omega $ acts as a switch for a motor that takes $20\ \text{A}$.
+    How much power does the transistor lose?
+respuesta: 2 W
+pistas:
+- es: Cerrado es una resistencia.
+  en: Closed, it is a resistor.
+- es: $P = I^2\,R$.
+  en: $P = I^2\,R$.
+explicacion:
+  es: $(20\ \text{A})^2 \cdot 5\ \text{m}\Omega  = 2\ \text{W}$ ([[transistor-como-interruptor|interruptor]]).
+  en: $(20\ \text{A})^2 \cdot 5\ \text{m}\Omega  = 2\ \text{W}$ ([[transistor-como-interruptor|switch]]).

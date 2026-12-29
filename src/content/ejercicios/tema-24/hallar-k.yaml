@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- corriente-de-un-mosfet
+enunciado:
+  es: Un MOSFET con $V_T = 1\ \text{V}$ da $9\ \text{mA}$ en saturación con $V_{GS} = 4\ \text{V}$. ¿Cuánto
+    vale $k$, en $mA/V²$? Escribe solo el número.
+  en: A MOSFET with $V_T = 1\ \text{V}$ gives $9\ \text{mA}$ in saturation with $V_{GS} = 4\ \text{V}$.
+    What is $k$, in $mA/V²$? Write only the number.
+respuesta: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Despeja $k$ de $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$.
+  en: Solve $I = \dfrac{k}{2}\,(V_{GS} - V_T)^2$ for $k$.
+- es: $V_{GS} - V_T = 3\ \text{V}$.
+  en: $V_{GS} - V_T = 3\ \text{V}$.
+explicacion:
+  es: $k = \dfrac{2 \cdot 9\ \text{mA}}{(3\ \text{V})^2} = 2\ \text{mA}/\text{V}^2$ ([[corriente-de-un-mosfet|corriente]]).
+  en: $k = \dfrac{2 \cdot 9\ \text{mA}}{(3\ \text{V})^2} = 2\ \text{mA}/\text{V}^2$ ([[corriente-de-un-mosfet|current]]).
