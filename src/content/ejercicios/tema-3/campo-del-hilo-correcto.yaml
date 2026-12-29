@@ -4,8 +4,8 @@ conceptos:
 - superficie-gaussiana
 - campo-de-un-hilo
 enunciado:
-  es: Alguien halla el campo de un hilo con $E \cdot \pi r^2\ \text{L} = λ L/ε_0$. ¿Qué ha hecho mal?
-  en: Someone finds the field of a wire using $E \cdot \pi r^2\ \text{L} = λ L/ε_0$. What is wrong?
+  es: Alguien halla el campo de un hilo con $E \cdot \pi r^2\,L = λ L/ε_0$. ¿Qué ha hecho mal?
+  en: Someone finds the field of a wire using $E \cdot \pi r^2\,L = λ L/ε_0$. What is wrong?
 opciones:
 - texto:
     es: 'Ha elegido mal la forma: tenía que ser una esfera'
@@ -33,12 +33,12 @@ opciones:
     es: Por las tapas no pasa flujo.
     en: No flux goes through the ends.
 pistas:
-- es: Mira las unidades de $E \cdot \pi r^2\ \text{L}$.
-  en: Look at the units of $E \cdot \pi r^2\ \text{L}$.
+- es: Mira las unidades de $E \cdot \pi r^2\,L$.
+  en: Look at the units of $E \cdot \pi r^2\,L$.
 - es: ¿Un flujo es un campo por un área o por un volumen?
   en: Is a flux a field times an area or times a volume?
 explicacion:
-  es: $\pi r^2\ \text{L}$ son metros cúbicos. El área de la pared es $2 \pi r L$, y así sale $E = λ/(2
-    \pi ε_0 r)$ ([[campo-de-un-hilo|campo de un hilo]]).
-  en: $\pi r^2\ \text{L}$ is in cubic metres. The area of the wall is $2 \pi r L$, which gives $E = λ/(2
-    \pi ε_0 r)$ ([[campo-de-un-hilo|field of a wire]]).
+  es: $\pi r^2\,L$ son metros cúbicos. El área de la pared es $2 \pi r L$, y así sale $E = λ/(2 \pi ε_0
+    r)$ ([[campo-de-un-hilo|campo de un hilo]]).
+  en: $\pi r^2\,L$ is in cubic metres. The area of the wall is $2 \pi r L$, which gives $E = λ/(2 \pi
+    ε_0 r)$ ([[campo-de-un-hilo|field of a wire]]).

@@ -16,9 +16,9 @@ pistas:
 - es: Es como si las placas estuvieran a $d - d/3$.
   en: It is as if the plates were $d - d/3$ apart.
 explicacion:
-  es: La tensión solo se reparte en los huecos, que suman $\frac{2}{3} d$. La capacidad es $\dfrac{ε_0\
-    \text{S}}{2 d/3}$, es decir, $\frac{3}{2}$ de la de antes, da igual a qué altura esté la lámina ([[conductor-en-equilibrio|conductor
+  es: La tensión solo se reparte en los huecos, que suman $\frac{2}{3} d$. La capacidad es $\dfrac{ε_0\,S}{2
+    d/3}$, es decir, $\frac{3}{2}$ de la de antes, da igual a qué altura esté la lámina ([[conductor-en-equilibrio|conductor
     en equilibrio]]).
-  en: The voltage only falls across the gaps, which add up to $\frac{2}{3} d$. The capacitance is $\dfrac{ε_0\
-    \text{S}}{2 d/3}$, that is, $\frac{3}{2}$ of the previous one, whatever the height of the sheet ([[conductor-en-equilibrio|conductor
+  en: The voltage only falls across the gaps, which add up to $\frac{2}{3} d$. The capacitance is $\dfrac{ε_0\,S}{2
+    d/3}$, that is, $\frac{3}{2}$ of the previous one, whatever the height of the sheet ([[conductor-en-equilibrio|conductor
     in equilibrium]]).

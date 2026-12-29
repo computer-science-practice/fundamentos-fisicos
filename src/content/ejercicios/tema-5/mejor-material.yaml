@@ -40,7 +40,7 @@ pistas:
 - es: Sale $U = \frac{1}{2}\,ε_r\,ε_0\,E^2 \cdot S\,d$, y $S\,d$ es el volumen.
   en: The result is $U = \frac{1}{2}\,ε_r\,ε_0\,E^2 \cdot S\,d$, and $S\,d$ is the volume.
 explicacion:
-  es: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\ \text{S}}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$.
-    En el B, $ε_r$ es la mitad y $E^2$, cuatro veces mayor: $4/2 = 2$ ([[energia-de-un-condensador|energía]]).'
-  en: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\ \text{S}}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$.
-    In B, $ε_r$ is half and $E^2$, four times as large: $4/2 = 2$ ([[energia-de-un-condensador|energy]]).'
+  es: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\,S}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$. En el B,
+    $ε_r$ es la mitad y $E^2$, cuatro veces mayor: $4/2 = 2$ ([[energia-de-un-condensador|energía]]).'
+  en: '$U = \frac{1}{2}\,\dfrac{ε_r ε_0\,S}{d}\,(E d)^2 = \frac{1}{2}\,ε_r ε_0 E^2 \cdot S d$. In B, $ε_r$
+    is half and $E^2$, four times as large: $4/2 = 2$ ([[energia-de-un-condensador|energy]]).'
