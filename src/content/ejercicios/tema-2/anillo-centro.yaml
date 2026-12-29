@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-una-carga-repartida
+enunciado:
+  es: Un anillo tiene una carga $Q$ repartida por igual. ¿Cuánto vale el campo en su centro?
+  en: A ring has a charge $Q$ spread evenly. What is the field at its centre?
+opciones:
+- texto:
+    es: Vale $K Q / R^2$
+    en: It is $K Q / R^2$
+  porque:
+    es: Ese saldría si todos los campos fueran hacia el mismo lado.
+    en: That would be the result if all fields pointed the same way.
+- texto:
+    es: Vale $2 \pi\ \text{K} Q / R^2$
+    en: It is $2 \pi\ \text{K} Q / R^2$
+  porque:
+    es: No hay ninguna dirección preferida hacia la que apuntar.
+    en: There is no preferred direction to point to.
+- texto:
+    es: Es infinito
+    en: It is infinite
+  porque:
+    es: El centro está a una distancia $R$ de toda la carga.
+    en: The centre is at a distance $R$ from all the charge.
+- texto:
+    es: Vale cero
+    en: It is zero
+  correcta: true
+  porque:
+    es: El campo de cada trocito se anula con el del trocito de enfrente.
+    en: The field of each piece cancels with that of the piece opposite.
+pistas:
+- es: Empareja cada trocito con el de enfrente.
+  en: Pair each piece with the one opposite.
+- es: Están a la misma distancia y empujan en sentidos opuestos.
+  en: They are at the same distance and push opposite ways.
+explicacion:
+  es: Los trocitos se anulan de dos en dos por simetría ([[campo-de-una-carga-repartida|carga repartida]]).
+    Lo mismo pasa con el anillo que con las cargas del hexágono.
+  en: The pieces cancel two by two by symmetry ([[campo-de-una-carga-repartida|spread-out charge]]). The
+    ring behaves like charges at the vertices of a hexagon.

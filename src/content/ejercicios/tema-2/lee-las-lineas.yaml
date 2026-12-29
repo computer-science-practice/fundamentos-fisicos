@@ -1,0 +1,70 @@
+tipo: test
+dificultad: media
+conceptos:
+- lineas-de-campo
+- carga-electrica
+enunciado:
+  es: ¿Qué signos tienen las cargas del dibujo?
+  en: What are the signs of the charges in the drawing?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Dos cargas sin signo. Las líneas de campo salen de la de la derecha y llegan a la de
+      la izquierda|Two charges with no sign. The field lines leave the one on the right and arrive at
+      the one on the left
+    x:
+    - -3
+    - 3
+    y:
+    - -2
+    - 2
+    cargas:
+    - en:
+      - -1.2
+      - 0
+      q: -1
+      sinSigno: true
+      nombre: q_1
+      lado: 'no'
+    - en:
+      - 1.2
+      - 0
+      q: 1
+      sinSigno: true
+      nombre: q_2
+      lado: ne
+    lineas: 12
+opciones:
+- texto:
+    es: $q_1$ es negativa y $q_2$, positiva
+    en: $q_1$ is negative and $q_2$, positive
+  correcta: true
+  porque:
+    es: Las líneas salen de $q_2$ y llegan a $q_1$.
+    en: The lines leave $q_2$ and arrive at $q_1$.
+- texto:
+    es: Las dos son negativas
+    en: Both are negative
+  porque:
+    es: Las líneas llegarían a las dos.
+    en: Lines would arrive at both.
+- texto:
+    es: Las dos son positivas
+    en: Both are positive
+  porque:
+    es: Las líneas saldrían de las dos y no se unirían.
+    en: Lines would leave both and not join.
+- texto:
+    es: $q_1$ es positiva y $q_2$, negativa
+    en: $q_1$ is positive and $q_2$, negative
+  porque:
+    es: Las flechas irían al revés.
+    en: The arrows would go the other way.
+pistas:
+- es: Fíjate en las puntas de flecha.
+  en: Look at the arrowheads.
+- es: Las líneas salen de las positivas.
+  en: Lines leave positive charges.
+explicacion:
+  es: Las [[lineas-de-campo|líneas de campo]] salen de las positivas y llegan a las negativas.
+  en: '[[lineas-de-campo|Field lines]] leave positive charges and arrive at negative ones.'

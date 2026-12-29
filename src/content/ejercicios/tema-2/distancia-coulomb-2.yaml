@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Dos cargas de $4\ \mu \text{C}$ y $-4\ \mu \text{C}$ se atraen con $0{,}4\ \text{N}$. ¿A qué distancia
+    están? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two charges of $4\ \mu \text{C}$ and $-4\ \mu \text{C}$ attract with $0{,}4\ \text{N}$. How far
+    apart are they? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 60 cm
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Despeja $r^2$ en la ley de Coulomb.
+  en: Solve Coulomb's law for $r^2$.
+- es: Al final hay que hacer una raíz.
+  en: At the end you need a square root.
+explicacion:
+  es: $r^2 = \dfrac{K |q_1| |q_2|}{F} = \dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot
+    4 \cdot 10^{-6}\ \text{C} \cdot 4 \cdot 10^{-6}\ \text{C}}{0{,}4\ \text{N}} = 0{,}36\ \text{m}^2$,
+    y $r \approx 0{,}6\ \text{m}$ ([[ley-de-coulomb|ley de Coulomb]]).
+  en: $r^2 = \dfrac{K |q_1| |q_2|}{F} = \dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot
+    4 \cdot 10^{-6}\ \text{C} \cdot 4 \cdot 10^{-6}\ \text{C}}{0{,}4\ \text{N}} = 0{,}36\ \text{m}^2$,
+    and $r \approx 0{,}6\ \text{m}$ ([[ley-de-coulomb|Coulomb's law]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lineas-de-campo
+enunciado:
+  es: ¿Verdadero o falso? Dos líneas de campo eléctrico se pueden cruzar si el campo es muy intenso.
+  en: True or false? Two electric field lines can cross if the field is very strong.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué dirección tendría el campo en el punto del cruce?
+  en: What would be the direction of the field at the crossing point?
+explicacion:
+  es: En el cruce el campo tendría dos direcciones a la vez, y solo puede tener una ([[lineas-de-campo|líneas
+    de campo]]).
+  en: At the crossing the field would have two directions at once, and it can only have one ([[lineas-de-campo|field
+    lines]]).

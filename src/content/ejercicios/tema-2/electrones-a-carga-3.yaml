@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- carga-elemental
+enunciado:
+  es: A una bolita neutra se le añaden $4 \cdot 10^{12}$ electrones. ¿Qué carga tiene ahora? ($e = 1{,}6
+    \cdot 10^{-19}\ \text{C}$)
+  en: $4 \cdot 10^{12}$ electrons are added to a neutral ball. What is its charge now? ($e = 1{,}6 \cdot
+    10^{-19}\ \text{C}$)
+respuesta: -640 nC
+etiqueta:
+  es: $q =$
+  en: $q =$
+pistas:
+- es: ¿Qué signo tiene la carga de un electrón?
+  en: What is the sign of an electron's charge?
+explicacion:
+  es: 'Cada electrón aporta $-e$: $q = -4 \cdot 10^{12} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = -640\ \text{nC}$
+    ([[carga-elemental|carga elemental]]). Es negativa porque los electrones lo son.'
+  en: 'Each electron adds $-e$: $q = -4 \cdot 10^{12} \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = -640\ \text{nC}$
+    ([[carga-elemental|elementary charge]]). It is negative because electrons are.'

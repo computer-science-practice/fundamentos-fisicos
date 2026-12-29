@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- principio-de-superposicion
+- suma-de-vectores
+enunciado:
+  es: Dos cargas crean en un punto campos perpendiculares, de $80\ \text{N}/\text{C}$ y $150\ \text{N}/\text{C}$.
+    ¿Cuánto vale el campo total?
+  en: Two charges create perpendicular fields at a point, of $80\ \text{N}/\text{C}$ and $150\ \text{N}/\text{C}$.
+    What is the total field?
+respuesta: 170 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: No van en la misma dirección.
+  en: They do not point the same way.
+- es: Son los catetos de un triángulo rectángulo.
+  en: They are the legs of a right triangle.
+explicacion:
+  es: 'Se suman como vectores: $E = \sqrt{(80\ \text{N}/\text{C})^2 + (150\ \text{N}/\text{C})^2} = 170\
+    \text{N}/\text{C}$ ([[suma-de-vectores|suma de vectores]]).'
+  en: 'They are added as vectors: $E = \sqrt{(80\ \text{N}/\text{C})^2 + (150\ \text{N}/\text{C})^2} =
+    170\ \text{N}/\text{C}$ ([[suma-de-vectores|vector addition]]).'

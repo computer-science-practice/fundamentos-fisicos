@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conductor-y-aislante
+enunciado:
+  es: ¿De qué hay que hacer la funda de un cable para no recibir un calambre al tocarlo?
+  en: What must the cover of a cable be made of so that you do not get a shock when touching it?
+opciones:
+- texto:
+    es: De un material sin electrones
+    en: Of a material without electrons
+  porque:
+    es: 'No existe: todos los átomos tienen electrones.'
+    en: 'There is none: all atoms have electrons.'
+- texto:
+    es: De un aislante, como el plástico
+    en: Of an insulator, such as plastic
+  correcta: true
+  porque:
+    es: La carga no puede moverse por él.
+    en: Charge cannot move through it.
+- texto:
+    es: De cualquier material que sea neutro
+    en: Of any material that is neutral
+  porque:
+    es: El cobre también es neutro, y conduce.
+    en: Copper is neutral too, and it conducts.
+- texto:
+    es: De un conductor, como el aluminio
+    en: Of a conductor, such as aluminium
+  porque:
+    es: La carga llegaría a tu mano.
+    en: Charge would reach your hand.
+pistas:
+- es: ¿En qué materiales están los electrones atados a sus átomos?
+  en: In which materials are electrons tied to their atoms?
+explicacion:
+  es: En un [[conductor-y-aislante|aislante]] no hay electrones que puedan recorrer el material.
+  en: In an [[conductor-y-aislante|insulator]] there are no electrons that can travel through the material.

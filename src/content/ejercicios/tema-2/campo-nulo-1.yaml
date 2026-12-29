@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+- campo-de-una-carga-puntual
+enunciado:
+  es: Dos cargas positivas, $q_1 = 1\ \text{nC}$ y $q_2 = 4\ \text{nC}$, están separadas $30\ \text{cm}$.
+    ¿A qué distancia de $q_1$ se anula el campo, en la recta que las une?
+  en: Two positive charges, $q_1 = 1\ \text{nC}$ and $q_2 = 4\ \text{nC}$, are $30\ \text{cm}$ apart.
+    How far from $q_1$ is the field zero, on the line joining them?
+respuesta: 10 cm
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Está entre las dos, más cerca de la pequeña.
+  en: It is between them, closer to the smaller one.
+- es: 'Iguala los dos campos: $\dfrac{q_1}{x^2} = \dfrac{q_2}{(D - x)^2}$. Haz la raíz de los dos lados.'
+  en: 'Set both fields equal: $\dfrac{q_1}{x^2} = \dfrac{q_2}{(D - x)^2}$. Take the root of both sides.'
+explicacion:
+  es: Con $D = 30\ \text{cm}$, $\dfrac{q_1}{x^2} = \dfrac{q_2}{(D - x)^2}$. Con raíces, $\dfrac{D - x}{x}
+    = \sqrt{\dfrac{4}{1}} = 2$, de donde $x = 10\ \text{cm}$ ([[principio-de-superposicion|superposición]]).
+  en: With $D = 30\ \text{cm}$, $\dfrac{q_1}{x^2} = \dfrac{q_2}{(D - x)^2}$. Taking roots, $\dfrac{D -
+    x}{x} = \sqrt{\dfrac{4}{1}} = 2$, so $x = 10\ \text{cm}$ ([[principio-de-superposicion|superposition]]).

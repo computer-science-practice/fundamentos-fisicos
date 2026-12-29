@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- carga-elemental
+enunciado:
+  es: ¿Cuál de estas cargas no puede tener un cuerpo? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+  en: Which of these charges can a body not have? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+opciones:
+- texto:
+    es: La de $4{,}0 \cdot 10^{-19}\ \text{C}$
+    en: The one of $4{,}0 \cdot 10^{-19}\ \text{C}$
+  correcta: true
+  porque:
+    es: Serían dos electrones y medio.
+    en: It would be two and a half electrons.
+- texto:
+    es: La de $-3{,}2 \cdot 10^{-19}\ \text{C}$
+    en: The one of $-3{,}2 \cdot 10^{-19}\ \text{C}$
+  porque:
+    es: Son 2 electrones de más.
+    en: That is 2 extra electrons.
+- texto:
+    es: La de $4{,}8 \cdot 10^{-19}\ \text{C}$
+    en: The one of $4{,}8 \cdot 10^{-19}\ \text{C}$
+  porque:
+    es: Son 3 cargas elementales.
+    en: That is 3 elementary charges.
+- texto:
+    es: La de $8{,}0 \cdot 10^{-19}\ \text{C}$
+    en: The one of $8{,}0 \cdot 10^{-19}\ \text{C}$
+  porque:
+    es: Son 5 cargas elementales.
+    en: That is 5 elementary charges.
+pistas:
+- es: 'La carga va a saltos: no vale cualquier valor.'
+  en: 'Charge comes in steps: not every value is possible.'
+- es: Divide cada una entre $e$.
+  en: Divide each one by $e$.
+explicacion:
+  es: $\dfrac{4{,}0 \cdot 10^{-19}}{1{,}6 \cdot 10^{-19}} = 2{,}5$, que no es entero ([[carga-elemental|carga
+    elemental]]).
+  en: $\dfrac{4{,}0 \cdot 10^{-19}}{1{,}6 \cdot 10^{-19}} = 2{,}5$, which is not a whole number ([[carga-elemental|elementary
+    charge]]).

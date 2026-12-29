@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-de-una-carga-puntual
+enunciado:
+  es: ¿Qué campo eléctrico crea una carga de $4\ \text{nC}$ a $20\ \text{cm}$ de ella? ($K = 9 \cdot 10^9\
+    \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: What electric field does a charge of $4\ \text{nC}$ create $20\ \text{cm}$ away from it? ($K = 9
+    \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 900 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: El campo solo depende de la carga que lo crea y de la distancia.
+  en: The field only depends on the charge creating it and on the distance.
+explicacion:
+  es: $E = K\,\dfrac{Q}{r^2} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{4 \cdot
+    10^{-9}\ \text{C}}{(0{,}2\ \text{m})^2} = 900\ \text{N}/\text{C}$ ([[campo-de-una-carga-puntual|campo
+    de una carga]]).
+  en: $E = K\,\dfrac{Q}{r^2} = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{4 \cdot
+    10^{-9}\ \text{C}}{(0{,}2\ \text{m})^2} = 900\ \text{N}/\text{C}$ ([[campo-de-una-carga-puntual|field
+    of a charge]]).

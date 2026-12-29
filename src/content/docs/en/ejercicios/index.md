@@ -13,3 +13,7 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Tools
 
 1. [Quantities, units and vectors](tema-1/) · [exam](tema-1/examen/)
+
+## Electricity
+
+2. [Charge, force and electric field](tema-2/) · [exam](tema-2/examen/)

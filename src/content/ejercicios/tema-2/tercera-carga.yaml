@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-coulomb
+- principio-de-superposicion
+enunciado:
+  es: Entre dos cargas fijas iguales, $+Q$ y $+Q$, se pone en medio una carga $q$ y las tres quedan sin
+    fuerza total. ¿Cuánto vale $q$?
+  en: Between two fixed equal charges, $+Q$ and $+Q$, a charge $q$ is placed halfway and all three end
+    up with no total force. What is $q$?
+opciones:
+- texto:
+    es: Vale $-Q/2$
+    en: It is $-Q/2$
+  porque:
+    es: La distancia va al cuadrado.
+    en: The distance is squared.
+- texto:
+    es: Vale $-Q/4$
+    en: It is $-Q/4$
+  correcta: true
+  porque:
+    es: Está a la mitad de distancia, así que tira cuatro veces más por cada culombio.
+    en: It is half as far away, so it pulls four times harder per coulomb.
+- texto:
+    es: Vale $-Q$
+    en: It is $-Q$
+  porque:
+    es: Tiraría cuatro veces más de lo que hace falta.
+    en: It would pull four times harder than needed.
+- texto:
+    es: Vale $+Q/4$
+    en: It is $+Q/4$
+  porque:
+    es: Con signo positivo empujaría hacia fuera, igual que la otra.
+    en: With a positive sign it would push outwards, like the other one.
+pistas:
+- es: 'Mira las fuerzas sobre una de las $+Q$: la otra la empuja hacia fuera.'
+  en: 'Look at the forces on one of the $+Q$: the other one pushes it outwards.'
+- es: 'Con una separación $D$: $\dfrac{K Q^2}{D^2} = \dfrac{K Q |q|}{(D/2)^2}$.'
+  en: 'With a separation $D$: $\dfrac{K Q^2}{D^2} = \dfrac{K Q |q|}{(D/2)^2}$.'
+explicacion:
+  es: '$\dfrac{Q}{D^2} = \dfrac{4 |q|}{D^2}$, así que $|q| = Q/4$, y tiene que atraer: es negativa. Sobre
+    $q$ las fuerzas ya se anulan por simetría ([[ley-de-coulomb|ley de Coulomb]]).'
+  en: '$\dfrac{Q}{D^2} = \dfrac{4 |q|}{D^2}$, so $|q| = Q/4$, and it must attract: it is negative. On
+    $q$ the forces already cancel by symmetry ([[ley-de-coulomb|Coulomb''s law]]).'

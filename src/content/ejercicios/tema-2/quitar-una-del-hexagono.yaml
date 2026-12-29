@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+enunciado:
+  es: Seis cargas iguales están en los vértices de un hexágono regular y cada una crea en el centro un
+    campo de $50\ \text{N}/\text{C}$. Se quita una. ¿Cuánto vale el campo en el centro?
+  en: Six equal charges are at the vertices of a regular hexagon and each creates a field of $50\ \text{N}/\text{C}$
+    at the centre. One is removed. What is the field at the centre?
+respuesta: 50 N/C
+pistas:
+- es: ¿Cuánto valía con las seis?
+  en: What was it with all six?
+- es: Quitar una carga es restar su campo.
+  en: Removing a charge means subtracting its field.
+explicacion:
+  es: 'Con las seis se anulan por parejas opuestas. Al quitar una, queda lo que ya no se compensa: $0
+    - 50$, es decir, $50\ \text{N}/\text{C}$ hacia el hueco si las cargas son positivas ([[principio-de-superposicion|superposición]]).'
+  en: 'With all six they cancel in opposite pairs. Removing one leaves what is no longer cancelled: $0
+    - 50$, that is, $50\ \text{N}/\text{C}$ towards the gap if the charges are positive ([[principio-de-superposicion|superposition]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- dipolo-electrico
+enunciado:
+  es: Un peine cargado atrae trocitos de papel neutros. ¿Por qué?
+  en: A charged comb attracts neutral bits of paper. Why?
+opciones:
+- texto:
+    es: Porque polariza el papel
+    en: Because it polarises the paper
+  correcta: true
+  porque:
+    es: Las cargas contrarias quedan un poco más cerca, y gana la atracción.
+    en: The opposite charges end up slightly closer, and attraction wins.
+- texto:
+    es: Porque la carga atrae cualquier masa
+    en: Because charge attracts any mass
+  porque:
+    es: Eso lo hace la gravedad, y es muchísimo más débil.
+    en: Gravity does that, and it is far weaker.
+- texto:
+    es: Porque el papel es un conductor
+    en: Because paper is a conductor
+  porque:
+    es: Es un aislante, y aun así pasa.
+    en: It is an insulator, and it still happens.
+- texto:
+    es: Porque el papel tiene carga contraria
+    en: Because the paper has the opposite charge
+  porque:
+    es: El enunciado dice que es neutro.
+    en: The statement says it is neutral.
+pistas:
+- es: ¿Qué les pasa a las cargas del papel al acercar el peine?
+  en: What happens to the charges in the paper when the comb comes near?
+explicacion:
+  es: Dentro de cada molécula las cargas se separan un poco y se forman [[dipolo-electrico|dipolos]],
+    con el lado contrario al peine más cerca de él.
+  en: Inside each molecule the charges separate slightly and [[dipolo-electrico|dipoles]] form, with the
+    side opposite to the comb closer to it.

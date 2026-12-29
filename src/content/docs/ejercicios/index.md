@@ -13,3 +13,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Herramientas
 
 1. [Magnitudes, unidades y vectores](tema-1/) · [examen](tema-1/examen/)
+
+## Electricidad
+
+2. [Carga, fuerza y campo eléctrico](tema-2/) · [examen](tema-2/examen/)

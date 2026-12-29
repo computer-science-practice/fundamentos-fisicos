@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-coulomb
+- conservacion-de-la-carga
+enunciado:
+  es: Dos bolas metálicas iguales con cargas $+6\ \mu \text{C}$ y $-2\ \mu \text{C}$ se atraen con $12\
+    \text{N}$. Se tocan y se vuelven a poner donde estaban. ¿Qué fuerza hay ahora?
+  en: Two identical metal balls with charges $+6\ \mu \text{C}$ and $-2\ \mu \text{C}$ attract with $12\
+    \text{N}$. They touch and are put back where they were. What is the force now?
+opciones:
+- texto:
+    es: Se repelen con $4\ \text{N}$
+    en: They repel with $4\ \text{N}$
+  correcta: true
+  porque:
+    es: 'Quedan con $+2\ \mu \text{C}$ cada una: el producto pasa de 12 a 4.'
+    en: 'Each ends up with $+2\ \mu \text{C}$: the product goes from 12 to 4.'
+- texto:
+    es: No hay fuerza
+    en: There is no force
+  porque:
+    es: Solo quedarían neutras si las cargas fueran opuestas.
+    en: They would only become neutral if the charges were opposite.
+- texto:
+    es: Se atraen con $4\ \text{N}$
+    en: They attract with $4\ \text{N}$
+  porque:
+    es: Ahora tienen el mismo signo.
+    en: Now they have the same sign.
+- texto:
+    es: Se repelen con $12\ \text{N}$
+    en: They repel with $12\ \text{N}$
+  porque:
+    es: El producto de las cargas ha cambiado.
+    en: The product of the charges has changed.
+pistas:
+- es: ¿Qué carga queda en cada una?
+  en: What charge is left on each?
+- es: 'La distancia es la misma: compara los productos $|q_1 q_2|$.'
+  en: 'The distance is the same: compare the products $|q_1 q_2|$.'
+explicacion:
+  es: 'Se reparten $6\ \mu \text{C} - 2\ \mu \text{C} = 4\ \mu \text{C}$: $2\ \mu \text{C}$ cada una.
+    El producto pasa de 12 a 4, así que la fuerza pasa de $12\ \text{N}$ a $4\ \text{N}$, y al tener el
+    mismo signo se repelen ([[ley-de-coulomb|ley de Coulomb]]).'
+  en: 'They share $6\ \mu \text{C} - 2\ \mu \text{C} = 4\ \mu \text{C}$: $2\ \mu \text{C}$ each. The product
+    goes from 12 to 4, so the force goes from $12\ \text{N}$ to $4\ \text{N}$, and having the same sign
+    they repel ([[ley-de-coulomb|Coulomb''s law]]).'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-electrico
+enunciado:
+  es: ¿Qué quiere decir que en un punto el campo eléctrico es de $50\ \text{N}/\text{C}$?
+  en: What does it mean that the electric field at a point is $50\ \text{N}/\text{C}$?
+opciones:
+- texto:
+    es: Que cualquier carga puesta allí nota $50\ \text{N}$
+    en: That any charge placed there feels $50\ \text{N}$
+  porque:
+    es: La fuerza depende de la carga que se ponga.
+    en: The force depends on the charge you place.
+- texto:
+    es: Que cada culombio puesto allí notaría $50\ \text{N}$
+    en: That each coulomb placed there would feel $50\ \text{N}$
+  correcta: true
+  porque:
+    es: Es la fuerza por unidad de carga.
+    en: It is the force per unit of charge.
+- texto:
+    es: Que en ese punto hay una carga de $50\ \text{C}$
+    en: That there is a charge of $50\ \text{C}$ at that point
+  porque:
+    es: El campo existe aunque en el punto no haya nada.
+    en: The field exists even if nothing is at the point.
+- texto:
+    es: Que la carga que lo crea está a $50\ \text{m}$
+    en: That the charge creating it is $50\ \text{m}$ away
+  porque:
+    es: La unidad no habla de distancias.
+    en: The unit says nothing about distances.
+pistas:
+- es: 'Lee la unidad: newtons por cada culombio.'
+  en: 'Read the unit: newtons per coulomb.'
+explicacion:
+  es: Como $E = F/q$, son $50\ \text{N}$ por cada culombio ([[campo-electrico|campo eléctrico]]).
+  en: As $E = F/q$, it is $50\ \text{N}$ per coulomb ([[campo-electrico|electric field]]).

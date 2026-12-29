@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: Un electrón y un protón parten parados desde el mismo sitio, en el mismo campo. ¿Cómo son sus velocidades
+    después de recorrer **la misma distancia**?
+  en: An electron and a proton start at rest from the same place, in the same field. What are their speeds
+    after covering **the same distance**?
+opciones:
+- texto:
+    es: Mayor la del electrón, unas 1830 veces
+    en: The electron's is larger, about 1830 times
+  porque:
+    es: Esa es la razón de las aceleraciones; falta la raíz.
+    en: That is the ratio of accelerations; the root is missing.
+- texto:
+    es: Mayor la del electrón, unas 43 veces
+    en: The electron's is larger, about 43 times
+  correcta: true
+  porque:
+    es: $v = \sqrt{2 a d}$, y la aceleración es unas 1830 veces mayor.
+    en: $v = \sqrt{2 a d}$, and the acceleration is about 1830 times larger.
+- texto:
+    es: Mayor la del protón, porque pesa más
+    en: The proton's is larger, because it is heavier
+  porque:
+    es: Con la misma fuerza, más masa quiere decir menos aceleración.
+    en: With the same force, more mass means less acceleration.
+- texto:
+    es: Iguales, porque la fuerza es la misma
+    en: The same, because the force is the same
+  porque:
+    es: Las masas son muy distintas.
+    en: The masses are very different.
+pistas:
+- es: 'Compara primero las aceleraciones: la masa del protón es unas 1830 veces la del electrón.'
+  en: 'First compare the accelerations: the proton''s mass is about 1830 times the electron''s.'
+- es: En $v = \sqrt{2\,a\,d}$ hay una raíz.
+  en: There is a root in $v = \sqrt{2\,a\,d}$.
+explicacion:
+  es: '$a$ es unas 1830 veces mayor para el electrón, y $v$ va con la raíz: $\sqrt{1830} \approx 42{,}8$
+    ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).'
+  en: '$a$ is about 1830 times larger for the electron, and $v$ goes with the root: $\sqrt{1830} \approx
+    42{,}8$ ([[carga-en-un-campo-uniforme|charge in a uniform field]]).'

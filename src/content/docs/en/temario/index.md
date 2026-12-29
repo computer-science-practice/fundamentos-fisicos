@@ -14,7 +14,7 @@ A full explanation of each topic in the subject.
 
 ## Electricity
 
-2. Charge, force and electric field
+2. [Charge, force and electric field](tema-2/)
 3. Flux and Gauss's law
 4. Electric energy and potential
 5. Conductors, dielectrics and capacitors

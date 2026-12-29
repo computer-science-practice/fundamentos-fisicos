@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-una-carga-repartida
+enunciado:
+  es: Una varilla de $40\ \text{cm}$ tiene $10\ \text{nC}$ repartidos por igual. ¿Qué campo crea en un
+    punto de su misma recta, a $20\ \text{cm}$ de su extremo? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: A rod of $40\ \text{cm}$ has $10\ \text{nC}$ spread evenly. What field does it create at a point
+    on its own line, $20\ \text{cm}$ from its end? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 750 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+tolerancia: 0.015
+pistas:
+- es: 'No es una carga puntual: los trocitos están a distintas distancias.'
+  en: 'It is not a point charge: the pieces are at different distances.'
+- es: Suma $K λ\,dx / x^2$ desde el extremo cercano hasta el lejano.
+  en: Add $K λ\,dx / x^2$ from the near end to the far one.
+explicacion:
+  es: $λ = \dfrac{Q}{L}$, y $E = \displaystyle\int_{0{,}2}^{0{,}6} \dfrac{K λ}{x^2}\,dx = \dfrac{K Q}{d
+    (d + L)}$. Son $\dfrac{9 \cdot 10^9 \cdot 10^{-8}}{0{,}2 \cdot 0{,}6} = 750$ `N/C` ([[campo-de-una-carga-repartida|carga
+    repartida]]).
+  en: $λ = \dfrac{Q}{L}$, and $E = \displaystyle\int_{0{,}2}^{0{,}6} \dfrac{K λ}{x^2}\,dx = \dfrac{K Q}{d
+    (d + L)}$. That is $\dfrac{9 \cdot 10^9 \cdot 10^{-8}}{0{,}2 \cdot 0{,}6} = 750$ `N/C` ([[campo-de-una-carga-repartida|spread-out
+    charge]]).

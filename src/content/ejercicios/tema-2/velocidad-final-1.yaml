@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: Un electrón parte parado en un campo uniforme de $3000\ \text{N}/\text{C}$. ¿Qué velocidad lleva
+    después de $2\ \text{cm}$? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+  en: An electron starts at rest in a uniform field of $3000\ \text{N}/\text{C}$. What is its speed after
+    $2\ \text{cm}$? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+respuesta: 4,59·10^6 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: Halla la fuerza y después la aceleración.
+  en: Find the force and then the acceleration.
+- es: Al partir parado, $v = \sqrt{2\,a\,d}$.
+  en: Starting at rest, $v = \sqrt{2\,a\,d}$.
+explicacion:
+  es: $a = \dfrac{e E}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 3000\ \text{N}/\text{C}}{9{,}11
+    \cdot 10^{-31}\ \text{kg}} \approx 5{,}269 \cdot 10^{14}\ \text{m}/\text{s}^2$. Entonces $v = \sqrt{2
+    \cdot 5{,}269 \cdot 10^{14}\ \text{m}/\text{s}^2 \cdot 0{,}02\ \text{m}} \approx 4{,}59 \cdot 10^{6}\
+    \text{m}/\text{s}$ ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).
+  en: $a = \dfrac{e E}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 3000\ \text{N}/\text{C}}{9{,}11
+    \cdot 10^{-31}\ \text{kg}} \approx 5{,}269 \cdot 10^{14}\ \text{m}/\text{s}^2$. Then $v = \sqrt{2
+    \cdot 5{,}269 \cdot 10^{14}\ \text{m}/\text{s}^2 \cdot 0{,}02\ \text{m}} \approx 4{,}59 \cdot 10^{6}\
+    \text{m}/\text{s}$ ([[carga-en-un-campo-uniforme|charge in a uniform field]]).

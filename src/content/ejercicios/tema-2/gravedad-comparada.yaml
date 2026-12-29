@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Entre un protón y un electrón, la fuerza eléctrica es unas $10^{39}$ veces mayor que la gravedad.
+    Entonces, ¿por qué no notas fuerzas eléctricas entre tu cuerpo y la mesa?
+  en: Between a proton and an electron, the electric force is about $10^{39}$ times larger than gravity.
+    Why, then, do you not notice electric forces between your body and the table?
+opciones:
+- texto:
+    es: Porque ninguno de los dos contiene cargas eléctricas
+    en: Because neither of them contains electric charges
+  porque:
+    es: Están llenos de protones y electrones.
+    en: They are full of protons and electrons.
+- texto:
+    es: Porque la fuerza eléctrica baja mucho más deprisa con la distancia
+    en: Because the electric force falls much faster with distance
+  porque:
+    es: Las dos bajan con el cuadrado de la distancia.
+    en: Both fall with the square of the distance.
+- texto:
+    es: 'Porque los dos son neutros: atracciones y repulsiones se compensan'
+    en: 'Because both are neutral: attractions and repulsions cancel out'
+  correcta: true
+  porque:
+    es: Hay tantas cargas de un signo como del otro.
+    en: There are as many charges of one sign as of the other.
+- texto:
+    es: Porque la fuerza eléctrica solo actúa dentro de los átomos
+    en: Because the electric force only acts inside atoms
+  porque:
+    es: Un peine cargado atrae papeles a varios centímetros.
+    en: A charged comb attracts paper from several centimetres away.
+pistas:
+- es: ¿Qué carga total tiene cada uno?
+  en: What is the total charge of each?
+- es: Hay cargas de los dos signos, casi en el mismo sitio.
+  en: There are charges of both signs, almost in the same place.
+explicacion:
+  es: En un cuerpo neutro hay tantas cargas positivas como negativas, y lo que atrae una lo repele otra
+    ([[ley-de-coulomb|ley de Coulomb]]).
+  en: A neutral body has as many positive as negative charges, and what one attracts another repels ([[ley-de-coulomb|Coulomb's
+    law]]).

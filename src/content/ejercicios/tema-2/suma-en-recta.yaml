@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- principio-de-superposicion
+enunciado:
+  es: Un punto está entre dos cargas. Una crea en él un campo de $300\ \text{N}/\text{C}$ hacia la derecha
+    y la otra, de $120\ \text{N}/\text{C}$ también hacia la derecha. ¿Cuánto vale el campo total?
+  en: A point lies between two charges. One creates a field of $300\ \text{N}/\text{C}$ to the right there
+    and the other, of $120\ \text{N}/\text{C}$ also to the right. What is the total field?
+respuesta: 420 N/C
+pistas:
+- es: Los dos van hacia el mismo lado.
+  en: Both point the same way.
+explicacion:
+  es: 'Se suman: $300\ \text{N}/\text{C} + 120\ \text{N}/\text{C} = 420\ \text{N}/\text{C}$, hacia la
+    derecha ([[principio-de-superposicion|superposición]]).'
+  en: 'They add up: $300\ \text{N}/\text{C} + 120\ \text{N}/\text{C} = 420\ \text{N}/\text{C}$, to the
+    right ([[principio-de-superposicion|superposition]]).'

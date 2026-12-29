@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- lineas-de-campo
+enunciado:
+  es: En un dibujo bien hecho, de una carga de $+2\ \text{nC}$ salen 8 líneas. ¿Cuántas llegan a otra
+    de $-3\ \text{nC}$?
+  en: In a well-made drawing, 8 lines leave a charge of $+2\ \text{nC}$. How many arrive at one of $-3\
+    \text{nC}$?
+respuesta:
+  valor: '12'
+pistas:
+- es: El número de líneas es proporcional a la carga.
+  en: The number of lines is proportional to the charge.
+- es: ¿Cuántas líneas tocan a cada nanoculombio?
+  en: How many lines per nanocoulomb?
+explicacion:
+  es: Son 4 líneas por nanoculombio, así que a $-3\ \text{nC}$ llegan 12. Más líneas en el mismo sitio
+    quieren decir más juntas, o sea, más campo ([[lineas-de-campo|líneas de campo]]).
+  en: That is 4 lines per nanocoulomb, so 12 arrive at $-3\ \text{nC}$. More lines in the same place means
+    closer together, that is, more field ([[lineas-de-campo|field lines]]).

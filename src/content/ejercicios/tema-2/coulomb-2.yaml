@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Dos cargas de $5\ \mu \text{C}$ y $4\ \mu \text{C}$ están a $50\ \text{cm}$. ¿Con qué fuerza se
+    repelen? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two charges of $5\ \mu \text{C}$ and $4\ \mu \text{C}$ are $50\ \text{cm}$ apart. What is the force
+    with which they repel? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 0,72 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Pasa todo al SI y no olvides el cuadrado de la distancia.
+  en: Convert everything to SI and do not forget the square of the distance.
+explicacion:
+  es: $F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{5 \cdot 10^{-6}\ \text{C} \cdot
+    4 \cdot 10^{-6}\ \text{C}}{(0{,}5\ \text{m})^2} = 0{,}72\ \text{N}$ ([[ley-de-coulomb|ley de Coulomb]]).
+  en: $F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{5 \cdot 10^{-6}\ \text{C} \cdot
+    4 \cdot 10^{-6}\ \text{C}}{(0{,}5\ \text{m})^2} = 0{,}72\ \text{N}$ ([[ley-de-coulomb|Coulomb's law]]).

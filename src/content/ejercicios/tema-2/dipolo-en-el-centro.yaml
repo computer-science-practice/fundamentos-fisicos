@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- dipolo-electrico
+- principio-de-superposicion
+enunciado:
+  es: Dos cargas, $+q$ y $-q$, crean cada una un campo de $400\ \text{N}/\text{C}$ en el punto medio entre
+    ellas. ¿Cuánto vale el campo total?
+  en: Two charges, $+q$ and $-q$, each create a field of $400\ \text{N}/\text{C}$ at the midpoint between
+    them. What is the total field?
+respuesta: 800 N/C
+pistas:
+- es: ¿Hacia dónde apunta el campo de cada una en ese punto?
+  en: Which way does each field point there?
+- es: El de la positiva se aleja de ella y el de la negativa va hacia ella.
+  en: That of the positive one goes away from it and that of the negative one towards it.
+explicacion:
+  es: 'Los dos apuntan hacia la carga negativa, así que se suman: $400\ \text{N}/\text{C} + 400\ \text{N}/\text{C}
+    = 800\ \text{N}/\text{C}$ ([[dipolo-electrico|dipolo]]).'
+  en: 'Both point to the negative charge, so they add up: $400\ \text{N}/\text{C} + 400\ \text{N}/\text{C}
+    = 800\ \text{N}/\text{C}$ ([[dipolo-electrico|dipole]]).'

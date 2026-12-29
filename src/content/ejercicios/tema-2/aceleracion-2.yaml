@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: ¿Qué aceleración tiene un protón en un campo de $500\ \text{N}/\text{C}$? ($e = 1{,}6 \cdot 10^{-19}\
+    \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+  en: What is the acceleration of a proton in a field of $500\ \text{N}/\text{C}$? ($e = 1{,}6 \cdot 10^{-19}\
+    \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+respuesta: 4,79·10^10 m/s²
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Primero la fuerza, después la aceleración.
+  en: First the force, then the acceleration.
+- es: $F = |q| E$ y $a = F/m$.
+  en: $F = |q| E$ and $a = F/m$.
+explicacion:
+  es: $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 500\ \text{N}/\text{C} = 8 \cdot 10^{-17}\ \text{N}$ y
+    $a = \dfrac{8 \cdot 10^{-17}\ \text{N}}{1{,}67 \cdot 10^{-27}\ \text{kg}} \approx 4{,}79 \cdot 10^{10}\
+    \text{m}/\text{s}^2$ ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).
+  en: $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 500\ \text{N}/\text{C} = 8 \cdot 10^{-17}\ \text{N}$ and
+    $a = \dfrac{8 \cdot 10^{-17}\ \text{N}}{1{,}67 \cdot 10^{-27}\ \text{kg}} \approx 4{,}79 \cdot 10^{10}\
+    \text{m}/\text{s}^2$ ([[carga-en-un-campo-uniforme|charge in a uniform field]]).

@@ -37,7 +37,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Electricity
 
-2. Charge, force and electric field
+2. [Charge, force and electric field](temario/tema-2/) · [summary](resumen/tema-2/) · [exercises](ejercicios/tema-2/) · [exam](ejercicios/tema-2/examen/)
 3. Flux and Gauss's law
 4. Electric energy and potential
 5. Conductors, dielectrics and capacitors

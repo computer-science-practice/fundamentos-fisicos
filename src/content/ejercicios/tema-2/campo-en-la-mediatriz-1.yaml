@@ -1,0 +1,71 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+- componentes-de-un-vector
+enunciado:
+  es: Dos cargas de $+5\ \text{nC}$ están en $(-3; 0)$ y $(3; 0)$, en centímetros. ¿Cuánto vale el campo
+    en $P(0; 4)$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two charges of $+5\ \text{nC}$ are at $(-3; 0)$ and $(3; 0)$, in centimetres. What is the field
+    at $P(0; 4)$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Dos cargas positivas iguales sobre el eje x, a la misma distancia del origen, y un punto
+      P sobre el eje y|Two equal positive charges on the x axis, at the same distance from the origin,
+      and a point P on the y axis
+    x:
+    - -2.6
+    - 2.6
+    y:
+    - -0.9
+    - 3.4
+    ejes: {}
+    cargas:
+    - en:
+      - -1.7
+      - 0
+      q: 1
+      nombre: q
+      lado: s
+    - en:
+      - 1.7
+      - 0
+      q: 1
+      nombre: q
+      lado: s
+    puntos:
+    - en:
+      - 0
+      - 2.3
+      nombre: P
+      lado: ne
+    segmentos:
+    - de:
+      - -1.7
+      - 0
+      a:
+      - 0
+      - 2.3
+    - de:
+      - 1.7
+      - 0
+      a:
+      - 0
+      - 2.3
+respuesta: 28800 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Los dos campos miden lo mismo, pero no van en la misma dirección.
+  en: Both fields have the same size but do not point the same way.
+- es: Las componentes $x$ se anulan y quedan las dos $y$.
+  en: The $x$ components cancel and both $y$ ones remain.
+explicacion:
+  es: 'La distancia es $r = 5$ cm y cada carga crea $E_1 = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-9}}{0{,}05^2}
+    \approx 18000$ `N/C`. Las componentes $x$ se anulan y las $y$ se suman: $E = 2\,E_1 \cdot \dfrac{4}{5}
+    \approx 28800\ \text{N}/\text{C}$ ([[componentes-de-un-vector|componentes]]).'
+  en: 'The distance is $r = 5$ cm and each charge creates $E_1 = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-9}}{0{,}05^2}
+    \approx 18000$ `N/C`. The $x$ components cancel and the $y$ ones add up: $E = 2\,E_1 \cdot \dfrac{4}{5}
+    \approx 28800\ \text{N}/\text{C}$ ([[componentes-de-un-vector|components]]).'

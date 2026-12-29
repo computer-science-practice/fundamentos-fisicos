@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+- campo-de-una-carga-puntual
+enunciado:
+  es: Muy lejos de un grupo de cargas, $+5\ \text{nC}$, $-2\ \text{nC}$ y $+1\ \text{nC}$, todas juntas,
+    ¿a qué se parece el campo?
+  en: Very far from a group of charges, $+5\ \text{nC}$, $-2\ \text{nC}$ and $+1\ \text{nC}$, all close
+    together, what does the field look like?
+opciones:
+- texto:
+    es: Al de una sola carga de $+8\ \text{nC}$
+    en: That of a single charge of $+8\ \text{nC}$
+  porque:
+    es: Los signos cuentan al sumar.
+    en: Signs count when adding.
+- texto:
+    es: Al de una sola carga de $+4\ \text{nC}$
+    en: That of a single charge of $+4\ \text{nC}$
+  correcta: true
+  porque:
+    es: Desde lejos solo se nota la carga total.
+    en: From far away only the total charge is noticed.
+- texto:
+    es: A un campo uniforme
+    en: A uniform field
+  porque:
+    es: Sigue bajando con el cuadrado de la distancia.
+    en: It still falls with the square of the distance.
+- texto:
+    es: Al de la mayor de las tres, $+5\ \text{nC}$
+    en: That of the largest of the three, $+5\ \text{nC}$
+  porque:
+    es: Las otras dos están igual de lejos y también cuentan.
+    en: The other two are just as far away and count too.
+pistas:
+- es: Desde lejos, todas están prácticamente en el mismo punto.
+  en: From far away, they are all practically at the same point.
+- es: Suma las cargas con su signo.
+  en: Add the charges with their signs.
+explicacion:
+  es: 'A la misma distancia, los campos se suman como números: $5\ \text{nC} - 2\ \text{nC} + 1\ \text{nC}
+    = 4\ \text{nC}$ ([[principio-de-superposicion|superposición]]).'
+  en: 'At the same distance, the fields add up like numbers: $5\ \text{nC} - 2\ \text{nC} + 1\ \text{nC}
+    = 4\ \text{nC}$ ([[principio-de-superposicion|superposition]]).'

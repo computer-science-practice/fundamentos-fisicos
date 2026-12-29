@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-electrico
+enunciado:
+  es: En un punto se pone una carga de $2\ \text{nC}$ y nota una fuerza de $6\ \mu \text{N}$. Se cambia
+    por otra de $4\ \text{nC}$. ¿Qué cambia?
+  en: A charge of $2\ \text{nC}$ is placed at a point and feels a force of $6\ \mu \text{N}$. It is swapped
+    for one of $4\ \text{nC}$. What changes?
+opciones:
+- texto:
+    es: Los dos se duplican
+    en: Both double
+  porque:
+    es: El campo no depende de la carga que lo nota.
+    en: The field does not depend on the charge feeling it.
+- texto:
+    es: La fuerza, que se duplica; el campo no
+    en: The force, which doubles; not the field
+  correcta: true
+  porque:
+    es: El campo lo crean las otras cargas.
+    en: The field is created by the other charges.
+- texto:
+    es: El campo, que se duplica; la fuerza no
+    en: The field, which doubles; not the force
+  porque:
+    es: Es justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: El campo se reduce a la mitad
+    en: The field is halved
+  porque:
+    es: $F/q$ sale igual con las dos cargas.
+    en: $F/q$ is the same with both charges.
+pistas:
+- es: '¿Quién crea el campo: esa carga o las de alrededor?'
+  en: 'Who creates the field: that charge or the ones around?'
+- es: $E = F/q$ vale lo mismo en los dos casos.
+  en: $E = F/q$ is the same in both cases.
+explicacion:
+  es: $E = \dfrac{6\ \mu \text{N}}{2\ \text{nC}} = 3000\ \text{N}/\text{C}$ no cambia, y la fuerza pasa
+    a $4\ \text{nC} \cdot 3000\ \text{N}/\text{C} = 12\ \mu \text{N}$ ([[campo-electrico|campo eléctrico]]).
+  en: $E = \dfrac{6\ \mu \text{N}}{2\ \text{nC}} = 3000\ \text{N}/\text{C}$ does not change, and the force
+    becomes $4\ \text{nC} \cdot 3000\ \text{N}/\text{C} = 12\ \mu \text{N}$ ([[campo-electrico|electric
+    field]]).

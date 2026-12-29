@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+- campo-de-una-carga-puntual
+enunciado:
+  es: Una carga $+9\ \text{nC}$ está en $x = 0$ y otra $-1\ \text{nC}$, en $x = 20\ \text{cm}$. ¿En qué
+    $x$ se anula el campo?
+  en: A charge $+9\ \text{nC}$ is at $x = 0$ and another $-1\ \text{nC}$, at $x = 20\ \text{cm}$. At which
+    $x$ is the field zero?
+respuesta: 30 cm
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Tiene que estar a la derecha de la negativa.
+  en: It must be to the right of the negative one.
+- es: $\dfrac{9}{x^2} = \dfrac{1}{(x - 20)^2}$, con $x$ en centímetros. Haz la raíz.
+  en: $\dfrac{9}{x^2} = \dfrac{1}{(x - 20)^2}$, with $x$ in centimetres. Take the root.
+explicacion:
+  es: Con raíces, $\dfrac{x}{x - 20} = 3$, así que $x = 3x - 60$ y $x = 30$ centímetros. La otra solución,
+    $x = 15$, está entre las cargas, donde los campos se suman ([[principio-de-superposicion|superposición]]).
+  en: Taking roots, $\dfrac{x}{x - 20} = 3$, so $x = 3x - 60$ and $x = 30$ centimetres. The other solution,
+    $x = 15$, is between the charges, where the fields add up ([[principio-de-superposicion|superposition]]).

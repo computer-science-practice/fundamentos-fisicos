@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-de-una-carga-repartida
+enunciado:
+  es: Una varilla de $10\ \text{cm}$ tiene una carga $Q$. ¿Cómo es su campo a $5\ \text{m}$ de distancia?
+  en: A $10\ \text{cm}$ rod has a charge $Q$. What is its field like $5\ \text{m}$ away?
+opciones:
+- texto:
+    es: Casi igual que el de una carga puntual $Q$
+    en: Almost the same as that of a point charge $Q$
+  correcta: true
+  porque:
+    es: Vista desde tan lejos, la varilla es un punto.
+    en: Seen from so far away, the rod is a point.
+- texto:
+    es: Mucho mayor que el de una carga puntual $Q$
+    en: Much larger than that of a point charge $Q$
+  porque:
+    es: La carga total es la misma.
+    en: The total charge is the same.
+- texto:
+    es: Igual que pegado a ella
+    en: The same as right next to it
+  porque:
+    es: Eso solo pasa en un campo uniforme.
+    en: That only happens in a uniform field.
+- texto:
+    es: Casi cero, por muy grande que sea $Q$
+    en: Almost zero, no matter how large $Q$ is
+  porque:
+    es: Baja, pero sigue siendo proporcional a $Q$.
+    en: It falls, but it is still proportional to $Q$.
+pistas:
+- es: Compara el tamaño de la varilla con la distancia.
+  en: Compare the size of the rod with the distance.
+- es: En $\dfrac{K Q}{d (d + L)}$, ¿qué pasa si $d$ es mucho mayor que $L$?
+  en: In $\dfrac{K Q}{d (d + L)}$, what happens if $d$ is much larger than $L$?
+explicacion:
+  es: Si $d$ es mucho mayor que $L$, $d + L$ es casi $d$ y queda $K Q / d^2$ ([[campo-de-una-carga-repartida|carga
+    repartida]]).
+  en: If $d$ is much larger than $L$, $d + L$ is almost $d$ and we get $K Q / d^2$ ([[campo-de-una-carga-repartida|spread-out
+    charge]]).

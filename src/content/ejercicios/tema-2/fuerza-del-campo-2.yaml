@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-electrico
+enunciado:
+  es: Una carga de $3\ \mu \text{C}$ está en un campo de $2000\ \text{N}/\text{C}$. ¿Qué fuerza nota?
+  en: A charge of $3\ \mu \text{C}$ is in a field of $2000\ \text{N}/\text{C}$. What force does it feel?
+respuesta: 6 mN
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: El campo dice cuántos newtons nota cada culombio.
+  en: The field tells how many newtons each coulomb feels.
+explicacion:
+  es: $F = q\,E = 3 \cdot 10^{-6}\ \text{C} \cdot 2000\ \text{N}/\text{C} = 6\ \text{mN}$ ([[campo-electrico|campo
+    eléctrico]]).
+  en: $F = q\,E = 3 \cdot 10^{-6}\ \text{C} \cdot 2000\ \text{N}/\text{C} = 6\ \text{mN}$ ([[campo-electrico|electric
+    field]]).

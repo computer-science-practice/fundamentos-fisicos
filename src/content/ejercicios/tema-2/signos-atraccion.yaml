@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- carga-electrica
+enunciado:
+  es: Una carga $A$ atrae a $B$ y repele a $C$. $B$ es positiva. ¿Qué signo tiene $C$?
+  en: A charge $A$ attracts $B$ and repels $C$. $B$ is positive. What is the sign of $C$?
+opciones:
+- texto:
+    es: Es neutra
+    en: It is neutral
+  porque:
+    es: Dos cargas solo se repelen si las dos tienen el mismo signo.
+    en: Two charges only repel if both have the same sign.
+- texto:
+    es: Es positiva
+    en: It is positive
+  porque:
+    es: Entonces $A$ la atraería, igual que a $B$.
+    en: Then $A$ would attract it, just like $B$.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con pasar por el signo de $A$.
+    en: It is enough to go through the sign of $A$.
+- texto:
+    es: Es negativa
+    en: It is negative
+  correcta: true
+  porque:
+    es: $A$ es negativa, porque atrae a $B$, y $C$ es como $A$.
+    en: $A$ is negative, because it attracts $B$, and $C$ is like $A$.
+pistas:
+- es: Halla primero el signo de $A$.
+  en: First find the sign of $A$.
+explicacion:
+  es: '$A$ atrae a una positiva: es negativa. Y repele a $C$, que tiene su mismo signo ([[carga-electrica|carga
+    eléctrica]]).'
+  en: '$A$ attracts a positive one: it is negative. And it repels $C$, which has the same sign ([[carga-electrica|electric
+    charge]]).'

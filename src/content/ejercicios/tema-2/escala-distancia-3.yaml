@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Dos cargas se repelen con $45\ \text{N}$. Si la distancia entre ellas se multiplica por $3$, ¿cuánto
+    vale la fuerza?
+  en: Two charges repel with $45\ \text{N}$. If the distance between them is multiplied by $3$, what is
+    the force?
+respuesta: 5 N
+pistas:
+- es: La distancia va al cuadrado y divide.
+  en: The distance is squared and divides.
+- es: ¿Por cuánto se multiplica $r^2$?
+  en: By how much is $r^2$ multiplied?
+explicacion:
+  es: '$r^2$ se multiplica por $3^2 = 9$, así que la fuerza se divide entre ese número: $\dfrac{45\ \text{N}}{9}
+    = 5\ \text{N}$ ([[ley-de-coulomb|ley de Coulomb]]).'
+  en: '$r^2$ is multiplied by $3^2 = 9$, so the force is divided by that number: $\dfrac{45\ \text{N}}{9}
+    = 5\ \text{N}$ ([[ley-de-coulomb|Coulomb''s law]]).'

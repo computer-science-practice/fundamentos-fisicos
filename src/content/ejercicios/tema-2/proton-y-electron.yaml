@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: Un protón y un electrón están en el mismo campo uniforme. ¿Qué tienen igual?
+  en: A proton and an electron are in the same uniform field. What do they have in common?
+opciones:
+- texto:
+    es: El módulo de la aceleración
+    en: The magnitude of the acceleration
+  porque:
+    es: El electrón pesa unas 1800 veces menos y acelera mucho más.
+    en: The electron is about 1800 times lighter and accelerates far more.
+- texto:
+    es: La velocidad al cabo de un tiempo
+    en: The velocity after some time
+  porque:
+    es: Depende de la aceleración, que no es la misma.
+    en: It depends on the acceleration, which is not the same.
+- texto:
+    es: El sentido de la fuerza
+    en: The way the force points
+  porque:
+    es: Tienen signos contrarios.
+    en: They have opposite signs.
+- texto:
+    es: El módulo de la fuerza
+    en: The magnitude of the force
+  correcta: true
+  porque:
+    es: Sus cargas miden lo mismo.
+    en: Their charges have the same size.
+pistas:
+- es: Compara las cargas y las masas.
+  en: Compare the charges and the masses.
+- es: $F = |q| E$; en $a = F/m$ entra la masa.
+  en: $F = |q| E$; in $a = F/m$ the mass appears.
+explicacion:
+  es: $F = e\,E$ para los dos, en sentidos opuestos; la aceleración cambia porque cambia la masa ([[carga-en-un-campo-uniforme|carga
+    en un campo uniforme]]).
+  en: $F = e\,E$ for both, in opposite ways; the acceleration changes because the mass does ([[carga-en-un-campo-uniforme|charge
+    in a uniform field]]).

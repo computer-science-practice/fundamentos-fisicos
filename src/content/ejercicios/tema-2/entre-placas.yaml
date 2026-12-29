@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-uniforme
+enunciado:
+  es: Entre dos placas paralelas con cargas opuestas, ¿dónde es mayor el campo? (Lejos de los bordes).
+  en: Between two parallel plates with opposite charges, where is the field largest? (Far from the edges.)
+opciones:
+- texto:
+    es: Pegado a la placa positiva
+    en: Right by the positive plate
+  porque:
+    es: Eso pasa con una carga puntual, no con una placa grande.
+    en: That happens with a point charge, not with a large plate.
+- texto:
+    es: Es igual en todos los puntos
+    en: It is the same at every point
+  correcta: true
+  porque:
+    es: Las líneas van paralelas, siempre igual de juntas.
+    en: The lines are parallel, always equally close.
+- texto:
+    es: Justo en medio
+    en: Exactly in the middle
+  porque:
+    es: No hay ningún punto especial.
+    en: There is no special point.
+- texto:
+    es: Pegado a la placa negativa
+    en: Right by the negative plate
+  porque:
+    es: Al alejarse de una placa se acerca uno a la otra.
+    en: Moving away from one plate brings you closer to the other.
+pistas:
+- es: ¿Cómo son las líneas entre las placas?
+  en: What are the lines between the plates like?
+explicacion:
+  es: 'Es un [[campo-uniforme|campo uniforme]]: el mismo valor y la misma dirección en todas partes.'
+  en: 'It is a [[campo-uniforme|uniform field]]: the same value and direction everywhere.'

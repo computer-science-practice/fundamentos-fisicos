@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Dos cargas de $6\ \mu \text{C}$ y $1\ \mu \text{C}$ están a $20\ \text{cm}$. ¿Con qué fuerza se
+    repelen? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: Two charges of $6\ \mu \text{C}$ and $1\ \mu \text{C}$ are $20\ \text{cm}$ apart. What is the force
+    with which they repel? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 1,35 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Pasa todo al SI y no olvides el cuadrado de la distancia.
+  en: Convert everything to SI and do not forget the square of the distance.
+explicacion:
+  es: $F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{6 \cdot 10^{-6}\ \text{C} \cdot
+    1 \cdot 10^{-6}\ \text{C}}{(0{,}2\ \text{m})^2} = 1{,}35\ \text{N}$ ([[ley-de-coulomb|ley de Coulomb]]).
+  en: $F = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot \dfrac{6 \cdot 10^{-6}\ \text{C} \cdot
+    1 \cdot 10^{-6}\ \text{C}}{(0{,}2\ \text{m})^2} = 1{,}35\ \text{N}$ ([[ley-de-coulomb|Coulomb's law]]).

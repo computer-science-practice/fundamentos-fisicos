@@ -1,0 +1,75 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lineas-de-campo
+enunciado:
+  es: ¿Dónde es más intenso el campo en este dibujo?
+  en: Where is the field strongest in this drawing?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una carga positiva con sus líneas de campo. A está cerca de la carga, B más lejos y C
+      aún más lejos|A positive charge with its field lines. A is close to the charge, B further away and
+      C further still
+    x:
+    - -1
+    - 5
+    y:
+    - -1.6
+    - 1.6
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 1
+    lineas: 12
+    puntos:
+    - en:
+      - 0.8
+      - 0
+      nombre: A
+      lado: s
+    - en:
+      - 2.4
+      - 0
+      nombre: B
+      lado: s
+    - en:
+      - 4.3
+      - 0
+      nombre: C
+      lado: s
+opciones:
+- texto:
+    es: En el punto B
+    en: At point B
+  porque:
+    es: Las líneas ya se han separado.
+    en: The lines have already spread out.
+- texto:
+    es: En el punto C
+    en: At point C
+  porque:
+    es: Es el más alejado de la carga.
+    en: It is the furthest from the charge.
+- texto:
+    es: Es igual en los tres
+    en: It is the same at all three
+  porque:
+    es: Solo sería igual en un campo uniforme.
+    en: It would only be the same in a uniform field.
+- texto:
+    es: En el punto A
+    en: At point A
+  correcta: true
+  porque:
+    es: Es donde las líneas están más juntas.
+    en: That is where the lines are closest together.
+pistas:
+- es: Fíjate en lo juntas que están las líneas.
+  en: Look at how close together the lines are.
+explicacion:
+  es: Las [[lineas-de-campo|líneas]] más juntas indican más campo, y además $E$ baja con el cuadrado de
+    la distancia.
+  en: '[[lineas-de-campo|Lines]] closer together mean more field, and $E$ also falls with the square of
+    the distance.'

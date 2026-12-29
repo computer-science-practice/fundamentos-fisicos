@@ -1,0 +1,30 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-uniforme
+- suma-de-vectores
+enunciado:
+  es: Una bolita de $5\ \text{g}$ con carga $0{,}2\ \mu \text{C}$ cuelga de un hilo dentro de un campo
+    horizontal de $2 \cdot 10^{5}\ \text{N}/\text{C}$. ¿Qué ángulo forma el hilo con la vertical? ($g
+    = 9{,}8\ \text{m}/\text{s}^2$)
+  en: A ball of $5\ \text{g}$ with charge $0{,}2\ \mu \text{C}$ hangs from a thread in a horizontal field
+    of $2 \cdot 10^{5}\ \text{N}/\text{C}$. What angle does the thread make with the vertical? ($g = 9{,}8\
+    \text{m}/\text{s}^2$)
+respuesta: 39,2°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+pistas:
+- es: El hilo se coloca en la dirección de la suma del peso y la fuerza eléctrica.
+  en: The thread lines up with the sum of the weight and the electric force.
+- es: 'Son perpendiculares: $\operatorname{tg} θ = \dfrac{|q| E}{m g}$.'
+  en: 'They are perpendicular: $\operatorname{tg} θ = \dfrac{|q| E}{m g}$.'
+explicacion:
+  es: La fuerza eléctrica es $0{,}2 \cdot 10^{-6}\ \text{C} \cdot 2 \cdot 10^{5}\ \text{N}/\text{C} =
+    0{,}04\ \text{N}$ y el peso, $5 \cdot 10^{-3}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2 = 0{,}049\
+    \text{N}$. Así, $\operatorname{tg} θ = \dfrac{0{,}04\ \text{N}}{0{,}049\ \text{N}} \approx 0{,}816$
+    y $θ \approx 39{,}2^\circ $ ([[suma-de-vectores|suma de vectores]]).
+  en: The electric force is $0{,}2 \cdot 10^{-6}\ \text{C} \cdot 2 \cdot 10^{5}\ \text{N}/\text{C} = 0{,}04\
+    \text{N}$ and the weight, $5 \cdot 10^{-3}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2 = 0{,}049\
+    \text{N}$. So $\operatorname{tg} θ = \dfrac{0{,}04\ \text{N}}{0{,}049\ \text{N}} \approx 0{,}816$
+    and $θ \approx 39{,}2^\circ $ ([[suma-de-vectores|vector addition]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: Se duplican dos cargas y también la distancia entre ellas. ¿Qué le pasa a la fuerza?
+  en: Two charges are doubled and so is the distance between them. What happens to the force?
+opciones:
+- texto:
+    es: Se queda igual
+    en: It stays the same
+  correcta: true
+  porque:
+    es: Se multiplica por 4 arriba y por 4 abajo.
+    en: It is multiplied by 4 above and by 4 below.
+- texto:
+    es: Se multiplica por 2
+    en: It is multiplied by 2
+  porque:
+    es: La distancia va al cuadrado.
+    en: The distance is squared.
+- texto:
+    es: Se divide entre 2
+    en: It is divided by 2
+  porque:
+    es: Las dos cargas se duplican, no solo una.
+    en: Both charges double, not just one.
+- texto:
+    es: Se multiplica por 4
+    en: It is multiplied by 4
+  porque:
+    es: Falta contar el cambio de distancia.
+    en: You still have to count the change in distance.
+pistas:
+- es: Mira por separado el numerador y el denominador.
+  en: Look at the numerator and the denominator separately.
+- es: $2 q_1 \cdot 2 q_2$ arriba y $(2 r)^2$ abajo.
+  en: $2 q_1 \cdot 2 q_2$ above and $(2 r)^2$ below.
+explicacion:
+  es: '$K \dfrac{2 q_1 \cdot 2 q_2}{(2r)^2} = K \dfrac{4\,q_1 q_2}{4\,r^2}$: la misma ([[ley-de-coulomb|ley
+    de Coulomb]]).'
+  en: '$K \dfrac{2 q_1 \cdot 2 q_2}{(2r)^2} = K \dfrac{4\,q_1 q_2}{4\,r^2}$: the same ([[ley-de-coulomb|Coulomb''s
+    law]]).'

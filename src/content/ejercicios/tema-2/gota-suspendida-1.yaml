@@ -1,0 +1,29 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- campo-electrico
+- carga-elemental
+enunciado:
+  es: Una gotita de tinta de $3{,}2 \cdot 10^{-15}\ \text{kg}$ tiene $4$ electrones de más y se queda
+    quieta en el aire. ¿Qué campo eléctrico la sostiene? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $g = 9{,}8\
+    \text{m}/\text{s}^2$)
+  en: A tiny ink drop of $3{,}2 \cdot 10^{-15}\ \text{kg}$ has $4$ extra electrons and stays still in
+    the air. What electric field holds it up? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $g = 9{,}8\ \text{m}/\text{s}^2$)
+respuesta: 49000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Si está quieta, dos fuerzas se compensan.
+  en: If it is still, two forces cancel.
+- es: La eléctrica, $|q| E$, es igual al peso, $m\,g$.
+  en: The electric one, $|q| E$, equals the weight, $m\,g$.
+explicacion:
+  es: '$|q| E = m g$, con $|q| = 4 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 6{,}4 \cdot 10^{-19}\ \text{C}$:
+    $E = \dfrac{3{,}2 \cdot 10^{-15}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{6{,}4 \cdot 10^{-19}\
+    \text{C}} \approx 49000\ \text{N}/\text{C}$. La gota es negativa, así que el campo apunta hacia abajo
+    ([[campo-electrico|campo eléctrico]]).'
+  en: '$|q| E = m g$, with $|q| = 4 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 6{,}4 \cdot 10^{-19}\ \text{C}$:
+    $E = \dfrac{3{,}2 \cdot 10^{-15}\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{6{,}4 \cdot 10^{-19}\
+    \text{C}} \approx 49000\ \text{N}/\text{C}$. The drop is negative, so the field points down ([[campo-electrico|electric
+    field]]).'

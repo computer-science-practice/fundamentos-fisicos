@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-electrico
+enunciado:
+  es: Dos cargas $q_1$ y $q_2$ se atraen. Para hallar la fuerza sobre $q_2$ con $F = q_2 E$, ¿qué campo
+    hay que poner?
+  en: Two charges $q_1$ and $q_2$ attract. To find the force on $q_2$ using $F = q_2 E$, which field must
+    be used?
+opciones:
+- texto:
+    es: El que crea $q_2$ donde está $q_1$
+    en: The one $q_2$ creates where $q_1$ is
+  porque:
+    es: Ese sirve para la fuerza sobre $q_1$.
+    en: That one gives the force on $q_1$.
+- texto:
+    es: El que crea $q_1$ donde está $q_2$
+    en: The one $q_1$ creates where $q_2$ is
+  correcta: true
+  porque:
+    es: Una carga no se empuja a sí misma.
+    en: A charge does not push itself.
+- texto:
+    es: La suma de los campos de las dos
+    en: The sum of the fields of both
+  porque:
+    es: El de $q_2$ no actúa sobre $q_2$.
+    en: That of $q_2$ does not act on $q_2$.
+- texto:
+    es: El que hay en el punto medio
+    en: The one at the midpoint
+  porque:
+    es: Hace falta el del sitio donde está $q_2$.
+    en: We need the one at the place where $q_2$ is.
+pistas:
+- es: ¿Quién empuja a $q_2$?
+  en: Who pushes $q_2$?
+- es: El campo se mira en el sitio donde está la carga que lo nota.
+  en: The field is taken at the place of the charge that feels it.
+explicacion:
+  es: 'La fuerza sobre $q_2$ la hace $q_1$: su campo en ese punto es $K |q_1| / r^2$, y al multiplicar
+    por $q_2$ sale la ley de Coulomb ([[campo-electrico|campo eléctrico]]).'
+  en: 'The force on $q_2$ is made by $q_1$: its field there is $K |q_1| / r^2$, and multiplying by $q_2$
+    gives Coulomb''s law ([[campo-electrico|electric field]]).'

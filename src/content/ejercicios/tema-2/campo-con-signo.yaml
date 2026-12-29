@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-electrico
+- componentes-de-un-vector
+enunciado:
+  es: En un punto, $\vec E = (300; -400) N/C$. ¿Qué fuerza nota allí una carga de $-2\ \text{nC}$?
+  en: At a point, $\vec E = (300; -400) N/C$. What force does a charge of $-2\ \text{nC}$ feel there?
+opciones:
+- texto:
+    es: La de componentes $(-150; 200) nN$
+    en: That with components $(-150; 200) nN$
+  porque:
+    es: Se multiplica por la carga, no se divide.
+    en: You multiply by the charge, not divide.
+- texto:
+    es: La de componentes $(-600; 800) nN$
+    en: That with components $(-600; 800) nN$
+  correcta: true
+  porque:
+    es: La carga negativa da la vuelta al vector.
+    en: The negative charge turns the vector around.
+- texto:
+    es: La de componentes $(-600; -800) nN$
+    en: That with components $(-600; -800) nN$
+  porque:
+    es: El signo cambia las dos componentes.
+    en: The sign changes both components.
+- texto:
+    es: La de componentes $(600; -800) nN$
+    en: That with components $(600; -800) nN$
+  porque:
+    es: Falta el signo de la carga.
+    en: The sign of the charge is missing.
+pistas:
+- es: Multiplica cada componente por la carga, con su signo.
+  en: Multiply each component by the charge, with its sign.
+- es: $-2 \cdot 10^{-9} \cdot 300$ y $-2 \cdot 10^{-9} \cdot (-400)$.
+  en: $-2 \cdot 10^{-9} \cdot 300$ and $-2 \cdot 10^{-9} \cdot (-400)$.
+explicacion:
+  es: '$\vec F = q\,\vec E$: $-2\ \text{nC} \cdot 300\ \text{N}/\text{C} = -600\ \text{nN}$ y $-2\ \text{nC}
+    \cdot (-400\ \text{N}/\text{C}) = 800\ \text{nN}$ ([[campo-electrico|campo eléctrico]]).'
+  en: '$\vec F = q\,\vec E$: $-2\ \text{nC} \cdot 300\ \text{N}/\text{C} = -600\ \text{nN}$ and $-2\ \text{nC}
+    \cdot (-400\ \text{N}/\text{C}) = 800\ \text{nN}$ ([[campo-electrico|electric field]]).'

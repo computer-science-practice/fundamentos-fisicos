@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-electrico
+enunciado:
+  es: Un campo eléctrico apunta hacia la derecha. ¿Hacia dónde empuja a un electrón?
+  en: An electric field points to the right. Which way does it push an electron?
+opciones:
+- texto:
+    es: Hacia la izquierda
+    en: To the left
+  correcta: true
+  porque:
+    es: 'Su carga es negativa: va en contra del campo.'
+    en: 'Its charge is negative: it goes against the field.'
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  porque:
+    es: Así empujaría a un protón.
+    en: That is how it would push a proton.
+- texto:
+    es: No lo empuja, porque pesa muy poco
+    en: It does not, because it weighs so little
+  porque:
+    es: La fuerza no depende de la masa.
+    en: The force does not depend on the mass.
+- texto:
+    es: Hacia arriba
+    en: Upwards
+  porque:
+    es: La fuerza va siempre en la recta del campo.
+    en: The force always lies along the field.
+pistas:
+- es: $\vec F = q\,\vec E$, y aquí $q$ es negativa.
+  en: $\vec F = q\,\vec E$, and here $q$ is negative.
+explicacion:
+  es: Al multiplicar por una carga negativa, el vector se da la vuelta ([[campo-electrico|campo eléctrico]]).
+  en: Multiplying by a negative charge turns the vector around ([[campo-electrico|electric field]]).

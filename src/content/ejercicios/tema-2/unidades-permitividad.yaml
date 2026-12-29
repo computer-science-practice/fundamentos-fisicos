@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-coulomb
+enunciado:
+  es: La permitividad cumple $K = \dfrac{1}{4 \pi ε_0}$. ¿En qué unidades se mide $ε_0$?
+  en: Permittivity satisfies $K = \dfrac{1}{4 \pi ε_0}$. In which units is $ε_0$ measured?
+opciones:
+- texto:
+    es: En `N·m²/C²`
+    en: In `N·m²/C²`
+  porque:
+    es: Esas son las de $K$.
+    en: Those are the ones of $K$.
+- texto:
+    es: En `N/C`
+    en: In `N/C`
+  porque:
+    es: Esas son las del campo.
+    en: Those are the ones of the field.
+- texto:
+    es: No tiene unidades
+    en: It has no units
+  porque:
+    es: El que no tiene unidades es $4\pi$.
+    en: The one with no units is $4\pi$.
+- texto:
+    es: En `C²/(N·m²)`
+    en: In `C²/(N·m²)`
+  correcta: true
+  porque:
+    es: Son las de $K$ dadas la vuelta.
+    en: They are those of $K$ turned upside down.
+pistas:
+- es: $4\pi$ es un número sin unidades.
+  en: $4\pi$ is a number without units.
+- es: Despeja $ε_0$.
+  en: Solve for $ε_0$.
+explicacion:
+  es: $ε_0 = \dfrac{1}{4 \pi\ \text{K}}$, así que sus unidades son las de $K$ al revés ([[ley-de-coulomb|ley
+    de Coulomb]]).
+  en: $ε_0 = \dfrac{1}{4 \pi\ \text{K}}$, so its units are those of $K$ upside down ([[ley-de-coulomb|Coulomb's
+    law]]).

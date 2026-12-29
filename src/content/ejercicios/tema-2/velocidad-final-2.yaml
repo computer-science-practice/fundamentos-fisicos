@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: Un protón parte parado en un campo uniforme de $10000\ \text{N}/\text{C}$. ¿Qué velocidad lleva
+    después de $5\ \text{cm}$? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+  en: A proton starts at rest in a uniform field of $10000\ \text{N}/\text{C}$. What is its speed after
+    $5\ \text{cm}$? ($e = 1{,}6 \cdot 10^{-19}\ \text{C}$; $m = 1{,}67 \cdot 10^{-27}\ \text{kg}$)
+respuesta: 3,1·10^5 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: Halla la fuerza y después la aceleración.
+  en: Find the force and then the acceleration.
+- es: Al partir parado, $v = \sqrt{2\,a\,d}$.
+  en: Starting at rest, $v = \sqrt{2\,a\,d}$.
+explicacion:
+  es: $a = \dfrac{e E}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10000\ \text{N}/\text{C}}{1{,}67
+    \cdot 10^{-27}\ \text{kg}} \approx 9{,}581 \cdot 10^{11}\ \text{m}/\text{s}^2$. Entonces $v = \sqrt{2
+    \cdot 9{,}581 \cdot 10^{11}\ \text{m}/\text{s}^2 \cdot 0{,}05\ \text{m}} \approx 3{,}1 \cdot 10^{5}\
+    \text{m}/\text{s}$ ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).
+  en: $a = \dfrac{e E}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10000\ \text{N}/\text{C}}{1{,}67
+    \cdot 10^{-27}\ \text{kg}} \approx 9{,}581 \cdot 10^{11}\ \text{m}/\text{s}^2$. Then $v = \sqrt{2
+    \cdot 9{,}581 \cdot 10^{11}\ \text{m}/\text{s}^2 \cdot 0{,}05\ \text{m}} \approx 3{,}1 \cdot 10^{5}\
+    \text{m}/\text{s}$ ([[carga-en-un-campo-uniforme|charge in a uniform field]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- carga-elemental
+- conservacion-de-la-carga
+enunciado:
+  es: Una mota de polvo tiene una carga de $3{,}2\ \text{nC}$. ¿Cuántos electrones le faltan? ($e = 1{,}6
+    \cdot 10^{-19}\ \text{C}$)
+  en: A speck of dust has a charge of $3{,}2\ \text{nC}$. How many electrons is it missing? ($e = 1{,}6
+    \cdot 10^{-19}\ \text{C}$)
+respuesta: 2·10^10
+pistas:
+- es: ¿Cuántas veces cabe la carga de un electrón en la de la mota?
+  en: How many times does the charge of an electron fit into that of the speck?
+- es: Pasa la carga a culombios y divide entre $e$.
+  en: Convert the charge to coulombs and divide by $e$.
+explicacion:
+  es: '$n = \dfrac{|q|}{e} = \dfrac{3{,}2 \cdot 10^{-9}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 2
+    \cdot 10^{10}$. Es positiva: le faltan electrones ([[carga-elemental|carga elemental]]).'
+  en: '$n = \dfrac{|q|}{e} = \dfrac{3{,}2 \cdot 10^{-9}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 2
+    \cdot 10^{10}$. It is positive: electrons are missing ([[carga-elemental|elementary charge]]).'

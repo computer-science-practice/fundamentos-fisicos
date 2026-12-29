@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- densidad-de-carga
+enunciado:
+  es: Un cable de $2\ \text{m}$ tiene una densidad de carga $λ = 30\ \text{nC}/\text{m}$. Se corta por
+    la mitad. ¿Qué densidad tiene cada trozo?
+  en: A $2\ \text{m}$ wire has a charge density $λ = 30\ \text{nC}/\text{m}$. It is cut in half. What
+    is the density of each piece?
+opciones:
+- texto:
+    es: Depende de por dónde circule la carga
+    en: It depends on where the charge flows
+  porque:
+    es: Está repartida por igual y quieta.
+    en: It is spread evenly and at rest.
+- texto:
+    es: El doble, $60\ \text{nC}/\text{m}$
+    en: Twice, $60\ \text{nC}/\text{m}$
+  porque:
+    es: La carga de cada trozo también es la mitad.
+    en: The charge of each piece is halved too.
+- texto:
+    es: La mitad, $15\ \text{nC}/\text{m}$
+    en: Half, $15\ \text{nC}/\text{m}$
+  porque:
+    es: También se ha partido la longitud.
+    en: The length has been halved too.
+- texto:
+    es: La misma, $30\ \text{nC}/\text{m}$
+    en: The same, $30\ \text{nC}/\text{m}$
+  correcta: true
+  porque:
+    es: La mitad de carga en la mitad de longitud.
+    en: Half the charge in half the length.
+pistas:
+- es: ¿Cuánta carga queda en cada trozo?
+  en: How much charge is left in each piece?
+- es: Había $60\ \text{nC}$ en $2\ \text{m}$.
+  en: There were $60\ \text{nC}$ in $2\ \text{m}$.
+explicacion:
+  es: En cada trozo hay $30\ \text{nC}$ en $1\ \text{m}$. La [[densidad-de-carga|densidad]] no depende
+    del tamaño.
+  en: Each piece has $30\ \text{nC}$ in $1\ \text{m}$. [[densidad-de-carga|Density]] does not depend on
+    size.

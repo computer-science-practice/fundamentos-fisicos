@@ -1,0 +1,84 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-coulomb
+- principio-de-superposicion
+enunciado:
+  es: En la esquina de un cuadrado de lado $30\ \text{cm}$ hay una carga $q_1 = 5\ \mu \text{C}$. En las
+    dos esquinas vecinas hay $q_2 = 5\ \mu \text{C}$ y $q_3 = -5\ \mu \text{C}$. ¿Cuánto vale la fuerza
+    total sobre $q_1$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: At a corner of a square with side $30\ \text{cm}$ there is a charge $q_1 = 5\ \mu \text{C}$. At
+    the two neighbouring corners there are $q_2 = 5\ \mu \text{C}$ and $q_3 = -5\ \mu \text{C}$. What
+    is the total force on $q_1$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Un cuadrado con q1 abajo a la izquierda, q2 abajo a la derecha y q3, negativa, arriba
+      a la izquierda|A square with q1 at the bottom left, q2 at the bottom right and q3, negative, at
+      the top left
+    x:
+    - -0.9
+    - 3.1
+    y:
+    - -0.9
+    - 2.9
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 1
+      nombre: q_1
+      lado: s
+    - en:
+      - 2.2
+      - 0
+      q: 1
+      nombre: q_2
+      lado: s
+    - en:
+      - 0
+      - 2.2
+      q: -1
+      nombre: q_3
+      lado: n
+    segmentos:
+    - de:
+      - 2.2
+      - 0
+      a:
+      - 2.2
+      - 2.2
+    - de:
+      - 0
+      - 2.2
+      a:
+      - 2.2
+      - 2.2
+    - de:
+      - 0
+      - 0
+      a:
+      - 2.2
+      - 0
+    - de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2.2
+respuesta: 3,54 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Halla cada fuerza por separado y mira hacia dónde va.
+  en: Find each force separately and check which way it points.
+- es: '$q_2$ la empuja hacia la izquierda y $q_3$ tira de ella hacia arriba: son perpendiculares.'
+  en: '$q_2$ pushes it left and $q_3$ pulls it up: they are perpendicular.'
+explicacion:
+  es: $F_2 = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-6} \cdot 5 \cdot 10^{-6}}{0{,}3^2} = 2{,}5$ y $F_3
+    = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-6} \cdot 5 \cdot 10^{-6}}{0{,}3^2} = 2{,}5$, en newtons.
+    Como son perpendiculares, $F = \sqrt{F_2^2 + F_3^2} \approx 3{,}54\ \text{N}$ ([[principio-de-superposicion|superposición]]).
+  en: $F_2 = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-6} \cdot 5 \cdot 10^{-6}}{0{,}3^2} = 2{,}5$ and $F_3
+    = 9 \cdot 10^9 \cdot \dfrac{5 \cdot 10^{-6} \cdot 5 \cdot 10^{-6}}{0{,}3^2} = 2{,}5$, in newtons.
+    As they are perpendicular, $F = \sqrt{F_2^2 + F_3^2} \approx 3{,}54\ \text{N}$ ([[principio-de-superposicion|superposition]]).

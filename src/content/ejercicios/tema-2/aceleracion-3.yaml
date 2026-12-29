@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- carga-en-un-campo-uniforme
+enunciado:
+  es: ¿Qué aceleración tiene un electrón en un campo de $80000\ \text{N}/\text{C}$? ($e = 1{,}6 \cdot
+    10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+  en: What is the acceleration of an electron in a field of $80000\ \text{N}/\text{C}$? ($e = 1{,}6 \cdot
+    10^{-19}\ \text{C}$; $m = 9{,}11 \cdot 10^{-31}\ \text{kg}$)
+respuesta: 1,41·10^16 m/s²
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Primero la fuerza, después la aceleración.
+  en: First the force, then the acceleration.
+- es: $F = |q| E$ y $a = F/m$.
+  en: $F = |q| E$ and $a = F/m$.
+explicacion:
+  es: $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 80000\ \text{N}/\text{C} = 1{,}28 \cdot 10^{-14}\ \text{N}$
+    y $a = \dfrac{1{,}28 \cdot 10^{-14}\ \text{N}}{9{,}11 \cdot 10^{-31}\ \text{kg}} \approx 1{,}41 \cdot
+    10^{16}\ \text{m}/\text{s}^2$ ([[carga-en-un-campo-uniforme|carga en un campo uniforme]]).
+  en: $F = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 80000\ \text{N}/\text{C} = 1{,}28 \cdot 10^{-14}\ \text{N}$
+    and $a = \dfrac{1{,}28 \cdot 10^{-14}\ \text{N}}{9{,}11 \cdot 10^{-31}\ \text{kg}} \approx 1{,}41
+    \cdot 10^{16}\ \text{m}/\text{s}^2$ ([[carga-en-un-campo-uniforme|charge in a uniform field]]).

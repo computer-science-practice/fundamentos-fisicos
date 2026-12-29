@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- dipolo-electrico
+- campo-uniforme
+enunciado:
+  es: Un dipolo, dos cargas $+q$ y $-q$ unidas por una varilla, está inclinado dentro de un campo uniforme.
+    ¿Qué le pasa?
+  en: A dipole, two charges $+q$ and $-q$ joined by a rod, is tilted inside a uniform field. What happens
+    to it?
+opciones:
+- texto:
+    es: Se mueve en línea recta a favor del campo
+    en: It moves in a straight line along the field
+  porque:
+    es: La fuerza sobre $-q$ compensa la de $+q$.
+    en: The force on $-q$ cancels that on $+q$.
+- texto:
+    es: Se mueve en línea recta en contra del campo
+    en: It moves in a straight line against the field
+  porque:
+    es: Las dos fuerzas miden lo mismo.
+    en: Both forces have the same size.
+- texto:
+    es: Gira hasta ponerse en la dirección del campo
+    en: It turns until it lines up with the field
+  correcta: true
+  porque:
+    es: Las dos fuerzas suman cero, pero empujan de puntos distintos.
+    en: Both forces add up to zero, but they push from different points.
+- texto:
+    es: 'Se queda como está: la fuerza total es cero'
+    en: 'It stays as it is: the total force is zero'
+  porque:
+    es: No se desplaza, pero sí gira.
+    en: It does not move along, but it does turn.
+pistas:
+- es: Dibuja la fuerza sobre cada carga.
+  en: Draw the force on each charge.
+- es: Son iguales y opuestas, pero no están en la misma recta.
+  en: They are equal and opposite, but not on the same line.
+explicacion:
+  es: $+q$ es empujada a favor del campo y $-q$, en contra. Como están en extremos distintos, el [[dipolo-electrico|dipolo]]
+    gira. Así se orientan las moléculas de agua.
+  en: $+q$ is pushed along the field and $-q$, against it. As they are at different ends, the [[dipolo-electrico|dipole]]
+    turns. That is how water molecules line up.

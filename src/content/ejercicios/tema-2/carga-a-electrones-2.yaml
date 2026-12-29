@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- carga-elemental
+- conservacion-de-la-carga
+enunciado:
+  es: Una mota de polvo tiene una carga de $-48\ \text{nC}$. ¿Cuántos electrones le sobran? ($e = 1{,}6
+    \cdot 10^{-19}\ \text{C}$)
+  en: A speck of dust has a charge of $-48\ \text{nC}$. How many electrons does it have in excess? ($e
+    = 1{,}6 \cdot 10^{-19}\ \text{C}$)
+respuesta: 3·10^11
+pistas:
+- es: ¿Cuántas veces cabe la carga de un electrón en la de la mota?
+  en: How many times does the charge of an electron fit into that of the speck?
+- es: Pasa la carga a culombios y divide entre $e$.
+  en: Convert the charge to coulombs and divide by $e$.
+explicacion:
+  es: '$n = \dfrac{|q|}{e} = \dfrac{4{,}8 \cdot 10^{-8}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 3
+    \cdot 10^{11}$. Es negativa: le sobran electrones ([[carga-elemental|carga elemental]]).'
+  en: '$n = \dfrac{|q|}{e} = \dfrac{4{,}8 \cdot 10^{-8}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 3
+    \cdot 10^{11}$. It is negative: there are extra electrons ([[carga-elemental|elementary charge]]).'

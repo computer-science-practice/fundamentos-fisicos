@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+enunciado:
+  es: Una carga $+9\ \text{nC}$ y otra $-1\ \text{nC}$ están en una recta horizontal, la positiva a la
+    izquierda. ¿Dónde se anula el campo?
+  en: A charge $+9\ \text{nC}$ and another $-1\ \text{nC}$ lie on a horizontal line, the positive one
+    on the left. Where is the field zero?
+opciones:
+- texto:
+    es: Entre las dos
+    en: Between them
+  porque:
+    es: 'Ahí los dos campos van hacia la derecha: se suman.'
+    en: 'There both fields point right: they add up.'
+- texto:
+    es: A la derecha de la negativa
+    en: To the right of the negative one
+  correcta: true
+  porque:
+    es: Van en sentidos opuestos, y la pequeña está más cerca, lo que compensa.
+    en: They point opposite ways, and the smaller one is closer, which makes up for it.
+- texto:
+    es: En ningún sitio
+    en: Nowhere
+  porque:
+    es: Sí hay un punto, fuera del segmento que las une.
+    en: There is a point, outside the segment joining them.
+- texto:
+    es: A la izquierda de la positiva
+    en: To the left of the positive one
+  porque:
+    es: Van en sentidos opuestos, pero la grande está más cerca y siempre gana.
+    en: They point opposite ways, but the larger one is closer and always wins.
+pistas:
+- es: Mira en cada zona hacia dónde va cada campo.
+  en: Check which way each field points in each region.
+- es: 'Además de ir en sentidos opuestos, tienen que medir lo mismo: hace falta estar más cerca de la
+    pequeña.'
+  en: 'Besides pointing opposite ways, they must have the same size: you need to be closer to the smaller
+    one.'
+explicacion:
+  es: Fuera del segmento los campos van en sentidos opuestos, y solo pueden medir lo mismo más cerca de
+    la carga pequeña ([[principio-de-superposicion|superposición]]).
+  en: Outside the segment the fields point opposite ways, and they can only have the same size closer
+    to the smaller charge ([[principio-de-superposicion|superposition]]).

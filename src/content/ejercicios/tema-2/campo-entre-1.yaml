@@ -1,0 +1,57 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- principio-de-superposicion
+- campo-de-una-carga-puntual
+enunciado:
+  es: $q_1 = 4\ \text{nC}$ y $q_2 = -9\ \text{nC}$. ¿Cuánto vale el campo en $P$, que está entre las dos,
+    a $20\ \text{cm}$ de $q_1$ y a $30\ \text{cm}$ de $q_2$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: $q_1 = 4\ \text{nC}$ and $q_2 = -9\ \text{nC}$. What is the field at $P$, which is between them,
+    $20\ \text{cm}$ from $q_1$ and $30\ \text{cm}$ from $q_2$? ($K = 9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una carga positiva q1 a la izquierda, una negativa q2 a la derecha y el punto P entre
+      las dos|A positive charge q1 on the left, a negative one q2 on the right and the point P between
+      them
+    x:
+    - -0.6
+    - 5.6
+    y:
+    - -0.9
+    - 0.8
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 1
+      nombre: q_1
+      lado: s
+    - en:
+      - 5
+      - 0
+      q: -1
+      nombre: q_2
+      lado: s
+    puntos:
+    - en:
+      - 2.0
+      - 0
+      nombre: P
+      lado: n
+respuesta: 1800 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Mira hacia dónde apunta en $P$ el campo de cada una.
+  en: Check which way each field points at $P$.
+- es: 'El de $q_1$ se aleja de ella y el de $q_2$ va hacia ella: los dos hacia la derecha.'
+  en: 'That of $q_1$ goes away from it and that of $q_2$ goes towards it: both to the right.'
+explicacion:
+  es: '$E_1 = 9 \cdot 10^9 \cdot \dfrac{4 \cdot 10^{-9}}{0{,}2^2} = 900$ y $E_2 = 9 \cdot 10^9 \cdot \dfrac{9
+    \cdot 10^{-9}}{0{,}3^2} = 900$, en `N/C`. Los dos van hacia la derecha, así que se suman: $1800\ \text{N}/\text{C}$
+    ([[principio-de-superposicion|superposición]]).'
+  en: '$E_1 = 9 \cdot 10^9 \cdot \dfrac{4 \cdot 10^{-9}}{0{,}2^2} = 900$ and $E_2 = 9 \cdot 10^9 \cdot
+    \dfrac{9 \cdot 10^{-9}}{0{,}3^2} = 900$, in `N/C`. Both point right, so they add up: $1800\ \text{N}/\text{C}$
+    ([[principio-de-superposicion|superposition]]).'

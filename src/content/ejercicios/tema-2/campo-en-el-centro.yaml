@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- principio-de-superposicion
+enunciado:
+  es: Dos cargas positivas iguales están separadas $20\ \text{cm}$. ¿Cuánto vale el campo justo en medio?
+  en: Two equal positive charges are $20\ \text{cm}$ apart. What is the field exactly halfway?
+opciones:
+- texto:
+    es: Vale lo mismo que el de una sola
+    en: It is the same as that of just one
+  porque:
+    es: Hay que sumar los dos.
+    en: Both must be added.
+- texto:
+    es: Vale el doble que el de una sola
+    en: It is twice that of just one
+  porque:
+    es: Eso pasaría si una fuera negativa.
+    en: That would happen if one were negative.
+- texto:
+    es: Es infinito
+    en: It is infinite
+  porque:
+    es: Solo crece sin límite al acercarse a una carga puntual.
+    en: It only grows without limit when approaching a point charge.
+- texto:
+    es: Vale cero
+    en: It is zero
+  correcta: true
+  porque:
+    es: Los dos campos miden lo mismo y van en sentidos opuestos.
+    en: Both fields have the same size and point opposite ways.
+pistas:
+- es: Dibuja en el punto medio el campo de cada una.
+  en: Draw the field of each one at the midpoint.
+- es: Cada una lo empuja hacia la otra.
+  en: Each one pushes towards the other.
+explicacion:
+  es: 'A la misma distancia, los dos campos miden lo mismo, y uno va hacia cada lado: se anulan ([[principio-de-superposicion|superposición]]).'
+  en: 'At the same distance, both fields have the same size, one pointing each way: they cancel ([[principio-de-superposicion|superposition]]).'

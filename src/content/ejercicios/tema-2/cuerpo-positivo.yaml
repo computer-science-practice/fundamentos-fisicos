@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conservacion-de-la-carga
+- carga-electrica
+enunciado:
+  es: ¿Cómo se carga positivamente una varilla de vidrio al frotarla?
+  en: How does a glass rod become positively charged when rubbed?
+opciones:
+- texto:
+    es: Crea cargas positivas
+    en: It creates positive charges
+  porque:
+    es: La carga no se crea.
+    en: Charge is not created.
+- texto:
+    es: Pierde electrones
+    en: It loses electrons
+  correcta: true
+  porque:
+    es: Quedan más protones que electrones.
+    en: More protons than electrons are left.
+- texto:
+    es: Gana protones
+    en: It gains protons
+  porque:
+    es: Los protones están fijos en los núcleos.
+    en: Protons are fixed in the nuclei.
+- texto:
+    es: Pierde protones
+    en: It loses protons
+  porque:
+    es: No se mueven, y además quedaría negativa.
+    en: They do not move, and it would end up negative.
+pistas:
+- es: ¿Qué partículas pueden pasar de un cuerpo a otro?
+  en: Which particles can move from one body to another?
+explicacion:
+  es: Solo se mueven los electrones, y al vidrio le faltan los que ha perdido ([[conservacion-de-la-carga|conservación
+    de la carga]]).
+  en: Only electrons move, and the glass is missing the ones it lost ([[conservacion-de-la-carga|conservation
+    of charge]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- principio-de-superposicion
+- ley-de-coulomb
+enunciado:
+  es: Tres cargas positivas iguales están en fila, a la misma distancia. ¿Sobre cuál es cero la fuerza
+    total?
+  en: Three equal positive charges are in a row, equally spaced. On which one is the total force zero?
+opciones:
+- texto:
+    es: Sobre la del centro
+    en: On the middle one
+  correcta: true
+  porque:
+    es: Las otras dos la empujan igual, una hacia cada lado.
+    en: The other two push it equally, one each way.
+- texto:
+    es: Sobre las de los extremos
+    en: On the ones at the ends
+  porque:
+    es: Las otras dos las empujan hacia el mismo lado.
+    en: The other two push them the same way.
+- texto:
+    es: Sobre ninguna
+    en: On none of them
+  porque:
+    es: La del centro tiene una igual a cada lado.
+    en: The middle one has an equal one on each side.
+- texto:
+    es: Sobre las tres
+    en: On all three
+  porque:
+    es: Solo se compensan en la del centro.
+    en: They only cancel at the middle one.
+pistas:
+- es: Dibuja las dos fuerzas que nota cada una.
+  en: Draw the two forces each one feels.
+- es: Busca la que las tiene en sentidos opuestos.
+  en: Look for the one with them in opposite ways.
+explicacion:
+  es: En la del centro las dos fuerzas miden lo mismo y van en sentidos opuestos ([[principio-de-superposicion|superposición]]).
+  en: On the middle one both forces have the same size and point opposite ways ([[principio-de-superposicion|superposition]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-de-una-carga-repartida
+enunciado:
+  es: Una varilla con densidad $λ$ va de $x = 0$ a $x = L$. El punto $P$ está en $x = L + d$. ¿Qué integral
+    da el campo en $P$?
+  en: A rod with density $λ$ goes from $x = 0$ to $x = L$. The point $P$ is at $x = L + d$. Which integral
+    gives the field at $P$?
+opciones:
+- texto:
+    es: La de $\displaystyle\int_0^L \dfrac{K λ\,dx}{x^2}$
+    en: That of $\displaystyle\int_0^L \dfrac{K λ\,dx}{x^2}$
+  porque:
+    es: $x$ es la distancia al origen, no a $P$.
+    en: $x$ is the distance to the origin, not to $P$.
+- texto:
+    es: La de $\displaystyle\int_L^{L+d} \dfrac{K λ\,dx}{(L + d - x)^2}$
+    en: That of $\displaystyle\int_L^{L+d} \dfrac{K λ\,dx}{(L + d - x)^2}$
+  porque:
+    es: En ese tramo no hay carga.
+    en: There is no charge in that stretch.
+- texto:
+    es: La de $\displaystyle\int_0^L \dfrac{K λ\,dx}{(L + d - x)^2}$
+    en: That of $\displaystyle\int_0^L \dfrac{K λ\,dx}{(L + d - x)^2}$
+  correcta: true
+  porque:
+    es: Suma sobre la varilla, y la distancia es la de cada trocito a $P$.
+    en: It adds along the rod, and the distance is that from each piece to $P$.
+- texto:
+    es: La de $\displaystyle\int_0^L \dfrac{K λ\,dx}{(L + d)^2}$
+    en: That of $\displaystyle\int_0^L \dfrac{K λ\,dx}{(L + d)^2}$
+  porque:
+    es: Pone toda la carga a la misma distancia.
+    en: It places all the charge at the same distance.
+pistas:
+- es: ¿Dónde hay carga? Ahí van los límites.
+  en: Where is there charge? That gives the limits.
+- es: El trocito que está en $x$ queda a $L + d - x$ de $P$.
+  en: The piece at $x$ is $L + d - x$ away from $P$.
+explicacion:
+  es: Los límites recorren la carga, de $0$ a $L$, y en el denominador va la distancia de cada trocito
+    a $P$ ([[campo-de-una-carga-repartida|carga repartida]]).
+  en: The limits run along the charge, from $0$ to $L$, and the denominator has the distance from each
+    piece to $P$ ([[campo-de-una-carga-repartida|spread-out charge]]).

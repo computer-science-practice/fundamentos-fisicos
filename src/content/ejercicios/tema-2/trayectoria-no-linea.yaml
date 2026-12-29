@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- lineas-de-campo
+enunciado:
+  es: Un protón entra en un campo uniforme, moviéndose en perpendicular a las líneas. ¿Qué camino sigue?
+  en: A proton enters a uniform field, moving at right angles to the lines. What path does it follow?
+opciones:
+- texto:
+    es: Una curva que se va inclinando hacia el campo
+    en: A curve that gradually bends along the field
+  correcta: true
+  porque:
+    es: Mantiene su velocidad hacia delante y va ganando otra en la dirección del campo.
+    en: It keeps its forward velocity and gains another along the field.
+- texto:
+    es: La línea de campo que pasa por donde entra
+    en: The field line passing through its entry point
+  porque:
+    es: Las líneas marcan la fuerza, no el camino.
+    en: Lines show the force, not the path.
+- texto:
+    es: Una circunferencia
+    en: A circle
+  porque:
+    es: Haría falta una fuerza que girase con él.
+    en: That would need a force that turned with it.
+- texto:
+    es: Una recta, sin desviarse
+    en: A straight line, without bending
+  porque:
+    es: Hay una fuerza de lado que lo desvía.
+    en: There is a sideways force that bends it.
+pistas:
+- es: La velocidad que ya lleva no desaparece.
+  en: The velocity it already has does not disappear.
+- es: La fuerza siempre va en la misma dirección.
+  en: The force always points the same way.
+explicacion:
+  es: 'Sigue avanzando a la vez que se acelera en la dirección del campo: una parábola. Las [[lineas-de-campo|líneas]]
+    dan la fuerza, no la trayectoria.'
+  en: 'It keeps moving forward while accelerating along the field: a parabola. The [[lineas-de-campo|lines]]
+    give the force, not the trajectory.'

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- conservacion-de-la-carga
+- conductor-y-aislante
+enunciado:
+  es: Dos bolas metálicas iguales, con cargas $+6\ \text{nC}$ y $-2\ \text{nC}$, se tocan y se separan.
+    ¿Qué carga queda en cada una?
+  en: Two identical metal balls, with charges $+6\ \text{nC}$ and $-2\ \text{nC}$, touch and are separated.
+    What charge is left on each?
+respuesta: 2 nC
+pistas:
+- es: La carga total no cambia.
+  en: The total charge does not change.
+- es: Al ser iguales, se la reparten a medias.
+  en: As they are identical, they share it equally.
+explicacion:
+  es: 'En total hay $6\ \text{nC} - 2\ \text{nC} = 4\ \text{nC}$, y al ser iguales se quedan con la mitad
+    cada una: $2\ \text{nC}$ ([[conservacion-de-la-carga|conservación de la carga]]).'
+  en: 'In total there is $6\ \text{nC} - 2\ \text{nC} = 4\ \text{nC}$, and being identical each keeps
+    half: $2\ \text{nC}$ ([[conservacion-de-la-carga|conservation of charge]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conservacion-de-la-carga
+enunciado:
+  es: Frotas un globo neutro con un jersey neutro y el globo queda con carga $-5\ \text{nC}$. ¿Qué le
+    pasa al jersey?
+  en: You rub a neutral balloon on a neutral jumper and the balloon ends up with a charge of $-5\ \text{nC}$.
+    What happens to the jumper?
+opciones:
+- texto:
+    es: Queda con $-5\ \text{nC}$
+    en: It ends up with $-5\ \text{nC}$
+  porque:
+    es: Entonces habría aparecido carga de la nada.
+    en: Then charge would have appeared from nothing.
+- texto:
+    es: Queda con $+5\ \text{nC}$
+    en: It ends up with $+5\ \text{nC}$
+  correcta: true
+  porque:
+    es: Los electrones que ganó el globo los perdió el jersey.
+    en: The jumper lost the electrons the balloon gained.
+- texto:
+    es: Sigue siendo neutro
+    en: It is still neutral
+  porque:
+    es: La carga del globo ha tenido que salir de algún sitio.
+    en: The balloon's charge must have come from somewhere.
+- texto:
+    es: Depende de cuál sea más grande
+    en: It depends on which is larger
+  porque:
+    es: El tamaño no cambia la suma de las cargas.
+    en: Size does not change the sum of the charges.
+pistas:
+- es: ¿Cuánto sumaban las dos cargas antes de frotar?
+  en: What did the two charges add up to before rubbing?
+explicacion:
+  es: 'La carga total sigue siendo cero: $-5\ \text{nC} + 5\ \text{nC} = 0$ ([[conservacion-de-la-carga|conservación
+    de la carga]]).'
+  en: 'The total charge is still zero: $-5\ \text{nC} + 5\ \text{nC} = 0$ ([[conservacion-de-la-carga|conservation
+    of charge]]).'

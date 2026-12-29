@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- densidad-de-carga
+enunciado:
+  es: Una placa de $0{,}5\ \text{m}^2$ tiene una carga de $4\ \mu \text{C}$ repartida por igual. ¿Cuál
+    es su densidad superficial de carga?
+  en: A plate of $0{,}5\ \text{m}^2$ has a charge of $4\ \mu \text{C}$ spread evenly. What is its surface
+    charge density?
+respuesta: 8 µC/m²
+etiqueta:
+  es: $σ =$
+  en: $σ =$
+pistas:
+- es: Es la carga que hay en cada metro cuadrado.
+  en: It is the charge in each square metre.
+explicacion:
+  es: $σ = \dfrac{Q}{S} = \dfrac{4 \cdot 10^{-6}\ \text{C}}{0{,}5\ \text{m}^2} = 8\ \mu \text{C}/\text{m}^2$
+    ([[densidad-de-carga|densidad de carga]]).
+  en: $σ = \dfrac{Q}{S} = \dfrac{4 \cdot 10^{-6}\ \text{C}}{0{,}5\ \text{m}^2} = 8\ \mu \text{C}/\text{m}^2$
+    ([[densidad-de-carga|charge density]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- principio-de-superposicion
+enunciado:
+  es: En los vértices de un triángulo equilátero hay tres cargas iguales. ¿Cuánto vale el campo en el
+    centro?
+  en: There are three equal charges at the vertices of an equilateral triangle. What is the field at the
+    centre?
+opciones:
+- texto:
+    es: Vale el triple que el de una
+    en: It is three times that of one
+  porque:
+    es: No van en la misma dirección.
+    en: They do not point the same way.
+- texto:
+    es: Vale cero, sean positivas o negativas
+    en: It is zero, whether positive or negative
+  correcta: true
+  porque:
+    es: 'Son tres vectores iguales a $120^\circ $: se cierran.'
+    en: 'They are three equal vectors at $120^\circ $: they close up.'
+- texto:
+    es: Vale cero solo si son positivas
+    en: It is zero only if they are positive
+  porque:
+    es: Con negativas, los tres se dan la vuelta y también se anulan.
+    en: With negative ones, all three turn around and also cancel.
+- texto:
+    es: Vale lo mismo que el de una
+    en: It is the same as that of one
+  porque:
+    es: Dos de ellas suman lo opuesto a la tercera.
+    en: Two of them add up to the opposite of the third.
+pistas:
+- es: Dibuja los tres campos en el centro.
+  en: Draw the three fields at the centre.
+- es: ¿Cuánto suman dos vectores iguales que forman $120^\circ $?
+  en: What do two equal vectors at $120^\circ $ add up to?
+explicacion:
+  es: Dos vectores iguales a $120^\circ $ suman otro del mismo tamaño, justo opuesto al tercero ([[principio-de-superposicion|superposición]]).
+  en: Two equal vectors at $120^\circ $ add up to one of the same size, exactly opposite the third ([[principio-de-superposicion|superposition]]).

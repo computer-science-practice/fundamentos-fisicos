@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- campo-electrico
+enunciado:
+  es: Para medir un campo se pone en él una carga de $5\ \mu \text{C}$, que nota una fuerza de $20\ \text{mN}$.
+    ¿Cuánto vale el campo?
+  en: To measure a field, a charge of $5\ \mu \text{C}$ is placed in it and feels a force of $20\ \text{mN}$.
+    What is the field?
+respuesta: 4000 N/C
+etiqueta:
+  es: $E =$
+  en: $E =$
+pistas:
+- es: Es la fuerza que corresponde a cada culombio.
+  en: It is the force per coulomb.
+explicacion:
+  es: $E = \dfrac{F}{q} = \dfrac{0{,}02\ \text{N}}{5 \cdot 10^{-6}\ \text{C}} = 4000\ \text{N}/\text{C}$
+    ([[campo-electrico|campo eléctrico]]).
+  en: $E = \dfrac{F}{q} = \dfrac{0{,}02\ \text{N}}{5 \cdot 10^{-6}\ \text{C}} = 4000\ \text{N}/\text{C}$
+    ([[campo-electrico|electric field]]).

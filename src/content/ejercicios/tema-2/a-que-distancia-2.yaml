@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-de-una-carga-puntual
+enunciado:
+  es: ¿A qué distancia de una carga de $20\ \text{nC}$ vale el campo $200\ \text{N}/\text{C}$? ($K = 9
+    \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+  en: At what distance from a charge of $20\ \text{nC}$ is the field $200\ \text{N}/\text{C}$? ($K = 9
+    \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$)
+respuesta: 94,9 cm
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Despeja $r^2$ en $E = K Q / r^2$.
+  en: Solve $E = K Q / r^2$ for $r^2$.
+- es: Queda $r^2 = K Q / E$.
+  en: You get $r^2 = K Q / E$.
+explicacion:
+  es: $r = \sqrt{\dfrac{K Q}{E}} = \sqrt{\dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot
+    2 \cdot 10^{-8}\ \text{C}}{200\ \text{N}/\text{C}}} \approx 0{,}949\ \text{m}$ ([[campo-de-una-carga-puntual|campo
+    de una carga]]).
+  en: $r = \sqrt{\dfrac{K Q}{E}} = \sqrt{\dfrac{9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2 \cdot
+    2 \cdot 10^{-8}\ \text{C}}{200\ \text{N}/\text{C}}} \approx 0{,}949\ \text{m}$ ([[campo-de-una-carga-puntual|field
+    of a charge]]).
