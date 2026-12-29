@@ -1,0 +1,14 @@
+/* Estilos propios de Fundamentos Físicos de la Informática. */
+
+/* Paleta: el verde salvia de su logo (tono 140, apagado). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(142, 20%, 14%);
+	--sl-color-accent: hsl(139, 20%, 60%);
+	--sl-color-accent-high: hsl(137, 35%, 84%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(138, 30%, 91%);
+	--sl-color-accent: hsl(142, 28%, 29%);
+	--sl-color-accent-high: hsl(144, 32%, 17%);
+}
