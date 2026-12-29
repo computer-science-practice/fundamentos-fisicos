@@ -1,0 +1,66 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: ¿Qué amplitud tiene la tensión de cada pieza? $ω = 10000\ \text{rad}/\text{s}$.
+  en: What is the amplitude of the voltage across each component? $ω = 10000\ \text{rad}/\text{s}$.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 600 Ω
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C
+      valor: 125 nF
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $V_R$
+    en: $V_R$
+  respuesta: 6 V
+  tolerancia: 0.02
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: 8 V
+  tolerancia: 0.02
+pistas:
+- es: 'Primero la corriente: $\dfrac{V}{\sqrt{R^2 + X^2}}$.'
+  en: 'First the current: $\dfrac{V}{\sqrt{R^2 + X^2}}$.'
+- es: Cada tensión es la corriente por $R$ o por $X$.
+  en: Each voltage is the current times $R$ or $X$.
+explicacion:
+  es: '$X_C = 800\ \Omega $ y $I = \dfrac{10\ \text{V}}{\sqrt{(600\ \Omega )^2 + (800\ \Omega )^2}} =
+    10\ \text{mA}$. $V_R = 6\ \text{V}$ y $V_C = 8\ \text{V}$. Al cuadrado sí suman: $\sqrt{(6\ \text{V})^2
+    + (8\ \text{V})^2} = 10\ \text{V}$ ([[circuito-en-alterna|circuito en alterna]]).'
+  en: '$X_C = 800\ \Omega $ and $I = \dfrac{10\ \text{V}}{\sqrt{(600\ \Omega )^2 + (800\ \Omega )^2}}
+    = 10\ \text{mA}$. $V_R = 6\ \text{V}$ and $V_C = 8\ \text{V}$. Squared they do add up: $\sqrt{(6\
+    \text{V})^2 + (8\ \text{V})^2} = 10\ \text{V}$ ([[circuito-en-alterna|AC circuit]]).'

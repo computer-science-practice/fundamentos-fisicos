@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fasor
+- complejo-polar
+enunciado:
+  es: Suma $5 \cos(ω t + 30^\circ )$ y $12 \cos(ω t - 60^\circ )$. ¿Qué amplitud y qué fase tiene el resultado?
+  en: Add $5 \cos(ω t + 30^\circ )$ and $12 \cos(ω t - 60^\circ )$. What are the amplitude and the phase
+    of the result?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: '13'
+  tolerancia: 0.02
+- nombre:
+    es: fase
+    en: phase
+  respuesta: -37,4°
+  tolerancia: 0.02
+pistas:
+- es: Escribe los dos fasores en forma binómica.
+  en: Write both phasors in rectangular form.
+- es: Suma las partes y vuelve a la forma polar.
+  en: Add the parts and go back to polar form.
+explicacion:
+  es: '$4{,}33 + 2{,}5j + 6 - 10{,}4j = 10{,}3 - 7{,}89j = 13 \angle -37{,}4^\circ $: la suma es $13 \cos(ω
+    t - 37{,}4^\circ )$ ([[fasor|fasor]]).'
+  en: '$4{,}33 + 2{,}5j + 6 - 10{,}4j = 10{,}3 - 7{,}89j = 13 \angle -37{,}4^\circ $: the sum is $13 \cos(ω
+    t - 37{,}4^\circ )$ ([[fasor|phasor]]).'

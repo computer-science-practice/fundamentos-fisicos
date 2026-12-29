@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: Un circuito en serie tiene una resistencia (no nula) y una bobina. ¿Puede ir la corriente atrasada
+    $120^\circ $ respecto a la fuente?
+  en: A series circuit has a (non-zero) resistor and a coil. Can the current lag the source by $120^\circ
+    $?
+opciones:
+- texto:
+    es: Sí, si la frecuencia es bastante alta
+    en: Yes, if the frequency is high enough
+  porque:
+    es: Se acerca a $90^\circ $ y no pasa de ahí.
+    en: It gets near $90^\circ $ and goes no further.
+- texto:
+    es: 'No: siempre es justo de $90^\circ $'
+    en: 'No: it is always exactly $90^\circ $'
+  porque:
+    es: Eso, solo con una bobina sin resistencia.
+    en: Only with a coil and no resistor.
+- texto:
+    es: 'No: siempre queda entre $0^\circ $ y $90^\circ $'
+    en: 'No: it is always between $0^\circ $ and $90^\circ $'
+  correcta: true
+  porque:
+    es: $R$ y $X_L$ son positivas.
+    en: $R$ and $X_L$ are positive.
+- texto:
+    es: Sí, si la bobina es bastante grande
+    en: Yes, if the coil is large enough
+  porque:
+    es: Se acerca a $90^\circ $ y no pasa de ahí.
+    en: It gets near $90^\circ $ and goes no further.
+pistas:
+- es: Dibuja $R + jX_L$.
+  en: Draw $R + jX_L$.
+- es: ¿En qué cuarto del plano está siempre?
+  en: Which quarter of the plane is it always in?
+explicacion:
+  es: '$Z$ está arriba a la derecha: su ángulo va de $0^\circ $ a $90^\circ $ ([[circuito-en-alterna|circuito
+    en alterna]]).'
+  en: '$Z$ is up and to the right: its angle goes from $0^\circ $ to $90^\circ $ ([[circuito-en-alterna|AC
+    circuit]]).'

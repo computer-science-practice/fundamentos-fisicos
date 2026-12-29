@@ -1,0 +1,22 @@
+tipo: circuito
+dificultad: baja
+conceptos:
+- complejo-polar
+enunciado:
+  es: Multiplica $4 \angle 50^\circ $ por $3 \angle -20^\circ $. ¿Qué distancia y qué ángulo salen?
+  en: Multiply $4 \angle 50^\circ $ by $3 \angle -20^\circ $. What distance and what angle come out?
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: '12'
+- nombre:
+    es: $θ$
+    en: $θ$
+  respuesta: 30°
+pistas:
+- es: Las distancias se multiplican y los ángulos se suman.
+  en: The distances are multiplied and the angles are added.
+explicacion:
+  es: $4 \cdot 3 = 12$ y $50^\circ  + (-20^\circ ) = 30^\circ $ ([[complejo-polar|forma polar]]).
+  en: $4 \cdot 3 = 12$ and $50^\circ  + (-20^\circ ) = 30^\circ $ ([[complejo-polar|polar form]]).

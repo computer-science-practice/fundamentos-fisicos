@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- complejo-polar
+enunciado:
+  es: ¿Qué ángulo tiene $-5 + 5j$?
+  en: What is the angle of $-5 + 5j$?
+respuesta: 135°
+pistas:
+- es: 'Dibújalo: a la izquierda y arriba.'
+  en: 'Draw it: to the left and up.'
+- es: La calculadora da $-45^\circ $, que está en el lado contrario.
+  en: The calculator gives $-45^\circ $, which is on the opposite side.
+explicacion:
+  es: $-45^\circ  + 180^\circ  = 135^\circ $ ([[complejo-polar|forma polar]]).
+  en: $-45^\circ  + 180^\circ  = 135^\circ $ ([[complejo-polar|polar form]]).

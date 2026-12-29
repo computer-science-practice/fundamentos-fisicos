@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- principio-de-superposicion
+enunciado:
+  es: Una resistencia de $40\ \Omega $ y una bobina de $30\ \text{mH}$ en serie reciben $8\ \text{V}$
+    **continuos** más una alterna de $5\ \text{V}$ de amplitud y $ω = 1000\ \text{rad}/\text{s}$. ¿Cuál
+    es la **mayor** corriente que pasa?
+  en: A $40\ \Omega $ resistor and a $30\ \text{mH}$ coil in series receive a **direct** $8\ \text{V}$
+    plus an alternating voltage of $5\ \text{V}$ of amplitude at $ω = 1000\ \text{rad}/\text{s}$. What
+    is the **largest** current that flows?
+respuesta: 300 mA
+pistas:
+- es: 'Por superposición: resuelve cada fuente por separado.'
+  en: 'By superposition: solve each source separately.'
+- es: En continua la bobina es un cable; en alterna, $X_L = 30\ \Omega $.
+  en: With direct current the coil is a wire; with AC, $X_L = 30\ \Omega $.
+explicacion:
+  es: 'Continua: $\dfrac{8\ \text{V}}{40\ \Omega } = 200\ \text{mA}$. Alterna: $\dfrac{5\ \text{V}}{\sqrt{(40\
+    \Omega )^2 + (30\ \Omega )^2}} = 100\ \text{mA}$ de amplitud. La corriente va de $100\ \text{mA}$
+    a $300\ \text{mA}$ ([[circuito-en-alterna|circuito en alterna]]).'
+  en: 'Direct: $\dfrac{8\ \text{V}}{40\ \Omega } = 200\ \text{mA}$. AC: $\dfrac{5\ \text{V}}{\sqrt{(40\
+    \Omega )^2 + (30\ \Omega )^2}} = 100\ \text{mA}$ of amplitude. The current goes from $100\ \text{mA}$
+    to $300\ \text{mA}$ ([[circuito-en-alterna|AC circuit]]).'

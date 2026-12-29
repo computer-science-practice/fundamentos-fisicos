@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- impedancia
+- circuito-en-alterna
+enunciado:
+  es: En serie con una bobina ideal desconocida se pone una resistencia de $100\ \Omega $. A $1\ \text{kHz}$,
+    las amplitudes de las dos tensiones son **iguales**. ¿Cuál es la inductancia?
+  en: A $100\ \Omega $ resistor is placed in series with an unknown ideal coil. At $1\ \text{kHz}$, the
+    amplitudes of both voltages are **equal**. What is the inductance?
+respuesta: 15,9 mH
+etiqueta:
+  es: $L =$
+  en: $L =$
+tolerancia: 0.02
+pistas:
+- es: La corriente es la misma en las dos.
+  en: The current is the same in both.
+- es: $X_L = R$.
+  en: $X_L = R$.
+explicacion:
+  es: '$ω L = 100\ \Omega $: $L = \dfrac{100\ \Omega }{2\pi \cdot 1\ \text{kHz}} = 15{,}9\ \text{mH}$
+    ([[impedancia|impedancia]]).'
+  en: '$ω L = 100\ \Omega $: $L = \dfrac{100\ \Omega }{2\pi \cdot 1\ \text{kHz}} = 15{,}9\ \text{mH}$
+    ([[impedancia|impedance]]).'

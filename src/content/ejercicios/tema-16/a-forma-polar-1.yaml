@@ -1,0 +1,24 @@
+tipo: circuito
+dificultad: baja
+conceptos:
+- complejo-polar
+enunciado:
+  es: 'Pasa $6 + 8j$ a forma polar: ¿qué distancia y qué ángulo tiene?'
+  en: 'Turn $6 + 8j$ into polar form: what are its distance and its angle?'
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: '10'
+- nombre:
+    es: $θ$
+    en: $θ$
+  respuesta: 53,1°
+pistas:
+- es: $r = \sqrt{a^2 + b^2}$ y $\operatorname{tg} θ = \dfrac{b}{a}$.
+  en: $r = \sqrt{a^2 + b^2}$ and $\operatorname{tg} θ = \dfrac{b}{a}$.
+explicacion:
+  es: $r = \sqrt{6^2 + 8^2} = 10$ y $θ = \operatorname{arctg} 1{,}33 = 53{,}1^\circ $ ([[complejo-polar|forma
+    polar]]).
+  en: $r = \sqrt{6^2 + 8^2} = 10$ and $θ = \operatorname{arctg} 1{,}33 = 53{,}1^\circ $ ([[complejo-polar|polar
+    form]]).

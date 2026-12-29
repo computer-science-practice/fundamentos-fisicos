@@ -1,0 +1,27 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fasor
+- complejo-polar
+enunciado:
+  es: Suma $6 \cos(ω t)$ y $8 \cos(ω t + 90^\circ )$. ¿Qué amplitud y qué fase tiene el resultado?
+  en: Add $6 \cos(ω t)$ and $8 \cos(ω t + 90^\circ )$. What are the amplitude and the phase of the result?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: '10'
+  tolerancia: 0.02
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 53,1°
+  tolerancia: 0.02
+pistas:
+- es: Escribe los dos fasores en forma binómica.
+  en: Write both phasors in rectangular form.
+- es: Suma las partes y vuelve a la forma polar.
+  en: Add the parts and go back to polar form.
+explicacion:
+  es: '$6 + 8j = 6 + 8j = 10 \angle 53{,}1^\circ $: la suma es $10 \cos(ω t + 53{,}1^\circ )$ ([[fasor|fasor]]).'
+  en: '$6 + 8j = 6 + 8j = 10 \angle 53{,}1^\circ $: the sum is $10 \cos(ω t + 53{,}1^\circ )$ ([[fasor|phasor]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- complejo-polar
+enunciado:
+  es: ¿Cuánto vale $\dfrac{1}{j}$?
+  en: What is $\dfrac{1}{j}$?
+respuesta:
+  valor: -j
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por $j$.
+  en: Multiply top and bottom by $j$.
+explicacion:
+  es: $\dfrac{1}{j} = \dfrac{j}{j^2} = \dfrac{j}{-1} = -j$. Por eso el condensador lleva un signo menos
+    ([[complejo-polar|forma binómica]]).
+  en: $\dfrac{1}{j} = \dfrac{j}{j^2} = \dfrac{j}{-1} = -j$. That is why the capacitor has a minus sign
+    ([[complejo-polar|rectangular form]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: 'Alguien escribe: "(1) $R = 30\ \Omega $, $X_L = 20\ \Omega $ y $X_C = 60\ \Omega $, en serie. (2)
+    $Z = 30 + 20j + 60j$. (3) $Z = 30 + 80j$. (4) La distancia es $\sqrt{30^2 + 80^2} = 85{,}4$". ¿Dónde
+    está el fallo?'
+  en: 'Someone writes: "(1) $R = 30\ \Omega $, $X_L = 20\ \Omega $ and $X_C = 60\ \Omega $, in series.
+    (2) $Z = 30 + 20j + 60j$. (3) $Z = 30 + 80j$. (4) The distance is $\sqrt{30^2 + 80^2} = 85{,}4$".
+    Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (4): se suma sin elevar al cuadrado'
+    en: 'In (4): they are added without squaring'
+  porque:
+    es: La distancia va con cuadrados.
+    en: The distance uses squares.
+- texto:
+    es: 'En (2): la resistencia lleva una $j$'
+    en: 'In (2): the resistor carries a $j$'
+  porque:
+    es: Es la parte real.
+    en: It is the real part.
+- texto:
+    es: 'En (2): el condensador lleva $-60j$'
+    en: 'In (2): the capacitor gives $-60j$'
+  correcta: true
+  porque:
+    es: $\dfrac{1}{jω C} = -\dfrac{j}{ω C}$.
+    en: $\dfrac{1}{jω C} = -\dfrac{j}{ω C}$.
+- texto:
+    es: 'En (3): $20j + 60j$ no son $80j$'
+    en: 'In (3): $20j + 60j$ is not $80j$'
+  porque:
+    es: Esa suma está bien.
+    en: That sum is right.
+pistas:
+- es: ¿Hacia dónde apunta la impedancia de cada pieza?
+  en: Which way does the impedance of each component point?
+- es: Una de las tres apunta hacia abajo.
+  en: One of the three points down.
+explicacion:
+  es: $Z = 30 + 20j - 60j = 30 - 40j$, y la distancia es $50\ \Omega $ ([[asociar-impedancias|asociar
+    impedancias]]).
+  en: $Z = 30 + 20j - 60j = 30 - 40j$, and the distance is $50\ \Omega $ ([[asociar-impedancias|combining
+    impedances]]).

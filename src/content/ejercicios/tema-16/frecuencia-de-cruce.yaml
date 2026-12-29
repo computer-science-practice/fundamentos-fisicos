@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- reactancia
+enunciado:
+  es: ¿A qué $ω$ tienen la misma reactancia una bobina de $4\ \text{mH}$ y un condensador de $10\ \mu
+    \text{F}$?
+  en: At what $ω$ do a $4\ \text{mH}$ coil and a $10\ \mu \text{F}$ capacitor have the same reactance?
+respuesta: 5000 rad/s
+etiqueta:
+  es: $ω =$
+  en: $ω =$
+pistas:
+- es: Iguala $ω L$ y $\dfrac{1}{ω C}$.
+  en: Set $ω L$ equal to $\dfrac{1}{ω C}$.
+- es: Queda $ω^2 = \dfrac{1}{L C}$.
+  en: This gives $ω^2 = \dfrac{1}{L C}$.
+explicacion:
+  es: $ω = \dfrac{1}{\sqrt{4\ \text{mH} \cdot 10\ \mu \text{F}}} = 5000\ \text{rad}/\text{s}$. Es la frecuencia
+    propia del tema 15 ([[reactancia|reactancia]]).
+  en: $ω = \dfrac{1}{\sqrt{4\ \text{mH} \cdot 10\ \mu \text{F}}} = 5000\ \text{rad}/\text{s}$. It is the
+    natural frequency of topic 15 ([[reactancia|reactance]]).

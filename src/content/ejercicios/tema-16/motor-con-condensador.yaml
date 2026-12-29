@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: Para arrancar, un motor pequeño necesita que la corriente de su segunda bobina vaya $90^\circ $
+    adelantada respecto a la primera. La primera es $40 + 40j$, en ohmios, con la corriente atrasada $45^\circ
+    $. ¿Qué reactancia de condensador hay que poner en serie con la segunda, también $40 + 40j$?
+  en: To start, a small motor needs the current in its second coil to lead the first by $90^\circ $. The
+    first is $40 + 40j$, in ohms, with the current lagging by $45^\circ $. What capacitor reactance must
+    be placed in series with the second, also $40 + 40j$?
+respuesta: 80 Ω
+etiqueta:
+  es: $X_C =$
+  en: $X_C =$
+pistas:
+- es: La segunda corriente tiene que ir $45^\circ $ **adelantada** respecto a la fuente.
+  en: The second current must **lead** the source by $45^\circ $.
+- es: La impedancia tiene que ser $40 - 40j$.
+  en: The impedance must be $40 - 40j$.
+explicacion:
+  es: $40 + 40j - X_C\,j = 40 - 40j$, así que $X_C = 80\ \Omega $ ([[circuito-en-alterna|circuito en alterna]]).
+  en: $40 + 40j - X_C\,j = 40 - 40j$, so $X_C = 80\ \Omega $ ([[circuito-en-alterna|AC circuit]]).

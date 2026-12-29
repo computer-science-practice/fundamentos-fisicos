@@ -1,0 +1,79 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- asociar-impedancias
+- circuito-en-alterna
+enunciado:
+  es: La fuente da $10\ \text{V}$ de amplitud con $ω = 1000\ \text{rad}/\text{s}$. ¿Qué amplitud tiene
+    la corriente de cada rama, y la total?
+  en: The source gives $10\ \text{V}$ of amplitude at $ω = 1000\ \text{rad}/\text{s}$. What is the amplitude
+    of the current in each branch, and the total one?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 20 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 20 mH
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_R$
+    en: $I_R$
+  respuesta: 500 mA
+- nombre:
+    es: $I_L$
+    en: $I_L$
+  respuesta: 500 mA
+  tolerancia: 0.02
+- nombre:
+    es: total
+    en: total
+  respuesta: 707 mA
+  tolerancia: 0.02
+pistas:
+- es: Las dos ramas tienen la tensión de la fuente.
+  en: Both branches have the voltage of the source.
+- es: 'Una corriente va a la vez que la tensión y la otra, a $90^\circ $: se suman como los lados de un
+    triángulo rectángulo.'
+  en: 'One current goes with the voltage and the other is at $90^\circ $: they add up like the sides of
+    a right triangle.'
+explicacion:
+  es: $I_R = \dfrac{10\ \text{V}}{20\ \Omega } = 500\ \text{mA}$ e $I_L = \dfrac{10\ \text{V}}{20\ \Omega
+    } = 500\ \text{mA}$. $\sqrt{(500\ \text{mA})^2 + (500\ \text{mA})^2} = 707\ \text{mA}$, menos que
+    la suma ([[asociar-impedancias|asociar impedancias]]).
+  en: $I_R = \dfrac{10\ \text{V}}{20\ \Omega } = 500\ \text{mA}$ and $I_L = \dfrac{10\ \text{V}}{20\ \Omega
+    } = 500\ \text{mA}$. $\sqrt{(500\ \text{mA})^2 + (500\ \text{mA})^2} = 707\ \text{mA}$, less than
+    the sum ([[asociar-impedancias|combining impedances]]).

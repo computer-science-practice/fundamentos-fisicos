@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fasor
+enunciado:
+  es: Por una bobina de $10\ \text{mH}$ pasa $i(t) = 2 \cos(500 t + 30^\circ )$, en amperios. ¿Qué amplitud
+    y qué fase tiene su tensión?
+  en: A current $i(t) = 2 \cos(500 t + 30^\circ )$, in amperes, flows through a $10\ \text{mH}$ coil.
+    What are the amplitude and the phase of its voltage?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 10 V
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 120°
+pistas:
+- es: $V = jω L \cdot I$.
+  en: $V = jω L \cdot I$.
+- es: $j$ suma $90^\circ $.
+  en: $j$ adds $90^\circ $.
+explicacion:
+  es: '$ω L = 500\ \text{rad}/\text{s} \cdot 10\ \text{mH} = 5\ \Omega $: $5\ \Omega \cdot 2\ \text{A}
+    = 10\ \text{V}$, y $30^\circ  + 90^\circ  = 120^\circ $ ([[fasor|fasor]]).'
+  en: '$ω L = 500\ \text{rad}/\text{s} \cdot 10\ \text{mH} = 5\ \Omega $: $5\ \Omega \cdot 2\ \text{A}
+    = 10\ \text{V}$, and $30^\circ  + 90^\circ  = 120^\circ $ ([[fasor|phasor]]).'

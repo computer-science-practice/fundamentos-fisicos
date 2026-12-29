@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- reactancia
+enunciado:
+  es: Una resistencia de $100\ \Omega $ está en serie con una bobina de $20\ \text{mH}$. ¿A qué $ω$ la
+    corriente es la **mitad** que en continua, con la misma amplitud de tensión?
+  en: A $100\ \Omega $ resistor is in series with a $20\ \text{mH}$ coil. At what $ω$ is the current **half**
+    that with direct current, for the same voltage amplitude?
+respuesta: 8660 rad/s
+etiqueta:
+  es: $ω =$
+  en: $ω =$
+tolerancia: 0.02
+pistas:
+- es: La distancia de $Z$ tiene que ser el doble de $R$.
+  en: The distance of $Z$ must be twice $R$.
+- es: $X_L = \sqrt{(200\ \Omega )^2 - (100\ \Omega )^2}$.
+  en: $X_L = \sqrt{(200\ \Omega )^2 - (100\ \Omega )^2}$.
+explicacion:
+  es: $X_L = 173{,}2\ \Omega $ y $ω = \dfrac{173{,}2\ \Omega }{20\ \text{mH}} = 8660\ \text{rad}/\text{s}$
+    ([[circuito-en-alterna|circuito en alterna]]).
+  en: $X_L = 173{,}2\ \Omega $ and $ω = \dfrac{173{,}2\ \Omega }{20\ \text{mH}} = 8660\ \text{rad}/\text{s}$
+    ([[circuito-en-alterna|AC circuit]]).

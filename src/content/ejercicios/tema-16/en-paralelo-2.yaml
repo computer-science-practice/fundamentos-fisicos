@@ -1,0 +1,79 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- asociar-impedancias
+- circuito-en-alterna
+enunciado:
+  es: La fuente da $24\ \text{V}$ de amplitud con $ω = 400\ \text{rad}/\text{s}$. ¿Qué amplitud tiene
+    la corriente de cada rama, y la total?
+  en: The source gives $24\ \text{V}$ of amplitude at $ω = 400\ \text{rad}/\text{s}$. What is the amplitude
+    of the current in each branch, and the total one?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 24 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 50 Ω
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 50 µF
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_R$
+    en: $I_R$
+  respuesta: 480 mA
+- nombre:
+    es: $I_C$
+    en: $I_C$
+  respuesta: 480 mA
+  tolerancia: 0.02
+- nombre:
+    es: total
+    en: total
+  respuesta: 679 mA
+  tolerancia: 0.02
+pistas:
+- es: Las dos ramas tienen la tensión de la fuente.
+  en: Both branches have the voltage of the source.
+- es: 'Una corriente va a la vez que la tensión y la otra, a $90^\circ $: se suman como los lados de un
+    triángulo rectángulo.'
+  en: 'One current goes with the voltage and the other is at $90^\circ $: they add up like the sides of
+    a right triangle.'
+explicacion:
+  es: $I_R = \dfrac{24\ \text{V}}{50\ \Omega } = 480\ \text{mA}$ e $I_C = \dfrac{24\ \text{V}}{50\ \Omega
+    } = 480\ \text{mA}$. $\sqrt{(480\ \text{mA})^2 + (480\ \text{mA})^2} = 679\ \text{mA}$, menos que
+    la suma ([[asociar-impedancias|asociar impedancias]]).
+  en: $I_R = \dfrac{24\ \text{V}}{50\ \Omega } = 480\ \text{mA}$ and $I_C = \dfrac{24\ \text{V}}{50\ \Omega
+    } = 480\ \text{mA}$. $\sqrt{(480\ \text{mA})^2 + (480\ \text{mA})^2} = 679\ \text{mA}$, less than
+    the sum ([[asociar-impedancias|combining impedances]]).

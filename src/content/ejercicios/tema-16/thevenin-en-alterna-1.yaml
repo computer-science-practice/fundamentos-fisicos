@@ -1,0 +1,90 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- equivalente-de-thevenin
+enunciado:
+  es: Una fuente de $10\ \text{V}$ de amplitud está en serie con $100\ \Omega $, y entre los terminales
+    hay un condensador de $100\ \Omega $ de reactancia. Visto desde los terminales, ¿qué amplitud tiene
+    la tensión de Thévenin, y cuáles son la distancia y el ángulo de la impedancia de Thévenin?
+  en: A source of $10\ \text{V}$ of amplitude is in series with $100\ \Omega $, and between the terminals
+    there is a capacitor of $100\ \Omega $ of reactance. Seen from the terminals, what is the amplitude
+    of the Thévenin voltage, and what are the distance and the angle of the Thévenin impedance?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+    - tipo: condensador
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: C
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 4
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 7,07 V
+  tolerancia: 0.02
+- nombre:
+    es: distancia
+    en: distance
+  respuesta: 70,7 Ω
+  tolerancia: 0.02
+- nombre:
+    es: ángulo
+    en: angle
+  respuesta: -45°
+  tolerancia: 0.02
+pistas:
+- es: La tensión de Thévenin sale de un divisor de tensión.
+  en: The Thévenin voltage comes from a voltage divider.
+- es: Con la fuente apagada, la resistencia y el condensador están en paralelo.
+  en: With the source off, the resistor and the capacitor are in parallel.
+explicacion:
+  es: '$V_{th} = 10\ \text{V} \cdot \dfrac{100}{\sqrt{100^2 + 100^2}} = 7{,}07\ \text{V}$. $Z_{th} = \dfrac{100
+    \cdot (-100j)}{100 - 100j} = 50 - 50j$, en ohmios: $70{,}7\ \Omega  \angle -45^\circ $ ([[circuito-en-alterna|circuito
+    en alterna]]).'
+  en: '$V_{th} = 10\ \text{V} \cdot \dfrac{100}{\sqrt{100^2 + 100^2}} = 7{,}07\ \text{V}$. $Z_{th} = \dfrac{100
+    \cdot (-100j)}{100 - 100j} = 50 - 50j$, in ohms: $70{,}7\ \Omega  \angle -45^\circ $ ([[circuito-en-alterna|AC
+    circuit]]).'

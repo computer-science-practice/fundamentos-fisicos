@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: Al subir la frecuencia, la reactancia de un condensador…
+  en: As the frequency rises, the reactance of a capacitor…
+opciones:
+- texto:
+    es: sube
+    en: rises
+  porque:
+    es: Eso hace la de una bobina.
+    en: That is what a coil's does.
+- texto:
+    es: baja
+    en: falls
+  correcta: true
+  porque:
+    es: Con cambios rápidos deja pasar más corriente.
+    en: With fast changes it lets more current through.
+- texto:
+    es: cambia de signo
+    en: changes sign
+  porque:
+    es: Siempre va con $-j$.
+    en: It always goes with $-j$.
+- texto:
+    es: no cambia
+    en: does not change
+  porque:
+    es: Eso hace una resistencia.
+    en: That is what a resistor does.
+pistas:
+- es: $X_C = \dfrac{1}{ω C}$.
+  en: $X_C = \dfrac{1}{ω C}$.
+explicacion:
+  es: $ω$ está en el denominador ([[reactancia|reactancia]]).
+  en: $ω$ is in the denominator ([[reactancia|reactance]]).

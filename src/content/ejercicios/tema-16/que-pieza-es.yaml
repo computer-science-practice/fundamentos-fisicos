@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una pieza tiene $Z = -200j$, en ohmios. ¿Qué es?
+  en: A component has $Z = -200j$, in ohms. What is it?
+opciones:
+- texto:
+    es: Una bobina
+    en: A coil
+  porque:
+    es: La suya es positiva.
+    en: Its one is positive.
+- texto:
+    es: Un condensador
+    en: A capacitor
+  correcta: true
+  porque:
+    es: Parte imaginaria negativa.
+    en: Negative imaginary part.
+- texto:
+    es: Una resistencia
+    en: A resistor
+  porque:
+    es: La suya es real.
+    en: Its one is real.
+- texto:
+    es: Una batería
+    en: A battery
+  porque:
+    es: No es una impedancia.
+    en: It is not an impedance.
+pistas:
+- es: $Z_C = -\dfrac{j}{ω C}$.
+  en: $Z_C = -\dfrac{j}{ω C}$.
+explicacion:
+  es: $X_C = 200\ \Omega $ ([[impedancia|impedancia]]).
+  en: $X_C = 200\ \Omega $ ([[impedancia|impedance]]).

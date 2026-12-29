@@ -1,0 +1,69 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-en-alterna
+- impedancia
+enunciado:
+  es: La fuente da $20\ \text{V}$ de amplitud con $ω = 1000\ \text{rad}/\text{s}$. ¿Qué amplitud tiene
+    la corriente y cuál es su fase respecto a la fuente?
+  en: The source gives $20\ \text{V}$ of amplitude at $ω = 1000\ \text{rad}/\text{s}$. What are the amplitude
+    of the current and its phase relative to the source?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 20 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 60 Ω
+    - tipo: bobina
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: L
+      valor: 80 mH
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 200 mA
+  tolerancia: 0.02
+- nombre:
+    es: fase
+    en: phase
+  respuesta: -53,1°
+  tolerancia: 0.02
+pistas:
+- es: 'Halla la reactancia y suma: $Z = R + j\,X_L$.'
+  en: 'Find the reactance and add: $Z = R + j\,X_L$.'
+- es: '$I = \dfrac{V}{Z}$: divide las distancias y resta los ángulos.'
+  en: '$I = \dfrac{V}{Z}$: divide the distances and subtract the angles.'
+explicacion:
+  es: '$Z = (60 + 80j)\ \Omega  = 100\ \Omega  \angle 53{,}1^\circ $. $I = \dfrac{20\ \text{V} \angle
+    0^\circ }{100\ \Omega  \angle 53{,}1^\circ } = 0{,}2\ \text{A} \angle -53{,}1^\circ $: la corriente
+    va atrasada ([[circuito-en-alterna|circuito en alterna]]).'
+  en: '$Z = (60 + 80j)\ \Omega  = 100\ \Omega  \angle 53{,}1^\circ $. $I = \dfrac{20\ \text{V} \angle
+    0^\circ }{100\ \Omega  \angle 53{,}1^\circ } = 0{,}2\ \text{A} \angle -53{,}1^\circ $: the current
+    lags ([[circuito-en-alterna|AC circuit]]).'

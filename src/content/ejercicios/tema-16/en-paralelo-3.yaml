@@ -1,0 +1,79 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- asociar-impedancias
+- circuito-en-alterna
+enunciado:
+  es: La fuente da $6\ \text{V}$ de amplitud con $ω = 2 \cdot 10^{5}\ \text{rad}/\text{s}$. ¿Qué amplitud
+    tiene la corriente de cada rama, y la total?
+  en: The source gives $6\ \text{V}$ of amplitude at $ω = 2 \cdot 10^{5}\ \text{rad}/\text{s}$. What is
+    the amplitude of the current in each branch, and the total one?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R
+      valor: 100 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 1 mH
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_R$
+    en: $I_R$
+  respuesta: 60 mA
+- nombre:
+    es: $I_L$
+    en: $I_L$
+  respuesta: 30 mA
+  tolerancia: 0.02
+- nombre:
+    es: total
+    en: total
+  respuesta: 67,1 mA
+  tolerancia: 0.02
+pistas:
+- es: Las dos ramas tienen la tensión de la fuente.
+  en: Both branches have the voltage of the source.
+- es: 'Una corriente va a la vez que la tensión y la otra, a $90^\circ $: se suman como los lados de un
+    triángulo rectángulo.'
+  en: 'One current goes with the voltage and the other is at $90^\circ $: they add up like the sides of
+    a right triangle.'
+explicacion:
+  es: $I_R = \dfrac{6\ \text{V}}{100\ \Omega } = 60\ \text{mA}$ e $I_L = \dfrac{6\ \text{V}}{200\ \Omega
+    } = 30\ \text{mA}$. $\sqrt{(60\ \text{mA})^2 + (30\ \text{mA})^2} = 67{,}1\ \text{mA}$, menos que
+    la suma ([[asociar-impedancias|asociar impedancias]]).
+  en: $I_R = \dfrac{6\ \text{V}}{100\ \Omega } = 60\ \text{mA}$ and $I_L = \dfrac{6\ \text{V}}{200\ \Omega
+    } = 30\ \text{mA}$. $\sqrt{(60\ \text{mA})^2 + (30\ \text{mA})^2} = 67{,}1\ \text{mA}$, less than
+    the sum ([[asociar-impedancias|combining impedances]]).

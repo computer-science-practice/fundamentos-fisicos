@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- impedancia
+enunciado:
+  es: Un circuito RL en serie tiene $R = 60\ \Omega $ y un desfase de $53{,}1^\circ $. Se cambia la resistencia
+    por otra de $106{,}7\ \Omega $ sin tocar lo demás. ¿Cuál es ahora el desfase?
+  en: A series RL circuit has $R = 60\ \Omega $ and a phase shift of $53{,}1^\circ $. The resistor is
+    replaced by one of $106{,}7\ \Omega $ with nothing else touched. What is the phase shift now?
+respuesta: 36,8°
+tolerancia: 0.02
+pistas:
+- es: $X_L = R \operatorname{tg} θ$ no cambia.
+  en: $X_L = R \operatorname{tg} θ$ does not change.
+- es: $\operatorname{tg} θ' = \dfrac{X_L}{106{,}7\ \Omega }$.
+  en: $\operatorname{tg} θ' = \dfrac{X_L}{106{,}7\ \Omega }$.
+explicacion:
+  es: '$X_L = 60\ \Omega \cdot \operatorname{tg} 53{,}1^\circ  = 79{,}9\ \Omega $ y $\operatorname{arctg}
+    \dfrac{79{,}9}{106{,}7} = 36{,}8^\circ $: con más resistencia, menos desfase ([[impedancia|impedancia]]).'
+  en: '$X_L = 60\ \Omega \cdot \operatorname{tg} 53{,}1^\circ  = 79{,}9\ \Omega $ and $\operatorname{arctg}
+    \dfrac{79{,}9}{106{,}7} = 36{,}8^\circ $: more resistance, less phase shift ([[impedancia|impedance]]).'

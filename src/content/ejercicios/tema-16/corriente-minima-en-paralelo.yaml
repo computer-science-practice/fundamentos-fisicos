@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Una bobina y un condensador ideales con la **misma** reactancia están en paralelo. ¿Qué corriente
+    pide el conjunto a la fuente?
+  en: An ideal coil and an ideal capacitor with the **same** reactance are in parallel. What current does
+    the pair draw from the source?
+opciones:
+- texto:
+    es: La misma que la de uno solo
+    en: The same as that of just one
+  porque:
+    es: Se anulan entre ellas.
+    en: They cancel each other out.
+- texto:
+    es: 'Una muy grande: es un cortocircuito'
+    en: 'A very large one: it is a short circuit'
+  porque:
+    es: Eso pasa en serie.
+    en: That happens in series.
+- texto:
+    es: El doble que la de uno solo
+    en: Twice that of just one
+  porque:
+    es: Van en sentidos contrarios.
+    en: They go opposite ways.
+- texto:
+    es: 'Ninguna: la corriente va de uno a otra'
+    en: 'None: the current goes from one to the other'
+  correcta: true
+  porque:
+    es: Son iguales y contrarias.
+    en: They are equal and opposite.
+pistas:
+- es: Una corriente va $90^\circ $ adelantada y la otra, $90^\circ $ atrasada.
+  en: One current leads by $90^\circ $ and the other lags by $90^\circ $.
+- es: La suma de las impedancias es cero, y está en el denominador.
+  en: The sum of the impedances is zero, and it is in the denominator.
+explicacion:
+  es: '$\dfrac{V}{jX} + \dfrac{V}{-jX} = 0$. Dentro sí circula corriente: es el circuito LC del tema 15
+    ([[asociar-impedancias|asociar impedancias]]).'
+  en: '$\dfrac{V}{jX} + \dfrac{V}{-jX} = 0$. Inside, a current does flow: it is the LC circuit of topic
+    15 ([[asociar-impedancias|combining impedances]]).'

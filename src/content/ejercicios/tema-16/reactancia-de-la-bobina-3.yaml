@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Cuál es la reactancia de una bobina de $300\ \text{mH}$ con $ω = 314\ \text{rad}/\text{s}$?
+  en: What is the reactance of a coil of $300\ \text{mH}$ at $ω = 314\ \text{rad}/\text{s}$?
+respuesta: 94,2 Ω
+etiqueta:
+  es: $X_L =$
+  en: $X_L =$
+pistas:
+- es: $X_L = ω L$.
+  en: $X_L = ω L$.
+explicacion:
+  es: $X_L = 314\ \text{rad}/\text{s} \cdot 300\ \text{mH} = 94{,}2\ \Omega $ ([[reactancia|reactancia]]).
+  en: $X_L = 314\ \text{rad}/\text{s} \cdot 300\ \text{mH} = 94{,}2\ \Omega $ ([[reactancia|reactance]]).

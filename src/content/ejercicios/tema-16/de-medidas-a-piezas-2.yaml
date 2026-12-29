@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- impedancia
+- reactancia
+enunciado:
+  es: Una caja con dos piezas en serie recibe $12\ \text{V}$ de amplitud con $ω = 10000\ \text{rad}/\text{s}$.
+    Entran $500\ \text{mA}$, adelantados $60^\circ $. ¿Qué resistencia y qué condensador hay dentro?
+  en: A box with two components in series receives $12\ \text{V}$ of amplitude at $ω = 10000\ \text{rad}/\text{s}$.
+    $500\ \text{mA}$ go in, leading by $60^\circ $. What resistor and what capacitor are inside?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 12 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $C$
+    en: $C$
+  respuesta: 4,81 µF
+  tolerancia: 0.02
+pistas:
+- es: $Z = \dfrac{V}{I}$, con el ángulo contrario al de la corriente.
+  en: $Z = \dfrac{V}{I}$, with the angle opposite to that of the current.
+- es: La parte real es $R$ y la imaginaria, la reactancia.
+  en: The real part is $R$ and the imaginary one, the reactance.
+explicacion:
+  es: $Z = 24\ \Omega  \angle -60^\circ  = (12 - 20{,}8j)\ \Omega $. $R = 12\ \Omega $ y $C = \dfrac{1}{10000\
+    \text{rad}/\text{s} \cdot 20{,}8\ \Omega } = 4{,}81\ \mu \text{F}$ ([[impedancia|impedancia]]).
+  en: $Z = 24\ \Omega  \angle -60^\circ  = (12 - 20{,}8j)\ \Omega $. $R = 12\ \Omega $ and $C = \dfrac{1}{10000\
+    \text{rad}/\text{s} \cdot 20{,}8\ \Omega } = 4{,}81\ \mu \text{F}$ ([[impedancia|impedance]]).

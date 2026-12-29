@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Qué condensador tiene $0{,}5\ \Omega $ de reactancia a $2{,}4\ \text{GHz}$?
+  en: What capacitor has $0{,}5\ \Omega $ of reactance at $2{,}4\ \text{GHz}$?
+respuesta: 133 pF
+tolerancia: 0.02
+pistas:
+- es: Pasa la frecuencia a $ω = 2\pi\,f$.
+  en: Turn the frequency into $ω = 2\pi\,f$.
+- es: Despeja en $X_C = \dfrac{1}{ω C}$.
+  en: Solve $X_C = \dfrac{1}{ω C}$ for $C$.
+explicacion:
+  es: $ω = 2\pi \cdot 2{,}4\ \text{GHz} = 1{,}51 \cdot 10^{10}\ \text{rad}/\text{s}$ y $C = \dfrac{1}{1{,}51
+    \cdot 10^{10}\ \text{rad}/\text{s} \cdot 0{,}5\ \Omega } = 133\ \text{pF}$ ([[reactancia|reactancia]]).
+  en: $ω = 2\pi \cdot 2{,}4\ \text{GHz} = 1{,}51 \cdot 10^{10}\ \text{rad}/\text{s}$ and $C = \dfrac{1}{1{,}51
+    \cdot 10^{10}\ \text{rad}/\text{s} \cdot 0{,}5\ \Omega } = 133\ \text{pF}$ ([[reactancia|reactance]]).

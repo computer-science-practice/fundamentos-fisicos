@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- fasor
+- reactancia
+enunciado:
+  es: La tensión de un condensador es $v(t) = 10 \cos(ω t)$, en voltios, y su reactancia, $5\ \Omega $.
+    ¿Cuál es su corriente, en amperios?
+  en: The voltage across a capacitor is $v(t) = 10 \cos(ω t)$, in volts, and its reactance is $5\ \Omega
+    $. What is its current, in amperes?
+opciones:
+- texto:
+    es: $50 \cos(ω t + 90^\circ )$, adelantada
+    en: $50 \cos(ω t + 90^\circ )$, leading
+  porque:
+    es: Se divide entre la reactancia.
+    en: You divide by the reactance.
+- texto:
+    es: $2 \cos(ω t + 90^\circ )$, adelantada
+    en: $2 \cos(ω t + 90^\circ )$, leading
+  correcta: true
+  porque:
+    es: $\dfrac{10}{-5j} = 2j$.
+    en: $\dfrac{10}{-5j} = 2j$.
+- texto:
+    es: $2 \cos(ω t - 90^\circ )$, atrasada
+    en: $2 \cos(ω t - 90^\circ )$, lagging
+  porque:
+    es: Eso es una bobina.
+    en: That is a coil.
+- texto:
+    es: $2 \cos(ω t)$, a la vez
+    en: $2 \cos(ω t)$, in step
+  porque:
+    es: Eso es una resistencia.
+    en: That is a resistor.
+pistas:
+- es: $I = \dfrac{V}{Z}$, con $Z = -5j$.
+  en: $I = \dfrac{V}{Z}$, with $Z = -5j$.
+- es: $\dfrac{1}{-j} = j$.
+  en: $\dfrac{1}{-j} = j$.
+explicacion:
+  es: $2j$ tiene distancia $2$ y ángulo $90^\circ $ ([[fasor|fasor]]).
+  en: $2j$ has distance $2$ and angle $90^\circ $ ([[fasor|phasor]]).

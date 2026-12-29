@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Una impedancia de $20 + 15j$, en ohmios, se pone en **paralelo** con un condensador. ¿Qué reactancia
+    debe tener este para que el conjunto se vea como una resistencia?
+  en: An impedance of $20 + 15j$, in ohms, is placed in **parallel** with a capacitor. What reactance
+    must the capacitor have for the whole to look like a resistor?
+respuesta: 41,7 Ω
+etiqueta:
+  es: $X_C =$
+  en: $X_C =$
+tolerancia: 0.02
+pistas:
+- es: 'Usa $\dfrac{1}{Z}$: en paralelo se suman.'
+  en: 'Use $\dfrac{1}{Z}$: in parallel they add up.'
+- es: $\dfrac{1}{20 + 15j} = \dfrac{20 - 15j}{625}$, y el condensador pone $\dfrac{j}{X_C}$.
+  en: $\dfrac{1}{20 + 15j} = \dfrac{20 - 15j}{625}$, and the capacitor gives $\dfrac{j}{X_C}$.
+explicacion:
+  es: 'Hace falta $\dfrac{1}{X_C} = \dfrac{15}{625}$: $X_C = \dfrac{625}{15} = 41{,}7$ ohmios. Así se
+    compensan los motores de una fábrica (tema 17) ([[asociar-impedancias|asociar impedancias]]).'
+  en: '$\dfrac{1}{X_C} = \dfrac{15}{625}$ is needed: $X_C = \dfrac{625}{15} = 41{,}7$ ohms. This is how
+    the motors of a factory are compensated (topic 17) ([[asociar-impedancias|combining impedances]]).'

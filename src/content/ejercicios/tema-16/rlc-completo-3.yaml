@@ -1,0 +1,83 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- asociar-impedancias
+enunciado:
+  es: La fuente da $24\ \text{V}$ de amplitud con $ω = 500\ \text{rad}/\text{s}$. ¿Qué amplitud y qué
+    fase tiene la corriente, y qué amplitud tiene la tensión del condensador?
+  en: The source gives $24\ \text{V}$ of amplitude at $ω = 500\ \text{rad}/\text{s}$. What are the amplitude
+    and the phase of the current, and the amplitude of the voltage across the capacitor?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 24 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 12 Ω
+    - tipo: bobina
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: L
+      valor: 30 mH
+    - tipo: condensador
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: C
+      valor: 200 µF
+    cables:
+    - - - 4
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 1,85 A
+  tolerancia: 0.02
+- nombre:
+    es: fase
+    en: phase
+  respuesta: -22,6°
+  tolerancia: 0.02
+- nombre:
+    es: $V_C$
+    en: $V_C$
+  respuesta: 18,5 V
+  tolerancia: 0.02
+pistas:
+- es: $Z = R + j\,(X_L - X_C)$, y a forma polar.
+  en: $Z = R + j\,(X_L - X_C)$, and into polar form.
+- es: $V_C = X_C\,I$.
+  en: $V_C = X_C\,I$.
+explicacion:
+  es: $X_L = 15\ \Omega $ y $X_C = 10\ \Omega $. $Z = (12 + 5j)\ \Omega  = 13\ \Omega  \angle 22{,}6^\circ
+    $ e $I = 1{,}85\ \text{A} \angle -22{,}6^\circ $. $V_C = 10\ \Omega \cdot 1{,}85\ \text{A} = 18{,}5\
+    \text{V}$ ([[circuito-en-alterna|circuito en alterna]]).
+  en: $X_L = 15\ \Omega $ and $X_C = 10\ \Omega $. $Z = (12 + 5j)\ \Omega  = 13\ \Omega  \angle 22{,}6^\circ
+    $ and $I = 1{,}85\ \text{A} \angle -22{,}6^\circ $. $V_C = 10\ \Omega \cdot 1{,}85\ \text{A} = 18{,}5\
+    \text{V}$ ([[circuito-en-alterna|AC circuit]]).

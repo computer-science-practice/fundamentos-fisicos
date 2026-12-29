@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- impedancia
+- circuito-en-alterna
+enunciado:
+  es: Una bobina ideal de $24\ \Omega $ de reactancia está en serie con una resistencia. Con $52\ \text{V}$
+    de amplitud pasan $2\ \text{A}$. ¿Cuánto vale la resistencia?
+  en: An ideal coil of $24\ \Omega $ of reactance is in series with a resistor. With $52\ \text{V}$ of
+    amplitude, $2\ \text{A}$ flow. What is the resistance?
+respuesta: 10 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+pistas:
+- es: La distancia de $Z$ es $\dfrac{52\ \text{V}}{2\ \text{A}}$.
+  en: The distance of $Z$ is $\dfrac{52\ \text{V}}{2\ \text{A}}$.
+- es: $R^2 + X_L^2 = Z^2$.
+  en: $R^2 + X_L^2 = Z^2$.
+explicacion:
+  es: $\sqrt{(26\ \Omega )^2 - (24\ \Omega )^2} = 10\ \Omega $ ([[impedancia|impedancia]]).
+  en: $\sqrt{(26\ \Omega )^2 - (24\ \Omega )^2} = 10\ \Omega $ ([[impedancia|impedance]]).

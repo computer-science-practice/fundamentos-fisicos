@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- impedancia
+- reactancia
+enunciado:
+  es: Una caja con dos piezas en serie recibe $50\ \text{V}$ de amplitud con $ω = 5000\ \text{rad}/\text{s}$.
+    Entran $400\ \text{mA}$, atrasados $45^\circ $. ¿Qué resistencia y qué bobina hay dentro?
+  en: A box with two components in series receives $50\ \text{V}$ of amplitude at $ω = 5000\ \text{rad}/\text{s}$.
+    $400\ \text{mA}$ go in, lagging by $45^\circ $. What resistor and what coil are inside?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 88,4 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 17,7 mH
+  tolerancia: 0.02
+pistas:
+- es: $Z = \dfrac{V}{I}$, con el ángulo contrario al de la corriente.
+  en: $Z = \dfrac{V}{I}$, with the angle opposite to that of the current.
+- es: La parte real es $R$ y la imaginaria, la reactancia.
+  en: The real part is $R$ and the imaginary one, the reactance.
+explicacion:
+  es: $Z = 125\ \Omega  \angle 45^\circ  = (88{,}4 + 88{,}4j)\ \Omega $. $R = 88{,}4\ \Omega $ y $L =
+    \dfrac{88{,}4\ \Omega }{5000\ \text{rad}/\text{s}} = 17{,}7\ \text{mH}$ ([[impedancia|impedancia]]).
+  en: $Z = 125\ \Omega  \angle 45^\circ  = (88{,}4 + 88{,}4j)\ \Omega $. $R = 88{,}4\ \Omega $ and $L
+    = \dfrac{88{,}4\ \Omega }{5000\ \text{rad}/\text{s}} = 17{,}7\ \text{mH}$ ([[impedancia|impedance]]).

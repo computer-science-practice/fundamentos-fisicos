@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- reactancia
+enunciado:
+  es: Un condensador de $5\ \mu \text{F}$ en serie con un altavoz de $8\ \Omega $ deja pasar los agudos
+    y corta los graves. ¿Cuál es su reactancia a $100\ \text{Hz}$ y a $10\ \text{kHz}$?
+  en: A capacitor of $5\ \mu \text{F}$ in series with an $8\ \Omega $ loudspeaker lets high notes through
+    and cuts low ones. What is its reactance at $100\ \text{Hz}$ and at $10\ \text{kHz}$?
+casillas:
+- nombre:
+    es: a $100\ \text{Hz}$
+    en: at $100\ \text{Hz}$
+  respuesta: 318 Ω
+  tolerancia: 0.02
+- nombre:
+    es: a $10\ \text{kHz}$
+    en: at $10\ \text{kHz}$
+  respuesta: 3,18 Ω
+  tolerancia: 0.02
+pistas:
+- es: $X_C = \dfrac{1}{2\pi\,f\,C}$.
+  en: $X_C = \dfrac{1}{2\pi\,f\,C}$.
+- es: La segunda frecuencia es cien veces mayor.
+  en: The second frequency is a hundred times higher.
+explicacion:
+  es: '$\dfrac{1}{2\pi \cdot 100\ \text{Hz} \cdot 5\ \mu \text{F}} = 318\ \Omega $, mucho más que los
+    $8\ \Omega $; a $10\ \text{kHz}$, cien veces menos: $3{,}18\ \Omega $ ([[reactancia|reactancia]]).'
+  en: '$\dfrac{1}{2\pi \cdot 100\ \text{Hz} \cdot 5\ \mu \text{F}} = 318\ \Omega $, far more than the
+    $8\ \Omega $; at $10\ \text{kHz}$, a hundred times less: $3{,}18\ \Omega $ ([[reactancia|reactance]]).'

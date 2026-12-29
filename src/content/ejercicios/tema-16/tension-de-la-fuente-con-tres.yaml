@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: En un circuito RLC en serie hay $12\ \text{V}$ de amplitud en la resistencia, $30\ \text{V}$ en
+    la bobina y $14\ \text{V}$ en el condensador. ¿Qué amplitud da la fuente y cuánto va adelantada respecto
+    a la corriente?
+  en: In a series RLC circuit there are $12\ \text{V}$ of amplitude across the resistor, $30\ \text{V}$
+    across the coil and $14\ \text{V}$ across the capacitor. What amplitude does the source give and how
+    far does it lead the current?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 20 V
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 53,1°
+  tolerancia: 0.02
+pistas:
+- es: 'Toma la corriente como referencia: la resistencia va con ella.'
+  en: 'Take the current as the reference: the resistor goes with it.'
+- es: $12 + 30j - 14j$.
+  en: $12 + 30j - 14j$.
+explicacion:
+  es: '$12 + 16j$, en voltios: $\sqrt{12^2 + 16^2} = 20$ y $\operatorname{arctg} \dfrac{16}{12} = 53{,}1^\circ
+    $. La bobina tiene más tensión que la propia fuente ([[circuito-en-alterna|circuito en alterna]]).'
+  en: '$12 + 16j$, in volts: $\sqrt{12^2 + 16^2} = 20$ and $\operatorname{arctg} \dfrac{16}{12} = 53{,}1^\circ
+    $. The coil has more voltage than the source itself ([[circuito-en-alterna|AC circuit]]).'

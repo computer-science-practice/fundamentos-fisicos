@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Verdadero o falso? Con corriente continua ($ω = 0$), una bobina ideal tiene impedancia cero.
+  en: True or false? With direct current ($ω = 0$), an ideal coil has zero impedance.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $Z_L = jω L$.
+  en: $Z_L = jω L$.
+explicacion:
+  es: '$jω L = 0$: es un cable, lo mismo que se vio en el tema 13 ([[reactancia|reactancia]]).'
+  en: '$jω L = 0$: it is a wire, just as seen in topic 13 ([[reactancia|reactance]]).'

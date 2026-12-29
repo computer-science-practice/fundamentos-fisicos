@@ -1,0 +1,48 @@
+tipo: test
+dificultad: media
+conceptos:
+- impedancia
+- circuito-en-alterna
+enunciado:
+  es: Una caja recibe $60\ \text{V} \angle 0^\circ $ y le entran $2\ \text{A} \angle -60^\circ $. ¿Qué
+    dos piezas en serie puede haber dentro?
+  en: A box receives $60\ \text{V} \angle 0^\circ $ and $2\ \text{A} \angle -60^\circ $ go into it. What
+    two components in series could be inside?
+opciones:
+- texto:
+    es: Una resistencia de $30\ \Omega $ y una bobina de $60\ \Omega $
+    en: A resistor of $30\ \Omega $ and a coil of $60\ \Omega $
+  porque:
+    es: $30\ \Omega $ es la distancia y $60^\circ $ el ángulo.
+    en: $30\ \Omega $ is the distance and $60^\circ $ the angle.
+- texto:
+    es: Una resistencia de $15\ \Omega $ y una bobina de $26\ \Omega $
+    en: A resistor of $15\ \Omega $ and a coil of $26\ \Omega $
+  correcta: true
+  porque:
+    es: $30\ \Omega  \angle 60^\circ  = (15 + 26j)\ \Omega $.
+    en: $30\ \Omega  \angle 60^\circ  = (15 + 26j)\ \Omega $.
+- texto:
+    es: Una resistencia de $15\ \Omega $ y un condensador de $26\ \Omega $
+    en: A resistor of $15\ \Omega $ and a capacitor of $26\ \Omega $
+  porque:
+    es: Con un condensador la corriente iría adelantada.
+    en: With a capacitor the current would lead.
+- texto:
+    es: Solo una bobina de $30\ \Omega $ de reactancia
+    en: Only a coil of $30\ \Omega $ of reactance
+  porque:
+    es: El desfase sería de $90^\circ $.
+    en: The phase shift would be $90^\circ $.
+pistas:
+- es: $Z = \dfrac{V}{I}$.
+  en: $Z = \dfrac{V}{I}$.
+- es: Pásala a forma binómica.
+  en: Turn it into rectangular form.
+explicacion:
+  es: $Z = \dfrac{60\ \text{V} \angle 0^\circ }{2\ \text{A} \angle -60^\circ } = 30\ \Omega  \angle 60^\circ
+    $, con parte real $30 \cdot \cos 60^\circ  = 15$ e imaginaria $30 \cdot \operatorname{sen} 60^\circ  =
+    26$ ([[impedancia|impedancia]]).
+  en: $Z = \dfrac{60\ \text{V} \angle 0^\circ }{2\ \text{A} \angle -60^\circ } = 30\ \Omega  \angle 60^\circ
+    $, with real part $30 \cdot \cos 60^\circ  = 15$ and imaginary part $30 \cdot \operatorname{sen} 60^\circ  =
+    26$ ([[impedancia|impedance]]).

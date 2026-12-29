@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reactancia
+- asociar-impedancias
+enunciado:
+  es: A cierta frecuencia, una serie tiene $Z = 10 + 6j - 8j$, en ohmios (resistencia, bobina y condensador).
+    ¿Cuánto vale al **doblar** la frecuencia?
+  en: At a certain frequency, a series has $Z = 10 + 6j - 8j$, in ohms (resistor, coil and capacitor).
+    What is it when the frequency is **doubled**?
+respuesta:
+  valor: 10 + 8j
+complejo: true
+forma: binomica
+pistas:
+- es: $X_L$ se dobla. ¿Y $X_C$?
+  en: $X_L$ doubles. What about $X_C$?
+- es: La resistencia no cambia.
+  en: The resistor does not change.
+explicacion:
+  es: '$10 + 12j - 4j = 10 + 8j$: ha pasado de parecerse a un condensador a parecerse a una bobina ([[reactancia|reactancia]]).'
+  en: '$10 + 12j - 4j = 10 + 8j$: it has gone from looking like a capacitor to looking like a coil ([[reactancia|reactance]]).'

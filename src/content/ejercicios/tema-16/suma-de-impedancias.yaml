@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Están en serie $20 + 10j$ y $5 - 30j$, en ohmios. ¿Cuál es la impedancia total?
+  en: $20 + 10j$ and $5 - 30j$, in ohms, are in series. What is the total impedance?
+respuesta:
+  valor: 25 - 20j
+complejo: true
+forma: binomica
+pistas:
+- es: En serie se suman, cada parte por su lado.
+  en: In series they add up, each part on its own.
+explicacion:
+  es: $(20 + 5) + (10 - 30)j = 25 - 20j$ ([[asociar-impedancias|asociar impedancias]]).
+  en: $(20 + 5) + (10 - 30)j = 25 - 20j$ ([[asociar-impedancias|combining impedances]]).

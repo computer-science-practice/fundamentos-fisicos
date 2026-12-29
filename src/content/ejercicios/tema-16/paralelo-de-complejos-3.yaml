@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asociar-impedancias
+- complejo-polar
+enunciado:
+  es: Dos impedancias, $3 + 4j$ y $3 - 4j$, en ohmios, están en **paralelo**. ¿Cuál es la equivalente,
+    en la forma $a + bj$?
+  en: Two impedances, $3 + 4j$ and $3 - 4j$, in ohms, are in **parallel**. What is the equivalent one,
+    in the form $a + bj$?
+respuesta:
+  valor: 25/6
+pistas:
+- es: $Z = \dfrac{Z_1\,Z_2}{Z_1 + Z_2}$.
+  en: $Z = \dfrac{Z_1\,Z_2}{Z_1 + Z_2}$.
+- es: $(a + bj)(a - bj) = a^2 + b^2$.
+  en: $(a + bj)(a - bj) = a^2 + b^2$.
+explicacion:
+  es: El producto es $25$ y la suma, $6$. El cociente es $4{,}167$ ([[asociar-impedancias|asociar impedancias]]).
+  en: The product is $25$ and the sum, $6$. The quotient is $4{,}167$ ([[asociar-impedancias|combining
+    impedances]]).

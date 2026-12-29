@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fasor
+enunciado:
+  es: ¿Cuál es el fasor de $v(t) = 12 \cos(ω t + 30^\circ )$, en voltios?
+  en: What is the phasor of $v(t) = 12 \cos(ω t + 30^\circ )$, in volts?
+opciones:
+- texto:
+    es: El de distancia $ω$ y ángulo $30^\circ $
+    en: The one with distance $ω$ and angle $30^\circ $
+  porque:
+    es: La frecuencia no está en el fasor.
+    en: The frequency is not in the phasor.
+- texto:
+    es: El de distancia $12$ y ángulo $-30^\circ $
+    en: The one with distance $12$ and angle $-30^\circ $
+  porque:
+    es: Ese no es su ángulo.
+    en: That is not its angle.
+- texto:
+    es: El de distancia $24$ y ángulo $30^\circ $
+    en: The one with distance $24$ and angle $30^\circ $
+  porque:
+    es: La distancia es la amplitud.
+    en: The distance is the amplitude.
+- texto:
+    es: El de distancia $12$ y ángulo $30^\circ $
+    en: The one with distance $12$ and angle $30^\circ $
+  correcta: true
+  porque:
+    es: Amplitud y fase.
+    en: Amplitude and phase.
+pistas:
+- es: El fasor guarda la amplitud y la fase.
+  en: The phasor keeps the amplitude and the phase.
+explicacion:
+  es: '$V \cos(ω t + φ)$ se resume en $V \angle φ$: $12 \angle 30^\circ $ ([[fasor|fasor]]).'
+  en: '$V \cos(ω t + φ)$ is summed up as $V \angle φ$: $12 \angle 30^\circ $ ([[fasor|phasor]]).'

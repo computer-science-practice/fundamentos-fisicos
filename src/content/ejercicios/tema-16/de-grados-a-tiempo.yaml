@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tension-alterna
+enunciado:
+  es: A $50\ \text{Hz}$, ¿cuánto tiempo es un desfase de $36^\circ $?
+  en: At $50\ \text{Hz}$, how much time is a phase shift of $36^\circ $?
+respuesta: 2 ms
+pistas:
+- es: Un ciclo son $360^\circ $ y dura $\dfrac{1}{f}$.
+  en: A cycle is $360^\circ $ and lasts $\dfrac{1}{f}$.
+explicacion:
+  es: $\dfrac{36}{360} \cdot 20\ \text{ms} = 2\ \text{ms}$ ([[tension-alterna|tensión alterna]]).
+  en: $\dfrac{36}{360} \cdot 20\ \text{ms} = 2\ \text{ms}$ ([[tension-alterna|alternating voltage]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- reactancia
+enunciado:
+  es: En un circuito RC en serie, $R = 200\ \Omega $ y $C = 50\ \text{nF}$. ¿A qué frecuencia va la corriente
+    adelantada $30^\circ $ respecto a la fuente?
+  en: In a series RC circuit, $R = 200\ \Omega $ and $C = 50\ \text{nF}$. At what frequency does the current
+    lead the source by $30^\circ $?
+respuesta: 27,6 kHz
+tolerancia: 0.02
+pistas:
+- es: El ángulo de $Z$ cumple $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+  en: The angle of $Z$ satisfies $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+- es: Con $X_C$, despeja $f$ en $X_C = \dfrac{1}{2\pi\,f\,C}$.
+  en: With $X_C$, solve $X_C = \dfrac{1}{2\pi\,f\,C}$ for $f$.
+explicacion:
+  es: $X_C = 200\ \Omega \cdot \operatorname{tg} 30^\circ  = 115\ \Omega $ y $f = \dfrac{1}{2\pi \cdot
+    50\ \text{nF} \cdot 115\ \Omega } = 27{,}6\ \text{kHz}$ ([[circuito-en-alterna|circuito en alterna]]).
+  en: $X_C = 200\ \Omega \cdot \operatorname{tg} 30^\circ  = 115\ \Omega $ and $f = \dfrac{1}{2\pi \cdot
+    50\ \text{nF} \cdot 115\ \Omega } = 27{,}6\ \text{kHz}$ ([[circuito-en-alterna|AC circuit]]).

@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Cuál es la reactancia de una bobina de $20\ \text{mH}$ con $ω = 1000\ \text{rad}/\text{s}$?
+  en: What is the reactance of a coil of $20\ \text{mH}$ at $ω = 1000\ \text{rad}/\text{s}$?
+respuesta: 20 Ω
+etiqueta:
+  es: $X_L =$
+  en: $X_L =$
+pistas:
+- es: $X_L = ω L$.
+  en: $X_L = ω L$.
+explicacion:
+  es: $X_L = 1000\ \text{rad}/\text{s} \cdot 20\ \text{mH} = 20\ \Omega $ ([[reactancia|reactancia]]).
+  en: $X_L = 1000\ \text{rad}/\text{s} \cdot 20\ \text{mH} = 20\ \Omega $ ([[reactancia|reactance]]).

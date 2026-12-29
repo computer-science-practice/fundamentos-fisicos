@@ -1,0 +1,60 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tension-alterna
+enunciado:
+  es: La línea continua es la tensión y la discontinua, la corriente. ¿Cuánto va adelantada la **corriente**?
+    (Negativo si va atrasada).
+  en: The solid line is the voltage and the dashed one, the current. How far ahead is the **current**?
+    (Negative if it lags.)
+figura:
+  grafica:
+    descripcion: Dos oscilaciones de 4 milisegundos de periodo. La tensión tiene un máximo a los 4 milisegundos
+      y la corriente, a los 4,67.|Two oscillations with a period of 4 milliseconds. The voltage has a
+      maximum at 4 milliseconds and the current at 4.67.
+    x:
+    - 0
+    - 8
+    y:
+    - -12
+    - 12
+    paso:
+    - 1.0
+    - 4
+    ejes:
+    - t (ms)
+    - ''
+    curvas:
+    - f: 6*cos(1.570796*x)
+      desde: 0
+      hasta: 8
+      color: 0
+    - f: 9*cos(1.570796*x-1.047198)
+      desde: 0
+      hasta: 8
+      color: 1
+      discontinua: true
+    puntos:
+    - en:
+      - 4
+      - 6
+      etiqueta: '4'
+      lado: n
+      color: 0
+    - en:
+      - 4.6667
+      - 9
+      etiqueta: 4,67
+      lado: n
+      color: 1
+respuesta: -60°
+pistas:
+- es: Los dos máximos están marcados. ¿Cuál llega antes?
+  en: Both maxima are marked. Which comes first?
+- es: Un periodo, $4\ \text{ms}$, son $360^\circ $.
+  en: A period, $4\ \text{ms}$, is $360^\circ $.
+explicacion:
+  es: 'Hay $0{,}667\ \text{ms}$ entre los dos: $\dfrac{0{,}667}{4} \cdot 360^\circ  = 60^\circ $. La corriente
+    llega después: va atrasada ([[tension-alterna|tensión alterna]]).'
+  en: 'There are $0{,}667\ \text{ms}$ between them: $\dfrac{0{,}667}{4} \cdot 360^\circ  = 60^\circ $.
+    The current comes later: it lags ([[tension-alterna|alternating voltage]]).'

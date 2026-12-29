@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reactancia
+- impedancia
+enunciado:
+  es: En una bobina ideal, la corriente va…
+  en: In an ideal coil, the current…
+opciones:
+- texto:
+    es: a la vez que la tensión
+    en: goes with the voltage
+  porque:
+    es: Eso es en una resistencia.
+    en: That is in a resistor.
+- texto:
+    es: $90^\circ $ adelantada respecto a la tensión
+    en: leads the voltage by $90^\circ $
+  porque:
+    es: Eso es en un condensador.
+    en: That is in a capacitor.
+- texto:
+    es: $180^\circ $ desfasada de la tensión
+    en: is $180^\circ $ out of phase with the voltage
+  porque:
+    es: El ángulo de $jω L$ es $90^\circ $.
+    en: The angle of $jω L$ is $90^\circ $.
+- texto:
+    es: $90^\circ $ atrasada respecto a la tensión
+    en: lags the voltage by $90^\circ $
+  correcta: true
+  porque:
+    es: La bobina frena los cambios.
+    en: The coil holds changes back.
+pistas:
+- es: '$I = \dfrac{V}{jω L}$: se resta el ángulo de $j$.'
+  en: '$I = \dfrac{V}{jω L}$: the angle of $j$ is subtracted.'
+explicacion:
+  es: Dividir por $j$ es restar $90^\circ $ ([[reactancia|reactancia]]).
+  en: Dividing by $j$ is subtracting $90^\circ $ ([[reactancia|reactance]]).

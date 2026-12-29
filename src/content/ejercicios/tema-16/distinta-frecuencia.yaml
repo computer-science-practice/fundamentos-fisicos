@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- fasor
+enunciado:
+  es: ¿Se pueden sumar como fasores $5 \cos(100 t)$ y $5 \cos(300 t)$?
+  en: Can $5 \cos(100 t)$ and $5 \cos(300 t)$ be added as phasors?
+opciones:
+- texto:
+    es: 'Sí: el resultado es $10 \cos(400 t)$'
+    en: 'Yes: the result is $10 \cos(400 t)$'
+  porque:
+    es: Las frecuencias no se suman.
+    en: Frequencies do not add up.
+- texto:
+    es: 'Sí: el resultado es $10 \cos(200 t)$'
+    en: 'Yes: the result is $10 \cos(200 t)$'
+  porque:
+    es: No se hace la media.
+    en: They are not averaged.
+- texto:
+    es: 'No: tienen la misma amplitud'
+    en: 'No: their amplitude is the same'
+  porque:
+    es: Eso no impide sumar.
+    en: That does not prevent adding.
+- texto:
+    es: 'No: tienen frecuencias distintas'
+    en: 'No: their frequencies are different'
+  correcta: true
+  porque:
+    es: Su desfase cambia sin parar.
+    en: Their phase shift keeps changing.
+pistas:
+- es: ¿Qué guarda un fasor y qué no?
+  en: What does a phasor keep and what not?
+- es: La frecuencia tiene que ser la misma para todos.
+  en: The frequency must be the same for all.
+explicacion:
+  es: Con varias frecuencias se resuelve una vez con cada una y se suman las funciones, por superposición
+    ([[fasor|fasor]]).
+  en: With several frequencies, solve once with each and add the functions, by superposition ([[fasor|phasor]]).

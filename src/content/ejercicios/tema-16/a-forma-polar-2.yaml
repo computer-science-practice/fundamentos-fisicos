@@ -1,0 +1,24 @@
+tipo: circuito
+dificultad: baja
+conceptos:
+- complejo-polar
+enunciado:
+  es: 'Pasa $5 - 12j$ a forma polar: ¿qué distancia y qué ángulo tiene?'
+  en: 'Turn $5 - 12j$ into polar form: what are its distance and its angle?'
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: '13'
+- nombre:
+    es: $θ$
+    en: $θ$
+  respuesta: -67,4°
+pistas:
+- es: $r = \sqrt{a^2 + b^2}$ y $\operatorname{tg} θ = \dfrac{b}{a}$.
+  en: $r = \sqrt{a^2 + b^2}$ and $\operatorname{tg} θ = \dfrac{b}{a}$.
+explicacion:
+  es: $r = \sqrt{5^2 + 12^2} = 13$ y $θ = \operatorname{arctg} -2{,}4 = -67{,}4^\circ $ ([[complejo-polar|forma
+    polar]]).
+  en: $r = \sqrt{5^2 + 12^2} = 13$ and $θ = \operatorname{arctg} -2{,}4 = -67{,}4^\circ $ ([[complejo-polar|polar
+    form]]).

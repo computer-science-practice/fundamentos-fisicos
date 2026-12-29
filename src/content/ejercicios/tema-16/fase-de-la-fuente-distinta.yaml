@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: Una fuente de $30\ \text{V} \angle 50^\circ $ alimenta una impedancia de $6\ \Omega  \angle -40^\circ
+    $. ¿Qué amplitud y qué fase tiene la corriente?
+  en: A source of $30\ \text{V} \angle 50^\circ $ feeds an impedance of $6\ \Omega  \angle -40^\circ $.
+    What are the amplitude and the phase of the current?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 5 A
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 90°
+pistas:
+- es: Divide las distancias y resta los ángulos.
+  en: Divide the distances and subtract the angles.
+- es: $50^\circ  - (-40^\circ )$.
+  en: $50^\circ  - (-40^\circ )$.
+explicacion:
+  es: '$\dfrac{30\ \text{V}}{6\ \Omega } = 5\ \text{A}$ y $50^\circ  + 40^\circ  = 90^\circ $: va $40^\circ
+    $ por delante de la fuente ([[circuito-en-alterna|circuito en alterna]]).'
+  en: '$\dfrac{30\ \text{V}}{6\ \Omega } = 5\ \text{A}$ and $50^\circ  + 40^\circ  = 90^\circ $: it is
+    $40^\circ $ ahead of the source ([[circuito-en-alterna|AC circuit]]).'

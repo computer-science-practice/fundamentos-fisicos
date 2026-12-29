@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- asociar-impedancias
+- divisor-de-tension
+enunciado:
+  es: Un condensador de $30\ \Omega $ de reactancia está en serie con una resistencia de $40\ \Omega $,
+    y la fuente da $20\ \text{V}$ de amplitud. ¿Qué amplitud hay en el **condensador**?
+  en: A capacitor of $30\ \Omega $ of reactance is in series with a $40\ \Omega $ resistor, and the source
+    gives $20\ \text{V}$ of amplitude. What amplitude is there across the **capacitor**?
+respuesta: 12 V
+pistas:
+- es: El divisor de tensión vale con impedancias.
+  en: The voltage divider holds with impedances.
+- es: $\dfrac{X_C}{\sqrt{R^2 + X_C^2}}$.
+  en: $\dfrac{X_C}{\sqrt{R^2 + X_C^2}}$.
+explicacion:
+  es: $20\ \text{V} \cdot \dfrac{30}{\sqrt{40^2 + 30^2}} = 20\ \text{V} \cdot \dfrac{30}{50} = 12\ \text{V}$
+    ([[asociar-impedancias|asociar impedancias]]).
+  en: $20\ \text{V} \cdot \dfrac{30}{\sqrt{40^2 + 30^2}} = 20\ \text{V} \cdot \dfrac{30}{50} = 12\ \text{V}$
+    ([[asociar-impedancias|combining impedances]]).

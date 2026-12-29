@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asociar-impedancias
+- complejo-polar
+enunciado:
+  es: Dos impedancias, $10 + 10j$ y $10 - 10j$, en ohmios, están en **paralelo**. ¿Cuál es la equivalente,
+    en la forma $a + bj$?
+  en: Two impedances, $10 + 10j$ and $10 - 10j$, in ohms, are in **parallel**. What is the equivalent
+    one, in the form $a + bj$?
+respuesta:
+  valor: '10'
+complejo: true
+forma: binomica
+pistas:
+- es: $Z = \dfrac{Z_1\,Z_2}{Z_1 + Z_2}$.
+  en: $Z = \dfrac{Z_1\,Z_2}{Z_1 + Z_2}$.
+- es: $(a + bj)(a - bj) = a^2 + b^2$.
+  en: $(a + bj)(a - bj) = a^2 + b^2$.
+explicacion:
+  es: El producto es $200$ y la suma, $20$. El cociente es $10$ ([[asociar-impedancias|asociar impedancias]]).
+  en: The product is $200$ and the sum, $20$. The quotient is $10$ ([[asociar-impedancias|combining impedances]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Con $ω = 1000\ \text{rad}/\text{s}$, están en serie $30\ \Omega $, $100\ \text{mH}$ y $20\ \mu \text{F}$.
+    Escribe la impedancia, en ohmios, en la forma $a + bj$.
+  en: At $ω = 1000\ \text{rad}/\text{s}$, $30\ \Omega $, $100\ \text{mH}$ and $20\ \mu \text{F}$ are in
+    series. Write the impedance, in ohms, in the form $a + bj$.
+respuesta:
+  valor: 30 + 50j
+complejo: true
+forma: binomica
+pistas:
+- es: Halla $X_L = ω L$ y $X_C = \dfrac{1}{ω C}$.
+  en: Find $X_L = ω L$ and $X_C = \dfrac{1}{ω C}$.
+- es: $Z = R + j\,(X_L - X_C)$.
+  en: $Z = R + j\,(X_L - X_C)$.
+explicacion:
+  es: '$X_L = 100\ \Omega $ y $X_C = 50\ \Omega $: $Z = 30 + 50j$. Manda la bobina ([[asociar-impedancias|asociar
+    impedancias]]).'
+  en: '$X_L = 100\ \Omega $ and $X_C = 50\ \Omega $: $Z = 30 + 50j$. The coil wins ([[asociar-impedancias|combining
+    impedances]]).'

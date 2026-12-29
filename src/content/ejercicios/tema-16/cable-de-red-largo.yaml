@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- reactancia
+- circuito-en-alterna
+enunciado:
+  es: Un cable largo tiene $1\ \text{nF}$ de capacidad entre sus dos hilos. Lo mueve un chip con $50\
+    \Omega $ de resistencia de salida. ¿Qué fracción de la amplitud llega con una señal de $10\ \text{MHz}$?
+  en: A long cable has $1\ \text{nF}$ of capacitance between its two wires. It is driven by a chip with
+    $50\ \Omega $ of output resistance. What fraction of the amplitude gets through for a $10\ \text{MHz}$
+    signal?
+respuesta: 30,3 %
+tolerancia: 0.02
+pistas:
+- es: 'Es un divisor de tensión: la señal se lee en el condensador.'
+  en: 'It is a voltage divider: the signal is read across the capacitor.'
+- es: $\dfrac{X_C}{\sqrt{R^2 + X_C^2}}$.
+  en: $\dfrac{X_C}{\sqrt{R^2 + X_C^2}}$.
+explicacion:
+  es: $X_C = \dfrac{1}{2\pi \cdot 10\ \text{MHz} \cdot 1\ \text{nF}} = 15{,}9\ \Omega $, y $\dfrac{15{,}9}{\sqrt{50^2
+    + 15{,}9^2}} = 0{,}303$. Por eso un cable tiene una frecuencia máxima ([[reactancia|reactancia]]).
+  en: $X_C = \dfrac{1}{2\pi \cdot 10\ \text{MHz} \cdot 1\ \text{nF}} = 15{,}9\ \Omega $, and $\dfrac{15{,}9}{\sqrt{50^2
+    + 15{,}9^2}} = 0{,}303$. That is why a cable has a maximum frequency ([[reactancia|reactance]]).

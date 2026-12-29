@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una resistencia de $40\ \Omega $ está en serie con una bobina de $30\ \Omega $ de reactancia. Escribe
+    la impedancia total, en ohmios, en la forma $a + bj$.
+  en: A resistor of $40\ \Omega $ is in series with a coil of $30\ \Omega $ of reactance. Write the total
+    impedance, in ohms, in the form $a + bj$.
+respuesta:
+  valor: 40 + 30j
+complejo: true
+forma: binomica
+pistas:
+- es: La bobina pone $+j\,X_L$ y el condensador, $-j\,X_C$.
+  en: The coil gives $+j\,X_L$ and the capacitor, $-j\,X_C$.
+explicacion:
+  es: $Z = 40 + 30j$, en ohmios ([[impedancia|impedancia]]).
+  en: $Z = 40 + 30j$, in ohms ([[impedancia|impedance]]).

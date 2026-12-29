@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una resistencia de $8\ \Omega $ está en serie con una bobina de $15\ \Omega $ de reactancia. Escribe
+    la impedancia total, en ohmios, en la forma $a + bj$.
+  en: A resistor of $8\ \Omega $ is in series with a coil of $15\ \Omega $ of reactance. Write the total
+    impedance, in ohms, in the form $a + bj$.
+respuesta:
+  valor: 8 + 15j
+complejo: true
+forma: binomica
+pistas:
+- es: La bobina pone $+j\,X_L$ y el condensador, $-j\,X_C$.
+  en: The coil gives $+j\,X_L$ and the capacitor, $-j\,X_C$.
+explicacion:
+  es: $Z = 8 + 15j$, en ohmios ([[impedancia|impedancia]]).
+  en: $Z = 8 + 15j$, in ohms ([[impedancia|impedance]]).

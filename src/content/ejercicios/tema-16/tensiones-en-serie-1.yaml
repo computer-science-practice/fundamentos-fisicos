@@ -1,0 +1,66 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: ¿Qué amplitud tiene la tensión de cada pieza? $ω = 500\ \text{rad}/\text{s}$.
+  en: What is the amplitude of the voltage across each component? $ω = 500\ \text{rad}/\text{s}$.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 13 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 120 Ω
+    - tipo: bobina
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: L
+      valor: 100 mH
+    cables:
+    - - - 2
+        - 2
+      - - 0
+        - 2
+casillas:
+- nombre:
+    es: $V_R$
+    en: $V_R$
+  respuesta: 12 V
+  tolerancia: 0.02
+- nombre:
+    es: $V_L$
+    en: $V_L$
+  respuesta: 5 V
+  tolerancia: 0.02
+pistas:
+- es: 'Primero la corriente: $\dfrac{V}{\sqrt{R^2 + X^2}}$.'
+  en: 'First the current: $\dfrac{V}{\sqrt{R^2 + X^2}}$.'
+- es: Cada tensión es la corriente por $R$ o por $X$.
+  en: Each voltage is the current times $R$ or $X$.
+explicacion:
+  es: '$X_L = 50\ \Omega $ y $I = \dfrac{13\ \text{V}}{\sqrt{(120\ \Omega )^2 + (50\ \Omega )^2}} = 100\
+    \text{mA}$. $V_R = 12\ \text{V}$ y $V_L = 5\ \text{V}$. Al cuadrado sí suman: $\sqrt{(12\ \text{V})^2
+    + (5\ \text{V})^2} = 13\ \text{V}$ ([[circuito-en-alterna|circuito en alterna]]).'
+  en: '$X_L = 50\ \Omega $ and $I = \dfrac{13\ \text{V}}{\sqrt{(120\ \Omega )^2 + (50\ \Omega )^2}} =
+    100\ \text{mA}$. $V_R = 12\ \text{V}$ and $V_L = 5\ \text{V}$. Squared they do add up: $\sqrt{(12\
+    \text{V})^2 + (5\ \text{V})^2} = 13\ \text{V}$ ([[circuito-en-alterna|AC circuit]]).'

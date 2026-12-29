@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- reactancia
+enunciado:
+  es: En un circuito RC en serie, $R = 1\ \text{k}\Omega $ y $C = 1\ \mu \text{F}$. ¿A qué frecuencia
+    va la corriente adelantada $45^\circ $ respecto a la fuente?
+  en: In a series RC circuit, $R = 1\ \text{k}\Omega $ and $C = 1\ \mu \text{F}$. At what frequency does
+    the current lead the source by $45^\circ $?
+respuesta: 159 Hz
+tolerancia: 0.02
+pistas:
+- es: El ángulo de $Z$ cumple $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+  en: The angle of $Z$ satisfies $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+- es: Con $X_C$, despeja $f$ en $X_C = \dfrac{1}{2\pi\,f\,C}$.
+  en: With $X_C$, solve $X_C = \dfrac{1}{2\pi\,f\,C}$ for $f$.
+explicacion:
+  es: $X_C = 1\ \text{k}\Omega \cdot \operatorname{tg} 45^\circ  = 1\ \text{k}\Omega $ y $f = \dfrac{1}{2\pi
+    \cdot 1\ \mu \text{F} \cdot 1\ \text{k}\Omega } = 159\ \text{Hz}$ ([[circuito-en-alterna|circuito
+    en alterna]]).
+  en: $X_C = 1\ \text{k}\Omega \cdot \operatorname{tg} 45^\circ  = 1\ \text{k}\Omega $ and $f = \dfrac{1}{2\pi
+    \cdot 1\ \mu \text{F} \cdot 1\ \text{k}\Omega } = 159\ \text{Hz}$ ([[circuito-en-alterna|AC circuit]]).

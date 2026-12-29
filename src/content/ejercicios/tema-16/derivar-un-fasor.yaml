@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fasor
+enunciado:
+  es: Derivar una oscilación respecto al tiempo equivale a…
+  en: Differentiating an oscillation with respect to time amounts to…
+opciones:
+- texto:
+    es: multiplicar su fasor por $jω$
+    en: multiplying its phasor by $jω$
+  correcta: true
+  porque:
+    es: $ω$ veces mayor y $90^\circ $ adelantada.
+    en: $ω$ times larger and $90^\circ $ ahead.
+- texto:
+    es: cambiar de signo su fase
+    en: changing the sign of its phase
+  porque:
+    es: La fase aumenta $90^\circ $.
+    en: The phase increases by $90^\circ $.
+- texto:
+    es: dejar su fasor como está
+    en: leaving its phasor as it is
+  porque:
+    es: Cambian la amplitud y la fase.
+    en: The amplitude and the phase change.
+- texto:
+    es: dividir su fasor entre $jω$
+    en: dividing its phasor by $jω$
+  porque:
+    es: Eso es integrar.
+    en: That is integrating.
+pistas:
+- es: Deriva $\cos ω t$ y escríbelo como un coseno.
+  en: Differentiate $\cos ω t$ and write it as a cosine.
+explicacion:
+  es: $\dfrac{d}{dt} \cos ω t = -ω \operatorname{sen} ω t = ω \cos(ω t + 90^\circ )$ ([[fasor|fasor]]).
+  en: $\dfrac{d}{dt} \cos ω t = -ω \operatorname{sen} ω t = ω \cos(ω t + 90^\circ )$ ([[fasor|phasor]]).

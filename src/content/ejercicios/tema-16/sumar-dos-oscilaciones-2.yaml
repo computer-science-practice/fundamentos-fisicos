@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fasor
+- complejo-polar
+enunciado:
+  es: Suma $10 \cos(ω t)$ y $10 \cos(ω t + 60^\circ )$. ¿Qué amplitud y qué fase tiene el resultado?
+  en: Add $10 \cos(ω t)$ and $10 \cos(ω t + 60^\circ )$. What are the amplitude and the phase of the result?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 17,3
+  tolerancia: 0.02
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 30°
+  tolerancia: 0.02
+pistas:
+- es: Escribe los dos fasores en forma binómica.
+  en: Write both phasors in rectangular form.
+- es: Suma las partes y vuelve a la forma polar.
+  en: Add the parts and go back to polar form.
+explicacion:
+  es: '$10 + 5 + 8{,}66j = 15 + 8{,}66j = 17{,}3 \angle 30^\circ $: la suma es $17{,}3 \cos(ω t + 30^\circ
+    )$ ([[fasor|fasor]]).'
+  en: '$10 + 5 + 8{,}66j = 15 + 8{,}66j = 17{,}3 \angle 30^\circ $: the sum is $17{,}3 \cos(ω t + 30^\circ
+    )$ ([[fasor|phasor]]).'

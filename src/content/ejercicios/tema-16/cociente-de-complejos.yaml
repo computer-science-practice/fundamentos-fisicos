@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- complejo-polar
+enunciado:
+  es: Calcula $\dfrac{100}{3 - 4j}$ en la forma $a + bj$.
+  en: Work out $\dfrac{100}{3 - 4j}$ in the form $a + bj$.
+respuesta:
+  valor: 12 + 16j
+complejo: true
+forma: binomica
+pistas:
+- es: Multiplica arriba y abajo por $3 + 4j$.
+  en: Multiply top and bottom by $3 + 4j$.
+- es: $(3 - 4j)(3 + 4j) = 25$.
+  en: $(3 - 4j)(3 + 4j) = 25$.
+explicacion:
+  es: $\dfrac{100\,(3 + 4j)}{25} = 12 + 16j$ ([[complejo-polar|forma binómica]]).
+  en: $\dfrac{100\,(3 + 4j)}{25} = 12 + 16j$ ([[complejo-polar|rectangular form]]).

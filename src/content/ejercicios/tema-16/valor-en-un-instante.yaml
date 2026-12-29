@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- tension-alterna
+enunciado:
+  es: Una corriente es $i(t) = 4 \cos(ω t - 60^\circ )$, en amperios. ¿Cuánto vale en $t = 0$, y cuántos
+    grados faltan para su máximo?
+  en: A current is $i(t) = 4 \cos(ω t - 60^\circ )$, in amperes. What is it at $t = 0$, and how many degrees
+    are left to its maximum?
+casillas:
+- nombre:
+    es: en $t = 0$
+    en: at $t = 0$
+  respuesta: 2 A
+- nombre:
+    es: faltan
+    en: left
+  respuesta: 60°
+pistas:
+- es: Sustituye $t = 0$.
+  en: Substitute $t = 0$.
+- es: El máximo llega cuando lo de dentro del coseno es cero.
+  en: The maximum comes when what is inside the cosine is zero.
+explicacion:
+  es: $4\ \text{A} \cdot \cos(-60^\circ ) = 2\ \text{A}$, y es máxima cuando $ω t = 60^\circ $ ([[tension-alterna|tensión
+    alterna]]).
+  en: $4\ \text{A} \cdot \cos(-60^\circ ) = 2\ \text{A}$, and it is largest when $ω t = 60^\circ $ ([[tension-alterna|alternating
+    voltage]]).

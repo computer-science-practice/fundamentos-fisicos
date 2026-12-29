@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tension-alterna
+enunciado:
+  es: De $v_1 = 8 \cos(ω t - 20^\circ )$ y $v_2 = 3 \cos(ω t + 10^\circ )$, ¿cuál llega antes a su máximo?
+  en: Of $v_1 = 8 \cos(ω t - 20^\circ )$ and $v_2 = 3 \cos(ω t + 10^\circ )$, which reaches its maximum
+    first?
+opciones:
+- texto:
+    es: La primera, por $30^\circ $
+    en: The first, by $30^\circ $
+  porque:
+    es: Va delante la de mayor fase.
+    en: The one with the larger phase leads.
+- texto:
+    es: La primera, porque es mayor
+    en: The first, because it is larger
+  porque:
+    es: La amplitud no tiene que ver.
+    en: The amplitude is not related.
+- texto:
+    es: Las dos a la vez
+    en: Both at once
+  porque:
+    es: Tienen fases distintas.
+    en: Their phases are different.
+- texto:
+    es: La segunda, por $30^\circ $
+    en: The second, by $30^\circ $
+  correcta: true
+  porque:
+    es: $10^\circ  - (-20^\circ ) = 30^\circ $.
+    en: $10^\circ  - (-20^\circ ) = 30^\circ $.
+pistas:
+- es: Resta las fases, con sus signos.
+  en: Subtract the phases, with their signs.
+explicacion:
+  es: 'La fase de $v_2$ es mayor en $30^\circ $: va adelantada ([[tension-alterna|tensión alterna]]).'
+  en: 'The phase of $v_2$ is $30^\circ $ larger: it leads ([[tension-alterna|alternating voltage]]).'

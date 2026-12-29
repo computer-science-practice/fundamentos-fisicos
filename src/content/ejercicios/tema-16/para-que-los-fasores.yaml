@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fasor
+enunciado:
+  es: ¿Por qué se usan fasores en alterna?
+  en: Why are phasors used in AC?
+opciones:
+- texto:
+    es: Hacen que se pierda menos energía
+    en: They make less energy be lost
+  porque:
+    es: Es una forma de calcular.
+    en: It is a way of calculating.
+- texto:
+    es: Convierten las derivadas en productos
+    en: They turn derivatives into products
+  correcta: true
+  porque:
+    es: Quedan ecuaciones corrientes.
+    en: Ordinary equations are left.
+- texto:
+    es: Sirven para cualquier tensión que cambie
+    en: They work for any changing voltage
+  porque:
+    es: Solo para oscilaciones de una frecuencia.
+    en: Only for oscillations of one frequency.
+- texto:
+    es: Evitan tener que usar la ley de Ohm
+    en: They avoid having to use Ohm's law
+  porque:
+    es: Se usa, con impedancias.
+    en: It is used, with impedances.
+pistas:
+- es: ¿Qué tenían de malo las ecuaciones de los temas 14 y 15?
+  en: What was the trouble with the equations in topics 14 and 15?
+explicacion:
+  es: Se resuelve con sumas y productos lo que antes pedía una ecuación diferencial ([[fasor|fasor]]).
+  en: What used to need a differential equation is solved with sums and products ([[fasor|phasor]]).

@@ -1,0 +1,24 @@
+tipo: circuito
+dificultad: baja
+conceptos:
+- complejo-polar
+enunciado:
+  es: 'Pasa $20 + 20j$ a forma polar: ¿qué distancia y qué ángulo tiene?'
+  en: 'Turn $20 + 20j$ into polar form: what are its distance and its angle?'
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 28,3
+- nombre:
+    es: $θ$
+    en: $θ$
+  respuesta: 45°
+pistas:
+- es: $r = \sqrt{a^2 + b^2}$ y $\operatorname{tg} θ = \dfrac{b}{a}$.
+  en: $r = \sqrt{a^2 + b^2}$ and $\operatorname{tg} θ = \dfrac{b}{a}$.
+explicacion:
+  es: $r = \sqrt{20^2 + 20^2} = 28{,}3$ y $θ = \operatorname{arctg} 1 = 45^\circ $ ([[complejo-polar|forma
+    polar]]).
+  en: $r = \sqrt{20^2 + 20^2} = 28{,}3$ and $θ = \operatorname{arctg} 1 = 45^\circ $ ([[complejo-polar|polar
+    form]]).

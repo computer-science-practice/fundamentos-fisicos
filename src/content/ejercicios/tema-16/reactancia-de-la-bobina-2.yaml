@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Cuál es la reactancia de una bobina de $5\ \mu \text{H}$ con $ω = 2 \cdot 10^{7}\ \text{rad}/\text{s}$?
+  en: What is the reactance of a coil of $5\ \mu \text{H}$ at $ω = 2 \cdot 10^{7}\ \text{rad}/\text{s}$?
+respuesta: 100 Ω
+etiqueta:
+  es: $X_L =$
+  en: $X_L =$
+pistas:
+- es: $X_L = ω L$.
+  en: $X_L = ω L$.
+explicacion:
+  es: $X_L = 2 \cdot 10^{7}\ \text{rad}/\text{s} \cdot 5\ \mu \text{H} = 100\ \Omega $ ([[reactancia|reactancia]]).
+  en: $X_L = 2 \cdot 10^{7}\ \text{rad}/\text{s} \cdot 5\ \mu \text{H} = 100\ \Omega $ ([[reactancia|reactance]]).

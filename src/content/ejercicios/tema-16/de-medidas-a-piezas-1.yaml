@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- impedancia
+- reactancia
+enunciado:
+  es: Una caja con dos piezas en serie recibe $100\ \text{V}$ de amplitud con $ω = 200\ \text{rad}/\text{s}$.
+    Entran $2\ \text{A}$, atrasados $36{,}87^\circ $. ¿Qué resistencia y qué bobina hay dentro?
+  en: A box with two components in series receives $100\ \text{V}$ of amplitude at $ω = 200\ \text{rad}/\text{s}$.
+    $2\ \text{A}$ go in, lagging by $36{,}87^\circ $. What resistor and what coil are inside?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 40 Ω
+  tolerancia: 0.02
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 150 mH
+  tolerancia: 0.02
+pistas:
+- es: $Z = \dfrac{V}{I}$, con el ángulo contrario al de la corriente.
+  en: $Z = \dfrac{V}{I}$, with the angle opposite to that of the current.
+- es: La parte real es $R$ y la imaginaria, la reactancia.
+  en: The real part is $R$ and the imaginary one, the reactance.
+explicacion:
+  es: $Z = 50\ \Omega  \angle 36{,}9^\circ  = (40 + 30j)\ \Omega $. $R = 40\ \Omega $ y $L = \dfrac{30\
+    \Omega }{200\ \text{rad}/\text{s}} = 150\ \text{mH}$ ([[impedancia|impedancia]]).
+  en: $Z = 50\ \Omega  \angle 36{,}9^\circ  = (40 + 30j)\ \Omega $. $R = 40\ \Omega $ and $L = \dfrac{30\
+    \Omega }{200\ \text{rad}/\text{s}} = 150\ \text{mH}$ ([[impedancia|impedance]]).

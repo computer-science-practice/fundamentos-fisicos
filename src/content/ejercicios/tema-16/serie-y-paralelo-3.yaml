@@ -1,0 +1,84 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- asociar-impedancias
+- circuito-en-alterna
+enunciado:
+  es: La fuente da $100\ \text{V}$ de amplitud con $ω = 2000\ \text{rad}/\text{s}$. ¿Qué amplitud tiene
+    la corriente de la fuente, y qué amplitud tiene la tensión de $R_2$?
+  en: The source gives $100\ \text{V}$ of amplitude at $ω = 2000\ \text{rad}/\text{s}$. What is the amplitude
+    of the current from the source, and the amplitude of the voltage across $R_2$?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: alterna
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 100 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 25 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 50 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 50 mH
+    cables:
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 1,47 A
+  tolerancia: 0.02
+- nombre:
+    es: $V_2$
+    en: $V_2$
+  respuesta: 65,8 V
+  tolerancia: 0.02
+pistas:
+- es: 'Junta $R_2$ y la bobina: $\dfrac{R_2 \cdot jω L}{R_2 + jω L}$, y pásalo a $a + bj$.'
+  en: 'Combine $R_2$ and the coil: $\dfrac{R_2 \cdot jω L}{R_2 + jω L}$, and turn it into $a + bj$.'
+- es: Suma $R_1$. La tensión de $R_2$ es la corriente por la impedancia del paralelo.
+  en: Add $R_1$. The voltage across $R_2$ is the current times the impedance of the parallel part.
+explicacion:
+  es: El paralelo vale $(40 + 20j)\ \Omega  = 44{,}7\ \Omega  \angle 26{,}6^\circ $, y el total, $(65
+    + 20j)\ \Omega  = 68\ \Omega  \angle 17{,}1^\circ $. $I = \dfrac{100\ \text{V}}{68\ \Omega } = 1{,}47\
+    \text{A}$ y $V_2 = 1{,}47\ \text{A} \cdot 44{,}7\ \Omega  = 65{,}8\ \text{V}$ ([[asociar-impedancias|asociar
+    impedancias]]).
+  en: The parallel part is $(40 + 20j)\ \Omega  = 44{,}7\ \Omega  \angle 26{,}6^\circ $, and the total,
+    $(65 + 20j)\ \Omega  = 68\ \Omega  \angle 17{,}1^\circ $. $I = \dfrac{100\ \text{V}}{68\ \Omega }
+    = 1{,}47\ \text{A}$ and $V_2 = 1{,}47\ \text{A} \cdot 44{,}7\ \Omega  = 65{,}8\ \text{V}$ ([[asociar-impedancias|combining
+    impedances]]).

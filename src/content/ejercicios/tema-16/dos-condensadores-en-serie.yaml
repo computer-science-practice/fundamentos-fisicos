@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Dos condensadores tienen $30\ \Omega $ y $60\ \Omega $ de reactancia. ¿Cuál es la del conjunto en
+    serie, y en paralelo?
+  en: Two capacitors have $30\ \Omega $ and $60\ \Omega $ of reactance. What is that of the pair in series,
+    and in parallel?
+casillas:
+- nombre:
+    es: en serie
+    en: in series
+  respuesta: 90 Ω
+- nombre:
+    es: en paralelo
+    en: in parallel
+  respuesta: 20 Ω
+pistas:
+- es: Las impedancias se asocian como las resistencias, también las de los condensadores.
+  en: Impedances combine like resistors, those of capacitors too.
+- es: En paralelo, producto entre suma.
+  en: In parallel, product over sum.
+explicacion:
+  es: En serie, $30\ \Omega  + 60\ \Omega  = 90\ \Omega $; en paralelo, $\dfrac{30 \cdot 60}{30 + 60}
+    = 20$ ohmios. Con las capacidades la regla es la contraria ([[asociar-impedancias|asociar impedancias]]).
+  en: In series, $30\ \Omega  + 60\ \Omega  = 90\ \Omega $; in parallel, $\dfrac{30 \cdot 60}{30 + 60}
+    = 20$ ohms. With capacitances the rule is the other way round ([[asociar-impedancias|combining impedances]]).

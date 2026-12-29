@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- asociar-impedancias
+enunciado:
+  es: Una bobina y un condensador, los dos con $50\ \Omega $ de reactancia, están en **serie** con $10\
+    \Omega $. ¿Qué nota la fuente?
+  en: A coil and a capacitor, both with $50\ \Omega $ of reactance, are in **series** with $10\ \Omega
+    $. What does the source see?
+opciones:
+- texto:
+    es: 'Un hueco: no pasa corriente'
+    en: 'A gap: no current flows'
+  porque:
+    es: La impedancia es muy pequeña.
+    en: The impedance is very small.
+- texto:
+    es: $51\ \Omega $, por Pitágoras
+    en: $51\ \Omega $, by Pythagoras
+  porque:
+    es: Eso, con una sola de las dos.
+    en: That is with only one of the two.
+- texto:
+    es: $110\ \Omega $, la suma de los tres
+    en: $110\ \Omega $, the sum of the three
+  porque:
+    es: Las reactancias se restan.
+    en: The reactances subtract.
+- texto:
+    es: Solo los $10\ \Omega $ de la resistencia
+    en: Only the $10\ \Omega $ of the resistor
+  correcta: true
+  porque:
+    es: $50j - 50j = 0$.
+    en: $50j - 50j = 0$.
+pistas:
+- es: $Z = R + j\,(X_L - X_C)$.
+  en: $Z = R + j\,(X_L - X_C)$.
+- es: ¿Cuánto da la resta?
+  en: What does the subtraction give?
+explicacion:
+  es: $Z = 10\ \Omega $. Cada una tiene tensión, pero de signos contrarios. Es la resonancia (tema 17)
+    ([[asociar-impedancias|asociar impedancias]]).
+  en: $Z = 10\ \Omega $. Each one has a voltage, but with opposite signs. This is resonance (topic 17)
+    ([[asociar-impedancias|combining impedances]]).

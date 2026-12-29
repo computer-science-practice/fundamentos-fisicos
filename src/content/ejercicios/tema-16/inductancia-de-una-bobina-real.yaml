@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- impedancia
+- reactancia
+enunciado:
+  es: A una bobina real se le ponen $24\ \text{V}$ continuos y pasan $3\ \text{A}$. Con $24\ \text{V}$
+    de amplitud y $ω = 100\ \text{rad}/\text{s}$ pasan $2{,}4\ \text{A}$. ¿Cuáles son su resistencia y
+    su inductancia?
+  en: A real coil is given a direct $24\ \text{V}$ and $3\ \text{A}$ flow. With $24\ \text{V}$ of amplitude
+    and $ω = 100\ \text{rad}/\text{s}$, $2{,}4\ \text{A}$ flow. What are its resistance and its inductance?
+casillas:
+- nombre:
+    es: $R$
+    en: $R$
+  respuesta: 8 Ω
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 60 mH
+pistas:
+- es: En continua solo se nota la resistencia.
+  en: With direct current only the resistance is noticed.
+- es: En alterna, $\sqrt{R^2 + X_L^2} = \dfrac{24\ \text{V}}{2{,}4\ \text{A}}$.
+  en: With AC, $\sqrt{R^2 + X_L^2} = \dfrac{24\ \text{V}}{2{,}4\ \text{A}}$.
+explicacion:
+  es: '$R = \dfrac{24\ \text{V}}{3\ \text{A}} = 8\ \Omega $. En alterna, $10\ \Omega $: $X_L = \sqrt{(10\
+    \Omega )^2 - (8\ \Omega )^2} = 6\ \Omega $ y $L = \dfrac{6\ \Omega }{100\ \text{rad}/\text{s}} = 60\
+    \text{mH}$ ([[impedancia|impedancia]]).'
+  en: '$R = \dfrac{24\ \text{V}}{3\ \text{A}} = 8\ \Omega $. With AC, $10\ \Omega $: $X_L = \sqrt{(10\
+    \Omega )^2 - (8\ \Omega )^2} = 6\ \Omega $ and $L = \dfrac{6\ \Omega }{100\ \text{rad}/\text{s}} =
+    60\ \text{mH}$ ([[impedancia|impedance]]).'

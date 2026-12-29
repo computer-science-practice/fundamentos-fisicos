@@ -60,7 +60,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 14. [Carga y descarga: RC y RL](temario/tema-14/) · [resumen](resumen/tema-14/) · [ejercicios](ejercicios/tema-14/) · [examen](ejercicios/tema-14/examen/)
 15. [Oscilaciones: LC y RLC](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
-16. Corriente alterna e impedancia
+16. [Corriente alterna e impedancia](temario/tema-16/) · [resumen](resumen/tema-16/) · [ejercicios](ejercicios/tema-16/) · [examen](ejercicios/tema-16/examen/)
 17. Potencia, resonancia y filtros
 
 ### Ondas y luz

@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- circuito-en-alterna
+- reactancia
+enunciado:
+  es: En un circuito RC en serie, $R = 4{,}7\ \text{k}\Omega $ y $C = 10\ \text{nF}$. ¿A qué frecuencia
+    va la corriente adelantada $60^\circ $ respecto a la fuente?
+  en: In a series RC circuit, $R = 4{,}7\ \text{k}\Omega $ and $C = 10\ \text{nF}$. At what frequency
+    does the current lead the source by $60^\circ $?
+respuesta: 1,96 kHz
+tolerancia: 0.02
+pistas:
+- es: El ángulo de $Z$ cumple $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+  en: The angle of $Z$ satisfies $\operatorname{tg} θ = \dfrac{X_C}{R}$.
+- es: Con $X_C$, despeja $f$ en $X_C = \dfrac{1}{2\pi\,f\,C}$.
+  en: With $X_C$, solve $X_C = \dfrac{1}{2\pi\,f\,C}$ for $f$.
+explicacion:
+  es: $X_C = 4{,}7\ \text{k}\Omega \cdot \operatorname{tg} 60^\circ  = 8{,}14\ \text{k}\Omega $ y $f =
+    \dfrac{1}{2\pi \cdot 10\ \text{nF} \cdot 8{,}14\ \text{k}\Omega } = 1{,}96\ \text{kHz}$ ([[circuito-en-alterna|circuito
+    en alterna]]).
+  en: $X_C = 4{,}7\ \text{k}\Omega \cdot \operatorname{tg} 60^\circ  = 8{,}14\ \text{k}\Omega $ and $f
+    = \dfrac{1}{2\pi \cdot 10\ \text{nF} \cdot 8{,}14\ \text{k}\Omega } = 1{,}96\ \text{kHz}$ ([[circuito-en-alterna|AC
+    circuit]]).

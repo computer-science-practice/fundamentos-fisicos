@@ -1,0 +1,94 @@
+tipo: test
+dificultad: alta
+conceptos:
+- reactancia
+- impedancia
+enunciado:
+  es: Las tres líneas son la impedancia (su distancia) de una resistencia, una bobina y un condensador
+    según la frecuencia. ¿Cuál es cuál?
+  en: The three lines are the impedance (its distance) of a resistor, a coil and a capacitor against frequency.
+    Which is which?
+figura:
+  grafica:
+    descripcion: A es una recta que sube desde cero, B es horizontal y C baja desde muy arriba hacia cero.|A
+      is a straight line rising from zero, B is horizontal and C falls from very high towards zero.
+    x:
+    - 0
+    - 10
+    y:
+    - 0
+    - 100
+    paso:
+    - 2
+    - 20
+    ejes:
+    - f (kHz)
+    - '|Z| (Ω)'
+    curvas:
+    - f: 8*x
+      desde: 0
+      hasta: 10
+      color: 0
+    - f: '30'
+      desde: 0
+      hasta: 10
+      color: 1
+    - f: 100/x
+      desde: 1
+      hasta: 10
+      color: 2
+    puntos:
+    - en:
+      - 9
+      - 72
+      etiqueta: A
+      lado: 'no'
+      color: 0
+    - en:
+      - 7
+      - 30
+      etiqueta: B
+      lado: n
+      color: 1
+    - en:
+      - 1.6
+      - 62.5
+      etiqueta: C
+      lado: ne
+      color: 2
+opciones:
+- texto:
+    es: A, la bobina; B, el condensador; C, la resistencia
+    en: A, the coil; B, the capacitor; C, the resistor
+  porque:
+    es: La horizontal no depende de la frecuencia.
+    en: The horizontal one does not depend on frequency.
+- texto:
+    es: A, la bobina; B, la resistencia; C, el condensador
+    en: A, the coil; B, the resistor; C, the capacitor
+  correcta: true
+  porque:
+    es: $ω L$, $R$ y $\dfrac{1}{ω C}$.
+    en: $ω L$, $R$ and $\dfrac{1}{ω C}$.
+- texto:
+    es: A, la resistencia; B, la bobina; C, el condensador
+    en: A, the resistor; B, the coil; C, the capacitor
+  porque:
+    es: La de la resistencia no cambia.
+    en: That of the resistor does not change.
+- texto:
+    es: A, el condensador; B, la resistencia; C, la bobina
+    en: A, the capacitor; B, the resistor; C, the coil
+  porque:
+    es: La del condensador baja.
+    en: That of the capacitor falls.
+pistas:
+- es: ¿Cuál crece en proporción a la frecuencia?
+  en: Which grows in proportion to the frequency?
+- es: ¿Cuál es enorme con frecuencias bajas?
+  en: Which is huge at low frequencies?
+explicacion:
+  es: Donde se cruzan A y C, a unos $3{,}5\ \text{kHz}$, la bobina y el condensador tienen la misma reactancia
+    ([[reactancia|reactancia]]).
+  en: Where A and C cross, at about $3{,}5\ \text{kHz}$, the coil and the capacitor have the same reactance
+    ([[reactancia|reactance]]).

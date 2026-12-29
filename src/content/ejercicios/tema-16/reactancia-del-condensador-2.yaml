@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- reactancia
+enunciado:
+  es: ¿Cuál es la reactancia de un condensador de $50\ \text{pF}$ con $ω = 4 \cdot 10^{8}\ \text{rad}/\text{s}$?
+  en: What is the reactance of a capacitor of $50\ \text{pF}$ at $ω = 4 \cdot 10^{8}\ \text{rad}/\text{s}$?
+respuesta: 50 Ω
+etiqueta:
+  es: $X_C =$
+  en: $X_C =$
+pistas:
+- es: $X_C = \dfrac{1}{ω C}$.
+  en: $X_C = \dfrac{1}{ω C}$.
+explicacion:
+  es: $X_C = \dfrac{1}{4 \cdot 10^{8}\ \text{rad}/\text{s} \cdot 50\ \text{pF}} = 50\ \Omega $ ([[reactancia|reactancia]]).
+  en: $X_C = \dfrac{1}{4 \cdot 10^{8}\ \text{rad}/\text{s} \cdot 50\ \text{pF}} = 50\ \Omega $ ([[reactancia|reactance]]).

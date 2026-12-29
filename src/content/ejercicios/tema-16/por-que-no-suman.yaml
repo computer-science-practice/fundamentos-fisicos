@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-en-alterna
+- fasor
+enunciado:
+  es: En un circuito RL en serie, el polímetro da $6\ \text{V}$ en la resistencia, $8\ \text{V}$ en la
+    bobina y $10\ \text{V}$ en la fuente. ¿Falla la ley de mallas?
+  en: In a series RL circuit, the multimeter gives $6\ \text{V}$ across the resistor, $8\ \text{V}$ across
+    the coil and $10\ \text{V}$ across the source. Does the loop rule fail?
+opciones:
+- texto:
+    es: 'Sí: la bobina se queda con parte de la tensión'
+    en: 'Yes: the coil keeps part of the voltage'
+  porque:
+    es: La bobina no se come tensión.
+    en: The coil does not swallow voltage.
+- texto:
+    es: 'Sí: con corriente alterna deja de cumplirse siempre'
+    en: 'Yes: with alternating current it never holds'
+  porque:
+    es: Sigue valiendo, con fasores.
+    en: It still holds, with phasors.
+- texto:
+    es: 'No: lo que pasa es que el polímetro está estropeado'
+    en: 'No: it is just that the multimeter is broken'
+  porque:
+    es: $\sqrt{6^2 + 8^2} = 10$.
+    en: $\sqrt{6^2 + 8^2} = 10$.
+- texto:
+    es: 'No: en cada instante se cumple, pero no son máximas a la vez'
+    en: 'No: it holds at each instant, but they do not peak together'
+  correcta: true
+  porque:
+    es: Se suman como fasores.
+    en: They add up as phasors.
+pistas:
+- es: Piensa en las tres tensiones en un mismo instante.
+  en: Think of the three voltages at the same instant.
+- es: $6 + 8j$.
+  en: $6 + 8j$.
+explicacion:
+  es: Cuando una es máxima, la otra es cero ([[circuito-en-alterna|circuito en alterna]]).
+  en: When one is largest, the other is zero ([[circuito-en-alterna|AC circuit]]).

@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- fasor
+- ley-de-nudos
+enunciado:
+  es: A un nudo entran $6\ \text{A} \angle 0^\circ $ y $6\ \text{A} \angle 120^\circ $. ¿Qué amplitud
+    y qué fase tiene la corriente que **sale**?
+  en: $6\ \text{A} \angle 0^\circ $ and $6\ \text{A} \angle 120^\circ $ enter a node. What are the amplitude
+    and the phase of the current going **out**?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 6 A
+- nombre:
+    es: fase
+    en: phase
+  respuesta: 60°
+pistas:
+- es: Pasa las dos a forma binómica y suma.
+  en: Turn both into rectangular form and add.
+- es: $6 \cdot \cos 120^\circ  = -3$.
+  en: $6 \cdot \cos 120^\circ  = -3$.
+explicacion:
+  es: '$6 + (-3 + 5{,}2j) = 3 + 5{,}2j = 6 \angle 60^\circ $: la suma de dos de $6\ \text{A}$ es de $6\
+    \text{A}$. Con una tercera a $240^\circ $ la suma sería cero, y así funciona la corriente trifásica
+    de las líneas eléctricas ([[fasor|fasor]]).'
+  en: '$6 + (-3 + 5{,}2j) = 3 + 5{,}2j = 6 \angle 60^\circ $: the sum of two of $6\ \text{A}$ is $6\ \text{A}$.
+    With a third one at $240^\circ $ the sum would be zero, and that is how the three-phase current of
+    power lines works ([[fasor|phasor]]).'

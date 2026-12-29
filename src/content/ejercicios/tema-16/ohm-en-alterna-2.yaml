@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una impedancia de $480\ \Omega  \angle -90^\circ $ está conectada a una fuente alterna de $12\ \text{V}$
+    de amplitud. ¿Qué amplitud tiene la corriente?
+  en: An impedance of $480\ \Omega  \angle -90^\circ $ is connected to an AC source of $12\ \text{V}$
+    of amplitude. What is the amplitude of the current?
+respuesta: 25 mA
+pistas:
+- es: '$I = \dfrac{V}{Z}$: las distancias se dividen.'
+  en: '$I = \dfrac{V}{Z}$: the distances are divided.'
+explicacion:
+  es: $\dfrac{12\ \text{V}}{480\ \Omega } = 25\ \text{mA}$. El ángulo solo cambia la fase ([[impedancia|impedancia]]).
+  en: $\dfrac{12\ \text{V}}{480\ \Omega } = 25\ \text{mA}$. The angle only changes the phase ([[impedancia|impedance]]).

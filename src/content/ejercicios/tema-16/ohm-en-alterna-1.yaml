@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una impedancia de $100\ \Omega  \angle 40^\circ $ está conectada a una fuente alterna de $20\ \text{V}$
+    de amplitud. ¿Qué amplitud tiene la corriente?
+  en: An impedance of $100\ \Omega  \angle 40^\circ $ is connected to an AC source of $20\ \text{V}$ of
+    amplitude. What is the amplitude of the current?
+respuesta: 200 mA
+pistas:
+- es: '$I = \dfrac{V}{Z}$: las distancias se dividen.'
+  en: '$I = \dfrac{V}{Z}$: the distances are divided.'
+explicacion:
+  es: $\dfrac{20\ \text{V}}{100\ \Omega } = 200\ \text{mA}$. El ángulo solo cambia la fase ([[impedancia|impedancia]]).
+  en: $\dfrac{20\ \text{V}}{100\ \Omega } = 200\ \text{mA}$. The angle only changes the phase ([[impedancia|impedance]]).

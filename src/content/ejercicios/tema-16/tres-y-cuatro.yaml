@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- circuito-en-alterna
+enunciado:
+  es: En serie hay $9\ \text{V}$ de amplitud en una resistencia y $12\ \text{V}$ en una bobina. ¿Qué amplitud
+    da la fuente?
+  en: In series there are $9\ \text{V}$ of amplitude across a resistor and $12\ \text{V}$ across a coil.
+    What amplitude does the source give?
+respuesta: 15 V
+pistas:
+- es: 'No llegan al máximo a la vez: están a $90^\circ $.'
+  en: 'They do not reach the maximum at the same time: they are at $90^\circ $.'
+- es: Suma $9$ y $12j$.
+  en: Add $9$ and $12j$.
+explicacion:
+  es: $\sqrt{(9\ \text{V})^2 + (12\ \text{V})^2} = 15\ \text{V}$ ([[circuito-en-alterna|circuito en alterna]]).
+  en: $\sqrt{(9\ \text{V})^2 + (12\ \text{V})^2} = 15\ \text{V}$ ([[circuito-en-alterna|AC circuit]]).

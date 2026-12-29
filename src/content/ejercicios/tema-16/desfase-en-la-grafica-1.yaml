@@ -1,0 +1,60 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- tension-alterna
+enunciado:
+  es: La línea continua es la tensión y la discontinua, la corriente. ¿Cuánto va adelantada la **corriente**?
+    (Negativo si va atrasada).
+  en: The solid line is the voltage and the dashed one, the current. How far ahead is the **current**?
+    (Negative if it lags.)
+figura:
+  grafica:
+    descripcion: Dos oscilaciones de 20 milisegundos de periodo. La tensión tiene un máximo a los 20 milisegundos
+      y la corriente, a los 15.|Two oscillations with a period of 20 milliseconds. The voltage has a maximum
+      at 20 milliseconds and the current at 15.
+    x:
+    - 0
+    - 40
+    y:
+    - -12
+    - 12
+    paso:
+    - 5.0
+    - 4
+    ejes:
+    - t (ms)
+    - ''
+    curvas:
+    - f: 8*cos(0.314159*x)
+      desde: 0
+      hasta: 40
+      color: 0
+    - f: 5*cos(0.314159*x+1.570796)
+      desde: 0
+      hasta: 40
+      color: 1
+      discontinua: true
+    puntos:
+    - en:
+      - 20
+      - 8
+      etiqueta: '20'
+      lado: n
+      color: 0
+    - en:
+      - 15.0
+      - 5
+      etiqueta: '15'
+      lado: n
+      color: 1
+respuesta: 90°
+pistas:
+- es: Los dos máximos están marcados. ¿Cuál llega antes?
+  en: Both maxima are marked. Which comes first?
+- es: Un periodo, $20\ \text{ms}$, son $360^\circ $.
+  en: A period, $20\ \text{ms}$, is $360^\circ $.
+explicacion:
+  es: 'Hay $5\ \text{ms}$ entre los dos: $\dfrac{5}{20} \cdot 360^\circ  = 90^\circ $. La corriente llega
+    antes: va adelantada ([[tension-alterna|tensión alterna]]).'
+  en: 'There are $5\ \text{ms}$ between them: $\dfrac{5}{20} \cdot 360^\circ  = 90^\circ $. The current
+    comes first: it leads ([[tension-alterna|alternating voltage]]).'

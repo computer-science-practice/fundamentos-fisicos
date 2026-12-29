@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- impedancia
+enunciado:
+  es: Una impedancia de $46\ \Omega  \angle 25^\circ $ está conectada a una fuente alterna de $230\ \text{V}$
+    de amplitud. ¿Qué amplitud tiene la corriente?
+  en: An impedance of $46\ \Omega  \angle 25^\circ $ is connected to an AC source of $230\ \text{V}$ of
+    amplitude. What is the amplitude of the current?
+respuesta: 5 A
+pistas:
+- es: '$I = \dfrac{V}{Z}$: las distancias se dividen.'
+  en: '$I = \dfrac{V}{Z}$: the distances are divided.'
+explicacion:
+  es: $\dfrac{230\ \text{V}}{46\ \Omega } = 5\ \text{A}$. El ángulo solo cambia la fase ([[impedancia|impedancia]]).
+  en: $\dfrac{230\ \text{V}}{46\ \Omega } = 5\ \text{A}$. The angle only changes the phase ([[impedancia|impedance]]).
