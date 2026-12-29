@@ -1,0 +1,10 @@
+nombre: { es: "Frecuencia de corte", en: "Cutoff frequency" }
+tipo: definicion
+definicion:
+  es: "La frecuencia a la que un filtro deja la mitad de la potencia y el 70,7 % de la amplitud."
+  en: "The frequency at which a filter leaves half the power and 70.7% of the amplitude."
+formula: "$f_c = \\dfrac{1}{2\\pi\\,R\\,C}$"
+relacionados: [filtro, decibelio]
+errores:
+  - es: "Creer que a esa frecuencia la señal desaparece."
+    en: "Believing that the signal vanishes at that frequency."

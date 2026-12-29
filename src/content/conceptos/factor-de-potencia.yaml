@@ -1,0 +1,8 @@
+nombre: { es: "Factor de potencia", en: "Power factor" }
+tipo: definicion
+definicion:
+  es: "La parte de la potencia aparente que se consume de verdad: el coseno del desfase."
+  en: "The part of the apparent power that is really used up: the cosine of the phase shift."
+formula: "$\\cos φ = \\dfrac{P}{S} \\qquad S = V_{ef}\\,I_{ef}$"
+alias: { es: ["potencia aparente", "potencia reactiva", "voltamperio"], en: ["apparent power", "reactive power", "volt-ampere"] }
+relacionados: [potencia-media, impedancia]

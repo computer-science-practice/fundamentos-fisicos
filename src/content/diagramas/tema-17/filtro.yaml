@@ -1,0 +1,48 @@
+tipo: electrico
+piezas:
+- tipo: alterna
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V
+- tipo: resistencia
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R
+- tipo: condensador
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: C
+cables:
+- - - 2
+    - 0
+  - - 3
+    - 0
+- - - 0
+    - 2
+  - - 3
+    - 2
+nudos:
+- en:
+  - 3
+  - 0
+  nombre: A
+  lado: e
+  terminal: true
+- en:
+  - 3
+  - 2
+  nombre: B
+  lado: e
+  terminal: true

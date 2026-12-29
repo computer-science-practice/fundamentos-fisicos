@@ -1,0 +1,198 @@
+---
+title: 'Tema 17. Potencia, resonancia y filtros'
+description: 'Valor eficaz, potencia y factor de potencia, resonancia, factor de calidad, filtros paso bajo, paso alto y paso banda, y decibelios.'
+sidebar:
+  label: '17. Potencia, resonancia y filtros'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A la antena del móvil llegan a la vez el wifi del vecino, el Bluetooth de unos cascos, la telefonía, la radio FM y la televisión. Todas mueven los mismos electrones del mismo cable. ¿Cómo se queda el móvil con una sola?
+
+Primero, una cuenta pendiente: qué significan los $230\ \text{V}$ del enchufe. Después, los circuitos que eligen frecuencias.
+
+## El valor eficaz
+
+En una resistencia con corriente alterna, la potencia $R\,i^2$ sube y baja, pero nunca es negativa: calienta vaya la corriente hacia donde vaya. ¿Cuánto calienta de media?
+
+<Explica concepto="valor-eficaz">
+
+El **valor eficaz** de una corriente o de una tensión alterna es el valor **continuo** que daría la misma potencia media en una resistencia:
+
+$$
+I_{ef} = \frac{I}{\sqrt{2}} \qquad V_{ef} = \frac{V}{\sqrt{2}}
+$$
+
+donde $I$ y $V$ son las amplitudes. El $\sqrt{2}$ sale de que la media de $\cos^2$ en un ciclo es $\dfrac{1}{2}$: la potencia media es $\dfrac{R\,I^2}{2} = R\,I_{ef}^2$.
+
+Los polímetros, los enchufes y las etiquetas de los aparatos dan siempre valores eficaces.
+
+**Ejemplo.** El enchufe es de $230\ \text{V}$ eficaces: su amplitud es $\sqrt{2} \cdot 230\ \text{V} = 325\ \text{V}$. Un calefactor de $46\ \Omega $ gasta de media $\dfrac{(230\ \text{V})^2}{46\ \Omega } = 1150\ \text{W}$, lo mismo que con $230\ \text{V}$ continuos.
+
+</Explica>
+
+La fórmula solo vale para oscilaciones con forma de coseno. Ohm y las impedancias funcionan igual con valores eficaces que con amplitudes, siempre que no se mezclen.
+
+## Potencia en alterna
+
+Una bobina o un condensador ideales no gastan: guardan energía durante un cuarto de ciclo y la devuelven en el siguiente. Si la corriente va desfasada, parte de la energía solo está de paso.
+
+<Explica concepto="potencia-media">
+
+La **potencia media**, o **potencia activa**, es la que de verdad se consume:
+
+$$
+P = V_{ef}\,I_{ef} \cos φ
+$$
+
+$φ$ es el desfase entre la tensión y la corriente, que es el ángulo de la impedancia. Toda se gasta en las resistencias: $P = R\,I_{ef}^2$.
+
+**Ejemplo.** $230\ \text{V}$ eficaces sobre $Z = 30 + 40j$, en ohmios: $I_{ef} = \dfrac{230\ \text{V}}{50\ \Omega } = 4{,}6\ \text{A}$ y $\cos φ = \dfrac{30}{50} = 0{,}6$. $P = 230\ \text{V} \cdot 4{,}6\ \text{A} \cdot 0{,}6 = 635\ \text{W}$, y también $30\ \Omega \cdot (4{,}6\ \text{A})^2 = 635\ \text{W}$.
+
+</Explica>
+
+<Explica concepto="factor-de-potencia">
+
+| | Fórmula | Se mide en |
+|---|---|---|
+| Potencia **activa**: la que se gasta | $P = V_{ef}\,I_{ef} \cos φ$ | vatios, $W$ |
+| Potencia **reactiva**: la que va y viene | $V_{ef}\,I_{ef} \operatorname{sen} φ$ | voltamperios reactivos, $var$ |
+| Potencia **aparente**: la que parece | $S = V_{ef}\,I_{ef}$ | voltamperios, $VA$ |
+
+El **factor de potencia** es $\cos φ = \dfrac{P}{S}$. Con $1$, toda la corriente sirve. Con menos, los cables llevan más corriente de la necesaria y se calientan más.
+
+La activa y la reactiva son los lados de un triángulo rectángulo, y la aparente, su lado largo: $S^2$ es la suma de los cuadrados de las otras dos.
+
+**Ejemplo.** En el circuito de antes, $S = 230\ \text{V} \cdot 4{,}6\ \text{A} = 1058\ \text{VA}$ y la reactiva es $1058\ \text{VA} \cdot 0{,}8 = 846\ \text{var}$. Un condensador en paralelo que ponga $-846\ \text{var}$ deja el factor de potencia en $1$: la corriente baja de $4{,}6\ \text{A}$ a $2{,}76\ \text{A}$ y la potencia activa es la misma.
+
+</Explica>
+
+Por eso los sistemas de alimentación ininterrumpida, los que mantienen encendido un servidor cuando se va la luz, traen dos números en la etiqueta: vatios y voltamperios.
+
+## Resonancia
+
+En serie, las reactancias de la bobina y el condensador se restan. Una crece con la frecuencia y la otra baja: hay **una** frecuencia en la que son iguales.
+
+<Explica concepto="resonancia">
+
+En un circuito RLC en serie hay **resonancia** cuando $X_L = X_C$. Ocurre en la frecuencia propia del tema 15:
+
+$$
+ω_0 = \frac{1}{\sqrt{L\,C}} \qquad f_0 = \frac{1}{2\pi\sqrt{L\,C}}
+$$
+
+Ahí la impedancia es solo $R$, la más pequeña posible. La corriente es la mayor, $I = \dfrac{V}{R}$, y va a la vez que la tensión.
+
+**Ejemplo.** $R = 10\ \Omega $, $L = 10\ \text{mH}$ y $C = 1\ \mu \text{F}$: $ω_0 = \dfrac{1}{\sqrt{10\ \text{mH} \cdot 1\ \mu \text{F}}} = 10^4\ \text{rad}/\text{s}$, es decir, $f_0 = 1{,}59\ \text{kHz}$. Con $1\ \text{V}$ de amplitud pasan $100\ \text{mA}$.
+
+</Explica>
+
+Es lo mismo que empujar un columpio: con empujones pequeños dados a su ritmo se llega muy alto.
+
+<Explica concepto="factor-de-calidad">
+
+El **factor de calidad** $Q$ dice lo estrecha que es la resonancia. En serie,
+
+$$
+Q = \frac{ω_0\,L}{R} = \frac{1}{ω_0\,R\,C}
+$$
+
+- **Anchura.** La corriente llega al menos al $70{,}7$ % de su máximo en una franja de anchura $Δf = \dfrac{f_0}{Q}$: el **ancho de banda**.
+- **Tensión.** En la resonancia, la bobina y el condensador tienen cada uno $Q$ veces la tensión de la fuente. Son opuestas y entre las dos suman cero.
+
+En los bordes de la franja la potencia es la **mitad** de la máxima, porque $0{,}707^2 = 0{,}5$.
+
+**Ejemplo.** En el circuito anterior, $Q = \dfrac{10^4\ \text{rad}/\text{s} \cdot 10\ \text{mH}}{10\ \Omega } = 10$. El ancho de banda es $\dfrac{1{,}59\ \text{kHz}}{10} = 159\ \text{Hz}$, y con $1\ \text{V}$ en la fuente hay $10\ \text{V}$ en el condensador.
+
+</Explica>
+
+No es la carga $Q$, aunque se escriba con la misma letra. En la gráfica, la corriente entre su máximo según la frecuencia, con $Q = 2$ (A) y $Q = 10$ (B): a más calidad, más estrecha.
+
+<Grafica
+	descripcion="Corriente relativa de un circuito RLC según la frecuencia dividida entre la de resonancia. Las dos curvas valen 1 en la resonancia. La de Q igual a 2 es ancha y la de Q igual a 10, muy estrecha"
+	x={[0, 3]} y={[0, 1.2]} paso={[1, 0.5]} alto={220}
+	ejes={['f/f₀', '']}
+	curvas={[
+		{ f: '1/raiz(1+4*(x-1/x)^2)', desde: 0.02, hasta: 3 },
+		{ f: '1/raiz(1+100*(x-1/x)^2)', desde: 0.02, hasta: 3 },
+	]}
+	puntos={[{ x: 1.8, y: 0.373, etiqueta: 'A', lado: 'ne' }, { x: 1.5, y: 0.119, etiqueta: 'B', lado: 'ne', color: 1 }]}
+/>
+
+## Filtros
+
+<Explica concepto="filtro">
+
+Un **filtro** deja pasar unas frecuencias y corta otras. Es un divisor de tensión en el que una impedancia depende de la frecuencia: la señal entra por la fuente y la salida se toma entre A y B.
+
+<Diagrama nombre="tema-17/filtro" />
+
+La **ganancia** $G$ es la amplitud de la salida entre la de la entrada.
+
+| Filtro | Salida en | Ganancia |
+|---|---|---|
+| **paso bajo**: pasan las frecuencias bajas | el condensador | $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$ |
+| **paso alto**: pasan las altas | la resistencia | $\dfrac{f/f_c}{\sqrt{1 + (f/f_c)^2}}$ |
+| **paso banda**: pasa una franja | la resistencia de un RLC en serie | $1$ en $f_0$ |
+
+**Ejemplo.** El del dibujo es paso bajo. Con frecuencias bajas el condensador es un hueco y toda la tensión queda entre A y B. Con altas es un cable: A y B quedan unidos y no sale nada.
+
+</Explica>
+
+<Explica concepto="frecuencia-de-corte">
+
+En la **frecuencia de corte** la ganancia es $\dfrac{1}{\sqrt{2}} = 0{,}707$ y sale la mitad de la potencia. En un filtro RC, es donde $X_C = R$:
+
+$$
+f_c = \frac{1}{2\pi\,R\,C}
+$$
+
+La misma fórmula vale para el paso bajo y para el paso alto. Con una bobina en lugar del condensador, $f_c = \dfrac{R}{2\pi\,L}$ y los papeles se cambian: la salida en la bobina es paso alto.
+
+**Ejemplo.** $R = 1{,}6\ \text{k}\Omega $ y $C = 100\ \text{nF}$: $f_c = \dfrac{1}{2\pi \cdot 1{,}6\ \text{k}\Omega \cdot 100\ \text{nF}} = 995\ \text{Hz}$. De un tono diez veces más agudo, un paso bajo deja $\dfrac{1}{\sqrt{1 + 10^2}} = 0{,}0995$, un $10$ %.
+
+</Explica>
+
+Lejos del corte la regla es fácil: en un paso bajo, cada vez que la frecuencia se multiplica por diez, la salida se divide entre diez.
+
+<Explica concepto="decibelio">
+
+Las ganancias se dan en **decibelios** (dB), que convierten productos en sumas:
+
+$$
+G_{dB} = 20 \log_{10} G
+$$
+
+| Ganancia | $1$ | $0{,}707$ | $0{,}5$ | $0{,}1$ | $0{,}01$ |
+|---|---|---|---|---|---|
+| Decibelios | $0$ | $-3$ | $-6$ | $-20$ | $-40$ |
+
+Dos filtros seguidos que no se estorben suman sus decibelios. Con potencias en lugar de tensiones se usa $10 \log_{10}$, y sale el mismo número, porque la potencia va con el cuadrado de la tensión.
+
+**Ejemplo.** Un filtro deja una décima parte de la señal, $-20$ dB, y el siguiente, la mitad, $-6$ dB. Juntos, $-26$ dB: queda una vigésima parte, $0{,}05$.
+
+</Explica>
+
+## El móvil: quedarse con una sola señal
+
+Detrás de la antena hay filtros paso banda. Uno para el wifi, con $L = 1\ \text{nH}$ y $C = 4{,}4\ \text{pF}$, tiene la resonancia en
+
+$$
+f_0 = \frac{1}{2\pi\sqrt{1\ \text{nH} \cdot 4{,}4\ \text{pF}}} = 2{,}4\ \text{GHz}
+$$
+
+Si su resistencia es de $0{,}15\ \Omega $, $Q = \dfrac{2\pi \cdot 2{,}4\ \text{GHz} \cdot 1\ \text{nH}}{0{,}15\ \Omega } = 101$ y el ancho de banda es de $24\ \text{MHz}$: cabe un canal de wifi, que ocupa $20\ \text{MHz}$.
+
+¿Y una señal de telefonía a $3{,}5\ \text{GHz}$? Allí $X_L = 22\ \Omega $ y $X_C = 10{,}3\ \Omega $. La impedancia es de $11{,}7\ \Omega $ en lugar de $0{,}15\ \Omega $, así que deja una corriente $78$ veces menor: $-38$ dB. Las dos llegan al mismo cable, pero solo una lo encuentra bien afinado.
+
+(Una bobina y un condensador corrientes no llegan a tanta calidad. Los móviles usan láminas diminutas de cristal que vibran a esa frecuencia y, después, vuelven a filtrar con otros circuitos. La idea es la misma).
+
+## Para practicar
+
+- ¿Por qué un enchufe de $230\ \text{V}$ llega a $325\ \text{V}$?
+- ¿Cuánta potencia gasta un condensador ideal enchufado?
+- ¿Qué le pasa a la resonancia de un circuito si se le pone una resistencia mayor?
+- Para quitar el zumbido grave de un micrófono, ¿qué filtro va mejor?

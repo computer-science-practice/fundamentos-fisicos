@@ -1,0 +1,11 @@
+nombre: { es: "Valor eficaz", en: "RMS value" }
+tipo: definicion
+definicion:
+  es: "El valor continuo que calentaría lo mismo una resistencia. En una oscilación, la amplitud entre raíz de dos."
+  en: "The direct value that would heat a resistor just as much. In an oscillation, the amplitude over the square root of two."
+formula: "$V_{ef} = \\dfrac{V}{\\sqrt{2}} \\qquad I_{ef} = \\dfrac{I}{\\sqrt{2}}$"
+alias: { es: ["tensión eficaz", "corriente eficaz"], en: ["RMS voltage", "RMS current", "root mean square"] }
+relacionados: [tension-alterna, potencia-media]
+errores:
+  - es: "Mezclar en la misma fórmula una amplitud y un valor eficaz."
+    en: "Mixing an amplitude and an RMS value in the same formula."

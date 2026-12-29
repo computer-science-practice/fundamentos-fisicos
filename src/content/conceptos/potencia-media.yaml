@@ -1,0 +1,8 @@
+nombre: { es: "Potencia media en alterna", en: "Average AC power" }
+tipo: definicion
+definicion:
+  es: "La potencia que de verdad se consume. Depende del desfase y se gasta toda en las resistencias."
+  en: "The power really used up. It depends on the phase shift and is all spent in the resistors."
+formula: "$P = V_{ef}\\,I_{ef} \\cos φ = R\\,I_{ef}^2$"
+alias: { es: ["potencia activa"], en: ["active power", "real power"] }
+relacionados: [valor-eficaz, factor-de-potencia, potencia-electrica]

@@ -1,0 +1,8 @@
+nombre: { es: "Filtro", en: "Filter" }
+tipo: definicion
+definicion:
+  es: "Un circuito que deja pasar unas frecuencias y corta otras."
+  en: "A circuit that lets some frequencies through and cuts others."
+formula: "$G = \\dfrac{V_{AB}}{V}$"
+alias: { es: ["paso bajo", "paso alto", "paso banda", "ganancia"], en: ["low-pass", "high-pass", "band-pass", "gain"] }
+relacionados: [frecuencia-de-corte, divisor-de-tension, reactancia]

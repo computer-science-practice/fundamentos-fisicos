@@ -1,0 +1,198 @@
+---
+title: 'Topic 17. Power, resonance and filters'
+description: 'RMS value, power and power factor, resonance, quality factor, low-pass, high-pass and band-pass filters, and decibels.'
+sidebar:
+  label: '17. Power, resonance and filters'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The phone's antenna picks up at once the neighbour's wifi, the Bluetooth of some headphones, the mobile network, FM radio and television. They all move the same electrons in the same wire. How does the phone keep just one?
+
+First, some unfinished business: what the $230\ \text{V}$ of the socket mean. Then, the circuits that choose frequencies.
+
+## The RMS value
+
+In a resistor with alternating current, the power $R\,i^2$ goes up and down, but it is never negative: it heats whichever way the current goes. How much does it heat on average?
+
+<Explica concepto="valor-eficaz">
+
+The **RMS value** of an alternating current or voltage is the **direct** value that would give the same average power in a resistor:
+
+$$
+I_{ef} = \frac{I}{\sqrt{2}} \qquad V_{ef} = \frac{V}{\sqrt{2}}
+$$
+
+where $I$ and $V$ are the amplitudes, and $ef$ marks the RMS values. The $\sqrt{2}$ comes from the fact that the average of $\cos^2$ over a cycle is $\dfrac{1}{2}$: the average power is $\dfrac{R\,I^2}{2} = R\,I_{ef}^2$.
+
+Multimeters, sockets and the labels of appliances always give RMS values.
+
+**Example.** The socket is $230 V$ RMS: its amplitude is $\sqrt{2} · 230 V = 325 V$. A $46 Ω$ heater uses on average $\dfrac{(230 V)^2}{46 Ω} = 1150 W$, the same as with a direct $230 V$.
+
+</Explica>
+
+The formula only holds for oscillations shaped like a cosine. Ohm's law and impedances work the same with RMS values as with amplitudes, as long as they are not mixed.
+
+## Power in AC
+
+An ideal coil or capacitor uses nothing up: it stores energy for a quarter of a cycle and gives it back in the next one. If the current is out of phase, part of the energy is only passing by.
+
+<Explica concepto="potencia-media">
+
+The **average power**, or **active power**, is the one really used up:
+
+$$
+P = V_{ef}\,I_{ef} \cos φ
+$$
+
+$φ$ is the phase shift between the voltage and the current, which is the angle of the impedance. All of it is spent in the resistors: $P = R\,I_{ef}^2$.
+
+**Example.** $230\ \text{V}$ RMS across $Z = 30 + 40j$, in ohms: $I_{ef} = \dfrac{230\ \text{V}}{50\ \Omega } = 4{,}6\ \text{A}$ and $\cos φ = \dfrac{30}{50} = 0{,}6$. $P = 230\ \text{V} \cdot 4{,}6\ \text{A} \cdot 0{,}6 = 635\ \text{W}$, and also $30\ \Omega \cdot (4{,}6\ \text{A})^2 = 635\ \text{W}$.
+
+</Explica>
+
+<Explica concepto="factor-de-potencia">
+
+| | Formula | Measured in |
+|---|---|---|
+| **Active** power: the one used up | $P = V_{ef}\,I_{ef} \cos φ$ | watts, $W$ |
+| **Reactive** power: the one going back and forth | $V_{ef}\,I_{ef} \operatorname{sen} φ$ | reactive volt-amperes, $var$ |
+| **Apparent** power: what it looks like | $S = V_{ef}\,I_{ef}$ | volt-amperes, $VA$ |
+
+The **power factor** is $\cos φ = \dfrac{P}{S}$. With $1$, all the current is useful. With less, the wires carry more current than needed and get hotter.
+
+The active and the reactive ones are the short sides of a right triangle, and the apparent one, its long side: $S^2$ is the sum of the squares of the other two.
+
+**Example.** In the circuit above, $S = 230\ \text{V} \cdot 4{,}6\ \text{A} = 1058\ \text{VA}$ and the reactive power is $1058\ \text{VA} \cdot 0{,}8 = 846\ \text{var}$. A capacitor in parallel giving $-846\ \text{var}$ brings the power factor to $1$: the current falls from $4{,}6\ \text{A}$ to $2{,}76\ \text{A}$ and the active power is the same.
+
+</Explica>
+
+That is why uninterruptible power supplies, which keep a server on when the mains fail, have two numbers on the label: watts and volt-amperes.
+
+## Resonance
+
+In series, the reactances of the coil and the capacitor subtract. One grows with frequency and the other falls: there is **one** frequency at which they are equal.
+
+<Explica concepto="resonancia">
+
+In a series RLC circuit there is **resonance** when $X_L = X_C$. It happens at the natural frequency of topic 15:
+
+$$
+ω_0 = \frac{1}{\sqrt{L\,C}} \qquad f_0 = \frac{1}{2\pi\sqrt{L\,C}}
+$$
+
+There the impedance is just $R$, the smallest possible. The current is the largest, $I = \dfrac{V}{R}$, and goes with the voltage.
+
+**Example.** $R = 10 Ω$, $L = 10 mH$ and $C = 1 µF$: $ω_0 = \dfrac{1}{\sqrt{10 mH · 1 µF}} = 10^4 rad/s$, that is, $f_0 = 1,59 kHz$. With $1 V$ of amplitude, $100 mA$ flow.
+
+</Explica>
+
+It is the same as pushing a swing: small pushes given at its own rhythm take it very high.
+
+<Explica concepto="factor-de-calidad">
+
+The **quality factor** $Q$ says how narrow the resonance is. In series,
+
+$$
+Q = \frac{ω_0\,L}{R} = \frac{1}{ω_0\,R\,C}
+$$
+
+- **Width.** The current reaches at least $70{,}7$% of its maximum in a band of width $Δf = \dfrac{f_0}{Q}$: the **bandwidth**.
+- **Voltage.** At resonance, the coil and the capacitor each have $Q$ times the voltage of the source. They are opposite and between them add up to zero.
+
+At the edges of the band the power is **half** the maximum, because $0{,}707^2 = 0{,}5$.
+
+**Example.** In the circuit above, $Q = \dfrac{10^4\ \text{rad}/\text{s} \cdot 10\ \text{mH}}{10\ \Omega } = 10$. The bandwidth is $\dfrac{1{,}59\ \text{kHz}}{10} = 159\ \text{Hz}$, and with $1\ \text{V}$ in the source there are $10\ \text{V}$ across the capacitor.
+
+</Explica>
+
+It is not the charge $Q$, although it is written with the same letter. In the graph, the current over its maximum against frequency, with $Q = 2$ (A) and $Q = 10$ (B): the higher the quality, the narrower.
+
+<Grafica
+	descripcion="Relative current of an RLC circuit against the frequency divided by the resonant one. Both curves are 1 at resonance. The one with Q equal to 2 is wide and the one with Q equal to 10, very narrow"
+	x={[0, 3]} y={[0, 1.2]} paso={[1, 0.5]} alto={220}
+	ejes={['f/f₀', '']}
+	curvas={[
+		{ f: '1/raiz(1+4*(x-1/x)^2)', desde: 0.02, hasta: 3 },
+		{ f: '1/raiz(1+100*(x-1/x)^2)', desde: 0.02, hasta: 3 },
+	]}
+	puntos={[{ x: 1.8, y: 0.373, etiqueta: 'A', lado: 'ne' }, { x: 1.5, y: 0.119, etiqueta: 'B', lado: 'ne', color: 1 }]}
+/>
+
+## Filters
+
+<Explica concepto="filtro">
+
+A **filter** lets some frequencies through and cuts others. It is a voltage divider in which one impedance depends on the frequency: the signal comes in through the source and the output is taken between A and B.
+
+<Diagrama nombre="tema-17/filtro" />
+
+The **gain** $G$ is the amplitude of the output over that of the input.
+
+| Filter | Output across | Gain |
+|---|---|---|
+| **low-pass**: low frequencies go through | the capacitor | $\dfrac{1}{\sqrt{1 + (f/f_c)^2}}$ |
+| **high-pass**: high ones go through | the resistor | $\dfrac{f/f_c}{\sqrt{1 + (f/f_c)^2}}$ |
+| **band-pass**: a band goes through | the resistor of a series RLC | $1$ at $f_0$ |
+
+**Example.** The one in the drawing is low-pass. At low frequencies the capacitor is a gap and all the voltage is left between A and B. At high ones it is a wire: A and B are joined and nothing comes out.
+
+</Explica>
+
+<Explica concepto="frecuencia-de-corte">
+
+At the **cutoff frequency** the gain is $\dfrac{1}{\sqrt{2}} = 0{,}707$ and half the power comes out. In an RC filter, it is where $X_C = R$:
+
+$$
+f_c = \frac{1}{2\pi\,R\,C}
+$$
+
+The same formula holds for the low-pass and for the high-pass filter. With a coil instead of the capacitor, $f_c = \dfrac{R}{2\pi\,L}$ and the roles are swapped: the output across the coil is high-pass.
+
+**Example.** $R = 1,6 kΩ$ and $C = 100 nF$: $f_c = \dfrac{1}{2\pi · 1,6 kΩ · 100 nF} = 995 Hz$. Of a tone ten times higher, a low-pass filter leaves $\dfrac{1}{\sqrt{1 + 10^2}} = 0,0995$, about $10$%.
+
+</Explica>
+
+Far from the cutoff the rule is easy: in a low-pass filter, each time the frequency is multiplied by ten, the output is divided by ten.
+
+<Explica concepto="decibelio">
+
+Gains are given in **decibels** (dB), which turn products into sums:
+
+$$
+G_{dB} = 20 \log_{10} G
+$$
+
+| Gain | $1$ | $0{,}707$ | $0{,}5$ | $0{,}1$ | $0{,}01$ |
+|---|---|---|---|---|---|
+| Decibels | $0$ | $-3$ | $-6$ | $-20$ | $-40$ |
+
+Two filters in a row that do not disturb each other add their decibels. With powers instead of voltages, $10 \log_{10}$ is used, and the number is the same, because power goes with the square of the voltage.
+
+**Example.** One filter leaves a tenth of the signal, $-20$ dB, and the next one, half, $-6$ dB. Together, $-26$ dB: a twentieth is left, $0{,}05$.
+
+</Explica>
+
+## The phone: keeping just one signal
+
+Behind the antenna there are band-pass filters. One for wifi, with $L = 1\ \text{nH}$ and $C = 4{,}4\ \text{pF}$, has its resonance at
+
+$$
+f_0 = \frac{1}{2\pi\sqrt{1\ \text{nH} \cdot 4{,}4\ \text{pF}}} = 2{,}4\ \text{GHz}
+$$
+
+If its resistance is $0,15 Ω$, $Q = \dfrac{2\pi · 2,4 GHz · 1 nH}{0,15 Ω} = 101$ and the bandwidth is $24 MHz$: a wifi channel, which takes up $20 MHz$, fits in.
+
+And a mobile network signal at $3,5 GHz$? There $X_L = 22 Ω$ and $X_C = 10,3 Ω$. The impedance is $11,7 Ω$ instead of $0,15 Ω$, so it leaves a current $78$ times smaller: $-38$ dB. Both reach the same wire, but only one finds it well tuned.
+
+(Ordinary coils and capacitors do not reach such quality. Phones use tiny crystal sheets that vibrate at that frequency and, afterwards, filter again with other circuits. The idea is the same.)
+
+## Practice
+
+- Why does a $230 V$ socket reach $325 V$?
+- How much power does an ideal capacitor use when plugged in?
+- What happens to the resonance of a circuit if it is given a larger resistor?
+- To remove the low hum of a microphone, which filter works better?

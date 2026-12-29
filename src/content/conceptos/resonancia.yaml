@@ -1,0 +1,7 @@
+nombre: { es: "Resonancia", en: "Resonance" }
+tipo: definicion
+definicion:
+  es: "La frecuencia a la que las reactancias de la bobina y el condensador se anulan. En serie, la corriente es máxima."
+  en: "The frequency at which the reactances of the coil and the capacitor cancel out. In series, the current is largest."
+formula: "$ω_0 = \\dfrac{1}{\\sqrt{L\\,C}} \\qquad f_0 = \\dfrac{1}{2\\pi\\sqrt{L\\,C}}$"
+relacionados: [frecuencia-propia, reactancia, factor-de-calidad]

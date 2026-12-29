@@ -1,0 +1,11 @@
+nombre: { es: "Factor de calidad", en: "Quality factor" }
+tipo: definicion
+definicion:
+  es: "Dice lo estrecha que es una resonancia y cuántas veces multiplica la tensión de la fuente."
+  en: "It says how narrow a resonance is and how many times it multiplies the voltage of the source."
+formula: "$Q = \\dfrac{ω_0\\,L}{R} \\qquad Δf = \\dfrac{f_0}{Q}$"
+alias: { es: ["ancho de banda"], en: ["bandwidth", "Q factor"] }
+relacionados: [resonancia, filtro]
+errores:
+  - es: "Confundirlo con la carga eléctrica, que usa la misma letra."
+    en: "Confusing it with the electric charge, which uses the same letter."
