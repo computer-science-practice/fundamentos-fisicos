@@ -1,0 +1,134 @@
+---
+title: Constants and units
+description: Physical constants, prefixes, units, properties of some materials, Greek letters and circuit symbols.
+sidebar:
+  order: 0
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+What you look up again and again when doing exercises. The questions already give the constants you need: here they are all together.
+
+## Constants
+
+Rounded as in the exercises.
+
+| Constant | Symbol | Value | Topic |
+|---|---|---|---|
+| Gravity at the Earth's surface | $g$ | $9{,}8\ \text{m}/\text{s}^2$ | [1](../temario/tema-1/) |
+| Elementary charge (of the proton; that of the electron, with a minus sign) | $e$ | $1{,}6 \cdot 10^{-19}\ \text{C}$ | [2](../temario/tema-2/) |
+| Coulomb constant | $K$ | $9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$ | [2](../temario/tema-2/) |
+| Permittivity of free space | $ε_0$ | $8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$ | [3](../temario/tema-3/) |
+| Permeability of free space | $μ_0$ | $4π \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$ | [11](../temario/tema-11/) |
+| Speed of light in a vacuum | $c$ | $3 \cdot 10^8\ \text{m}/\text{s}$ | [18](../temario/tema-18/) |
+| Planck constant | $h$ | $6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$ | [21](../temario/tema-21/) |
+| Boltzmann constant | $k_B$ | $1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}$ | [22](../temario/tema-22/) |
+| Mass of the electron | $m_e$ | $9{,}11 \cdot 10^{-31}\ \text{kg}$ | [2](../temario/tema-2/) |
+| Mass of the proton | $m_p$ | $1{,}67 \cdot 10^{-27}\ \text{kg}$ | [4](../temario/tema-4/) |
+
+## Prefixes
+
+They are attached to the unit: 1 mA is a thousandth of an ampere. Topic [1](../temario/tema-1/).
+
+| Prefix | Symbol | Factor |
+|---|---|---|
+| tera | T | $10^{12}$ |
+| giga | G | $10^{9}$ |
+| mega | M | $10^{6}$ |
+| kilo | k | $10^{3}$ |
+| centi | c | $10^{-2}$ |
+| milli | m | $10^{-3}$ |
+| micro | µ | $10^{-6}$ |
+| nano | n | $10^{-9}$ |
+| pico | p | $10^{-12}$ |
+| femto | f | $10^{-15}$ |
+
+## Units
+
+| Quantity | Symbol | Unit | Is the same as | Topic |
+|---|---|---|---|---|
+| Force | $F$ | newton (N) | kg·m/s² | [1](../temario/tema-1/) |
+| Energy and work | $E$, $U$, $W$ | joule (J) | N·m | [1](../temario/tema-1/) |
+| Power | $P$ | watt (W) | J/s or V·A | [1](../temario/tema-1/) |
+| Charge | $Q$ | coulomb (C) | A·s | [2](../temario/tema-2/) |
+| Electric field | $E$ | N/C | V/m | [2](../temario/tema-2/) |
+| Potential and voltage | $V$ | volt (V) | J/C | [4](../temario/tema-4/) |
+| Capacitance | $C$ | farad (F) | C/V | [5](../temario/tema-5/) |
+| Current | $I$ | ampere (A) | C/s | [6](../temario/tema-6/) |
+| Resistance | $R$ | ohm (Ω) | V/A | [6](../temario/tema-6/) |
+| Resistivity | $ρ$ | Ω·m | — | [6](../temario/tema-6/) |
+| Magnetic field | $B$ | tesla (T) | N/(A·m) or Wb/m² | [10](../temario/tema-10/) |
+| Magnetic flux | $Φ$ | weber (Wb) | T·m² or V·s | [12](../temario/tema-12/) |
+| Inductance | $L$ | henry (H) | Wb/A or V·s/A | [13](../temario/tema-13/) |
+| Frequency | $f$ | hertz (Hz) | 1/s | [1](../temario/tema-1/) |
+| Impedance | $Z$ | ohm (Ω) | V/A | [16](../temario/tema-16/) |
+
+And three that do not belong to the International System, but are widely used:
+
+| Unit | Equals | Used for | Topic |
+|---|---|---|---|
+| electronvolt (eV) | $1{,}6 \cdot 10^{-19}\ \text{J}$ | the energy of an electron or a photon | [4](../temario/tema-4/) |
+| watt-hour (Wh) | $3600\ \text{J}$ | the energy of a battery | [6](../temario/tema-6/) |
+| ampere-hour (Ah) | $3600\ \text{C}$ | the charge of a battery | [6](../temario/tema-6/) |
+
+## How to write them in the exercises
+
+- The number and the unit, together: `3,2 mA`.
+- Powers of ten, with `^`: `3,2·10^-3 A`.
+- `u` stands for µ, and `ohm` for Ω: `47 uF`, `220 ohm`.
+- Compound units, with `·` or `*` and `/`: `5 N/C`, `2 Ω*m`.
+- Degrees, `30°` or `30 degrees`.
+- Three significant figures are enough: a 1% difference is allowed, and do not round until the end.
+
+## Materials
+
+Approximate values, at room temperature. Resistivity: the smaller, the better it conducts. Topic [6](../temario/tema-6/).
+
+| Material | Resistivity $ρ$ |
+|---|---|
+| Copper | $1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Aluminium | $2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Nichrome | $1{,}1 \cdot 10^{-6}\ \Omega \cdot \text{m}$ |
+| Pure silicon | $2 \cdot 10^3\ \Omega \cdot \text{m}$ |
+
+Relative permittivity: how many times more capacitance it gives a capacitor. Topic [5](../temario/tema-5/).
+
+| Material | $ε_r$ |
+|---|---|
+| Air | $1{,}0006$ |
+| Paper | $3$ |
+| Silicon oxide | $3{,}9$ |
+| Glass | $5$ to $10$ |
+| Water | $80$ |
+
+Refractive index: how many times slower light travels than in a vacuum. Topic [19](../temario/tema-19/).
+
+| Material | $n$ |
+|---|---|
+| Air | $1{,}0003$ |
+| Water | $1{,}33$ |
+| Glass | about $1{,}5$ |
+| Diamond | $2{,}42$ |
+
+## Greek letters
+
+| Letter | Name | Usually stands for |
+|---|---|---|
+| $ε$ | epsilon | permittivity |
+| $θ$ | theta | an angle |
+| $λ$ | lambda | wavelength; charge per metre |
+| $μ$ | mu | permeability; mobility |
+| $ρ$ | rho | resistivity |
+| $σ$ | sigma | charge per square metre |
+| $τ$ | tau | time constant |
+| $φ$ | phi | phase or phase shift |
+| $Φ$ | capital phi | flux |
+| $ω$ | omega | angular frequency |
+| $Ω$ | capital omega | ohm |
+| $Δ$ | capital delta | how much something changes |
+
+## Circuit symbols
+
+In the drawings on this site the resistor is a rectangle, as in Europe. In many American books it is a zigzag.
+
+<Diagrama nombre="tablas/simbolos" />

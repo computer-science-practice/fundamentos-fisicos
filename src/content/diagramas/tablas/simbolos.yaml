@@ -1,0 +1,142 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 0.0
+  a:
+  - 1.4
+  - 0.0
+  nombre: pila|battery
+- tipo: fuente
+  de:
+  - 2
+  - 0.0
+  a:
+  - 3.4
+  - 0.0
+  nombre: fuente de tensión|voltage source
+- tipo: fuente-corriente
+  de:
+  - 4
+  - 0.0
+  a:
+  - 5.4
+  - 0.0
+  nombre: fuente de corriente|current source
+- tipo: alterna
+  de:
+  - 0
+  - 1.2
+  a:
+  - 1.4
+  - 1.2
+  nombre: fuente alterna|AC source
+- tipo: resistencia
+  de:
+  - 2
+  - 1.2
+  a:
+  - 3.4
+  - 1.2
+  nombre: resistencia|resistor
+- tipo: resistencia
+  de:
+  - 4
+  - 1.2
+  a:
+  - 5.4
+  - 1.2
+  nombre: con zigzag|as a zigzag
+  zigzag: true
+- tipo: condensador
+  de:
+  - 0
+  - 2.4
+  a:
+  - 1.4
+  - 2.4
+  nombre: condensador|capacitor
+- tipo: bobina
+  de:
+  - 2
+  - 2.4
+  a:
+  - 3.4
+  - 2.4
+  nombre: bobina|inductor
+- tipo: interruptor
+  de:
+  - 4
+  - 2.4
+  a:
+  - 5.4
+  - 2.4
+  nombre: interruptor|switch
+- tipo: bombilla
+  de:
+  - 0
+  - 3.5999999999999996
+  a:
+  - 1.4
+  - 3.5999999999999996
+  nombre: bombilla|bulb
+- tipo: amperimetro
+  de:
+  - 2
+  - 3.5999999999999996
+  a:
+  - 3.4
+  - 3.5999999999999996
+  nombre: amperímetro|ammeter
+- tipo: voltimetro
+  de:
+  - 4
+  - 3.5999999999999996
+  a:
+  - 5.4
+  - 3.5999999999999996
+  nombre: voltímetro|voltmeter
+- tipo: diodo
+  de:
+  - 0
+  - 4.8
+  a:
+  - 1.4
+  - 4.8
+  nombre: diodo|diode
+- tipo: led
+  de:
+  - 2
+  - 4.8
+  a:
+  - 3.4
+  - 4.8
+  nombre: LED
+- tipo: fotodiodo
+  de:
+  - 4
+  - 4.8
+  a:
+  - 5.4
+  - 4.8
+  nombre: fotodiodo|photodiode
+- tipo: nmos
+  en:
+  - 0.8
+  - 6.6
+  patas: true
+  nombre: nMOS
+- tipo: pmos
+  en:
+  - 2.8
+  - 6.6
+  patas: true
+  nombre: pMOS
+nudos:
+- en:
+  - 4.7
+  - 6.3999999999999995
+  tierra: true
+  nombre: tierra|ground
+  lado: n

@@ -1,0 +1,134 @@
+---
+title: Constantes y unidades
+description: Constantes físicas, prefijos, unidades, propiedades de algunos materiales, letras griegas y símbolos de los circuitos.
+sidebar:
+  order: 0
+---
+
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+Lo que se consulta una y otra vez al hacer ejercicios. Los enunciados ya dan las constantes que hacen falta: aquí están todas juntas.
+
+## Constantes
+
+Redondeadas como en los ejercicios.
+
+| Constante | Símbolo | Valor | Tema |
+|---|---|---|---|
+| Gravedad en la superficie de la Tierra | $g$ | $9{,}8\ \text{m}/\text{s}^2$ | [1](../temario/tema-1/) |
+| Carga elemental (la del protón; la del electrón, con signo menos) | $e$ | $1{,}6 \cdot 10^{-19}\ \text{C}$ | [2](../temario/tema-2/) |
+| Constante de Coulomb | $K$ | $9 \cdot 10^9\ \text{N}\cdot \text{m}^2/\text{C}^2$ | [2](../temario/tema-2/) |
+| Permitividad del vacío | $ε_0$ | $8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$ | [3](../temario/tema-3/) |
+| Permeabilidad del vacío | $μ_0$ | $4π \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$ | [11](../temario/tema-11/) |
+| Velocidad de la luz en el vacío | $c$ | $3 \cdot 10^8\ \text{m}/\text{s}$ | [18](../temario/tema-18/) |
+| Constante de Planck | $h$ | $6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$ | [21](../temario/tema-21/) |
+| Constante de Boltzmann | $k_B$ | $1{,}38 \cdot 10^{-23}\ \text{J}/\text{K}$ | [22](../temario/tema-22/) |
+| Masa del electrón | $m_e$ | $9{,}11 \cdot 10^{-31}\ \text{kg}$ | [2](../temario/tema-2/) |
+| Masa del protón | $m_p$ | $1{,}67 \cdot 10^{-27}\ \text{kg}$ | [4](../temario/tema-4/) |
+
+## Prefijos
+
+Van pegados a la unidad: 1 mA es una milésima de amperio. Tema [1](../temario/tema-1/).
+
+| Prefijo | Símbolo | Factor |
+|---|---|---|
+| tera | T | $10^{12}$ |
+| giga | G | $10^{9}$ |
+| mega | M | $10^{6}$ |
+| kilo | k | $10^{3}$ |
+| centi | c | $10^{-2}$ |
+| mili | m | $10^{-3}$ |
+| micro | µ | $10^{-6}$ |
+| nano | n | $10^{-9}$ |
+| pico | p | $10^{-12}$ |
+| femto | f | $10^{-15}$ |
+
+## Unidades
+
+| Magnitud | Símbolo | Unidad | Es lo mismo que | Tema |
+|---|---|---|---|---|
+| Fuerza | $F$ | newton (N) | kg·m/s² | [1](../temario/tema-1/) |
+| Energía y trabajo | $E$, $U$, $W$ | julio (J) | N·m | [1](../temario/tema-1/) |
+| Potencia | $P$ | vatio (W) | J/s o V·A | [1](../temario/tema-1/) |
+| Carga | $Q$ | culombio (C) | A·s | [2](../temario/tema-2/) |
+| Campo eléctrico | $E$ | N/C | V/m | [2](../temario/tema-2/) |
+| Potencial y tensión | $V$ | voltio (V) | J/C | [4](../temario/tema-4/) |
+| Capacidad | $C$ | faradio (F) | C/V | [5](../temario/tema-5/) |
+| Corriente | $I$ | amperio (A) | C/s | [6](../temario/tema-6/) |
+| Resistencia | $R$ | ohmio (Ω) | V/A | [6](../temario/tema-6/) |
+| Resistividad | $ρ$ | Ω·m | — | [6](../temario/tema-6/) |
+| Campo magnético | $B$ | tesla (T) | N/(A·m) o Wb/m² | [10](../temario/tema-10/) |
+| Flujo magnético | $Φ$ | weber (Wb) | T·m² o V·s | [12](../temario/tema-12/) |
+| Inductancia | $L$ | henrio (H) | Wb/A o V·s/A | [13](../temario/tema-13/) |
+| Frecuencia | $f$ | hercio (Hz) | 1/s | [1](../temario/tema-1/) |
+| Impedancia | $Z$ | ohmio (Ω) | V/A | [16](../temario/tema-16/) |
+
+Y tres que no son del Sistema Internacional, pero se usan mucho:
+
+| Unidad | Vale | Para | Tema |
+|---|---|---|---|
+| electronvoltio (eV) | $1{,}6 \cdot 10^{-19}\ \text{J}$ | la energía de un electrón o de un fotón | [4](../temario/tema-4/) |
+| vatio hora (Wh) | $3600\ \text{J}$ | la energía de una batería | [6](../temario/tema-6/) |
+| amperio hora (Ah) | $3600\ \text{C}$ | la carga de una batería | [6](../temario/tema-6/) |
+
+## Cómo se escriben en los ejercicios
+
+- El número y la unidad, juntos: `3,2 mA`.
+- Las potencias de diez, con `^`: `3,2·10^-3 A`.
+- La `u` hace de µ, y `ohm` vale por Ω: `47 uF`, `220 ohm`.
+- Las unidades compuestas, con `·` o `*` y `/`: `5 N/C`, `2 Ω*m`.
+- Los grados, `30°` o `30 grados`.
+- Con tres cifras significativas basta: se admite un 1 % de diferencia, y no redondees hasta el final.
+
+## Materiales
+
+Valores aproximados, a temperatura ambiente. Resistividad: cuanto menor, mejor conduce. Tema [6](../temario/tema-6/).
+
+| Material | Resistividad $ρ$ |
+|---|---|
+| Cobre | $1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Aluminio | $2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Nicromo | $1{,}1 \cdot 10^{-6}\ \Omega \cdot \text{m}$ |
+| Silicio puro | $2 \cdot 10^3\ \Omega \cdot \text{m}$ |
+
+Permitividad relativa: cuántas veces más capacidad da a un condensador. Tema [5](../temario/tema-5/).
+
+| Material | $ε_r$ |
+|---|---|
+| Aire | $1{,}0006$ |
+| Papel | $3$ |
+| Óxido de silicio | $3{,}9$ |
+| Vidrio | de $5$ a $10$ |
+| Agua | $80$ |
+
+Índice de refracción: cuántas veces más despacio va la luz que en el vacío. Tema [19](../temario/tema-19/).
+
+| Material | $n$ |
+|---|---|
+| Aire | $1{,}0003$ |
+| Agua | $1{,}33$ |
+| Vidrio | alrededor de $1{,}5$ |
+| Diamante | $2{,}42$ |
+
+## Letras griegas
+
+| Letra | Nombre | Suele ser |
+|---|---|---|
+| $ε$ | épsilon | permitividad |
+| $θ$ | theta | un ángulo |
+| $λ$ | lambda | longitud de onda; carga por metro |
+| $μ$ | mu | permeabilidad; movilidad |
+| $ρ$ | ro | resistividad |
+| $σ$ | sigma | carga por metro cuadrado |
+| $τ$ | tau | constante de tiempo |
+| $φ$ | fi | fase o desfase |
+| $Φ$ | fi mayúscula | flujo |
+| $ω$ | omega | frecuencia angular |
+| $Ω$ | omega mayúscula | ohmio |
+| $Δ$ | delta mayúscula | lo que cambia algo |
+
+## Símbolos de los circuitos
+
+En los dibujos de esta web la resistencia es un rectángulo, como en Europa. En muchos libros americanos es un zigzag.
+
+<Diagrama nombre="tablas/simbolos" />
