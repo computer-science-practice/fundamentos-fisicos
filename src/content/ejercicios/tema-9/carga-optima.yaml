@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Un circuito tiene $R_{th} = 75\ \Omega $. ¿Qué carga recibe más potencia?
+  en: A circuit has $R_{th} = 75\ \Omega $. Which load receives the most power?
+opciones:
+- texto:
+    es: Una de $75\ \Omega $
+    en: One of $75\ \Omega $
+  correcta: true
+  porque:
+    es: La que vale lo mismo que $R_{th}$.
+    en: The one equal to $R_{th}$.
+- texto:
+    es: Una de $150\ \Omega $
+    en: One of $150\ \Omega $
+  porque:
+    es: Tiene más tensión, pero menos corriente.
+    en: It has more voltage, but less current.
+- texto:
+    es: La más pequeña que se pueda
+    en: The smallest possible one
+  porque:
+    es: 'Con $0\ \Omega $ no hay tensión en ella: $0\ \text{W}$.'
+    en: 'With $0\ \Omega $ there is no voltage across it: $0\ \text{W}$.'
+- texto:
+    es: Una de $37{,}5\ \Omega $
+    en: One of $37{,}5\ \Omega $
+  porque:
+    es: Tiene más corriente, pero menos tensión.
+    en: It has more current, but less voltage.
+pistas:
+- es: Compara $R_L$ con $R_{th}$.
+  en: Compare $R_L$ with $R_{th}$.
+explicacion:
+  es: El máximo está en $R_L = R_{th}$ ([[maxima-transferencia-de-potencia|máxima potencia]]).
+  en: The maximum is at $R_L = R_{th}$ ([[maxima-transferencia-de-potencia|maximum power]]).

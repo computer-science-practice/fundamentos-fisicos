@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Una pila da $2\ \text{A}$ cuando está sola en el circuito. Al encender la otra pila, da $1{,}4\
+    \text{A}$. ¿Qué parte de su corriente pone la segunda pila? (Con su signo).
+  en: A battery gives $2\ \text{A}$ when it is alone in the circuit. When the other battery is turned
+    on, it gives $1{,}4\ \text{A}$. What part of its current is due to the second battery? (With its sign.)
+respuesta: -0,6 A
+pistas:
+- es: La corriente total es la suma de las dos partes.
+  en: The total current is the sum of the two parts.
+- es: $1{,}4\ \text{A} = 2\ \text{A} + I_2$.
+  en: $1{,}4\ \text{A} = 2\ \text{A} + I_2$.
+explicacion:
+  es: '$I_2 = 1{,}4\ \text{A} - 2\ \text{A} = -0{,}6\ \text{A}$: la segunda empuja en contra ([[superposicion-de-fuentes|superposición]]).'
+  en: '$I_2 = 1{,}4\ \text{A} - 2\ \text{A} = -0{,}6\ \text{A}$: the second one pushes against it ([[superposicion-de-fuentes|superposition]]).'

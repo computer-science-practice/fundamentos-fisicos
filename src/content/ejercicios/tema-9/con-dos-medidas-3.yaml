@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Una fuente da $5\ \text{V}$ cuando saca $0{,}5\ \text{A}$, y $4{,}4\ \text{V}$ cuando saca $2\ \text{A}$.
+    Halla su equivalente.
+  en: A supply gives $5\ \text{V}$ when it delivers $0{,}5\ \text{A}$, and $4{,}4\ \text{V}$ when it delivers
+    $2\ \text{A}$. Find its equivalent.
+casillas:
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 0,4 Ω
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 5,2 V
+pistas:
+- es: La tensión baja $R_{th}$ por cada amperio de más.
+  en: The voltage falls by $R_{th}$ for each extra ampere.
+- es: $V_{th} = V + I\,R_{th}$, con cualquiera de las dos medidas.
+  en: $V_{th} = V + I\,R_{th}$, with either of the two measurements.
+explicacion:
+  es: 'Baja $0{,}6\ \text{V}$ con $1{,}5\ \text{A}$ más: $R_{th} = \dfrac{0{,}6\ \text{V}}{1{,}5\ \text{A}}
+    = 0{,}4\ \Omega $. Sin sacar corriente habría $V_{th} = 5\ \text{V} + 0{,}5\ \text{A} \cdot 0{,}4\
+    \Omega  = 5{,}2\ \text{V}$ ([[medir-el-equivalente|medir el equivalente]]).'
+  en: 'It falls by $0{,}6\ \text{V}$ with $1{,}5\ \text{A}$ more: $R_{th} = \dfrac{0{,}6\ \text{V}}{1{,}5\
+    \text{A}} = 0{,}4\ \Omega $. With no current drawn there would be $V_{th} = 5\ \text{V} + 0{,}5\ \text{A}
+    \cdot 0{,}4\ \Omega  = 5{,}2\ \text{V}$ ([[medir-el-equivalente|measuring the equivalent]]).'

@@ -26,3 +26,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 6. [Current, resistance, Ohm's law and power](tema-6/) · [exam](tema-6/examen/)
 7. [Kirchhoff's laws and combining resistors](tema-7/) · [exam](tema-7/examen/)
 8. [Meshes and nodes](tema-8/) · [exam](tema-8/examen/)
+9. [Superposition, Thévenin and Norton](tema-9/) · [exam](tema-9/examen/)

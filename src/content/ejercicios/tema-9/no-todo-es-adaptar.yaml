@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Una central eléctrica alimenta una ciudad. ¿Por qué **no** se busca que la resistencia de la ciudad
+    sea igual a la $R_{th}$ de la red?
+  en: A power station feeds a city. Why does nobody try to make the city's resistance equal to the $R_{th}$
+    of the grid?
+opciones:
+- texto:
+    es: La red no tiene resistencia
+    en: The grid has no resistance
+  porque:
+    es: 'La tiene: los cables se calientan.'
+    en: 'It does: the cables heat up.'
+- texto:
+    es: La ciudad recibiría menos potencia
+    en: The city would receive less power
+  porque:
+    es: Recibiría el máximo posible, pero muy caro.
+    en: It would receive the most possible, but at a great cost.
+- texto:
+    es: No pasaría corriente
+    en: No current would flow
+  porque:
+    es: Pasaría muchísima.
+    en: A huge one would flow.
+- texto:
+    es: Se perdería la mitad de la energía
+    en: Half the energy would be lost
+  correcta: true
+  porque:
+    es: Y la tensión en las casas sería la mitad.
+    en: And the voltage in homes would be half.
+pistas:
+- es: ¿Cuánto se pierde en $R_{th}$ cuando $R_L = R_{th}$?
+  en: How much is lost in $R_{th}$ when $R_L = R_{th}$?
+- es: Aquí se paga la energía que da la central, no la que llega.
+  en: Here the energy given by the station is paid for, not what arrives.
+explicacion:
+  es: Con $R_L = R_{th}$ el rendimiento es del $50\ \%$. En la red interesa que $R_{th}$ sea mucho menor
+    que la carga ([[maxima-transferencia-de-potencia|máxima potencia]]).
+  en: With $R_L = R_{th}$ the efficiency is $50\ \%$. In the grid, $R_{th}$ should be much smaller than
+    the load ([[maxima-transferencia-de-potencia|maximum power]]).

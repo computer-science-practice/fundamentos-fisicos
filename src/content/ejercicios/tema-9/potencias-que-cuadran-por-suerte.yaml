@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Solo con la pila 1 pasan $3\ \text{A}$ por una resistencia, y solo con la pila 2, $1\ \text{A}$
+    **en contra**. Con las dos, ¿qué fracción gasta de lo que gastaba solo con la pila 1?
+  en: With battery 1 only, $3\ \text{A}$ go through a resistor, and with battery 2 only, $1\ \text{A}$
+    **the opposite way**. With both, what fraction does it use of what it used with battery 1 only?
+respuesta:
+  valor: 4/9
+pistas:
+- es: Suma las corrientes con su signo.
+  en: Add the currents with their signs.
+- es: La potencia va con el cuadrado de la corriente.
+  en: The power goes with the square of the current.
+explicacion:
+  es: 'Pasan $3\ \text{A} - 1\ \text{A} = 2\ \text{A}$, dos tercios de antes, y la potencia va con el
+    cuadrado: $\left(\dfrac{2}{3}\right)^2 = \dfrac{4}{9}$. Al encender la segunda pila gasta **menos**
+    ([[superposicion-de-fuentes|superposición]]).'
+  en: '$3\ \text{A} - 1\ \text{A} = 2\ \text{A}$ flow, two thirds of before, and the power goes with the
+    square: $\left(\dfrac{2}{3}\right)^2 = \dfrac{4}{9}$. Turning on the second battery makes it use **less**
+    ([[superposicion-de-fuentes|superposition]]).'

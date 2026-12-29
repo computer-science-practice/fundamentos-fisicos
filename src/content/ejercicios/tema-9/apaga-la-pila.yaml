@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- apagar-una-fuente
+enunciado:
+  es: Para calcular $R_{th}$ hay que apagar una pila ideal. ¿Por qué se cambia?
+  en: To work out $R_{th}$, an ideal battery must be turned off. What is it replaced by?
+opciones:
+- texto:
+    es: Por un cable
+    en: By a wire
+  correcta: true
+  porque:
+    es: Entre sus extremos hay $0\ \text{V}$.
+    en: There are $0\ \text{V}$ between its ends.
+- texto:
+    es: Por una resistencia igual a $R_{th}$
+    en: By a resistor equal to $R_{th}$
+  porque:
+    es: Aún no se conoce, y no hace falta.
+    en: It is not known yet, and it is not needed.
+- texto:
+    es: Por un hueco
+    en: By a gap
+  porque:
+    es: Eso es para una fuente de corriente.
+    en: That is for a current source.
+- texto:
+    es: Por la misma pila al revés
+    en: By the same battery reversed
+  porque:
+    es: Seguiría encendida.
+    en: It would still be on.
+pistas:
+- es: ¿Qué tensión tiene que quedar entre sus polos?
+  en: What voltage must be left between its terminals?
+explicacion:
+  es: Apagarla es dejarla a $0\ \text{V}$, y eso es un cable ([[apagar-una-fuente|apagar una fuente]]).
+  en: Turning it off means leaving it at $0\ \text{V}$, and that is a wire ([[apagar-una-fuente|turning
+    off a source]]).

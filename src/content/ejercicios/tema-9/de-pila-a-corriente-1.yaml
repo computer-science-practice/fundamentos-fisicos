@@ -1,0 +1,65 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- cambio-de-fuente
+enunciado:
+  es: Se quiere cambiar esta pila con su resistencia por una fuente de corriente con la misma resistencia
+    en paralelo. ¿Cuánta corriente tiene que dar?
+  en: This battery with its resistor is to be replaced by a current source with the same resistor in parallel.
+    How much current must it give?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R
+      valor: 4 Ω
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+respuesta: 3 A
+etiqueta:
+  es: $I_N =$
+  en: $I_N =$
+pistas:
+- es: Es la corriente que pasaría con A y B unidos por un cable.
+  en: It is the current that would flow with A and B joined by a wire.
+explicacion:
+  es: $I_N = \dfrac{V}{R} = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$ ([[cambio-de-fuente|cambio
+    de fuente]]).
+  en: $I_N = \dfrac{V}{R} = \dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$ ([[cambio-de-fuente|source
+    transformation]]).

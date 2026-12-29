@@ -24,7 +24,7 @@ A condensed version of each topic, for revision.
 6. [Current, resistance, Ohm's law and power](tema-6/)
 7. [Kirchhoff's laws and combining resistors](tema-7/)
 8. [Meshes and nodes](tema-8/)
-9. Superposition, Thévenin and Norton
+9. [Superposition, Thévenin and Norton](tema-9/)
 
 ## Magnetism
 

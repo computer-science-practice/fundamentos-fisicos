@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-fuente
+- apagar-una-fuente
+enunciado:
+  es: Una fuente de corriente ideal de $2\ \text{A}$ tiene **en serie** una resistencia de $5\ \Omega
+    $. ¿Cuánto vale la $R_N$ que se ve desde fuera?
+  en: An ideal $2\ \text{A}$ current source has a $5\ \Omega $ resistor **in series**. What $R_N$ is seen
+    from outside?
+opciones:
+- texto:
+    es: 'Infinita: no pasa nada'
+    en: 'Infinite: nothing flows'
+  correcta: true
+  porque:
+    es: Al apagar la fuente queda un hueco en serie.
+    en: With the source off, a gap is left in series.
+- texto:
+    es: 'La de la resistencia: $5\ \Omega $'
+    en: 'That of the resistor: $5\ \Omega $'
+  porque:
+    es: Eso sería en paralelo.
+    en: That would be in parallel.
+- texto:
+    es: 'Cero: la fuente apagada es un cable'
+    en: 'Zero: the source turned off is a wire'
+  porque:
+    es: Es un hueco.
+    en: It is a gap.
+- texto:
+    es: 'La mitad: $2{,}5\ \Omega $'
+    en: 'Half: $2{,}5\ \Omega $'
+  porque:
+    es: No hay nada en paralelo.
+    en: Nothing is in parallel.
+pistas:
+- es: Apaga la fuente y mira qué queda.
+  en: Turn off the source and see what is left.
+- es: ¿Pasa corriente por una resistencia en serie con un hueco?
+  en: Does current go through a resistor in series with a gap?
+explicacion:
+  es: 'Con un hueco en serie no pasa nada: la resistencia vista es infinita. Desde fuera, los $5\ \Omega
+    $ no se notan ([[apagar-una-fuente|apagar una fuente]]).'
+  en: 'With a gap in series nothing flows: the resistance seen is infinite. From outside, the $5\ \Omega
+    $ are not noticed ([[apagar-una-fuente|turning off a source]]).'

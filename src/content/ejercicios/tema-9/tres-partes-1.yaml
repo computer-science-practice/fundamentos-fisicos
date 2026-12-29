@@ -1,0 +1,117 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- superposicion-de-fuentes
+- cambio-de-fuente
+enunciado:
+  es: ¿Qué parte del potencial de A se debe a cada pila, y cuánto vale en total?
+  en: What part of the potential of A is due to each battery, and what is it in total?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 1.5
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 1.5
+      nombre: V_1
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 1.5
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: bateria
+      de:
+      - 2
+      - 3
+      a:
+      - 2
+      - 1.5
+      nombre: V_2
+      valor: 6 V
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 1.5
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 3
+      a:
+      - 4
+      - 1.5
+      nombre: V_3
+      valor: 18 V
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 3
+      - - 4
+        - 3
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 3
+      tierra: true
+casillas:
+- nombre:
+    es: solo $V_1$
+    en: $V_1$ only
+  respuesta: 6 V
+- nombre:
+    es: solo $V_2$
+    en: $V_2$ only
+  respuesta: 2 V
+- nombre:
+    es: solo $V_3$
+    en: $V_3$ only
+  respuesta: 3 V
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 11 V
+pistas:
+- es: 'Cambia cada pila con su resistencia por una fuente de corriente: las tres resistencias quedan en
+    paralelo.'
+  en: 'Replace each battery with its resistor by a current source: the three resistors are left in parallel.'
+- es: La parte de cada una es $\dfrac{V_k}{R_k}$ por la resistencia en paralelo de las tres.
+  en: The part of each one is $\dfrac{V_k}{R_k}$ times the parallel resistance of the three.
+explicacion:
+  es: 'Las tres resistencias en paralelo hacen $1\ \Omega $. Cada pila mete $\dfrac{12\ \text{V}}{2\ \Omega
+    } = 6\ \text{A}$, $\dfrac{6\ \text{V}}{3\ \Omega } = 2\ \text{A}$ y $\dfrac{18\ \text{V}}{6\ \Omega
+    } = 3\ \text{A}$. Multiplicadas por $1\ \Omega $ dan $6\ \text{V}$, $2\ \text{V}$ y $3\ \text{V}$:
+    en total, $11\ \text{V}$ ([[superposicion-de-fuentes|superposición]]).'
+  en: 'The three resistors in parallel make $1\ \Omega $. Each battery feeds in $\dfrac{12\ \text{V}}{2\
+    \Omega } = 6\ \text{A}$, $\dfrac{6\ \text{V}}{3\ \Omega } = 2\ \text{A}$ and $\dfrac{18\ \text{V}}{6\
+    \Omega } = 3\ \text{A}$. Multiplied by $1\ \Omega $ they give $6\ \text{V}$, $2\ \text{V}$ and $3\
+    \text{V}$: in total, $11\ \text{V}$ ([[superposicion-de-fuentes|superposition]]).'

@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equivalente-de-norton
+enunciado:
+  es: ¿Cómo es el equivalente de Norton?
+  en: What does the Norton equivalent look like?
+opciones:
+- texto:
+    es: Una pila en serie con una resistencia
+    en: A battery in series with a resistor
+  porque:
+    es: Ese es el de Thévenin.
+    en: That is Thévenin's.
+- texto:
+    es: Una fuente de corriente en paralelo con una resistencia
+    en: A current source in parallel with a resistor
+  correcta: true
+  porque:
+    es: La carga se conecta en paralelo con las dos.
+    en: The load is connected in parallel with both.
+- texto:
+    es: Una fuente de corriente en serie con una resistencia
+    en: A current source in series with a resistor
+  porque:
+    es: En serie, la resistencia no cambiaría nada fuera.
+    en: In series, the resistor would change nothing outside.
+- texto:
+    es: Una pila en paralelo con una resistencia
+    en: A battery in parallel with a resistor
+  porque:
+    es: Eso es solo una pila, vista desde fuera.
+    en: Seen from outside, that is just a battery.
+pistas:
+- es: Con Thévenin la resistencia va en serie.
+  en: With Thévenin the resistor goes in series.
+explicacion:
+  es: Fuente de corriente $I_N$ y resistencia $R_N$ en paralelo ([[equivalente-de-norton|equivalente de
+    Norton]]).
+  en: Current source $I_N$ and resistor $R_N$ in parallel ([[equivalente-de-norton|Norton equivalent]]).

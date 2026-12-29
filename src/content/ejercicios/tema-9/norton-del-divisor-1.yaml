@@ -1,0 +1,81 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- equivalente-de-norton
+enunciado:
+  es: Calcula el equivalente de Norton entre A y B.
+  en: Work out the Norton equivalent between A and B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 6 Ω
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $I_N$
+    en: $I_N$
+  respuesta: 4 A
+- nombre:
+    es: $R_N$
+    en: $R_N$
+  respuesta: 2 Ω
+pistas:
+- es: 'Une A y B con un cable: ¿qué tensión le queda a $R_2$?'
+  en: 'Join A and B with a wire: what voltage is left for $R_2$?'
+- es: $R_N$ es la que se ve con la pila apagada.
+  en: $R_N$ is the one seen with the battery off.
+explicacion:
+  es: 'Con A y B unidos, $R_2$ tiene $0\ \text{V}$ y solo limita $R_1$: $I_N = \dfrac{12\ \text{V}}{3\
+    \Omega } = 4\ \text{A}$. Con la pila apagada, las dos en paralelo: $R_N = 2\ \Omega $ ([[equivalente-de-norton|equivalente
+    de Norton]]).'
+  en: 'With A and B joined, $R_2$ has $0\ \text{V}$ and only $R_1$ limits: $I_N = \dfrac{12\ \text{V}}{3\
+    \Omega } = 4\ \text{A}$. With the battery off, both in parallel: $R_N = 2\ \Omega $ ([[equivalente-de-norton|Norton
+    equivalent]]).'

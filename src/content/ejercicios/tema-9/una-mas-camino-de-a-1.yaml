@@ -1,0 +1,87 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- equivalente-de-thevenin
+- apagar-una-fuente
+enunciado:
+  es: Calcula el equivalente de Thévenin entre A y B.
+  en: Work out the Thévenin equivalent between A and B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_3
+      valor: 5 Ω
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    nudos:
+    - en:
+      - 4
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 4 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 7 Ω
+pistas:
+- es: Sin carga, ¿pasa corriente por $R_3$?
+  en: With no load, does current go through $R_3$?
+- es: Con la pila apagada, $R_3$ va en serie con las otras dos, que están en paralelo.
+  en: With the battery off, $R_3$ is in series with the other two, which are in parallel.
+explicacion:
+  es: 'Por $R_3$ no pasa corriente en vacío y no baja nada: $V_{th} = 12\ \text{V} \cdot \dfrac{3\ \Omega
+    }{6\ \Omega  + 3\ \Omega } = 4\ \text{V}$. En la resistencia sí cuenta: $R_{th} = 2\ \Omega  + 5\
+    \Omega  = 7\ \Omega $ ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: 'With no load no current goes through $R_3$ and it drops nothing: $V_{th} = 12\ \text{V} \cdot \dfrac{3\
+    \Omega }{6\ \Omega  + 3\ \Omega } = 4\ \text{V}$. It does count in the resistance: $R_{th} = 2\ \Omega  +
+    5\ \Omega  = 7\ \Omega $ ([[equivalente-de-thevenin|Thévenin equivalent]]).'

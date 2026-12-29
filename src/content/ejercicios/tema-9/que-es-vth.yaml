@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: ¿Qué es $V_{th}$?
+  en: What is $V_{th}$?
+opciones:
+- texto:
+    es: La tensión entre A y B sin nada conectado
+    en: The voltage between A and B with nothing connected
+  correcta: true
+  porque:
+    es: También se llama tensión en vacío.
+    en: It is also called open-circuit voltage.
+- texto:
+    es: La tensión entre A y B unidos por un cable
+    en: The voltage between A and B joined by a wire
+  porque:
+    es: Esa es siempre cero.
+    en: That one is always zero.
+- texto:
+    es: La tensión de la pila del circuito
+    en: The voltage of the battery in the circuit
+  porque:
+    es: Solo si entre ella y A no se pierde nada.
+    en: Only if nothing is lost between it and A.
+- texto:
+    es: La tensión en la carga
+    en: The voltage across the load
+  porque:
+    es: Con carga hay menos, por la caída en $R_{th}$.
+    en: With a load there is less, because of the drop in $R_{th}$.
+pistas:
+- es: ¿Cuándo no hay caída de tensión en $R_{th}$?
+  en: When is there no voltage drop in $R_{th}$?
+explicacion:
+  es: Sin carga no pasa corriente por $R_{th}$, y entre A y B está toda la tensión ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).
+  en: With no load, no current goes through $R_{th}$, and all the voltage is between A and B ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).

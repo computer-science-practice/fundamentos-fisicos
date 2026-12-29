@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito con $V_{th} = 10\ \text{V}$ y $R_{th} = 20\ \Omega $ alimenta una carga con $0{,}2\
+    \text{A}$. ¿Cuánto vale la carga?
+  en: A circuit with $V_{th} = 10\ \text{V}$ and $R_{th} = 20\ \Omega $ feeds a load with $0{,}2\ \text{A}$.
+    What is the load?
+respuesta: 30 Ω
+etiqueta:
+  es: $R_L =$
+  en: $R_L =$
+pistas:
+- es: ¿Cuánta resistencia hay en total?
+  en: How much resistance is there in total?
+- es: El total incluye $R_{th}$.
+  en: The total includes $R_{th}$.
+explicacion:
+  es: 'En total hay $\dfrac{10\ \text{V}}{0{,}2\ \text{A}} = 50\ \Omega $, y $20\ \Omega $ son de $R_{th}$:
+    quedan $30\ \Omega $ ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: 'In total there are $\dfrac{10\ \text{V}}{0{,}2\ \text{A}} = 50\ \Omega $, and $20\ \Omega $ belong
+    to $R_{th}$: $30\ \Omega $ are left ([[equivalente-de-thevenin|Thévenin equivalent]]).'

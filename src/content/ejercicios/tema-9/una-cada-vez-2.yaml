@@ -1,0 +1,88 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+- apagar-una-fuente
+enunciado:
+  es: 'Calcula $I_3$ por superposición: solo con $V_1$, solo con $V_2$ y con las dos.'
+  en: 'Work out $I_3$ by superposition: with $V_1$ only, with $V_2$ only and with both.'
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 18 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+      corriente: I_3
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_2
+      valor: 6 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: V_2
+      valor: 12 V
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: solo $V_1$
+    en: $V_1$ only
+  respuesta: 1,5 A
+- nombre:
+    es: solo $V_2$
+    en: $V_2$ only
+  respuesta: 500 mA
+- nombre:
+    es: $I_3$
+    en: $I_3$
+  respuesta: 2 A
+pistas:
+- es: 'La pila apagada es un cable: su resistencia queda en paralelo con $R_3$.'
+  en: 'The battery turned off is a wire: its resistor is left in parallel with $R_3$.'
+- es: Calcula la tensión en $R_3$ con un divisor y después divide por $R_3$.
+  en: Find the voltage across $R_3$ with a divider and then divide by $R_3$.
+explicacion:
+  es: 'Solo con $V_1$, $R_2$ y $R_3$ en paralelo hacen $3\ \Omega $ y tienen $9\ \text{V}$: $\dfrac{9\
+    \text{V}}{6\ \Omega } = 1{,}5\ \text{A}$. Solo con $V_2$, $R_1$ y $R_3$ hacen $2\ \Omega $ y tienen
+    $3\ \text{V}$: $\dfrac{3\ \text{V}}{6\ \Omega } = 500\ \text{mA}$. En total, $2\ \text{A}$ ([[superposicion-de-fuentes|superposición]]).'
+  en: 'With $V_1$ only, $R_2$ and $R_3$ in parallel make $3\ \Omega $ and have $9\ \text{V}$: $\dfrac{9\
+    \text{V}}{6\ \Omega } = 1{,}5\ \text{A}$. With $V_2$ only, $R_1$ and $R_3$ make $2\ \Omega $ and have
+    $3\ \text{V}$: $\dfrac{3\ \text{V}}{6\ \Omega } = 500\ \text{mA}$. In total, $2\ \text{A}$ ([[superposicion-de-fuentes|superposition]]).'

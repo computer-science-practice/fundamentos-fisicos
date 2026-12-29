@@ -1,0 +1,101 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- cambio-de-fuente
+- equivalente-de-norton
+enunciado:
+  es: Halla $V_{th}$, $R_{th}$ e $I_N$ entre A y B.
+  en: Find $V_{th}$, $R_{th}$ and $I_N$ between A and B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 2 A
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 3 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 4 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 0
+      a:
+      - 5.5
+      - 0
+      nombre: V
+      valor: 5 V
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+    - - - 5.5
+        - 0
+      - - 6
+        - 0
+    nudos:
+    - en:
+      - 6
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 6
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 11 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 7 Ω
+- nombre:
+    es: $I_N$
+    en: $I_N$
+  respuesta: 1,571 A
+pistas:
+- es: Cambia la fuente de corriente con $R_1$ por una pila con $R_1$ en serie.
+  en: Replace the current source with $R_1$ by a battery with $R_1$ in series.
+- es: 'La pila $V$ tiene el $+$ hacia A: empuja en el mismo sentido.'
+  en: 'Battery $V$ has its $+$ towards A: it pushes the same way.'
+explicacion:
+  es: '$I_s$ con $R_1$ equivale a $2\ \text{A} \cdot 3\ \Omega  = 6\ \text{V}$ con $3\ \Omega $ en serie.
+    Todo queda en serie: $V_{th} = 6\ \text{V} + 5\ \text{V} = 11\ \text{V}$ y $R_{th} = 3\ \Omega  +
+    4\ \Omega  = 7\ \Omega $. Por último, $I_N = \dfrac{11\ \text{V}}{7\ \Omega } = 1{,}571\ \text{A}$
+    ([[cambio-de-fuente|cambio de fuente]]).'
+  en: '$I_s$ with $R_1$ is equivalent to $2\ \text{A} \cdot 3\ \Omega  = 6\ \text{V}$ with $3\ \Omega
+    $ in series. Everything is in series: $V_{th} = 6\ \text{V} + 5\ \text{V} = 11\ \text{V}$ and $R_{th}
+    = 3\ \Omega  + 4\ \Omega  = 7\ \Omega $. Finally, $I_N = \dfrac{11\ \text{V}}{7\ \Omega } = 1{,}571\
+    \text{A}$ ([[cambio-de-fuente|source transformation]]).'

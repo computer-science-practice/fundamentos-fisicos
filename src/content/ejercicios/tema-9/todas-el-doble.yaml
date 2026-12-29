@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: En un circuito de pilas y resistencias se duplican **todas** las pilas. ¿Qué pasa con las corrientes?
+  en: In a circuit of batteries and resistors, **all** the batteries are doubled. What happens to the
+    currents?
+opciones:
+- texto:
+    es: Se duplican todas
+    en: They all double
+  correcta: true
+  porque:
+    es: Cada parte se duplica, y la suma también.
+    en: Each part doubles, and so does the sum.
+- texto:
+    es: Se multiplican por cuatro
+    en: They are multiplied by four
+  porque:
+    es: Eso le pasa a la potencia.
+    en: That happens to the power.
+- texto:
+    es: Solo cambian las que pasan por las pilas
+    en: Only those through the batteries change
+  porque:
+    es: Cambian todas las tensiones.
+    en: All the voltages change.
+- texto:
+    es: No cambian
+    en: They do not change
+  porque:
+    es: Las resistencias son las mismas y hay más tensión.
+    en: The resistances are the same and there is more voltage.
+pistas:
+- es: El circuito es lineal.
+  en: The circuit is linear.
+explicacion:
+  es: Cada corriente es una suma de partes proporcionales a cada pila ([[superposicion-de-fuentes|superposición]]).
+  en: Each current is a sum of parts proportional to each battery ([[superposicion-de-fuentes|superposition]]).

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- maxima-transferencia-de-potencia
+- medir-el-equivalente
+enunciado:
+  es: Se ajusta una carga hasta que su tensión es la **mitad** de la tensión en vacío, y entonces marca
+    $47\ \Omega $. ¿Qué se sabe?
+  en: A load is adjusted until its voltage is **half** the open-circuit voltage, and then it reads $47\
+    \Omega $. What is known?
+opciones:
+- texto:
+    es: Que $R_{th} = 47\ \Omega $ y que recibe la potencia máxima
+    en: That $R_{th} = 47\ \Omega $ and that it receives the maximum power
+  correcta: true
+  porque:
+    es: La otra mitad está en $R_{th}$, con la misma corriente.
+    en: The other half is in $R_{th}$, with the same current.
+- texto:
+    es: Que $R_{th} = 94\ \Omega $ y que recibe la potencia máxima
+    en: That $R_{th} = 94\ \Omega $ and that it receives the maximum power
+  porque:
+    es: Entonces la carga tendría un tercio.
+    en: Then the load would have a third.
+- texto:
+    es: 'Nada sobre $R_{th}$: falta la corriente'
+    en: 'Nothing about $R_{th}$: the current is missing'
+  porque:
+    es: Es la misma en las dos y no hace falta.
+    en: It is the same in both and is not needed.
+- texto:
+    es: Que $R_{th} = 23{,}5\ \Omega $ y que recibe media potencia
+    en: That $R_{th} = 23{,}5\ \Omega $ and that it receives half the power
+  porque:
+    es: A tensiones iguales, resistencias iguales.
+    en: Equal voltages mean equal resistances.
+pistas:
+- es: ¿Dónde está la otra mitad de la tensión?
+  en: Where is the other half of the voltage?
+- es: Con la misma corriente y la misma tensión, ¿cómo son las resistencias?
+  en: With the same current and voltage, how do the resistances compare?
+explicacion:
+  es: '$R_{th}$ y la carga se reparten la tensión a medias: son iguales. Es una forma de medir $R_{th}$
+    ([[medir-el-equivalente|medir el equivalente]]).'
+  en: '$R_{th}$ and the load share the voltage equally: they are equal. It is a way of measuring $R_{th}$
+    ([[medir-el-equivalente|measuring the equivalent]]).'

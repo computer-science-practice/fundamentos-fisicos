@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito tiene $V_{th} = 5\ \text{V}$ y $R_{th} = 50\ \Omega $. Se le conecta una carga de $200\
+    \Omega $. ¿Qué corriente pasa por ella?
+  en: A circuit has $V_{th} = 5\ \text{V}$ and $R_{th} = 50\ \Omega $. A load of $200\ \Omega $ is connected
+    to it. What current goes through it?
+respuesta: 20 mA
+pistas:
+- es: La carga queda en serie con $R_{th}$.
+  en: The load is in series with $R_{th}$.
+explicacion:
+  es: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{5\ \text{V}}{50\ \Omega  + 200\ \Omega } = 20\ \text{mA}$
+    ([[equivalente-de-thevenin|equivalente de Thévenin]]).
+  en: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{5\ \text{V}}{50\ \Omega  + 200\ \Omega } = 20\ \text{mA}$
+    ([[equivalente-de-thevenin|Thévenin equivalent]]).

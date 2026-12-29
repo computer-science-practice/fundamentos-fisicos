@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Un circuito tiene $V_{th} = 10\ \text{V}$ y $R_{th} = 4\ \Omega $. Hay **dos** cargas distintas
+    que reciben $4\ \text{W}$. ¿Cuáles?
+  en: A circuit has $V_{th} = 10\ \text{V}$ and $R_{th} = 4\ \Omega $. There are **two** different loads
+    that receive $4\ \text{W}$. Which ones?
+casillas:
+- nombre:
+    es: la menor
+    en: the smaller
+  respuesta: 1 Ω
+  tolerancia: 0.02
+- nombre:
+    es: la mayor
+    en: the larger
+  respuesta: 16 Ω
+  tolerancia: 0.02
+pistas:
+- es: 'Escribe $P = \dfrac{V_{th}^2\,R_L}{(R_{th} + R_L)^2}$ y despeja: es una ecuación de segundo grado.'
+  en: 'Write $P = \dfrac{V_{th}^2\,R_L}{(R_{th} + R_L)^2}$ and solve: it is a quadratic equation.'
+- es: $R_L^2 + (2 R_{th} - V_{th}^2/P)\,R_L + R_{th}^2 = 0$.
+  en: $R_L^2 + (2 R_{th} - V_{th}^2/P)\,R_L + R_{th}^2 = 0$.
+explicacion:
+  es: Queda $R_L^2 - 17\,R_L + 16 = 0$, con soluciones $1\ \Omega $ y $16\ \Omega $. Una está por debajo
+    de $R_{th}$ y la otra por encima, y su producto es $R_{th}^2$ ([[maxima-transferencia-de-potencia|máxima
+    potencia]]).
+  en: That leaves $R_L^2 - 17\,R_L + 16 = 0$, with solutions $1\ \Omega $ and $16\ \Omega $. One is below
+    $R_{th}$ and the other above, and their product is $R_{th}^2$ ([[maxima-transferencia-de-potencia|maximum
+    power]]).

@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Entre los terminales de una caja se miden $10\ \text{V}$ sin nada conectado y $8\ \text{V}$ con
+    una resistencia de $40\ \Omega $. ¿Cuánto vale $R_{th}$?
+  en: Between the terminals of a box, $10\ \text{V}$ are measured with nothing connected and $8\ \text{V}$
+    with a $40\ \Omega $ resistor. What is $R_{th}$?
+respuesta: 10 Ω
+etiqueta:
+  es: $R_{th} =$
+  en: $R_{th} =$
+pistas:
+- es: ¿Qué corriente pasa por la resistencia que se ha puesto?
+  en: What current goes through the resistor that has been connected?
+- es: Los $2\ \text{V}$ que faltan se quedan en $R_{th}$.
+  en: The missing $2\ \text{V}$ stay in $R_{th}$.
+explicacion:
+  es: 'Pasan $\dfrac{8\ \text{V}}{40\ \Omega } = 200\ \text{mA}$, y en $R_{th}$ se quedan $10\ \text{V}
+    - 8\ \text{V} = 2\ \text{V}$: $R_{th} = \dfrac{2\ \text{V}}{200\ \text{mA}} = 10\ \Omega $ ([[medir-el-equivalente|medir
+    el equivalente]]).'
+  en: '$\dfrac{8\ \text{V}}{40\ \Omega } = 200\ \text{mA}$ flow, and $10\ \text{V} - 8\ \text{V} = 2\
+    \text{V}$ stay in $R_{th}$: $R_{th} = \dfrac{2\ \text{V}}{200\ \text{mA}} = 10\ \Omega $ ([[medir-el-equivalente|measuring
+    the equivalent]]).'

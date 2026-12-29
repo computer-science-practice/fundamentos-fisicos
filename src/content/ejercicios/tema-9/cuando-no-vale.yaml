@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: ¿En cuál de estos circuitos **no** vale la superposición?
+  en: In which of these circuits does superposition **not** hold?
+opciones:
+- texto:
+    es: En uno con pilas y fuentes de corriente mezcladas
+    en: In one with batteries and current sources mixed
+  porque:
+    es: Cada una se apaga a su manera.
+    en: Each is turned off in its own way.
+- texto:
+    es: En uno con una bombilla que cambia de resistencia al calentarse
+    en: In one with a bulb whose resistance changes as it heats up
+  correcta: true
+  porque:
+    es: Su corriente no es proporcional a la tensión.
+    en: Its current is not proportional to the voltage.
+- texto:
+    es: En uno con cinco pilas y una sola resistencia
+    en: In one with five batteries and a single resistor
+  porque:
+    es: El número de fuentes da igual.
+    en: The number of sources does not matter.
+- texto:
+    es: En uno que no se puede reducir a serie y paralelo
+    en: In one that cannot be reduced to series and parallel
+  porque:
+    es: Sigue siendo lineal.
+    en: It is still linear.
+pistas:
+- es: La superposición necesita que el doble de tensión dé el doble de corriente.
+  en: Superposition needs twice the voltage to give twice the current.
+- es: ¿Qué pieza no cumple la ley de Ohm?
+  en: Which part does not obey Ohm's law?
+explicacion:
+  es: Solo vale en circuitos lineales, y el filamento no lo es ([[superposicion-de-fuentes|superposición]]).
+  en: It only holds in linear circuits, and the filament is not ([[superposicion-de-fuentes|superposition]]).

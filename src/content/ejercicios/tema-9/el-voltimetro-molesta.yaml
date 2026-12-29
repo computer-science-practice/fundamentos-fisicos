@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- medir-el-equivalente
+- equivalente-de-thevenin
+enunciado:
+  es: Se mide la salida de un divisor hecho con dos resistencias de $1\ \text{M}\Omega $ y una pila de
+    $9\ \text{V}$, con un voltímetro de $10\ \text{M}\Omega $. ¿Cuánto marca?
+  en: The output of a divider made with two $1\ \text{M}\Omega $ resistors and a $9\ \text{V}$ battery
+    is measured with a $10\ \text{M}\Omega $ voltmeter. What does it read?
+respuesta: 4,29 V
+pistas:
+- es: El voltímetro es una carga de $10\ \text{M}\Omega $.
+  en: The voltmeter is a $10\ \text{M}\Omega $ load.
+- es: El divisor tiene $V_{th} = 4{,}5\ \text{V}$ y $R_{th} = 0{,}5\ \text{M}\Omega $.
+  en: The divider has $V_{th} = 4{,}5\ \text{V}$ and $R_{th} = 0{,}5\ \text{M}\Omega $.
+explicacion:
+  es: $4{,}5\ \text{V} \cdot \dfrac{10\ \text{M}\Omega }{0{,}5\ \text{M}\Omega  + 10\ \text{M}\Omega }
+    = 4{,}29\ \text{V}$, un $5\ \%$ menos de lo que hay sin medir. Un voltímetro solo mide bien si su
+    resistencia es mucho mayor que $R_{th}$ ([[medir-el-equivalente|medir el equivalente]]).
+  en: $4{,}5\ \text{V} \cdot \dfrac{10\ \text{M}\Omega }{0{,}5\ \text{M}\Omega  + 10\ \text{M}\Omega }
+    = 4{,}29\ \text{V}$, $5\ \%$ less than what is there without measuring. A voltmeter only measures
+    well if its resistance is much larger than $R_{th}$ ([[medir-el-equivalente|measuring the equivalent]]).

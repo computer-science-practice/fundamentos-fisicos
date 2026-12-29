@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- maxima-transferencia-de-potencia
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito tiene $V_{th} = 24\ \text{V}$ y $R_{th} = 1\ \Omega $. Se quiere que a la carga le llegue
+    el $90\ \%$ de la potencia que da la pila del equivalente. ¿Qué carga hay que poner, y qué potencia
+    recibe?
+  en: A circuit has $V_{th} = 24\ \text{V}$ and $R_{th} = 1\ \Omega $. The load is to receive $90\ \%$
+    of the power given by the battery of the equivalent. What load is needed, and what power does it receive?
+casillas:
+- nombre:
+    es: $R_L$
+    en: $R_L$
+  respuesta: 9 Ω
+- nombre:
+    es: $P_L$
+    en: $P_L$
+  respuesta: 51,84 W
+pistas:
+- es: 'Por $R_{th}$ y por la carga pasa la misma corriente: la potencia se reparte como las resistencias.'
+  en: 'The same current goes through $R_{th}$ and the load: the power is shared like the resistances.'
+- es: $\dfrac{R_L}{R_{th} + R_L} = 0{,}9$.
+  en: $\dfrac{R_L}{R_{th} + R_L} = 0{,}9$.
+explicacion:
+  es: '$R_L = 0{,}9\,(R_{th} + R_L)$ da $R_L = \dfrac{0{,}9 \cdot 1\ \Omega }{1 - 0{,}9} = 9\ \Omega $.
+    Pasan $\dfrac{24\ \text{V}}{1\ \Omega  + 9\ \Omega } = 2{,}4\ \text{A}$, y la carga recibe $(2{,}4\
+    \text{A})^2 \cdot 9\ \Omega  = 51{,}84\ \text{W}$: menos que el máximo de $144\ \text{W}$, a cambio
+    de perder menos ([[maxima-transferencia-de-potencia|máxima potencia]]).'
+  en: '$R_L = 0{,}9\,(R_{th} + R_L)$ gives $R_L = \dfrac{0{,}9 \cdot 1\ \Omega }{1 - 0{,}9} = 9\ \Omega
+    $. $\dfrac{24\ \text{V}}{1\ \Omega  + 9\ \Omega } = 2{,}4\ \text{A}$ flow, and the load receives $(2{,}4\
+    \text{A})^2 \cdot 9\ \Omega  = 51{,}84\ \text{W}$: less than the maximum of $144\ \text{W}$, in exchange
+    for losing less ([[maxima-transferencia-de-potencia|maximum power]]).'

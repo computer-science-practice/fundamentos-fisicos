@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Al medir una caja con un voltímetro ideal, sin nada más conectado, salen $7{,}2\ \text{V}$. ¿Qué
+    se ha medido?
+  en: Measuring a box with an ideal voltmeter, with nothing else connected, gives $7{,}2\ \text{V}$. What
+    has been measured?
+opciones:
+- texto:
+    es: La corriente $I_N$ de la caja
+    en: The current $I_N$ of the box
+  porque:
+    es: Esa se mide con un amperímetro.
+    en: That is measured with an ammeter.
+- texto:
+    es: La tensión $V_{th}$ de la caja
+    en: The voltage $V_{th}$ of the box
+  correcta: true
+  porque:
+    es: No sale corriente, y no hay caída en $R_{th}$.
+    en: No current comes out, and there is no drop in $R_{th}$.
+- texto:
+    es: La tensión de la carga
+    en: The voltage of the load
+  porque:
+    es: No hay ninguna carga.
+    en: There is no load.
+- texto:
+    es: La resistencia $R_{th}$ de la caja
+    en: The resistance $R_{th}$ of the box
+  porque:
+    es: Para eso hace falta otra medida, con carga.
+    en: That needs another measurement, with a load.
+pistas:
+- es: ¿Cuánta corriente deja pasar un voltímetro ideal?
+  en: How much current does an ideal voltmeter let through?
+explicacion:
+  es: 'Por un voltímetro ideal no pasa corriente: es como si no hubiera nada conectado ([[medir-el-equivalente|medir
+    el equivalente]]).'
+  en: 'No current goes through an ideal voltmeter: it is as if nothing were connected ([[medir-el-equivalente|measuring
+    the equivalent]]).'

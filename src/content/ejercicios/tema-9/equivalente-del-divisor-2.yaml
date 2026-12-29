@@ -1,0 +1,81 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Calcula el equivalente de Thévenin entre A y B.
+  en: Work out the Thévenin equivalent between A and B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 15 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 1 kΩ
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 5 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 666,7 Ω
+pistas:
+- es: Sin carga, $V_{th}$ es la tensión en $R_2$.
+  en: With no load, $V_{th}$ is the voltage across $R_2$.
+- es: Con la pila apagada, $R_1$ y $R_2$ quedan en paralelo.
+  en: With the battery off, $R_1$ and $R_2$ are left in parallel.
+explicacion:
+  es: $V_{th} = 15\ \text{V} \cdot \dfrac{1\ \text{k}\Omega }{2\ \text{k}\Omega  + 1\ \text{k}\Omega }
+    = 5\ \text{V}$ y $R_{th} = \dfrac{2\ \text{k}\Omega \cdot 1\ \text{k}\Omega }{2\ \text{k}\Omega  +
+    1\ \text{k}\Omega } = 666{,}7\ \Omega $ ([[equivalente-de-thevenin|equivalente de Thévenin]]).
+  en: $V_{th} = 15\ \text{V} \cdot \dfrac{1\ \text{k}\Omega }{2\ \text{k}\Omega  + 1\ \text{k}\Omega }
+    = 5\ \text{V}$ and $R_{th} = \dfrac{2\ \text{k}\Omega \cdot 1\ \text{k}\Omega }{2\ \text{k}\Omega  +
+    1\ \text{k}\Omega } = 666{,}7\ \Omega $ ([[equivalente-de-thevenin|Thévenin equivalent]]).

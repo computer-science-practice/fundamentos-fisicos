@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Un circuito tiene dos pilas. Con $V_1 = 4\ \text{V}$ y $V_2 = 0$, por una resistencia pasan $2\
+    \text{A}$. Con $V_1 = 4\ \text{V}$ y $V_2 = 6\ \text{V}$, pasan $5\ \text{A}$. ¿Cuánto pasa con $V_1
+    = 10\ \text{V}$ y $V_2 = 2\ \text{V}$?
+  en: A circuit has two batteries. With $V_1 = 4\ \text{V}$ and $V_2 = 0$, $2\ \text{A}$ go through a
+    resistor. With $V_1 = 4\ \text{V}$ and $V_2 = 6\ \text{V}$, $5\ \text{A}$ do. How much flows with
+    $V_1 = 10\ \text{V}$ and $V_2 = 2\ \text{V}$?
+respuesta: 6 A
+pistas:
+- es: $I = a\,V_1 + b\,V_2$.
+  en: $I = a\,V_1 + b\,V_2$.
+- es: La primera medida da $a$, y la diferencia entre las dos, $b$.
+  en: The first measurement gives $a$, and the difference between the two, $b$.
+explicacion:
+  es: 'Cada voltio de $V_1$ pone $\dfrac{2\ \text{A}}{4} = 0{,}5\ \text{A}$. Los $6\ \text{V}$ de $V_2$
+    ponen $5\ \text{A} - 2\ \text{A} = 3\ \text{A}$: también $0{,}5\ \text{A}$ por voltio. Con $10\ \text{V}$
+    y $2\ \text{V}$, $5\ \text{A} + 1\ \text{A} = 6\ \text{A}$ ([[superposicion-de-fuentes|superposición]]).'
+  en: 'Each volt of $V_1$ gives $\dfrac{2\ \text{A}}{4} = 0{,}5\ \text{A}$. The $6\ \text{V}$ of $V_2$
+    give $5\ \text{A} - 2\ \text{A} = 3\ \text{A}$: also $0{,}5\ \text{A}$ per volt. With $10\ \text{V}$
+    and $2\ \text{V}$, $5\ \text{A} + 1\ \text{A} = 6\ \text{A}$ ([[superposicion-de-fuentes|superposition]]).'

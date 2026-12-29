@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Un circuito tiene $V_{th} = 10\ \text{V}$ y $R_{th} = 50\ \Omega $. ¿Cuál es la mayor potencia que
+    puede recibir una carga?
+  en: A circuit has $V_{th} = 10\ \text{V}$ and $R_{th} = 50\ \Omega $. What is the greatest power a load
+    can receive?
+respuesta: 500 mW
+pistas:
+- es: Se consigue con $R_L = R_{th}$.
+  en: It is reached with $R_L = R_{th}$.
+explicacion:
+  es: $P_{\text{máx}} = \dfrac{V_{th}^2}{4\,R_{th}} = \dfrac{(10\ \text{V})^2}{4 \cdot 50\ \Omega } =
+    500\ \text{mW}$ ([[maxima-transferencia-de-potencia|máxima potencia]]).
+  en: $P_{\text{max}} = \dfrac{V_{th}^2}{4\,R_{th}} = \dfrac{(10\ \text{V})^2}{4 \cdot 50\ \Omega } =
+    500\ \text{mW}$ ([[maxima-transferencia-de-potencia|maximum power]]).

@@ -1,0 +1,67 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- equivalente-de-norton
+- maxima-transferencia-de-potencia
+enunciado:
+  es: ¿Qué corriente pasa por la carga $R_L$, y qué potencia recibe?
+  en: What current goes through the load $R_L$, and what power does it receive?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_N
+      valor: 3 A
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_N
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_L
+      valor: 12 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_L$
+    en: $I_L$
+  respuesta: 1 A
+- nombre:
+    es: $P_L$
+    en: $P_L$
+  respuesta: 12 W
+pistas:
+- es: La corriente de la fuente se reparte entre las dos resistencias.
+  en: The current of the source is shared between the two resistors.
+- es: 'Divisor de corriente: arriba, la otra resistencia.'
+  en: 'Current divider: the other resistance on top.'
+explicacion:
+  es: $I_L = 3\ \text{A} \cdot \dfrac{6\ \Omega }{6\ \Omega  + 12\ \Omega } = 1\ \text{A}$, y $P_L = (1\
+    \text{A})^2 \cdot 12\ \Omega  = 12\ \text{W}$ ([[equivalente-de-norton|equivalente de Norton]]).
+  en: $I_L = 3\ \text{A} \cdot \dfrac{6\ \Omega }{6\ \Omega  + 12\ \Omega } = 1\ \text{A}$, and $P_L =
+    (1\ \text{A})^2 \cdot 12\ \Omega  = 12\ \text{W}$ ([[equivalente-de-norton|Norton equivalent]]).

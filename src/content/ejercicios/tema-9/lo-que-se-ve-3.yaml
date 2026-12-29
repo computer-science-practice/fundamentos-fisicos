@@ -1,0 +1,75 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+- apagar-una-fuente
+enunciado:
+  es: ¿Qué resistencia $R_{th}$ se ve desde A y B?
+  en: What resistance $R_{th}$ is seen from A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 1 kΩ
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 4 kΩ
+    cables:
+    - - - 2
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+respuesta: 800 Ω
+etiqueta:
+  es: $R_{th} =$
+  en: $R_{th} =$
+pistas:
+- es: Cambia la pila por un cable. ¿Cómo quedan $R_1$ y $R_2$?
+  en: Replace the battery with a wire. How are $R_1$ and $R_2$ left?
+explicacion:
+  es: 'Con la pila apagada, las dos unen A con B: están en paralelo, $R_{th} = \dfrac{1\ \text{k}\Omega
+    \cdot 4\ \text{k}\Omega }{1\ \text{k}\Omega  + 4\ \text{k}\Omega } = 800\ \Omega $ ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).'
+  en: 'With the battery off, both join A and B: they are in parallel, $R_{th} = \dfrac{1\ \text{k}\Omega
+    \cdot 4\ \text{k}\Omega }{1\ \text{k}\Omega  + 4\ \text{k}\Omega } = 800\ \Omega $ ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).'

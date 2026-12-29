@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito alimenta una carga de $10\ \Omega $. Se le pone **otra** igual en paralelo y la tensión
+    entre los terminales no cambia nada. ¿Qué se sabe?
+  en: A circuit feeds a $10\ \Omega $ load. **Another** equal one is connected in parallel and the voltage
+    between the terminals does not change at all. What is known?
+opciones:
+- texto:
+    es: Que su $R_{th}$ es de $10\ \Omega $
+    en: That its $R_{th}$ is $10\ \Omega $
+  porque:
+    es: Entonces la tensión bajaría de la mitad a un tercio de $V_{th}$.
+    en: Then the voltage would go from a half to a third of $V_{th}$.
+- texto:
+    es: Que su $R_{th}$ es infinita
+    en: That its $R_{th}$ is infinite
+  porque:
+    es: 'Eso es una fuente de corriente: la tensión se reduciría a la mitad.'
+    en: 'That is a current source: the voltage would halve.'
+- texto:
+    es: Que por la segunda no pasa corriente
+    en: That no current goes through the second one
+  porque:
+    es: Tiene la misma tensión que la primera.
+    en: It has the same voltage as the first one.
+- texto:
+    es: Que su $R_{th}$ es cero
+    en: That its $R_{th}$ is zero
+  correcta: true
+  porque:
+    es: Se comporta como una pila ideal.
+    en: It behaves like an ideal battery.
+pistas:
+- es: Con dos cargas, la corriente total es el doble.
+  en: With two loads, the total current is twice as much.
+- es: ¿Cuánto baja la tensión al subir la corriente?
+  en: How much does the voltage fall as the current rises?
+explicacion:
+  es: '$V = V_{th} - I\,R_{th}$: si $I$ cambia y $V$ no, $R_{th} = 0$ ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).'
+  en: '$V = V_{th} - I\,R_{th}$: if $I$ changes and $V$ does not, $R_{th} = 0$ ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).'

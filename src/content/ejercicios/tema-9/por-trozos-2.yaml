@@ -1,0 +1,101 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- cambio-de-fuente
+- equivalente-de-norton
+enunciado:
+  es: Halla $V_{th}$, $R_{th}$ e $I_N$ entre A y B.
+  en: Find $V_{th}$, $R_{th}$ and $I_N$ between A and B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_s
+      valor: 100 mA
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 50 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_2
+      valor: 30 Ω
+    - tipo: bateria
+      de:
+      - 4
+      - 0
+      a:
+      - 5.5
+      - 0
+      nombre: V
+      valor: 3 V
+    cables:
+    - - - 0
+        - 0
+      - - 2
+        - 0
+    - - - 0
+        - 2
+      - - 6
+        - 2
+    - - - 5.5
+        - 0
+      - - 6
+        - 0
+    nudos:
+    - en:
+      - 6
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 6
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 8 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 80 Ω
+- nombre:
+    es: $I_N$
+    en: $I_N$
+  respuesta: 100 mA
+pistas:
+- es: Cambia la fuente de corriente con $R_1$ por una pila con $R_1$ en serie.
+  en: Replace the current source with $R_1$ by a battery with $R_1$ in series.
+- es: 'La pila $V$ tiene el $+$ hacia A: empuja en el mismo sentido.'
+  en: 'Battery $V$ has its $+$ towards A: it pushes the same way.'
+explicacion:
+  es: '$I_s$ con $R_1$ equivale a $100\ \text{mA} \cdot 50\ \Omega  = 5\ \text{V}$ con $50\ \Omega $ en
+    serie. Todo queda en serie: $V_{th} = 5\ \text{V} + 3\ \text{V} = 8\ \text{V}$ y $R_{th} = 50\ \Omega  +
+    30\ \Omega  = 80\ \Omega $. Por último, $I_N = \dfrac{8\ \text{V}}{80\ \Omega } = 100\ \text{mA}$
+    ([[cambio-de-fuente|cambio de fuente]]).'
+  en: '$I_s$ with $R_1$ is equivalent to $100\ \text{mA} \cdot 50\ \Omega  = 5\ \text{V}$ with $50\ \Omega
+    $ in series. Everything is in series: $V_{th} = 5\ \text{V} + 3\ \text{V} = 8\ \text{V}$ and $R_{th}
+    = 50\ \Omega  + 30\ \Omega  = 80\ \Omega $. Finally, $I_N = \dfrac{8\ \text{V}}{80\ \Omega } = 100\
+    \text{mA}$ ([[cambio-de-fuente|source transformation]]).'

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: En un circuito con dos pilas, por una resistencia pasarían $-0{,}5\ \text{A}$ hacia la derecha solo
+    con la primera, y $2\ \text{A}$ hacia la derecha solo con la segunda. ¿Qué corriente pasa con las
+    dos, contada hacia la **derecha**? (Un signo menos es que va hacia la izquierda).
+  en: In a circuit with two batteries, $-0{,}5\ \text{A}$ to the right would go through a resistor with
+    the first one only, and $2\ \text{A}$ to the right with the second one only. What current flows with
+    both, counted to the **right**? (A minus sign means it goes to the left.)
+respuesta: 1,5 A
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: Pon con signo menos lo que vaya hacia la izquierda y suma.
+  en: Use a minus sign for what goes to the left, and add.
+explicacion:
+  es: $I = -0{,}5\ \text{A} + 2\ \text{A} = 1{,}5\ \text{A}$ ([[superposicion-de-fuentes|superposición]]).
+  en: $I = -0{,}5\ \text{A} + 2\ \text{A} = 1{,}5\ \text{A}$ ([[superposicion-de-fuentes|superposition]]).

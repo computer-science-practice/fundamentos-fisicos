@@ -47,7 +47,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 6. [Corriente, resistencia, ley de Ohm y potencia](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. [Leyes de Kirchhoff y asociación de resistencias](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
 8. [Mallas y nudos](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
-9. Superposición, Thévenin y Norton
+9. [Superposición, Thévenin y Norton](temario/tema-9/) · [resumen](resumen/tema-9/) · [ejercicios](ejercicios/tema-9/) · [examen](ejercicios/tema-9/examen/)
 
 ### Magnetismo
 

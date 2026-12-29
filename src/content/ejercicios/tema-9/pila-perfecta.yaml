@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: ¿Cuánto vale $R_{th}$ en una pila **ideal**, vista desde sus polos?
+  en: What is $R_{th}$ for an **ideal** battery, seen from its terminals?
+respuesta: 0 Ω
+pistas:
+- es: 'Apágala: ¿qué queda entre los polos?'
+  en: 'Turn it off: what is left between the terminals?'
+explicacion:
+  es: Apagada es un cable, que tiene $0\ \Omega $. Por eso su tensión no baja con ninguna carga ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).
+  en: Turned off it is a wire, which has $0\ \Omega $. That is why its voltage does not fall with any
+    load ([[equivalente-de-thevenin|Thévenin equivalent]]).

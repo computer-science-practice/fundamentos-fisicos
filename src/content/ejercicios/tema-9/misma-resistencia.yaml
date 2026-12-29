@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equivalente-de-norton
+- cambio-de-fuente
+enunciado:
+  es: ¿Verdadero o falso? La resistencia de Norton de un circuito es siempre igual a la de Thévenin.
+  en: True or false? The Norton resistance of a circuit is always equal to the Thévenin one.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cómo se calcula cada una?
+  en: How is each one worked out?
+explicacion:
+  es: Las dos son la resistencia que se ve desde A y B con las fuentes apagadas. Solo cambia de sitio
+    en el dibujo ([[cambio-de-fuente|cambio de fuente]]).
+  en: Both are the resistance seen from A and B with the sources off. Only its place in the drawing changes
+    ([[cambio-de-fuente|source transformation]]).

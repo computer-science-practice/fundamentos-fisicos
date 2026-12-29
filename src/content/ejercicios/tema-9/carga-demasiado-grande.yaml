@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Un altavoz de $8\ \Omega $ está conectado a un amplificador con $R_{th} = 0{,}1\ \Omega $, y no
+    a uno con $R_{th} = 8\ \Omega $. ¿Por qué es buena idea, si las dos señales tienen la misma $V_{th}$?
+  en: An $8\ \Omega $ speaker is connected to an amplifier with $R_{th} = 0{,}1\ \Omega $, not to one
+    with $R_{th} = 8\ \Omega $. Why is this a good idea, if both signals have the same $V_{th}$?
+opciones:
+- texto:
+    es: Recibe más y se pierde menos
+    en: It receives more and less is lost
+  correcta: true
+  porque:
+    es: Casi toda la tensión llega al altavoz.
+    en: Almost all the voltage reaches the speaker.
+- texto:
+    es: Porque así pasa menos corriente
+    en: Because less current flows then
+  porque:
+    es: Pasa casi el doble.
+    en: Almost twice as much flows.
+- texto:
+    es: Porque así se cumple $R_L = R_{th}$
+    en: Because then $R_L = R_{th}$ holds
+  porque:
+    es: No se cumple, ni hace falta.
+    en: It does not, and it need not.
+- texto:
+    es: 'No es buena idea: recibe menos'
+    en: 'It is not a good idea: it receives less'
+  porque:
+    es: $R_L = R_{th}$ sirve para elegir la carga, no la fuente.
+    en: $R_L = R_{th}$ is for choosing the load, not the source.
+pistas:
+- es: Ahora la carga es fija y se elige la fuente.
+  en: Now the load is fixed and the source is chosen.
+- es: ¿Con qué $R_{th}$ hay más corriente en los $8\ \Omega $?
+  en: With which $R_{th}$ is there more current in the $8\ \Omega $?
+explicacion:
+  es: La regla $R_L = R_{th}$ dice qué **carga** elegir para una fuente dada. Si lo que se elige es la
+    fuente, cuanto menor sea $R_{th}$, mejor ([[maxima-transferencia-de-potencia|máxima potencia]]).
+  en: The rule $R_L = R_{th}$ says which **load** to choose for a given source. If the source is what
+    is chosen, the smaller $R_{th}$, the better ([[maxima-transferencia-de-potencia|maximum power]]).

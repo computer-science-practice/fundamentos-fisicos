@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Un circuito tiene **una sola** pila, de $5\ \text{V}$, y por una resistencia pasan $20\ \text{mA}$.
+    ¿Qué pila hace falta para que pasen $32\ \text{mA}$?
+  en: A circuit has **a single** battery, of $5\ \text{V}$, and $20\ \text{mA}$ go through a resistor.
+    What battery is needed for $32\ \text{mA}$ to flow?
+respuesta: 8 V
+pistas:
+- es: El circuito es lineal.
+  en: The circuit is linear.
+- es: La corriente es proporcional a la pila.
+  en: The current is proportional to the battery.
+explicacion:
+  es: $5\ \text{V} \cdot \dfrac{32\ \text{mA}}{20\ \text{mA}} = 8\ \text{V}$, sin saber cómo es el resto
+    del circuito ([[superposicion-de-fuentes|superposición]]).
+  en: $5\ \text{V} \cdot \dfrac{32\ \text{mA}}{20\ \text{mA}} = 8\ \text{V}$, without knowing what the
+    rest of the circuit is like ([[superposicion-de-fuentes|superposition]]).

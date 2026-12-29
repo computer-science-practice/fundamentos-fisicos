@@ -1,0 +1,63 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- cambio-de-fuente
+- equivalente-de-norton
+enunciado:
+  es: ¿Cuánto vale $V_{th}$ entre A y B?
+  en: What is $V_{th}$ between A and B?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_N
+      valor: 2 A
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_N
+      valor: 6 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+respuesta: 12 V
+etiqueta:
+  es: $V_{th} =$
+  en: $V_{th} =$
+pistas:
+- es: Sin nada conectado, toda la corriente pasa por la resistencia.
+  en: With nothing connected, all the current goes through the resistor.
+explicacion:
+  es: $V_{th} = I_N\,R_N = 2\ \text{A} \cdot 6\ \Omega  = 12\ \text{V}$ ([[cambio-de-fuente|cambio de
+    fuente]]).
+  en: $V_{th} = I_N\,R_N = 2\ \text{A} \cdot 6\ \Omega  = 12\ \text{V}$ ([[cambio-de-fuente|source transformation]]).

@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- medir-el-equivalente
+- resistividad
+enunciado:
+  es: Un cargador tiene $V_{th} = 5{,}1\ \text{V}$ y $R_{th} = 0{,}1\ \Omega $. El cable mide $2\ \text{m}$
+    y tiene dos hilos (ida y vuelta) de cobre de $0{,}2\ \text{mm}^2$, con $ρ = 1{,}7 \cdot 10^{-8}\ \Omega
+    \cdot \text{m}$. ¿Qué resistencia tiene el cable, y qué corriente como mucho puede sacar un móvil
+    que necesita al menos $4{,}5\ \text{V}$?
+  en: A charger has $V_{th} = 5{,}1\ \text{V}$ and $R_{th} = 0{,}1\ \Omega $. The cable is $2\ \text{m}$
+    long and has two copper wires (there and back) of $0{,}2\ \text{mm}^2$, with $ρ = 1{,}7 \cdot 10^{-8}\
+    \Omega \cdot \text{m}$. What is the resistance of the cable, and what is the most current that a phone
+    needing at least $4{,}5\ \text{V}$ can draw?
+casillas:
+- nombre:
+    es: cable
+    en: cable
+  respuesta: 340 mΩ
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 1,364 A
+  tolerancia: 0.02
+pistas:
+- es: 'La corriente va y vuelve: el cable cuenta como $2 \cdot 2\ \text{m}$ de hilo.'
+  en: 'The current goes there and back: the cable counts as $2 \cdot 2\ \text{m}$ of wire.'
+- es: El móvil ve el cargador con $R_{th}$ y el cable en serie.
+  en: The phone sees the charger with $R_{th}$ and the cable in series.
+explicacion:
+  es: 'El cable tiene $\dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2 \cdot 2\ \text{m}}{0{,}2\
+    \text{mm}^2} = 340\ \text{m}\Omega $, y con el cargador son $440\ \text{m}\Omega $. Pueden perderse
+    $5{,}1\ \text{V} - 4{,}5\ \text{V} = 0{,}6\ \text{V}$: $I = \dfrac{0{,}6\ \text{V}}{440\ \text{m}\Omega
+    } = 1{,}364\ \text{A}$ ([[medir-el-equivalente|medir el equivalente]]).'
+  en: 'The cable has $\dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2 \cdot 2\ \text{m}}{0{,}2\
+    \text{mm}^2} = 340\ \text{m}\Omega $, and with the charger that makes $440\ \text{m}\Omega $. $5{,}1\
+    \text{V} - 4{,}5\ \text{V} = 0{,}6\ \text{V}$ can be lost: $I = \dfrac{0{,}6\ \text{V}}{440\ \text{m}\Omega
+    } = 1{,}364\ \text{A}$ ([[medir-el-equivalente|measuring the equivalent]]).'

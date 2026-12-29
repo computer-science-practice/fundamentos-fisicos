@@ -1,0 +1,108 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+- cambio-de-fuente
+enunciado:
+  es: Una pila de $16\ \text{V}$ alimenta un divisor con dos resistencias de $2\ \Omega $. A su salida
+    se conecta otra resistencia de $1\ \Omega $ en serie y, después, una de $2\ \Omega $ hasta el otro
+    cable. ¿Qué equivalente se ve en los extremos de esta última?
+  en: A $16\ \text{V}$ battery feeds a divider with two $2\ \Omega $ resistors. At its output another
+    $1\ \Omega $ resistor is connected in series and, after it, a $2\ \Omega $ one to the other wire.
+    What equivalent is seen across this last one?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 16 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_2
+      valor: 2 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R_3
+      valor: 1 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_4
+      valor: 2 Ω
+    cables:
+    - - - 0
+        - 2
+      - - 5
+        - 2
+    - - - 4
+        - 0
+      - - 5
+        - 0
+    nudos:
+    - en:
+      - 5
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 5
+      - 2
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 4 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 1 Ω
+pistas:
+- es: 'Primero, el equivalente del primer divisor: $8\ \text{V}$ y $1\ \Omega $.'
+  en: 'First, the equivalent of the first divider: $8\ \text{V}$ and $1\ \Omega $.'
+- es: Ese equivalente, con la de $1\ \Omega $ y la de $2\ \Omega $, es otro divisor.
+  en: That equivalent, with the $1\ \Omega $ and the $2\ \Omega $ ones, is another divider.
+explicacion:
+  es: 'El primer divisor equivale a $8\ \text{V}$ con $1\ \Omega $. Con la resistencia de $1\ \Omega $
+    son $2\ \Omega $ en serie, y con la última forman otro divisor igual: $V_{th} = 8\ \text{V} \cdot
+    \dfrac{2\ \Omega }{2\ \Omega  + 2\ \Omega } = 4\ \text{V}$ y $R_{th} = \dfrac{2\ \Omega \cdot 2\ \Omega
+    }{2\ \Omega  + 2\ \Omega } = 1\ \Omega $. Cada escalón igual divide la tensión por dos y deja la misma
+    $R_{th}$ ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: 'The first divider is equivalent to $8\ \text{V}$ with $1\ \Omega $. With the $1\ \Omega $ resistor
+    that is $2\ \Omega $ in series, and with the last one they form another equal divider: $V_{th} = 8\
+    \text{V} \cdot \dfrac{2\ \Omega }{2\ \Omega  + 2\ \Omega } = 4\ \text{V}$ and $R_{th} = \dfrac{2\
+    \Omega \cdot 2\ \Omega }{2\ \Omega  + 2\ \Omega } = 1\ \Omega $. Each equal step halves the voltage
+    and leaves the same $R_{th}$ ([[equivalente-de-thevenin|Thévenin equivalent]]).'

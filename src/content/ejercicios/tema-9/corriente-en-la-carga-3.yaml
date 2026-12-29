@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito tiene $V_{th} = 12\ \text{V}$ y $R_{th} = 1\ \text{k}\Omega $. Se le conecta una carga
+    de $5\ \text{k}\Omega $. ¿Qué corriente pasa por ella?
+  en: A circuit has $V_{th} = 12\ \text{V}$ and $R_{th} = 1\ \text{k}\Omega $. A load of $5\ \text{k}\Omega
+    $ is connected to it. What current goes through it?
+respuesta: 2 mA
+pistas:
+- es: La carga queda en serie con $R_{th}$.
+  en: The load is in series with $R_{th}$.
+explicacion:
+  es: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{12\ \text{V}}{1\ \text{k}\Omega  + 5\ \text{k}\Omega
+    } = 2\ \text{mA}$ ([[equivalente-de-thevenin|equivalente de Thévenin]]).
+  en: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{12\ \text{V}}{1\ \text{k}\Omega  + 5\ \text{k}\Omega
+    } = 2\ \text{mA}$ ([[equivalente-de-thevenin|Thévenin equivalent]]).

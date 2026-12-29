@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: Con la carga que recibe la potencia máxima, $P$, se pone otra igual **en serie** con ella. ¿Qué
+    parte de $P$ recibe ahora el conjunto de las dos?
+  en: To the load that receives the maximum power, $P$, another equal one is added **in series**. What
+    fraction of $P$ does the pair now receive?
+respuesta:
+  valor: 8/9
+pistas:
+- es: Ahora la carga total es $2 R_{th}$.
+  en: Now the total load is $2 R_{th}$.
+- es: $P_L = \dfrac{V_{th}^2 \cdot 2 R_{th}}{(3 R_{th})^2}$. Compárala con $\dfrac{V_{th}^2}{4\,R_{th}}$.
+  en: $P_L = \dfrac{V_{th}^2 \cdot 2 R_{th}}{(3 R_{th})^2}$. Compare it with $\dfrac{V_{th}^2}{4\,R_{th}}$.
+explicacion:
+  es: $\dfrac{V_{th}^2 \cdot 2 R_{th}}{9\,R_{th}^2} = \dfrac{2}{9} \cdot \dfrac{V_{th}^2}{R_{th}}$, que
+    es $\dfrac{2}{9} \cdot 4 = \dfrac{8}{9}$ de $P$. Cerca del máximo, la potencia cambia muy poco ([[maxima-transferencia-de-potencia|máxima
+    potencia]]).
+  en: $\dfrac{V_{th}^2 \cdot 2 R_{th}}{9\,R_{th}^2} = \dfrac{2}{9} \cdot \dfrac{V_{th}^2}{R_{th}}$, which
+    is $\dfrac{2}{9} \cdot 4 = \dfrac{8}{9}$ of $P$. Near the maximum, the power changes very little ([[maxima-transferencia-de-potencia|maximum
+    power]]).

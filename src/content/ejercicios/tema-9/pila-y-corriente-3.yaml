@@ -1,0 +1,94 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+- apagar-una-fuente
+enunciado:
+  es: 'Halla el potencial de A por superposición: la parte de la pila, la de la fuente de corriente y
+    el total.'
+  en: 'Find the potential of A by superposition: the battery''s part, the current source''s part and the
+    total.'
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: V_1
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: R_1
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_3
+      valor: 12 Ω
+    - tipo: fuente-corriente
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 0
+      nombre: I_s
+      valor: 500 mA
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+    - - - 2
+        - 0
+      - - 4
+        - 0
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: A
+      lado: n
+    - en:
+      - 2
+      - 2
+      tierra: true
+casillas:
+- nombre:
+    es: solo la pila
+    en: battery only
+  respuesta: 6 V
+- nombre:
+    es: solo $I_s$
+    en: $I_s$ only
+  respuesta: 2 V
+- nombre:
+    es: $V_A$
+    en: $V_A$
+  respuesta: 8 V
+pistas:
+- es: Con la fuente de corriente apagada (un hueco) queda un divisor de tensión.
+  en: With the current source off (a gap), a voltage divider is left.
+- es: Con la pila apagada (un cable), $R_1$ y $R_3$ quedan en paralelo.
+  en: With the battery off (a wire), $R_1$ and $R_3$ are left in parallel.
+explicacion:
+  es: 'Solo la pila: $9\ \text{V} \cdot \dfrac{12\ \Omega }{6\ \Omega  + 12\ \Omega } = 6\ \text{V}$.
+    Solo $I_s$: $0{,}5\ \text{A} \cdot 4\ \Omega  = 2\ \text{V}$. Con las dos, $6\ \text{V} + 2\ \text{V}
+    = 8\ \text{V}$ ([[superposicion-de-fuentes|superposición]]).'
+  en: 'Battery only: $9\ \text{V} \cdot \dfrac{12\ \Omega }{6\ \Omega  + 12\ \Omega } = 6\ \text{V}$.
+    $I_s$ only: $0{,}5\ \text{A} \cdot 4\ \Omega  = 2\ \text{V}$. With both, $6\ \text{V} + 2\ \text{V}
+    = 8\ \text{V}$ ([[superposicion-de-fuentes|superposition]]).'

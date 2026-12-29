@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Un circuito tiene $V_{th} = 9\ \text{V}$ y $R_{th} = 3\ \Omega $. Se le conecta una carga de $15\
+    \Omega $. ¿Qué corriente pasa por ella?
+  en: A circuit has $V_{th} = 9\ \text{V}$ and $R_{th} = 3\ \Omega $. A load of $15\ \Omega $ is connected
+    to it. What current goes through it?
+respuesta: 500 mA
+pistas:
+- es: La carga queda en serie con $R_{th}$.
+  en: The load is in series with $R_{th}$.
+explicacion:
+  es: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{9\ \text{V}}{3\ \Omega  + 15\ \Omega } = 500\ \text{mA}$
+    ([[equivalente-de-thevenin|equivalente de Thévenin]]).
+  en: $I = \dfrac{V_{th}}{R_{th} + R_L} = \dfrac{9\ \text{V}}{3\ \Omega  + 15\ \Omega } = 500\ \text{mA}$
+    ([[equivalente-de-thevenin|Thévenin equivalent]]).

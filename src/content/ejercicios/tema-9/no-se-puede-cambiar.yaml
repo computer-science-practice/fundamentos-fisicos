@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-fuente
+enunciado:
+  es: ¿Cuál de estos **no** se puede cambiar por una fuente de corriente con una resistencia en paralelo?
+  en: Which of these **cannot** be replaced by a current source with a resistor in parallel?
+opciones:
+- texto:
+    es: Dos pilas en serie con una resistencia
+    en: Two batteries in series with a resistor
+  porque:
+    es: Se suman las pilas y se cambia.
+    en: The batteries are added and then replaced.
+- texto:
+    es: Una pila con su resistencia interna
+    en: A battery with its internal resistance
+  porque:
+    es: Es justo el caso típico.
+    en: That is the typical case.
+- texto:
+    es: Un divisor de tensión con una pila
+    en: A voltage divider with a battery
+  porque:
+    es: Su $R_{th}$ no es cero.
+    en: Its $R_{th}$ is not zero.
+- texto:
+    es: Una pila ideal sola
+    en: An ideal battery on its own
+  correcta: true
+  porque:
+    es: Haría falta una corriente infinita.
+    en: An infinite current would be needed.
+pistas:
+- es: $I_N = V_{th}/R_{th}$.
+  en: $I_N = V_{th}/R_{th}$.
+- es: ¿En cuál es cero $R_{th}$?
+  en: In which one is $R_{th}$ zero?
+explicacion:
+  es: Con $R_{th} = 0$, $I_N = \dfrac{V_{th}}{R_{th}}$ no existe ([[cambio-de-fuente|cambio de fuente]]).
+  en: With $R_{th} = 0$, $I_N = \dfrac{V_{th}}{R_{th}}$ does not exist ([[cambio-de-fuente|source transformation]]).

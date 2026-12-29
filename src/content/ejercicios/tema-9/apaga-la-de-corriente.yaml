@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- apagar-una-fuente
+enunciado:
+  es: ¿Verdadero o falso? Una fuente de corriente apagada se cambia por un cable.
+  en: True or false? A current source turned off is replaced by a wire.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué corriente deja pasar un cable, y cuál tiene que pasar?
+  en: What current does a wire let through, and what current must flow?
+explicacion:
+  es: Tiene que dar $0\ \text{A}$, así que se cambia por un hueco. Por un cable pasaría corriente ([[apagar-una-fuente|apagar
+    una fuente]]).
+  en: It must give $0\ \text{A}$, so it is replaced by a gap. Current would flow through a wire ([[apagar-una-fuente|turning
+    off a source]]).

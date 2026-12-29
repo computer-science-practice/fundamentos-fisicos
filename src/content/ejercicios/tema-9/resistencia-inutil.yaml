@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Se conecta una resistencia directamente entre los polos de una pila **ideal** y se calcula el equivalente
+    visto desde esos polos. ¿Qué cambia?
+  en: A resistor is connected directly across the terminals of an **ideal** battery, and the equivalent
+    seen from those terminals is worked out. What changes?
+opciones:
+- texto:
+    es: Cambian las dos cosas
+    en: Both things change
+  porque:
+    es: Desde fuera no se nota.
+    en: It is not noticed from outside.
+- texto:
+    es: 'Nada: sigue siendo la pila sola'
+    en: 'Nothing: it is still just the battery'
+  correcta: true
+  porque:
+    es: Al apagarla, el cable deja a la resistencia sin efecto.
+    en: When it is off, the wire leaves the resistor with no effect.
+- texto:
+    es: $R_{th}$ pasa a ser esa resistencia
+    en: $R_{th}$ becomes that resistor
+  porque:
+    es: 'Está en paralelo con un cable: $0\ \Omega $.'
+    en: 'It is in parallel with a wire: $0\ \Omega $.'
+- texto:
+    es: $V_{th}$ baja a la mitad
+    en: $V_{th}$ falls to half
+  porque:
+    es: La pila ideal mantiene su tensión.
+    en: The ideal battery keeps its voltage.
+pistas:
+- es: Apaga la pila y mira desde los polos.
+  en: Turn off the battery and look from the terminals.
+- es: ¿Cuánto vale una resistencia en paralelo con un cable?
+  en: What is a resistor in parallel with a wire?
+explicacion:
+  es: $V_{th}$ es la de la pila, y $R_{th} = 0$. La pila gasta más, pero solo por dentro ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).
+  en: $V_{th}$ is that of the battery, and $R_{th} = 0$. The battery uses more, but only inside ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).

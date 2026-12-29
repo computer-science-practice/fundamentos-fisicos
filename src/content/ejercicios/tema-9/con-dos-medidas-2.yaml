@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Una fuente da $12\ \text{V}$ cuando saca $6\ \text{A}$, y $10\ \text{V}$ cuando saca $26\ \text{A}$.
+    Halla su equivalente.
+  en: A supply gives $12\ \text{V}$ when it delivers $6\ \text{A}$, and $10\ \text{V}$ when it delivers
+    $26\ \text{A}$. Find its equivalent.
+casillas:
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 0,1 Ω
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 12,6 V
+pistas:
+- es: La tensión baja $R_{th}$ por cada amperio de más.
+  en: The voltage falls by $R_{th}$ for each extra ampere.
+- es: $V_{th} = V + I\,R_{th}$, con cualquiera de las dos medidas.
+  en: $V_{th} = V + I\,R_{th}$, with either of the two measurements.
+explicacion:
+  es: 'Baja $2\ \text{V}$ con $20\ \text{A}$ más: $R_{th} = \dfrac{2\ \text{V}}{20\ \text{A}} = 0{,}1\
+    \Omega $. Sin sacar corriente habría $V_{th} = 12\ \text{V} + 6\ \text{A} \cdot 0{,}1\ \Omega  = 12{,}6\
+    \text{V}$ ([[medir-el-equivalente|medir el equivalente]]).'
+  en: 'It falls by $2\ \text{V}$ with $20\ \text{A}$ more: $R_{th} = \dfrac{2\ \text{V}}{20\ \text{A}}
+    = 0{,}1\ \Omega $. With no current drawn there would be $V_{th} = 12\ \text{V} + 6\ \text{A} \cdot
+    0{,}1\ \Omega  = 12{,}6\ \text{V}$ ([[medir-el-equivalente|measuring the equivalent]]).'

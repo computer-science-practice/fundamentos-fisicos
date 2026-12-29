@@ -1,0 +1,99 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+- medir-el-equivalente
+enunciado:
+  es: Halla el equivalente entre A y B, y la corriente que pasaría por una carga de $20\ \Omega $.
+  en: Find the equivalent between A and B, and the current that would go through a $20\ \Omega $ load.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: resistencia
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 1.5
+      nombre: R_1
+      valor: 30 Ω
+    - tipo: bateria
+      de:
+      - 0
+      - 3
+      a:
+      - 0
+      - 1.5
+      nombre: V_1
+      valor: 9 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 1.5
+      nombre: R_2
+      valor: 60 Ω
+    - tipo: bateria
+      de:
+      - 2
+      - 3
+      a:
+      - 2
+      - 1.5
+      nombre: V_2
+      valor: 6 V
+    cables:
+    - - - 0
+        - 0
+      - - 3
+        - 0
+    - - - 0
+        - 3
+      - - 3
+        - 3
+    nudos:
+    - en:
+      - 3
+      - 0
+      nombre: A
+      lado: e
+      terminal: true
+    - en:
+      - 3
+      - 3
+      nombre: B
+      lado: e
+      terminal: true
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 8 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 20 Ω
+- nombre:
+    es: corriente en la carga
+    en: load current
+  respuesta: 200 mA
+pistas:
+- es: 'Sin carga hay una sola malla: la pila mayor empuja corriente hacia la otra.'
+  en: 'With no load there is a single mesh: the larger battery pushes current into the other one.'
+- es: $V_{th}$ es la tensión de una de las dos ramas, con la caída en su resistencia.
+  en: $V_{th}$ is the voltage of either branch, with the drop in its resistor.
+explicacion:
+  es: Sin carga circulan $\dfrac{9\ \text{V} - 6\ \text{V}}{30\ \Omega  + 60\ \Omega } = 33{,}33\ \text{mA}$,
+    y $V_{th} = 6\ \text{V} + 33{,}33\ \text{mA} \cdot 60\ \Omega  = 8\ \text{V}$. Con las pilas apagadas,
+    $R_{th} = \dfrac{30\ \Omega \cdot 60\ \Omega }{30\ \Omega  + 60\ \Omega } = 20\ \Omega $. En la carga,
+    $\dfrac{8\ \text{V}}{20\ \Omega  + 20\ \Omega } = 200\ \text{mA}$ ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).
+  en: With no load, $\dfrac{9\ \text{V} - 6\ \text{V}}{30\ \Omega  + 60\ \Omega } = 33{,}33\ \text{mA}$
+    circulate, and $V_{th} = 6\ \text{V} + 33{,}33\ \text{mA} \cdot 60\ \Omega  = 8\ \text{V}$. With the
+    batteries off, $R_{th} = \dfrac{30\ \Omega \cdot 60\ \Omega }{30\ \Omega  + 60\ \Omega } = 20\ \Omega
+    $. In the load, $\dfrac{8\ \text{V}}{20\ \Omega  + 20\ \Omega } = 200\ \text{mA}$ ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).

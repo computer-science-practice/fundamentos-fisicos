@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- equivalente-de-norton
+enunciado:
+  es: ¿Cómo se define $I_N$?
+  en: How is $I_N$ defined?
+opciones:
+- texto:
+    es: La corriente que pasa de A a B unidos por un cable
+    en: The current going from A to B joined by a wire
+  correcta: true
+  porque:
+    es: Es la corriente de cortocircuito.
+    en: It is the short-circuit current.
+- texto:
+    es: La corriente que da la pila sin carga
+    en: The current the battery gives with no load
+  porque:
+    es: Esa se queda dentro del circuito.
+    en: That one stays inside the circuit.
+- texto:
+    es: La corriente que pasa por la carga
+    en: The current going through the load
+  porque:
+    es: 'Es menor: una parte se va por $R_N$.'
+    en: 'It is smaller: some goes through $R_N$.'
+- texto:
+    es: La corriente en la carga que recibe más potencia
+    en: The current in the load that receives the most power
+  porque:
+    es: Esa es la mitad de $I_N$.
+    en: That is half of $I_N$.
+pistas:
+- es: ¿Qué carga se la lleva toda?
+  en: Which load takes all of it?
+explicacion:
+  es: Un cable entre A y B deja a $R_N$ sin tensión, y toda la corriente va por él ([[equivalente-de-norton|equivalente
+    de Norton]]).
+  en: A wire between A and B leaves $R_N$ with no voltage, and all the current goes through it ([[equivalente-de-norton|Norton
+    equivalent]]).

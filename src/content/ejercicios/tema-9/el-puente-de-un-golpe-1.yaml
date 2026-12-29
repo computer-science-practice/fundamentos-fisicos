@@ -1,0 +1,107 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Entre A y B se va a conectar una resistencia de $2\ \Omega $. Halla el equivalente de Thévenin y
+    la corriente que pasará por ella, de A a B.
+  en: A $2\ \Omega $ resistor is going to be connected between A and B. Find the Thévenin equivalent and
+    the current that will go through it, from A to B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 12 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 4 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 12 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 6 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 6 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 3 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 6 Ω
+- nombre:
+    es: $I_{A \to B}$
+    en: $I_{A \to B}$
+  respuesta: 375 mA
+pistas:
+- es: 'Sin la resistencia son dos divisores de tensión: resta sus potenciales.'
+  en: 'Without the resistor there are two voltage dividers: subtract their potentials.'
+- es: Con la pila cambiada por un cable, $R_1$ y $R_2$ quedan en paralelo, y $R_3$ y $R_4$ también. Los
+    dos grupos van en serie.
+  en: With the battery replaced by a wire, $R_1$ and $R_2$ are in parallel, and so are $R_3$ and $R_4$.
+    The two groups are in series.
+explicacion:
+  es: '$V_A = 12\ \text{V} \cdot \dfrac{12\ \Omega }{16\ \Omega } = 9\ \text{V}$ y $V_B = 12\ \text{V}
+    \cdot \dfrac{6\ \Omega }{12\ \Omega } = 6\ \text{V}$: $V_{th} = 3\ \text{V}$. $R_{th} = 3\ \Omega  +
+    3\ \Omega  = 6\ \Omega $. Y la corriente, $\dfrac{3\ \text{V}}{6\ \Omega  + 2\ \Omega } = 375\ \text{mA}$
+    ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: '$V_A = 12\ \text{V} \cdot \dfrac{12\ \Omega }{16\ \Omega } = 9\ \text{V}$ and $V_B = 12\ \text{V}
+    \cdot \dfrac{6\ \Omega }{12\ \Omega } = 6\ \text{V}$: $V_{th} = 3\ \text{V}$. $R_{th} = 3\ \Omega  +
+    3\ \Omega  = 6\ \Omega $. And the current, $\dfrac{3\ \text{V}}{6\ \Omega  + 2\ \Omega } = 375\ \text{mA}$
+    ([[equivalente-de-thevenin|Thévenin equivalent]]).'

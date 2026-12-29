@@ -1,0 +1,68 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- equivalente-de-norton
+- maxima-transferencia-de-potencia
+enunciado:
+  es: ¿Qué corriente pasa por la carga $R_L$, y qué potencia recibe?
+  en: What current goes through the load $R_L$, and what power does it receive?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: fuente-corriente
+      de:
+      - 0
+      - 2
+      a:
+      - 0
+      - 0
+      nombre: I_N
+      valor: 20 mA
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_N
+      valor: 300 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_L
+      valor: 100 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: $I_L$
+    en: $I_L$
+  respuesta: 15 mA
+- nombre:
+    es: $P_L$
+    en: $P_L$
+  respuesta: 22,5 mW
+pistas:
+- es: La corriente de la fuente se reparte entre las dos resistencias.
+  en: The current of the source is shared between the two resistors.
+- es: 'Divisor de corriente: arriba, la otra resistencia.'
+  en: 'Current divider: the other resistance on top.'
+explicacion:
+  es: $I_L = 20\ \text{mA} \cdot \dfrac{300\ \Omega }{300\ \Omega  + 100\ \Omega } = 15\ \text{mA}$, y
+    $P_L = (15\ \text{mA})^2 \cdot 100\ \Omega  = 22{,}5\ \text{mW}$ ([[equivalente-de-norton|equivalente
+    de Norton]]).
+  en: $I_L = 20\ \text{mA} \cdot \dfrac{300\ \Omega }{300\ \Omega  + 100\ \Omega } = 15\ \text{mA}$, and
+    $P_L = (15\ \text{mA})^2 \cdot 100\ \Omega  = 22{,}5\ \text{mW}$ ([[equivalente-de-norton|Norton equivalent]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Cuatro pilas iguales, de $1{,}5\ \text{V}$ y $0{,}2\ \Omega $, se ponen en **paralelo**, con los
+    polos iguales juntos. ¿Cuál es su equivalente?
+  en: Four equal batteries, of $1{,}5\ \text{V}$ and $0{,}2\ \Omega $, are connected in **parallel**,
+    with like terminals together. What is their equivalent?
+opciones:
+- texto:
+    es: La pila de $6\ \text{V}$ y $0{,}05\ \Omega $
+    en: The battery of $6\ \text{V}$ and $0{,}05\ \Omega $
+  porque:
+    es: En paralelo la tensión no se suma.
+    en: In parallel the voltage does not add up.
+- texto:
+    es: La pila de $1{,}5\ \text{V}$ y $0{,}05\ \Omega $
+    en: The battery of $1{,}5\ \text{V}$ and $0{,}05\ \Omega $
+  correcta: true
+  porque:
+    es: La tensión es la misma, y las resistencias quedan en paralelo.
+    en: The voltage is the same, and the resistances are in parallel.
+- texto:
+    es: La pila de $1{,}5\ \text{V}$ y $0{,}8\ \Omega $
+    en: The battery of $1{,}5\ \text{V}$ and $0{,}8\ \Omega $
+  porque:
+    es: En paralelo la resistencia baja.
+    en: In parallel the resistance goes down.
+- texto:
+    es: La pila de $6\ \text{V}$ y $0{,}8\ \Omega $
+    en: The battery of $6\ \text{V}$ and $0{,}8\ \Omega $
+  porque:
+    es: Eso es en serie.
+    en: That is in series.
+pistas:
+- es: Sin carga, ¿pasa corriente de unas a otras?
+  en: With no load, does current flow between them?
+- es: Apagadas, quedan cuatro resistencias de $0{,}2\ \Omega $ en paralelo.
+  en: Turned off, four $0{,}2\ \Omega $ resistors are left in parallel.
+explicacion:
+  es: '$V_{th} = 1{,}5\ \text{V}$ y $R_{th} = \dfrac{0{,}2\ \Omega }{4} = 0{,}05\ \Omega $: pueden dar
+    cuatro veces más corriente ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: '$V_{th} = 1{,}5\ \text{V}$ and $R_{th} = \dfrac{0{,}2\ \Omega }{4} = 0{,}05\ \Omega $: they can
+    give four times more current ([[equivalente-de-thevenin|Thévenin equivalent]]).'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- maxima-transferencia-de-potencia
+enunciado:
+  es: ¿Verdadero o falso? Con la carga que recibe más potencia, en $R_{th}$ no se pierde nada.
+  en: True or false? With the load that receives the most power, nothing is lost in $R_{th}$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Por las dos pasa la misma corriente.
+  en: The same current goes through both.
+explicacion:
+  es: 'Como $R_{th} = R_L$ y la corriente es la misma, las dos gastan igual: se pierde la mitad ([[maxima-transferencia-de-potencia|máxima
+    potencia]]).'
+  en: 'Since $R_{th} = R_L$ and the current is the same, both use the same: half is lost ([[maxima-transferencia-de-potencia|maximum
+    power]]).'

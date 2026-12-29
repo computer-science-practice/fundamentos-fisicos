@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- apagar-una-fuente
+enunciado:
+  es: Al apagar una pila de $9\ \text{V}$ con $2\ \Omega $ de resistencia interna, en su lugar quedan…
+  en: When a $9\ \text{V}$ battery with $2\ \Omega $ of internal resistance is turned off, what is left
+    in its place is…
+opciones:
+- texto:
+    es: Un hueco
+    en: A gap
+  porque:
+    es: Eso si fuera una fuente de corriente ideal.
+    en: That would be for an ideal current source.
+- texto:
+    es: Un cable
+    en: A wire
+  porque:
+    es: Eso si la pila fuera ideal.
+    en: That would be for an ideal battery.
+- texto:
+    es: Una pila de $0\ \text{V}$ con $0\ \Omega $
+    en: A $0\ \text{V}$ battery with $0\ \Omega $
+  porque:
+    es: La resistencia interna sigue ahí.
+    en: The internal resistance is still there.
+- texto:
+    es: Una resistencia de $2\ \Omega $
+    en: A $2\ \Omega $ resistor
+  correcta: true
+  porque:
+    es: Solo se apaga la parte ideal.
+    en: Only the ideal part is turned off.
+pistas:
+- es: Una pila real es una ideal en serie con una resistencia.
+  en: A real battery is an ideal one in series with a resistor.
+- es: Se apaga la fuente, no la resistencia.
+  en: The source is turned off, not the resistor.
+explicacion:
+  es: La parte ideal se cambia por un cable, y quedan los $2\ \Omega $ ([[apagar-una-fuente|apagar una
+    fuente]]).
+  en: The ideal part is replaced by a wire, and the $2\ \Omega $ remain ([[apagar-una-fuente|turning off
+    a source]]).

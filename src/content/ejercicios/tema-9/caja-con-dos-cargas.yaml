@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Una caja da $4\ \text{V}$ con una carga de $2\ \Omega $ y $6\ \text{V}$ con una de $6\ \Omega $.
+    Halla $V_{th}$ y $R_{th}$.
+  en: A box gives $4\ \text{V}$ with a $2\ \Omega $ load and $6\ \text{V}$ with a $6\ \Omega $ one. Find
+    $V_{th}$ and $R_{th}$.
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 8 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 2 Ω
+pistas:
+- es: Calcula la corriente en cada caso.
+  en: Work out the current in each case.
+- es: Al pasar de una a otra, ¿cuánto cambian la tensión y la corriente?
+  en: From one to the other, how much do the voltage and the current change?
+explicacion:
+  es: 'Las corrientes son $\dfrac{4\ \text{V}}{2\ \Omega } = 2\ \text{A}$ y $\dfrac{6\ \text{V}}{6\ \Omega
+    } = 1\ \text{A}$. Con $1\ \text{A}$ más, la tensión baja $2\ \text{V}$: $R_{th} = 2\ \Omega $, y $V_{th}
+    = 4\ \text{V} + 2\ \text{A} \cdot 2\ \Omega  = 8\ \text{V}$. Con la otra sale lo mismo: $6\ \text{V}
+    + 1\ \text{A} \cdot 2\ \Omega  = 8\ \text{V}$ ([[medir-el-equivalente|medir el equivalente]]).'
+  en: 'The currents are $\dfrac{4\ \text{V}}{2\ \Omega } = 2\ \text{A}$ and $\dfrac{6\ \text{V}}{6\ \Omega
+    } = 1\ \text{A}$. With $1\ \text{A}$ more, the voltage falls by $2\ \text{V}$: $R_{th} = 2\ \Omega
+    $, and $V_{th} = 4\ \text{V} + 2\ \text{A} \cdot 2\ \Omega  = 8\ \text{V}$. The other one gives the
+    same: $6\ \text{V} + 1\ \text{A} \cdot 2\ \Omega  = 8\ \text{V}$ ([[medir-el-equivalente|measuring
+    the equivalent]]).'

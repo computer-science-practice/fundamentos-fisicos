@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- cambio-de-fuente
+enunciado:
+  es: Una pila de $12\ \text{V}$ con $4\ \Omega $ en serie está en paralelo con otra de $6\ \text{V}$
+    con $2\ \Omega $ en serie, las dos con el $+$ hacia A. ¿Cuánto valen $I_N$ y $R_N$ del conjunto?
+  en: A $12\ \text{V}$ battery with $4\ \Omega $ in series is in parallel with a $6\ \text{V}$ one with
+    $2\ \Omega $ in series, both with the $+$ towards A. What are $I_N$ and $R_N$ of the whole?
+casillas:
+- nombre:
+    es: $I_N$
+    en: $I_N$
+  respuesta: 6 A
+- nombre:
+    es: $R_N$
+    en: $R_N$
+  respuesta: 1,33 Ω
+pistas:
+- es: Cambia cada pila por su fuente de corriente.
+  en: Replace each battery with its current source.
+- es: En paralelo, las corrientes se suman, y las resistencias se juntan.
+  en: In parallel, the currents add up, and the resistors are combined.
+explicacion:
+  es: $\dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$ y $\dfrac{6\ \text{V}}{2\ \Omega } = 3\ \text{A}$
+    hacen $6\ \text{A}$. Las resistencias, $\dfrac{4\ \Omega \cdot 2\ \Omega }{4\ \Omega  + 2\ \Omega
+    } = 1{,}33\ \Omega $ ([[cambio-de-fuente|cambio de fuente]]).
+  en: $\dfrac{12\ \text{V}}{4\ \Omega } = 3\ \text{A}$ and $\dfrac{6\ \text{V}}{2\ \Omega } = 3\ \text{A}$
+    make $6\ \text{A}$. The resistors, $\dfrac{4\ \Omega \cdot 2\ \Omega }{4\ \Omega  + 2\ \Omega } =
+    1{,}33\ \Omega $ ([[cambio-de-fuente|source transformation]]).

@@ -1,0 +1,47 @@
+tipo: test
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: 'Para hallar el equivalente visto por una carga, alguien escribe: "(1) Quito la carga. (2) Mido
+    la tensión entre A y B: es $V_{th}$. (3) Vuelvo a poner la carga y apago la pila. (4) La resistencia
+    que se ve desde A y B es $R_{th}$". ¿Dónde está el fallo?'
+  en: 'To find the equivalent seen by a load, someone writes: "(1) I remove the load. (2) I measure the
+    voltage between A and B: it is $V_{th}$. (3) I put the load back and turn off the battery. (4) The
+    resistance seen from A and B is $R_{th}$". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (2): eso es la tensión de la pila'
+    en: 'In (2): that is the voltage of the battery'
+  porque:
+    es: Es la de vacío, que puede ser menor.
+    en: It is the open-circuit one, which may be smaller.
+- texto:
+    es: 'En (1): la carga tiene que estar puesta'
+    en: 'In (1): the load must be connected'
+  porque:
+    es: $V_{th}$ es la tensión sin nada.
+    en: $V_{th}$ is the voltage with nothing connected.
+- texto:
+    es: 'En (3): la carga no forma parte del equivalente'
+    en: 'In (3): the load is not part of the equivalent'
+  correcta: true
+  porque:
+    es: Saldría la carga en paralelo con $R_{th}$.
+    en: The result would be the load in parallel with $R_{th}$.
+- texto:
+    es: 'En (4): esa es $R_N$, que es distinta'
+    en: 'In (4): that is $R_N$, which is different'
+  porque:
+    es: $R_N$ y $R_{th}$ son la misma.
+    en: $R_N$ and $R_{th}$ are the same.
+pistas:
+- es: El equivalente describe lo que hay **detrás** de A y B.
+  en: The equivalent describes what is **behind** A and B.
+- es: ¿Puede depender $R_{th}$ de la carga que se ponga?
+  en: Can $R_{th}$ depend on the load connected?
+explicacion:
+  es: Tanto $V_{th}$ como $R_{th}$ se calculan **sin** la carga ([[equivalente-de-thevenin|equivalente
+    de Thévenin]]).
+  en: Both $V_{th}$ and $R_{th}$ are worked out **without** the load ([[equivalente-de-thevenin|Thévenin
+    equivalent]]).

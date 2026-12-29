@@ -1,0 +1,107 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- equivalente-de-thevenin
+enunciado:
+  es: Entre A y B se va a conectar una resistencia de $5\ \Omega $. Halla el equivalente de Thévenin y
+    la corriente que pasará por ella, de A a B.
+  en: A $5\ \Omega $ resistor is going to be connected between A and B. Find the Thévenin equivalent and
+    the current that will go through it, from A to B.
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: bateria
+      de:
+      - 0
+      - 4
+      a:
+      - 0
+      - 0
+      nombre: V
+      valor: 10 V
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: R_1
+      valor: 10 Ω
+    - tipo: resistencia
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 4
+      nombre: R_2
+      valor: 40 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: R_3
+      valor: 30 Ω
+    - tipo: resistencia
+      de:
+      - 4
+      - 2
+      a:
+      - 4
+      - 4
+      nombre: R_4
+      valor: 20 Ω
+    cables:
+    - - - 0
+        - 0
+      - - 4
+        - 0
+    - - - 0
+        - 4
+      - - 4
+        - 4
+    nudos:
+    - en:
+      - 2
+      - 2
+      nombre: A
+      lado: o
+    - en:
+      - 4
+      - 2
+      nombre: B
+      lado: e
+casillas:
+- nombre:
+    es: $V_{th}$
+    en: $V_{th}$
+  respuesta: 4 V
+- nombre:
+    es: $R_{th}$
+    en: $R_{th}$
+  respuesta: 20 Ω
+- nombre:
+    es: $I_{A \to B}$
+    en: $I_{A \to B}$
+  respuesta: 160 mA
+pistas:
+- es: 'Sin la resistencia son dos divisores de tensión: resta sus potenciales.'
+  en: 'Without the resistor there are two voltage dividers: subtract their potentials.'
+- es: Con la pila cambiada por un cable, $R_1$ y $R_2$ quedan en paralelo, y $R_3$ y $R_4$ también. Los
+    dos grupos van en serie.
+  en: With the battery replaced by a wire, $R_1$ and $R_2$ are in parallel, and so are $R_3$ and $R_4$.
+    The two groups are in series.
+explicacion:
+  es: '$V_A = 10\ \text{V} \cdot \dfrac{40\ \Omega }{50\ \Omega } = 8\ \text{V}$ y $V_B = 10\ \text{V}
+    \cdot \dfrac{20\ \Omega }{50\ \Omega } = 4\ \text{V}$: $V_{th} = 4\ \text{V}$. $R_{th} = 8\ \Omega  +
+    12\ \Omega  = 20\ \Omega $. Y la corriente, $\dfrac{4\ \text{V}}{20\ \Omega  + 5\ \Omega } = 160\
+    \text{mA}$ ([[equivalente-de-thevenin|equivalente de Thévenin]]).'
+  en: '$V_A = 10\ \text{V} \cdot \dfrac{40\ \Omega }{50\ \Omega } = 8\ \text{V}$ and $V_B = 10\ \text{V}
+    \cdot \dfrac{20\ \Omega }{50\ \Omega } = 4\ \text{V}$: $V_{th} = 4\ \text{V}$. $R_{th} = 8\ \Omega  +
+    12\ \Omega  = 20\ \Omega $. And the current, $\dfrac{4\ \text{V}}{20\ \Omega  + 5\ \Omega } = 160\
+    \text{mA}$ ([[equivalente-de-thevenin|Thévenin equivalent]]).'

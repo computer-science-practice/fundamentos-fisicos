@@ -1,0 +1,49 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- medir-el-equivalente
+enunciado:
+  es: Esta recta es la tensión de una fuente según la corriente que saca. ¿Cuánto vale su $R_{th}$?
+  en: This line is the voltage of a supply against the current it delivers. What is its $R_{th}$?
+figura:
+  grafica:
+    descripcion: 'Tensión de una fuente según la corriente que saca: una recta que baja de 12 voltios
+      sin corriente a 8 voltios con 5 amperios.|Voltage of a supply against the current it delivers: a
+      line falling from 12 volts at no current to 8 volts at 5 amperes.'
+    x:
+    - 0
+    - 6
+    y:
+    - 0
+    - 14
+    paso:
+    - 1
+    - 2
+    ejes:
+    - I (A)
+    - V (V)
+    curvas:
+    - f: 12 - 0.8*x
+      desde: 0
+      hasta: 5
+    puntos:
+    - en:
+      - 0
+      - 12
+    - en:
+      - 5
+      - 8
+respuesta: 0,8 Ω
+etiqueta:
+  es: $R_{th} =$
+  en: $R_{th} =$
+pistas:
+- es: Es lo que baja la tensión por cada amperio.
+  en: It is how much the voltage falls per ampere.
+- es: Baja de $12\ \text{V}$ a $8\ \text{V}$ en $5\ \text{A}$.
+  en: It falls from $12\ \text{V}$ to $8\ \text{V}$ over $5\ \text{A}$.
+explicacion:
+  es: '$R_{th} = \dfrac{12\ \text{V} - 8\ \text{V}}{5\ \text{A}} = 0{,}8\ \Omega $: la pendiente, sin
+    el signo ([[medir-el-equivalente|medir el equivalente]]).'
+  en: '$R_{th} = \dfrac{12\ \text{V} - 8\ \text{V}}{5\ \text{A}} = 0{,}8\ \Omega $: the slope, without
+    its sign ([[medir-el-equivalente|measuring the equivalent]]).'

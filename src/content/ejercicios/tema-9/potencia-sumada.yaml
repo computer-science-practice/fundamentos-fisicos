@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Por una resistencia de $2\ \Omega $ pasan $3\ \text{A}$ solo con una pila y $1\ \text{A}$ solo con
+    la otra, en el mismo sentido. ¿Qué potencia gasta con las dos?
+  en: $3\ \text{A}$ go through a $2\ \Omega $ resistor with one battery only and $1\ \text{A}$ with the
+    other only, in the same direction. What power does it use with both?
+respuesta: 32 W
+pistas:
+- es: Suma primero las corrientes.
+  en: Add the currents first.
+- es: Las potencias por separado no se pueden sumar.
+  en: The separate powers cannot be added.
+explicacion:
+  es: La corriente es $3\ \text{A} + 1\ \text{A} = 4\ \text{A}$, y la potencia $(4\ \text{A})^2 \cdot
+    2\ \Omega  = 32\ \text{W}$. Sumando potencias saldrían $20\ \text{W}$, que está mal ([[superposicion-de-fuentes|superposición]]).
+  en: The current is $3\ \text{A} + 1\ \text{A} = 4\ \text{A}$, and the power $(4\ \text{A})^2 \cdot 2\
+    \Omega  = 32\ \text{W}$. Adding powers would give $20\ \text{W}$, which is wrong ([[superposicion-de-fuentes|superposition]]).

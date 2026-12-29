@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- superposicion-de-fuentes
+enunciado:
+  es: Se calcula un circuito con cada pila sola. ¿Qué resultado de una resistencia **no** se puede sumar?
+  en: A circuit is worked out with each battery on its own. Which result of a resistor **cannot** be added?
+opciones:
+- texto:
+    es: Su tensión
+    en: Its voltage
+  porque:
+    es: 'Es $R$ por la corriente: también se suma.'
+    en: 'It is $R$ times the current: it also adds.'
+- texto:
+    es: Su corriente
+    en: Its current
+  porque:
+    es: Se suma con su signo.
+    en: It is added with its sign.
+- texto:
+    es: El potencial de uno de sus extremos
+    en: The potential of one of its ends
+  porque:
+    es: Los potenciales también son lineales.
+    en: Potentials are linear too.
+- texto:
+    es: Su potencia
+    en: Its power
+  correcta: true
+  porque:
+    es: Va con el cuadrado de la corriente.
+    en: It goes with the square of the current.
+pistas:
+- es: ¿Cuál no es proporcional a la corriente?
+  en: Which one is not proportional to the current?
+explicacion:
+  es: '$P = I^2\,R$ no es lineal: $(I_1 + I_2)^2$ no es $I_1^2 + I_2^2$ ([[superposicion-de-fuentes|superposición]]).'
+  en: '$P = I^2\,R$ is not linear: $(I_1 + I_2)^2$ is not $I_1^2 + I_2^2$ ([[superposicion-de-fuentes|superposition]]).'
