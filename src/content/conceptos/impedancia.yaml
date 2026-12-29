@@ -1,0 +1,7 @@
+nombre: { es: "Impedancia", en: "Impedance" }
+tipo: definicion
+definicion:
+  es: "La tensión entre la corriente de una pieza en alterna, como números complejos. Se mide en ohmios."
+  en: "The voltage over the current of a component in AC, as complex numbers. It is measured in ohms."
+formula: "$Z = \\dfrac{V}{I} \\qquad Z_L = jω L \\qquad Z_C = \\dfrac{1}{jω C}$"
+relacionados: [reactancia, fasor, ley-de-ohm, asociar-impedancias]

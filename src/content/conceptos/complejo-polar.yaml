@@ -1,0 +1,11 @@
+nombre: { es: "Forma binómica y polar", en: "Rectangular and polar form" }
+tipo: regla
+definicion:
+  es: "Un complejo se puede dar con sus dos partes o con una distancia y un ángulo. En electricidad, la unidad imaginaria es j."
+  en: "A complex number can be given by its two parts or by a distance and an angle. In electricity, the imaginary unit is j."
+formula: "$a + bj = r \\angle θ \\qquad r = \\sqrt{a^2 + b^2} \\qquad \\operatorname{tg} θ = \\dfrac{b}{a}$"
+alias: { es: ["número complejo", "unidad imaginaria", "módulo", "argumento"], en: ["complex number", "imaginary unit", "modulus", "argument"] }
+relacionados: [fasor, impedancia]
+errores:
+  - es: "Usar el ángulo de la calculadora cuando la parte real es negativa."
+    en: "Using the calculator's angle when the real part is negative."

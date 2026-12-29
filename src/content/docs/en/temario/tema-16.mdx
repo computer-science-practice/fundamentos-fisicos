@@ -1,0 +1,188 @@
+---
+title: 'Topic 16. Alternating current and impedance'
+description: 'Alternating voltage and phase shift, complex numbers in polar form, phasors, reactance, impedance, combining impedances and AC circuits.'
+sidebar:
+  label: '16. Alternating current and impedance'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The phone's radio chip gets two things through the same wire: the **constant** current of the battery, which powers it, and the wifi signal, which changes $2400$ million times a second. The first must not go out through the antenna, and the second must not get into the battery. How does each one know which way to go?
+
+In the previous topic a circuit oscillated on its own. Here it is driven by a source that never stops oscillating.
+
+## Alternating voltage
+
+<Explica concepto="tension-alterna">
+
+An **alternating voltage** is an oscillation kept going by a source:
+
+$$
+v(t) = V \cos(ω t + φ)
+$$
+
+$V$ is the amplitude, $ω = 2\pi\,f$ and $φ$, the **phase**: at which point of the oscillation it is at $t = 0$.
+
+If two of them oscillate at the same frequency, what matters is the difference between their phases, the **phase shift**. The one with the larger phase reaches its maximum first: it **leads**. A full cycle is $360°$.
+
+**Example.** Between $10 \cos(ω t)$ and $4 \cos(ω t + 90°)$, the second leads by $90°$, a quarter of a cycle. At $50 Hz$, a cycle lasts $20 ms$: it arrives $5 ms$ earlier.
+
+</Explica>
+
+In a circuit with resistors, coils and capacitors, after a moment **everything** oscillates at the frequency of the source. For each voltage and each current only two things are left to find: its amplitude and its phase. They are two numbers, and two numbers fit in a **complex** one.
+
+## Two numbers in one
+
+<Explica concepto="complejo-polar">
+
+A complex number is written in two ways:
+
+- **rectangular**, $a + bj$: a point $a$ to the right and $b$ up;
+- **polar**, $r \angle θ$: at a distance $r$ and with an angle $θ$.
+
+In electricity the imaginary unit is $j$, with $j^2 = -1$, because $i$ is already the current.
+
+| To go | Work out |
+|---|---|
+| from rectangular to polar | $r = \sqrt{a^2 + b^2}$ and $\operatorname{tg} θ = \dfrac{b}{a}$ |
+| from polar to rectangular | $a = r \cos θ$ and $b = r \operatorname{sen} θ$ |
+
+For **adding**, the rectangular form is better: each part is added on its own. For **multiplying and dividing**, the polar one: the distances are multiplied or divided, and the angles added or subtracted. Besides, $\dfrac{1}{j} = -j$.
+
+**Example.** $30 + 40j = 50 \angle 53,1°$, because $\sqrt{30^2 + 40^2} = 50$ and $\operatorname{tg} 53,1° = \dfrac{40}{30}$. And $\dfrac{100 \angle 0°}{50 \angle 53,1°} = 2 \angle −53,1°$.
+
+If $a$ is negative, the calculator gives an angle on the opposite side: $180°$ must be added to it.
+
+</Explica>
+
+They are explained at length in [Algebra](https://computer-science-practice.github.io/algebra/en/).
+
+<Explica concepto="fasor">
+
+A **phasor** is the complex number that sums up an oscillation: its distance is the amplitude and its angle, the phase.
+
+$$
+v(t) = V \cos(ω t + φ) \quad \longleftrightarrow \quad V \angle φ
+$$
+
+Adding oscillations of the same frequency is adding their phasors. And differentiating is **multiplying by** $jω$: the amplitude is multiplied by $ω$ and the phase moves $90^\circ $ ahead. Differential equations become ordinary equations.
+
+**Example.** $3 \cos ω t + 4 \cos(ω t + 90^\circ )$: the phasors are $3$ and $4j$, and they add up to $3 + 4j = 5 \angle 53{,}1^\circ $. The sum is $5 \cos(ω t + 53{,}1^\circ )$, not an amplitude of $7$.
+
+</Explica>
+
+## Impedance
+
+<Explica concepto="impedancia">
+
+The **impedance** of a component is its voltage over its current, both as phasors. It is a complex "resistance", and it is measured in ohms:
+
+$$
+Z = \frac{V}{I}
+$$
+
+| Component | Law | Impedance |
+|---|---|---|
+| resistor | $v = R\,i$ | $R$ |
+| coil | $v = L\,\dfrac{di}{dt}$ | $jω L$ |
+| capacitor | $i = C\,\dfrac{dv}{dt}$ | $\dfrac{1}{jω C} = -\dfrac{j}{ω C}$ |
+
+Its distance says how many times larger the amplitude of the voltage is than that of the current. Its angle, how far ahead the **voltage** is.
+
+**Example.** If $Z = 50 Ω \angle 53,1°$ and $10 V \angle 0°$ are applied to it, $I = \dfrac{10 V \angle 0°}{50 Ω \angle 53,1°} = 0,2 A \angle −53,1°$.
+
+</Explica>
+
+<Explica concepto="reactancia">
+
+The imaginary part of the impedance is the **reactance** $X$. In a coil and in a capacitor it is all there is:
+
+$$
+X_L = ω L \qquad X_C = \frac{1}{ω C}
+$$
+
+and $Z_L = j\,X_L$, $Z_C = -j\,X_C$. It depends on the **frequency**:
+
+| | Low frequency | High frequency | The current |
+|---|---|---|---|
+| coil | a wire | a gap | **lags** by $90^\circ $ |
+| capacitor | a gap | a wire | **leads** by $90^\circ $ |
+
+**Example.** At $50\ \text{Hz}$, $ω = 314\ \text{rad}/\text{s}$. A capacitor of $10\ \mu \text{F}$ has $X_C = \dfrac{1}{314\ \text{rad}/\text{s} \cdot 10\ \mu \text{F}} = 318\ \Omega $, and a coil of $100\ \text{mH}$, $X_L = 314\ \text{rad}/\text{s} \cdot 100\ \text{mH} = 31{,}4\ \Omega $. At a frequency a hundred times higher they would be $3{,}18\ \Omega $ and $3{,}14\ \text{k}\Omega $.
+
+</Explica>
+
+It makes sense: a coil holds changes back, all the more the faster they are. A capacitor, if the voltage changes fast, never gets to fill up and the current keeps going back and forth. In the graph, the voltage $v$ and the current $i$ of a capacitor at $50\ \text{Hz}$: $i$ comes first.
+
+<Grafica
+	descripcion="Voltage and current of a capacitor at 50 hertz. The current reaches its maximum 5 milliseconds before the voltage: it leads by 90 degrees"
+	x={[0, 40]} y={[-12, 12]} paso={[10, 5]} alto={220}
+	ejes={['t (ms)', '']}
+	curvas={[
+		{ f: '10*cos(0.314159*x)', desde: 0, hasta: 40 },
+		{ f: '-6*sin(0.314159*x)', desde: 0, hasta: 40 },
+	]}
+	puntos={[{ x: 20, y: 10, etiqueta: 'v', lado: 'n' }, { x: 15, y: 6, etiqueta: 'i', lado: 'no', color: 1 }]}
+/>
+
+## AC circuits
+
+<Explica concepto="asociar-impedancias">
+
+With phasors and impedances **all** the rules of direct current hold: Ohm, Kirchhoff, dividers, meshes, nodes and Thévenin. In series impedances are added; in parallel,
+
+$$
+Z = \frac{Z_1\,Z_2}{Z_1 + Z_2}
+$$
+
+In series, the coil and the capacitor **subtract**, because their reactances have opposite signs: $Z = R + j\,(X_L - X_C)$.
+
+**Example.** $R = 30 Ω$, $X_L = 80 Ω$ and $X_C = 40 Ω$ in series: $Z = 30 + (80 - 40)j = 30 + 40j$, that is, $50 Ω \angle 53,1°$.
+
+</Explica>
+
+<Explica concepto="circuito-en-alterna">
+
+1. **Impedances.** With the $ω$ of the source, that of each component.
+2. **Source.** Its phasor, almost always with phase $0°$.
+3. **Solve** as with direct current, using complex numbers.
+4. **Go back.** Each phasor gives an amplitude and a phase.
+
+<Diagrama nombre="tema-16/rl" />
+
+**Example.** $10 V$ of amplitude, $ω = 400 rad/s$, $R = 30 Ω$ and $L = 100 mH$.
+
+1. $X_L = 400 rad/s · 100 mH = 40 Ω$, and $Z = 30 + 40j$, in ohms.
+2. The source is $10 V \angle 0°$.
+3. $I = \dfrac{10 V \angle 0°}{50 Ω \angle 53,1°} = 0,2 A \angle −53,1°$.
+4. $i(t) = 0,2 \cos(400 t - 53,1°)$, in amperes.
+
+Across the resistor there are $30 Ω · 0,2 A = 6 V$ and across the coil, $40 Ω · 0,2 A = 8 V$. They do **not** add up to $10 V$ as amplitudes, because they do not reach the maximum at the same time. As phasors they do: $\sqrt{(6 V)^2 + (8 V)^2} = 10 V$.
+
+</Explica>
+
+## The phone: each current its own way
+
+The wire of the radio chip has two ways out:
+
+- towards the **battery**, through a tiny coil of $100 nH$;
+- towards the **antenna**, through a capacitor of $100 pF$.
+
+| | Battery ($f = 0$) | Wifi ($f = 2,4 GHz$) |
+|---|---|---|
+| Coil | $X_L = 0$: goes through | $X_L = 2\pi · 2,4 GHz · 100 nH = 1508 Ω$: hardly goes through |
+| Capacitor | a gap: does not go through | $X_C = \dfrac{1}{2\pi · 2,4 GHz · 100 pF} = 0,663 Ω$: goes through |
+
+Nobody decides anything: the same component is a wire for one current and a wall for the other. In topic 17 this becomes a **filter**.
+
+(The numbers are made up, but of that size. At those frequencies, besides, even wires behave like coils.)
+
+## Practice
+
+- What happens to the reactance of a capacitor if the frequency doubles?
+- In series there are $3 V$ of amplitude across a resistor and $4 V$ across a capacitor. How much does the source give?
+- What angle does the impedance of an ideal coil have?
+- Can a circuit with a coil and a capacitor have an impedance with no imaginary part?

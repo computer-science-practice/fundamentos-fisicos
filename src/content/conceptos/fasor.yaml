@@ -1,0 +1,10 @@
+nombre: { es: "Fasor", en: "Phasor" }
+tipo: definicion
+definicion:
+  es: "El número complejo que resume una oscilación: su distancia es la amplitud y su ángulo, la fase."
+  en: "The complex number that sums up an oscillation: its distance is the amplitude and its angle, the phase."
+formula: "$V \\cos(ω t + φ) \\leftrightarrow V \\angle φ$"
+relacionados: [tension-alterna, complejo-polar, impedancia]
+errores:
+  - es: "Sumar las amplitudes de dos oscilaciones desfasadas."
+    en: "Adding the amplitudes of two oscillations that are out of phase."

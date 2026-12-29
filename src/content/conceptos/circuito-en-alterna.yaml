@@ -1,0 +1,7 @@
+nombre: { es: "Resolver un circuito en alterna", en: "Solving an AC circuit" }
+tipo: metodo
+definicion:
+  es: "Se pasa a impedancias y fasores, se resuelve como en continua y se vuelve a amplitudes y fases."
+  en: "Switch to impedances and phasors, solve as with direct current and go back to amplitudes and phases."
+alias: { es: ["fuente alterna", "régimen permanente en alterna"], en: ["AC source", "AC steady state"] }
+relacionados: [fasor, impedancia, asociar-impedancias, ley-de-mallas]

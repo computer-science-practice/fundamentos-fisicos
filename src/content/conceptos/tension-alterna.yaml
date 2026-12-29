@@ -1,0 +1,8 @@
+nombre: { es: "Tensión alterna", en: "Alternating voltage" }
+tipo: definicion
+definicion:
+  es: "Una tensión que oscila sin parar, con una amplitud, una frecuencia y una fase."
+  en: "A voltage that never stops oscillating, with an amplitude, a frequency and a phase."
+formula: "$v(t) = V \\cos(ω t + φ)$"
+alias: { es: ["corriente alterna", "fase", "desfase", "adelantada", "atrasada"], en: ["alternating current", "AC", "phase", "phase shift", "lead", "lag"] }
+relacionados: [oscilacion, fasor, generador-de-alterna]

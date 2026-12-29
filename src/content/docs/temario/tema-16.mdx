@@ -1,0 +1,188 @@
+---
+title: 'Tema 16. Corriente alterna e impedancia'
+description: 'Tensión alterna y desfase, números complejos en forma polar, fasores, reactancia, impedancia, asociación de impedancias y circuitos en alterna.'
+sidebar:
+  label: '16. Corriente alterna e impedancia'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El chip de radio del móvil recibe dos cosas por el mismo cable: la corriente **constante** de la batería, que lo alimenta, y la señal del wifi, que cambia $2400$ millones de veces por segundo. La primera no debe salir por la antena, y la segunda no debe colarse en la batería. ¿Cómo sabe cada una por dónde ir?
+
+En el tema anterior un circuito oscilaba solo. Aquí lo mueve una fuente que oscila sin parar.
+
+## Tensión alterna
+
+<Explica concepto="tension-alterna">
+
+Una **tensión alterna** es una oscilación que mantiene una fuente:
+
+$$
+v(t) = V \cos(ω t + φ)
+$$
+
+$V$ es la amplitud, $ω = 2\pi\,f$ y $φ$, la **fase**: en qué punto de la oscilación está en $t = 0$.
+
+Si dos oscilan a la misma frecuencia, lo que importa es la diferencia entre sus fases, el **desfase**. La que tiene la fase mayor llega antes a su máximo: va **adelantada**. Un ciclo completo son $360^\circ $.
+
+**Ejemplo.** Entre $10 \cos(ω t)$ y $4 \cos(ω t + 90^\circ )$, la segunda va adelantada $90^\circ $, un cuarto de ciclo. A $50\ \text{Hz}$, un ciclo dura $20\ \text{ms}$: llega $5\ \text{ms}$ antes.
+
+</Explica>
+
+En un circuito con resistencias, bobinas y condensadores, después de un momento **todo** oscila a la frecuencia de la fuente. De cada tensión y cada corriente solo falta saber dos cosas: su amplitud y su fase. Son dos números, y dos números caben en uno **complejo**.
+
+## Dos números en uno
+
+<Explica concepto="complejo-polar">
+
+Un número complejo se escribe de dos formas:
+
+- **binómica**, $a + bj$: un punto a la derecha $a$ y arriba $b$;
+- **polar**, $r \angle θ$: a una distancia $r$ y con un ángulo $θ$.
+
+En electricidad la unidad imaginaria es $j$, con $j^2 = -1$, porque la $i$ ya es la corriente.
+
+| Para pasar | Se calcula |
+|---|---|
+| de binómica a polar | $r = \sqrt{a^2 + b^2}$ y $\operatorname{tg} θ = \dfrac{b}{a}$ |
+| de polar a binómica | $a = r \cos θ$ y $b = r \operatorname{sen} θ$ |
+
+Para **sumar** va mejor la binómica: se suma cada parte por su lado. Para **multiplicar y dividir**, la polar: las distancias se multiplican o se dividen, y los ángulos se suman o se restan. Además, $\dfrac{1}{j} = -j$.
+
+**Ejemplo.** $30 + 40j = 50 \angle 53{,}1^\circ $, porque $\sqrt{30^2 + 40^2} = 50$ y $\operatorname{tg} 53{,}1^\circ  = \dfrac{40}{30}$. Y $\dfrac{100 \angle 0^\circ }{50 \angle 53{,}1^\circ } = 2 \angle -53{,}1^\circ $.
+
+Si $a$ es negativo, la calculadora da un ángulo que está en el lado contrario: hay que sumarle $180^\circ $.
+
+</Explica>
+
+Se explican con calma en [Álgebra](https://computer-science-practice.github.io/algebra/).
+
+<Explica concepto="fasor">
+
+Un **fasor** es el complejo que resume una oscilación: su distancia es la amplitud y su ángulo, la fase.
+
+$$
+v(t) = V \cos(ω t + φ) \quad \longleftrightarrow \quad V \angle φ
+$$
+
+Sumar oscilaciones de la misma frecuencia es sumar sus fasores. Y derivar es **multiplicar por** $jω$: la amplitud se multiplica por $ω$ y la fase se adelanta $90^\circ $. Las ecuaciones diferenciales se convierten en ecuaciones corrientes.
+
+**Ejemplo.** $3 \cos ω t + 4 \cos(ω t + 90^\circ )$: los fasores son $3$ y $4j$, y suman $3 + 4j = 5 \angle 53{,}1^\circ $. La suma es $5 \cos(ω t + 53{,}1^\circ )$, no una amplitud de $7$.
+
+</Explica>
+
+## La impedancia
+
+<Explica concepto="impedancia">
+
+La **impedancia** de una pieza es su tensión entre su corriente, las dos como fasores. Es una "resistencia" compleja, y se mide en ohmios:
+
+$$
+Z = \frac{V}{I}
+$$
+
+| Pieza | Ley | Impedancia |
+|---|---|---|
+| resistencia | $v = R\,i$ | $R$ |
+| bobina | $v = L\,\dfrac{di}{dt}$ | $jω L$ |
+| condensador | $i = C\,\dfrac{dv}{dt}$ | $\dfrac{1}{jω C} = -\dfrac{j}{ω C}$ |
+
+Su distancia dice cuántas veces es mayor la amplitud de la tensión que la de la corriente. Su ángulo, cuánto va adelantada la **tensión**.
+
+**Ejemplo.** Si $Z = 50\ \Omega  \angle 53{,}1^\circ $ y se le ponen $10\ \text{V} \angle 0^\circ $, $I = \dfrac{10\ \text{V} \angle 0^\circ }{50\ \Omega  \angle 53{,}1^\circ } = 0{,}2\ \text{A} \angle -53{,}1^\circ $.
+
+</Explica>
+
+<Explica concepto="reactancia">
+
+La parte imaginaria de la impedancia es la **reactancia** $X$. En una bobina y en un condensador es todo lo que hay:
+
+$$
+X_L = ω L \qquad X_C = \frac{1}{ω C}
+$$
+
+y $Z_L = j\,X_L$, $Z_C = -j\,X_C$. Depende de la **frecuencia**:
+
+| | Frecuencia baja | Frecuencia alta | La corriente va |
+|---|---|---|---|
+| bobina | un cable | un hueco | $90^\circ $ **atrasada** |
+| condensador | un hueco | un cable | $90^\circ $ **adelantada** |
+
+**Ejemplo.** A $50\ \text{Hz}$, $ω = 314\ \text{rad}/\text{s}$. Un condensador de $10\ \mu \text{F}$ tiene $X_C = \dfrac{1}{314\ \text{rad}/\text{s} \cdot 10\ \mu \text{F}} = 318\ \Omega $, y una bobina de $100\ \text{mH}$, $X_L = 314\ \text{rad}/\text{s} \cdot 100\ \text{mH} = 31{,}4\ \Omega $. A una frecuencia cien veces mayor serían $3{,}18\ \Omega $ y $3{,}14\ \text{k}\Omega $.
+
+</Explica>
+
+Tiene sentido: una bobina frena los cambios, y más cuanto más rápidos son. Un condensador, si la tensión cambia deprisa, no llega a llenarse nunca y la corriente no para de ir y venir. En la gráfica, la tensión $v$ y la corriente $i$ de un condensador a $50\ \text{Hz}$: $i$ llega antes.
+
+<Grafica
+	descripcion="Tensión y corriente de un condensador a 50 hercios. La corriente llega a su máximo 5 milisegundos antes que la tensión: va adelantada 90 grados"
+	x={[0, 40]} y={[-12, 12]} paso={[10, 5]} alto={220}
+	ejes={['t (ms)', '']}
+	curvas={[
+		{ f: '10*cos(0.314159*x)', desde: 0, hasta: 40 },
+		{ f: '-6*sin(0.314159*x)', desde: 0, hasta: 40 },
+	]}
+	puntos={[{ x: 20, y: 10, etiqueta: 'v', lado: 'n' }, { x: 15, y: 6, etiqueta: 'i', lado: 'no', color: 1 }]}
+/>
+
+## Circuitos en alterna
+
+<Explica concepto="asociar-impedancias">
+
+Con fasores e impedancias valen **todas** las reglas de la corriente continua: Ohm, Kirchhoff, divisores, mallas, nudos y Thévenin. En serie las impedancias se suman; en paralelo,
+
+$$
+Z = \frac{Z_1\,Z_2}{Z_1 + Z_2}
+$$
+
+En serie, la bobina y el condensador se **restan**, porque sus reactancias tienen signos contrarios: $Z = R + j\,(X_L - X_C)$.
+
+**Ejemplo.** $R = 30\ \Omega $, $X_L = 80\ \Omega $ y $X_C = 40\ \Omega $ en serie: $Z = 30 + (80 - 40)j = 30 + 40j$, es decir, $50\ \Omega  \angle 53{,}1^\circ $.
+
+</Explica>
+
+<Explica concepto="circuito-en-alterna">
+
+1. **Impedancias.** Con la $ω$ de la fuente, la de cada pieza.
+2. **Fuente.** Su fasor, casi siempre con fase $0^\circ $.
+3. **Resuelve** como en continua, con complejos.
+4. **Vuelve.** Cada fasor da una amplitud y una fase.
+
+<Diagrama nombre="tema-16/rl" />
+
+**Ejemplo.** $10\ \text{V}$ de amplitud, $ω = 400\ \text{rad}/\text{s}$, $R = 30\ \Omega $ y $L = 100\ \text{mH}$.
+
+1. $X_L = 400\ \text{rad}/\text{s} \cdot 100\ \text{mH} = 40\ \Omega $, y $Z = 30 + 40j$, en ohmios.
+2. La fuente es $10\ \text{V} \angle 0^\circ $.
+3. $I = \dfrac{10\ \text{V} \angle 0^\circ }{50\ \Omega  \angle 53{,}1^\circ } = 0{,}2\ \text{A} \angle -53{,}1^\circ $.
+4. $i(t) = 0{,}2 \cos(400 t - 53{,}1^\circ )$, en amperios.
+
+En la resistencia hay $30\ \Omega \cdot 0{,}2\ \text{A} = 6\ \text{V}$ y en la bobina, $40\ \Omega \cdot 0{,}2\ \text{A} = 8\ \text{V}$. **No** suman $10\ \text{V}$ como amplitudes, porque no llegan al máximo a la vez. Como fasores sí: $\sqrt{(6\ \text{V})^2 + (8\ \text{V})^2} = 10\ \text{V}$.
+
+</Explica>
+
+## El móvil: cada corriente por su sitio
+
+En el cable del chip de radio hay dos caminos:
+
+- hacia la **batería**, a través de una bobina pequeñísima, de $100\ \text{nH}$;
+- hacia la **antena**, a través de un condensador de $100\ \text{pF}$.
+
+| | Batería ($f = 0$) | Wifi ($f = 2{,}4\ \text{GHz}$) |
+|---|---|---|
+| Bobina | $X_L = 0$: pasa | $X_L = 2\pi \cdot 2{,}4\ \text{GHz} \cdot 100\ \text{nH} = 1508\ \Omega $: apenas pasa |
+| Condensador | un hueco: no pasa | $X_C = \dfrac{1}{2\pi \cdot 2{,}4\ \text{GHz} \cdot 100\ \text{pF}} = 0{,}663\ \Omega $: pasa |
+
+Nadie decide nada: la misma pieza es un cable para una corriente y un muro para la otra. En el tema 17 esto se convierte en un **filtro**.
+
+(Los números son inventados, pero de ese tamaño. A esas frecuencias, además, hasta los cables se portan como bobinas).
+
+## Para practicar
+
+- ¿Qué le pasa a la reactancia de un condensador si la frecuencia se dobla?
+- En serie hay $3\ \text{V}$ de amplitud en una resistencia y $4\ \text{V}$ en un condensador. ¿Cuánto da la fuente?
+- ¿Qué ángulo tiene la impedancia de una bobina ideal?
+- ¿Puede un circuito con una bobina y un condensador tener una impedancia sin parte imaginaria?

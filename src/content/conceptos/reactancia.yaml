@@ -1,0 +1,10 @@
+nombre: { es: "Reactancia", en: "Reactance" }
+tipo: definicion
+definicion:
+  es: "La parte imaginaria de la impedancia. La de una bobina crece con la frecuencia y la de un condensador baja."
+  en: "The imaginary part of the impedance. That of a coil grows with frequency and that of a capacitor falls."
+formula: "$X_L = ω L \\qquad X_C = \\dfrac{1}{ω C}$"
+relacionados: [impedancia, autoinduccion, capacidad]
+errores:
+  - es: "Usar la frecuencia en hercios en lugar de la frecuencia angular."
+    en: "Using the frequency in hertz instead of the angular frequency."

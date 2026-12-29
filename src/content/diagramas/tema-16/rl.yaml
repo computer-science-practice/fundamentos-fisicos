@@ -1,0 +1,37 @@
+tipo: electrico
+piezas:
+- tipo: alterna
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 0
+  nombre: V
+  valor: 10 V
+- tipo: resistencia
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: R
+  valor: 30 Ω
+  corriente: I
+  tension: V_R
+- tipo: bobina
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: L
+  valor: 100 mH
+  tension: V_L
+cables:
+- - - 2
+    - 2
+  - - 0
+    - 2

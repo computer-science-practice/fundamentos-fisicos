@@ -1,0 +1,10 @@
+nombre: { es: "Asociar impedancias", en: "Combining impedances" }
+tipo: regla
+definicion:
+  es: "Se suman en serie y se combinan en paralelo como las resistencias, pero con números complejos."
+  en: "They add in series and combine in parallel like resistors, but with complex numbers."
+formula: "$Z = Z_1 + Z_2 \\qquad Z = \\dfrac{Z_1\\,Z_2}{Z_1 + Z_2}$"
+relacionados: [impedancia, resistencias-en-serie, resistencias-en-paralelo]
+errores:
+  - es: "Sumar las reactancias de una bobina y un condensador en serie: se restan."
+    en: "Adding the reactances of a coil and a capacitor in series: they subtract."
