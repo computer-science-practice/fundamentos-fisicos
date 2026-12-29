@@ -26,6 +26,16 @@ Spanish. The content may also vary: compare it with the syllabus of your own cou
 - **Concepts**: one card per law, quantity or method. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: between 60 and 100 per topic, easy, intermediate and hard, with hints and instant checking. You write
+  quantities with their unit and solve circuits from a drawing. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Constants and units](tablas/)**: the constants, prefixes, units and circuit symbols.
+- **[Resources](recursos/)**: videos, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
 
 Each topic builds on the previous ones, so it is best to follow the order.
 

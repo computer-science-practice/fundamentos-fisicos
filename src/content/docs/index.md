@@ -26,6 +26,16 @@ también puede variar: compáralo con la guía docente de tu asignatura.
 - **Conceptos**: una ficha por ley, magnitud o método. Los términos enlazados del texto abren
   una ventanita con la definición, sin salir de la página.
 - **Resumen**: cada tema en una página, para repasar.
+- **[Ejercicios](ejercicios/)**: entre 60 y 100 por tema, de nivel fácil, medio y difícil, con pistas y corrección al momento. Escribes
+  cantidades con su unidad y resuelves circuitos dibujados. Cada tema tiene además un examen.
+- **[Práctica rápida](practica-rapida/)**: ejercicios al azar de uno en uno, para un rato suelto.
+  Eliges los temas y el nivel, y lo dejas cuando quieras.
+- **[Examen final](examen-final/)**: diez preguntas de nivel medio y difícil de los temas que
+  elijas, sin saber de cuál es cada una.
+- **[Constantes y unidades](tablas/)**: las constantes, los prefijos, las unidades y los símbolos de los circuitos.
+- **[Recursos](recursos/)**: vídeos, libros abiertos y herramientas gratuitas.
+- **[Referencias](referencias/)**: de dónde sale el material, con la bibliografía de la asignatura.
+
 
 Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
