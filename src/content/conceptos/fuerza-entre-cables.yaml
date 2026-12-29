@@ -1,0 +1,10 @@
+nombre: { es: "Fuerza entre cables paralelos", en: "Force between parallel wires" }
+tipo: ley
+definicion:
+  es: "Dos corrientes en el mismo sentido se atraen, y en sentidos contrarios se repelen."
+  en: "Two currents in the same direction attract, and in opposite directions repel."
+formula: "$\\dfrac{F}{L} = \\dfrac{μ_0\\,I_1\\,I_2}{2\\pi\\,d}$"
+relacionados: [campo-de-un-cable-recto, fuerza-sobre-un-cable]
+errores:
+  - es: "Creer que se comportan como las cargas: es al revés."
+    en: "Believing that they behave like charges: it is the opposite."

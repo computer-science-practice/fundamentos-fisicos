@@ -1,0 +1,64 @@
+tipo: campo
+descripcion: A la izquierda, dos cables con corrientes en el mismo sentido se atraen. A la derecha, con
+  corrientes contrarias se repelen|On the left, two wires with currents in the same direction attract.
+  On the right, with opposite currents they repel
+x:
+- -4.8
+- 4.8
+y:
+- -0.9
+- 0.9
+hilos:
+- en:
+  - -3.8
+  - 0
+  sentido: sale
+  nombre: I_1
+- en:
+  - -1.4
+  - 0
+  sentido: sale
+  nombre: I_2
+- en:
+  - 1.9
+  - 0
+  sentido: sale
+  nombre: I_1
+- en:
+  - 3.6
+  - 0
+  sentido: entra
+  nombre: I_2
+vectores:
+- en:
+  - -3.6
+  - 0
+  v:
+  - 0.8
+  - 0
+  nombre: F
+  lado: s
+- en:
+  - -1.6
+  - 0
+  v:
+  - -0.8
+  - 0
+  nombre: F
+  lado: s
+- en:
+  - 1.7
+  - 0
+  v:
+  - -0.8
+  - 0
+  nombre: F
+  lado: s
+- en:
+  - 3.8
+  - 0
+  v:
+  - 0.8
+  - 0
+  nombre: F
+  lado: s

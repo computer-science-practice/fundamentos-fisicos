@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Ampère", en: "Ampère's law" }
+tipo: ley
+definicion:
+  es: "Al sumar el campo a lo largo de un camino cerrado sale la corriente que lo atraviesa, por una constante."
+  en: "Adding up the field along a closed path gives the current going through it, times a constant."
+formula: "$\\oint \\vec B \\cdot d\\vec l = μ_0\\,I_{\\text{dentro}}$ || $\\oint \\vec B \\cdot d\\vec l = μ_0\\,I_{\\text{inside}}$"
+alias: { es: ["circulación", "camino cerrado"], en: ["circulation", "closed path"] }
+relacionados: [ley-de-gauss, campo-de-un-cable-recto, campo-de-un-solenoide, campo-de-un-toroide]
+errores:
+  - es: "Concluir que el campo es cero porque la corriente de dentro es cero."
+    en: "Concluding that the field is zero because the current inside is zero."

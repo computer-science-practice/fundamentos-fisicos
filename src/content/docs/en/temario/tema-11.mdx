@@ -1,0 +1,185 @@
+---
+title: 'Topic 11. The field created by a current: Ampère''s law'
+description: 'The field of a straight wire, the force between two wires, the Biot-Savart law, the field of a loop, Ampère''s law, solenoids and toroids.'
+sidebar:
+  label: '11. The field created by a current: Ampère''s law'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Your phone is on the table, with the compass open, and you bring the charger cable close to it. It carries $2\ \text{A}$. Should the compass go mad?
+
+In the previous topic, magnetic fields pushed currents. Here you will see the opposite: currents **create** magnetic fields.
+
+## The field of a wire
+
+<Explica concepto="campo-de-un-cable-recto">
+
+A long straight wire carrying a current $I$ creates a field that goes round it. At a distance $r$ it is
+
+$$
+B = \frac{μ_0\,I}{2\pi\,r} \qquad μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+$$
+
+$μ_0$ is the **permeability of free space**, and in air it is almost the same. Since $\dfrac{μ_0}{2\pi} = 2·10⁻⁷ T·m/A$, the sums are easy.
+
+The lines are **circles** centred on the wire. Their direction is again given by the right hand: with your thumb along the current, your fingers close like the field.
+
+<Diagrama nombre="tema-11/hilo" />
+
+**Example.** At $5 cm$ from a wire carrying $10 A$ there is $B = \dfrac{2·10⁻⁷ T·m/A · 10 A}{0,05 m} = 40 µT$, almost like the Earth's field.
+
+</Explica>
+
+If there are several wires, the fields add up **as vectors**, just like electric ones.
+
+<Explica concepto="fuerza-entre-cables">
+
+A wire creates a field, and another wire in that field feels a force. Between two parallel wires a distance $d$ apart, the force per metre is
+
+$$
+\frac{F}{L} = \frac{μ_0\,I_1\,I_2}{2\pi\,d}
+$$
+
+- Currents in the **same direction** **attract**.
+- Currents in **opposite directions** **repel**.
+
+It is the opposite of charges. And the two forces are equal, even if the currents are not.
+
+<Diagrama nombre="tema-11/entre-cables" />
+
+**Example.** Two wires $2\ \text{mm}$ apart with $5\ \text{A}$ each push each other with $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 5\ \text{A} \cdot 5\ \text{A}}{0{,}002\ \text{m}} = 2{,}5\ \text{mN}/\text{m}$.
+
+</Explica>
+
+## Little bits of current
+
+<Explica concepto="ley-de-biot-savart">
+
+The formula for the straight wire comes from adding up little bits. A bit of wire $d\vec l$ carrying a current $I$ creates, at a distance $r$, a field
+
+$$
+d\vec B = \frac{μ_0}{4\pi}\,\frac{I\,d\vec l \times \hat r}{r^2}
+$$
+
+$\hat r$ is the unit vector from the bit to the point. This is the **Biot-Savart law**: it does in magnetism what Coulomb's law does in electricity. The field falls with the square of the distance and is perpendicular to the bit and to $\hat r$. Along the line of the bit itself it is zero.
+
+</Explica>
+
+<Explica concepto="campo-de-una-espira">
+
+At the centre of a circular loop of radius $R$, all the bits are at the same distance and push the same way. The sum is easy: $\dfrac{μ_0\,I}{4\pi\,R^2}$ times the length $2\pi\,R$. With $N$ turns together:
+
+$$
+B = \frac{μ_0\,N\,I}{2\,R}
+$$
+
+For the direction, use the right hand the other way round: the fingers follow the current and the **thumb** gives the field. The loop behaves like a flat magnet, with a north face and a south face.
+
+<Diagrama nombre="tema-11/espira" />
+
+**Example.** $20$ turns of $3\ \text{cm}$ radius with $0{,}5\ \text{A}$ give $\dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 20 \cdot 0{,}5\ \text{A}}{2 \cdot 0{,}03\ \text{m}} = 209\ \mu \text{T}$, about four times the Earth's field.
+
+</Explica>
+
+## Ampère's law
+
+<Explica concepto="ley-de-ampere">
+
+In electricity, [[ley-de-gauss|Gauss's law]] saves adding up when there is symmetry. In magnetism **Ampère's law** does it. Choose a **closed path** and add up, on each stretch, the part of the field along the path times the length of the stretch:
+
+$$
+\oint \vec B \cdot d\vec l = μ_0\,I_{\text{inside}}
+$$
+
+$I_{\text{inside}}$ is the current that goes **through** the path, with a sign: positive if it points like the thumb when the fingers follow the path, and negative if it is the opposite.
+
+<Diagrama nombre="tema-11/ampere" />
+
+- The current outside, $I_3$, does not count in the sum, although it does create a field on the path.
+- The shape of the path does not matter.
+
+**Example.** With $I_1 = 5\ \text{A}$ outwards and $I_2 = 2\ \text{A}$ inwards, the sum around $C$, going anticlockwise, is $μ_0$ times $5\ \text{A} - 2\ \text{A} = 3\ \text{A}$: about $3{,}77 \cdot 10^{-6}\ \text{T}\cdot \text{m}$.
+
+</Explica>
+
+The straight wire takes one line. By symmetry, $B$ is the same all along a circle of radius $r$ and always points along it: $B \cdot 2\pi\,r = μ_0\,I$.
+
+<Explica concepto="campo-dentro-de-un-cable">
+
+And **inside** the wire, of radius $R$? A circle of radius $r < R$ only encloses part of the current, what fits in its area: $I\,\dfrac{r^2}{R^2}$. Ampère's law gives
+
+$$
+B = \frac{μ_0\,I\,r}{2\pi\,R^2}
+$$
+
+It grows in a straight line from zero, on the axis, to the surface, and from there it falls as $1/r$.
+
+<Grafica
+	descripcion="Magnetic field against distance from the axis, for a wire of 2 millimetres radius carrying 20 amperes. It rises in a straight line from 0 to 2 milliteslas at the surface and then falls more and more slowly"
+	x={[0, 10]} y={[0, 2.5]} paso={[2, 0.5]}
+	ejes={['r (mm)', 'B (mT)']}
+	curvas={[
+		{ f: 'x', desde: 0, hasta: 2 },
+		{ f: '4/x', desde: 2, hasta: 10 },
+	]}
+	guias={[{ x: 2, y: 2 }]}
+/>
+
+</Explica>
+
+## Coils
+
+<Explica concepto="campo-de-un-solenoide">
+
+A **solenoid** is a wire wound in a spiral, much longer than it is wide. Inside, the fields of all the turns add up and give a **uniform** field; outside, they almost cancel.
+
+<Diagrama nombre="tema-11/solenoide" />
+
+With a rectangular path, half inside and half outside, Ampère's law gives $B\,L = μ_0\,N\,I$, that is,
+
+$$
+B = μ_0\,\frac{N}{L}\,I
+$$
+
+Only the current and the turns **per metre** matter: not the radius, nor where inside it is measured.
+
+**Example.** $400$ turns in $20\ \text{cm}$ are $2000$ turns per metre. With $2\ \text{A}$, $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 2\ \text{A} = 5{,}03\ \text{mT}$.
+
+</Explica>
+
+<Explica concepto="campo-de-un-toroide">
+
+A **toroid** is a solenoid bent into the shape of a doughnut. All the field is **enclosed** inside. A circle of radius $r$ inside the doughnut encloses the $N$ turns:
+
+$$
+B = \frac{μ_0\,N\,I}{2\pi\,r}
+$$
+
+Outside, the field is zero, and that is why toroids are used when you do not want to disturb what is next to them.
+
+</Explica>
+
+## The phone: the cable and the compass
+
+The compass measures the Earth's field, about $50 µT$. A single wire with $2 A$, at $2 cm$, would create $\dfrac{2·10⁻⁷ T·m/A · 2 A}{0,02 m} = 20 µT$: the needle would swing a lot.
+
+But the charger cable has **two** wires, there and back, with opposite currents and very close together. If they are $1 mm$ apart, in line with the compass, their fields are
+
+$$
+\frac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\ \text{A}}{0{,}020\ \text{m}} - \frac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\ \text{A}}{0{,}021\ \text{m}} = 20\ \mu \text{T} - 19{,}05\ \mu \text{T} = 0{,}95\ \mu \text{T}
+$$
+
+They almost cancel: the compass hardly notices. The magnets in the speaker and in some cases disturb it much more, and that is why the phone sometimes asks you to move it in a figure of eight: that way it learns which part of the field comes from itself and subtracts it.
+
+(The numbers are made up, but of that size.)
+
+## Practice
+
+- Two parallel wires carry $3\ \text{A}$ in the same direction. What is the field exactly halfway between them?
+- Do two neighbouring turns of a solenoid attract or repel each other?
+- A coaxial cable carries $I$ along its centre and the same $I$ back along the outer braid. Using Ampère's law, what field is there outside?
+- If a solenoid is made twice as long with twice as many turns, does the field inside change?

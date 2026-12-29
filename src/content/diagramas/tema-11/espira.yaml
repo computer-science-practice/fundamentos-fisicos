@@ -1,0 +1,38 @@
+tipo: campo
+descripcion: Una espira circular con la corriente en sentido contrario a las agujas del reloj. En el centro,
+  el campo sale del papel|A circular loop with the current going anticlockwise. At the centre, the field
+  comes out of the page
+x:
+- -2.4
+- 2.4
+y:
+- -1.9
+- 1.9
+circulos:
+- centro:
+  - 0
+  - 0
+  radio: 1.5
+  sentido: antihorario
+  clase: cable
+hilos:
+- en:
+  - 0
+  - 0
+  sentido: sale
+  nombre: B
+  lado: e
+segmentos:
+- de:
+  - 0
+  - 0
+  a:
+  - -1.06
+  - -1.06
+  nombre: R
+  lado: se
+textos:
+- en:
+  - 1.5
+  - 1.4
+  texto: I

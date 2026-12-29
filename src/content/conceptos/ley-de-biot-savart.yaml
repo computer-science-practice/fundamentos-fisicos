@@ -1,0 +1,7 @@
+nombre: { es: "Ley de Biot y Savart", en: "Biot-Savart law" }
+tipo: ley
+definicion:
+  es: "El campo que crea un trocito de corriente. El de un cable entero es la suma de todos."
+  en: "The field created by a little bit of current. That of a whole wire is the sum of them all."
+formula: "$d\\vec B = \\dfrac{μ_0}{4\\pi}\\,\\dfrac{I\\,d\\vec l \\times \\hat r}{r^2}$"
+relacionados: [campo-de-una-espira, producto-vectorial, ley-de-coulomb]

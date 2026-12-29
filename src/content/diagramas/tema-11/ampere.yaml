@@ -1,0 +1,35 @@
+tipo: campo
+descripcion: 'Un camino cerrado C que rodea dos cables: uno sale del papel y otro entra. Un tercer cable
+  queda fuera|A closed path C around two wires: one comes out of the page and the other goes in. A third
+  wire is outside'
+x:
+- -2.8
+- 4.4
+y:
+- -1.8
+- 1.8
+superficies:
+- centro:
+  - 0
+  - 0
+  radio: 1.5
+  nombre: C
+  rotulo:
+  - -1.35
+  - 1.35
+hilos:
+- en:
+  - -0.6
+  - 0
+  sentido: sale
+  nombre: I_1
+- en:
+  - 0.6
+  - 0
+  sentido: entra
+  nombre: I_2
+- en:
+  - 3.2
+  - 0
+  sentido: sale
+  nombre: I_3

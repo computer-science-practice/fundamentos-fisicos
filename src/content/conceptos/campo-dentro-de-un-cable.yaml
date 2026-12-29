@@ -1,0 +1,7 @@
+nombre: { es: "Campo dentro de un cable", en: "Field inside a wire" }
+tipo: regla
+definicion:
+  es: "Crece en línea recta desde el eje hasta la superficie, porque cada círculo encierra solo una parte de la corriente."
+  en: "It grows in a straight line from the axis to the surface, because each circle encloses only part of the current."
+formula: "$B = \\dfrac{μ_0\\,I\\,r}{2\\pi\\,R^2}$"
+relacionados: [ley-de-ampere, campo-de-un-cable-recto]

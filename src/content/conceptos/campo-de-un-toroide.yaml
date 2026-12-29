@@ -1,0 +1,8 @@
+nombre: { es: "Campo de un toroide", en: "Field of a toroid" }
+tipo: regla
+definicion:
+  es: "En una bobina en forma de rosquilla el campo queda encerrado dentro."
+  en: "In a doughnut-shaped coil the field is enclosed inside."
+formula: "$B = \\dfrac{μ_0\\,N\\,I}{2\\pi\\,r}$"
+alias: { es: ["bobina toroidal", "anillo"], en: ["toroidal coil", "ring"] }
+relacionados: [campo-de-un-solenoide, ley-de-ampere]

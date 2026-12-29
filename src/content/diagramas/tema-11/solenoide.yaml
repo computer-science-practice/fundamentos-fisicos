@@ -1,0 +1,37 @@
+tipo: campo
+descripcion: Un solenoide visto de lado, con la corriente hacia abajo por delante. Dentro, el campo es
+  uniforme y va hacia la derecha|A solenoid seen from the side, with the current going down at the front.
+  Inside, the field is uniform and points to the right
+x:
+- -4
+- 4.4
+y:
+- -1.5
+- 1.5
+solenoides:
+- de:
+  - -3
+  - 0
+  largo: 6
+  radio: 1
+  vueltas: 10
+  corriente: abajo
+vectores:
+- en:
+  - 3.1
+  - 0
+  v:
+  - 1
+  - 0
+  nombre: B
+  color: b
+  lado: n
+- en:
+  - -4
+  - 0
+  v:
+  - 0.9
+  - 0
+  nombre: B
+  color: b
+  lado: n

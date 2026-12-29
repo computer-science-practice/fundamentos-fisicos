@@ -1,0 +1,11 @@
+nombre: { es: "Campo de un cable recto", en: "Field of a straight wire" }
+tipo: ley
+definicion:
+  es: "Una corriente recta crea un campo que da vueltas a su alrededor y baja con la distancia."
+  en: "A straight current creates a field that goes round it and falls with distance."
+formula: "$B = \\dfrac{μ_0\\,I}{2\\pi\\,r}$"
+alias: { es: ["permeabilidad del vacío", "regla de la mano derecha para corrientes"], en: ["permeability of free space", "right-hand grip rule"] }
+relacionados: [fuerza-entre-cables, ley-de-ampere, campo-magnetico, campo-de-un-hilo]
+errores:
+  - es: "Dibujar el campo saliendo del cable: da vueltas a su alrededor."
+    en: "Drawing the field coming out of the wire: it goes round it."

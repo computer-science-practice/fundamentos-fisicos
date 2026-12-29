@@ -1,0 +1,30 @@
+tipo: campo
+descripcion: Dos cables vistos de punta. A la izquierda la corriente sale del papel y el campo gira en
+  sentido contrario a las agujas del reloj. A la derecha entra y gira como las agujas|Two wires seen end-on.
+  On the left the current comes out of the page and the field goes round anticlockwise. On the right it
+  goes in and the field goes round clockwise
+x:
+- -4.6
+- 4.6
+y:
+- -2
+- 2
+hilos:
+- en:
+  - -2.3
+  - 0
+  sentido: sale
+  nombre: I
+  lado: ne
+  circulos:
+  - 0.8
+  - 1.6
+- en:
+  - 2.3
+  - 0
+  sentido: entra
+  nombre: I
+  lado: ne
+  circulos:
+  - 0.8
+  - 1.6

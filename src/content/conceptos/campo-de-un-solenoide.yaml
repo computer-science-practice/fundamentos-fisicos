@@ -1,0 +1,11 @@
+nombre: { es: "Campo de un solenoide", en: "Field of a solenoid" }
+tipo: regla
+definicion:
+  es: "Dentro de una bobina larga el campo es uniforme y depende de las vueltas por metro; fuera es casi cero."
+  en: "Inside a long coil the field is uniform and depends on the turns per metre; outside it is almost zero."
+formula: "$B = μ_0\\,\\dfrac{N}{L}\\,I$"
+alias: { es: ["bobina", "vueltas por metro"], en: ["coil", "turns per metre"] }
+relacionados: [ley-de-ampere, campo-de-una-espira, campo-de-un-toroide, campo-uniforme]
+errores:
+  - es: "Usar el número total de vueltas sin dividir por la longitud."
+    en: "Using the total number of turns without dividing by the length."

@@ -1,0 +1,8 @@
+nombre: { es: "Campo de una espira", en: "Field of a loop" }
+tipo: regla
+definicion:
+  es: "En el centro de una espira circular el campo es perpendicular a ella, y se multiplica por el número de vueltas."
+  en: "At the centre of a circular loop the field is perpendicular to it, and is multiplied by the number of turns."
+formula: "$B = \\dfrac{μ_0\\,N\\,I}{2\\,R}$"
+alias: { es: ["bobina plana", "cara norte"], en: ["flat coil", "north face"] }
+relacionados: [ley-de-biot-savart, campo-de-un-solenoide, momento-sobre-una-espira]

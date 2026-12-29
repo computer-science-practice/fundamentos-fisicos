@@ -1,0 +1,185 @@
+---
+title: 'Tema 11. El campo que crea una corriente: ley de Ampère'
+description: 'Campo de un cable recto, fuerza entre dos cables, ley de Biot y Savart, campo de una espira, ley de Ampère, solenoides y toroides.'
+sidebar:
+  label: '11. El campo que crea una corriente: ley de Ampère'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Tienes el móvil sobre la mesa, con la brújula abierta, y le acercas el cable del cargador. Por él pasan $2\ \text{A}$. ¿Debería volverse loca la brújula?
+
+En el tema anterior, los campos magnéticos empujaban a las corrientes. Aquí se ve lo contrario: las corrientes **crean** campos magnéticos.
+
+## El campo de un cable
+
+<Explica concepto="campo-de-un-cable-recto">
+
+Un cable recto y largo con corriente $I$ crea un campo que da vueltas a su alrededor. A una distancia $r$ vale
+
+$$
+B = \frac{μ_0\,I}{2\pi\,r} \qquad μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+$$
+
+$μ_0$ es la **permeabilidad del vacío**, y en el aire vale casi lo mismo. Como $\dfrac{μ_0}{2\pi} = 2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$, las cuentas salen fáciles.
+
+Las líneas son **circunferencias** con el centro en el cable. Su sentido lo da otra vez la mano derecha: con el pulgar en el sentido de la corriente, los dedos se cierran como el campo.
+
+<Diagrama nombre="tema-11/hilo" />
+
+**Ejemplo.** A $5\ \text{cm}$ de un cable con $10\ \text{A}$ hay $B = \dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 10\ \text{A}}{0{,}05\ \text{m}} = 40\ \mu \text{T}$, casi como el campo de la Tierra.
+
+</Explica>
+
+Si hay varios cables, los campos se suman **como vectores**, igual que los eléctricos.
+
+<Explica concepto="fuerza-entre-cables">
+
+Un cable crea un campo, y otro cable que esté en él nota una fuerza. Entre dos cables paralelos separados una distancia $d$, la fuerza por cada metro es
+
+$$
+\frac{F}{L} = \frac{μ_0\,I_1\,I_2}{2\pi\,d}
+$$
+
+- Corrientes en el **mismo sentido** se **atraen**.
+- Corrientes en **sentidos contrarios** se **repelen**.
+
+Es al revés que con las cargas. Y las dos fuerzas son iguales, aunque las corrientes no lo sean.
+
+<Diagrama nombre="tema-11/entre-cables" />
+
+**Ejemplo.** Dos hilos a $2\ \text{mm}$ con $5\ \text{A}$ cada uno se empujan con $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 5\ \text{A} \cdot 5\ \text{A}}{0{,}002\ \text{m}} = 2{,}5\ \text{mN}/\text{m}$.
+
+</Explica>
+
+## Trocitos de corriente
+
+<Explica concepto="ley-de-biot-savart">
+
+La fórmula del cable recto sale de sumar trocitos. Un trozo de cable $d\vec l$ con corriente $I$ crea, a una distancia $r$, un campo
+
+$$
+d\vec B = \frac{μ_0}{4\pi}\,\frac{I\,d\vec l \times \hat r}{r^2}
+$$
+
+$\hat r$ es el vector unitario que va del trozo al punto. Es la **ley de Biot y Savart**: hace en el magnetismo lo que la ley de Coulomb en la electricidad. El campo baja con el cuadrado de la distancia y es perpendicular al trozo y a $\hat r$. En la recta del propio trozo es cero.
+
+</Explica>
+
+<Explica concepto="campo-de-una-espira">
+
+En el centro de una espira circular de radio $R$, todos los trozos están a la misma distancia y empujan hacia el mismo lado. La suma es sencilla: $\dfrac{μ_0\,I}{4\pi\,R^2}$ por la longitud $2\pi\,R$. Con $N$ vueltas juntas:
+
+$$
+B = \frac{μ_0\,N\,I}{2\,R}
+$$
+
+El sentido, con la mano derecha al revés que antes: los dedos siguen la corriente y el **pulgar** da el campo. La espira se comporta como un imán plano, con una cara norte y otra sur.
+
+<Diagrama nombre="tema-11/espira" />
+
+**Ejemplo.** $20$ vueltas de $3\ \text{cm}$ de radio con $0{,}5\ \text{A}$ dan $\dfrac{4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 20 \cdot 0{,}5\ \text{A}}{2 \cdot 0{,}03\ \text{m}} = 209\ \mu \text{T}$, unas cuatro veces el campo de la Tierra.
+
+</Explica>
+
+## La ley de Ampère
+
+<Explica concepto="ley-de-ampere">
+
+En electricidad, la [[ley-de-gauss|ley de Gauss]] ahorra sumar cuando hay simetría. En magnetismo lo hace la **ley de Ampère**. Se elige un **camino cerrado** y se suma, en cada tramo, la parte del campo que va en la dirección del camino por la longitud del tramo:
+
+$$
+\oint \vec B \cdot d\vec l = μ_0\,I_{\text{dentro}}
+$$
+
+$I_{\text{dentro}}$ es la corriente que **atraviesa** el camino, con signo: positiva la que va como el pulgar cuando los dedos siguen el camino, y negativa la contraria.
+
+<Diagrama nombre="tema-11/ampere" />
+
+- La corriente de fuera, $I_3$, no cuenta en la suma, aunque sí crea campo sobre el camino.
+- La forma del camino da igual.
+
+**Ejemplo.** Con $I_1 = 5\ \text{A}$ hacia fuera e $I_2 = 2\ \text{A}$ hacia dentro, la suma alrededor de $C$, en sentido contrario a las agujas del reloj, es $μ_0$ por $5\ \text{A} - 2\ \text{A} = 3\ \text{A}$: unos $3{,}77 \cdot 10^{-6}\ \text{T}\cdot \text{m}$.
+
+</Explica>
+
+El cable recto sale en una línea. Por simetría, $B$ vale lo mismo en toda una circunferencia de radio $r$ y va siempre en su dirección: $B \cdot 2\pi\,r = μ_0\,I$.
+
+<Explica concepto="campo-dentro-de-un-cable">
+
+¿Y **dentro** del cable, de radio $R$? Un círculo de radio $r < R$ solo encierra una parte de la corriente, la que cabe en su área: $I\,\dfrac{r^2}{R^2}$. La ley de Ampère da
+
+$$
+B = \frac{μ_0\,I\,r}{2\pi\,R^2}
+$$
+
+Crece en línea recta desde cero, en el eje, hasta la superficie, y a partir de ahí baja como $1/r$.
+
+<Grafica
+	descripcion="Campo magnético según la distancia al eje, para un cable de 2 milímetros de radio con 20 amperios. Sube en línea recta de 0 a 2 militeslas en la superficie y después baja cada vez más despacio"
+	x={[0, 10]} y={[0, 2.5]} paso={[2, 0.5]}
+	ejes={['r (mm)', 'B (mT)']}
+	curvas={[
+		{ f: 'x', desde: 0, hasta: 2 },
+		{ f: '4/x', desde: 2, hasta: 10 },
+	]}
+	guias={[{ x: 2, y: 2 }]}
+/>
+
+</Explica>
+
+## Bobinas
+
+<Explica concepto="campo-de-un-solenoide">
+
+Un **solenoide** es un hilo enrollado en espiral, mucho más largo que ancho. Dentro, los campos de todas las vueltas se suman y dan un campo **uniforme**; fuera, casi se anulan.
+
+<Diagrama nombre="tema-11/solenoide" />
+
+Con un camino rectangular, medio dentro y medio fuera, la ley de Ampère da $B\,L = μ_0\,N\,I$, es decir,
+
+$$
+B = μ_0\,\frac{N}{L}\,I
+$$
+
+Solo importan la corriente y las vueltas **por metro**: no el radio ni en qué punto de dentro se mida.
+
+**Ejemplo.** $400$ vueltas en $20\ \text{cm}$ son $2000$ vueltas por metro. Con $2\ \text{A}$, $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 2\ \text{A} = 5{,}03\ \text{mT}$.
+
+</Explica>
+
+<Explica concepto="campo-de-un-toroide">
+
+Un **toroide** es un solenoide doblado en forma de rosquilla. Todo el campo queda **encerrado** dentro. Un círculo de radio $r$ por dentro de la rosquilla encierra las $N$ vueltas:
+
+$$
+B = \frac{μ_0\,N\,I}{2\pi\,r}
+$$
+
+Fuera, el campo es cero, y por eso los toroides se usan cuando no se quiere molestar a lo que hay al lado.
+
+</Explica>
+
+## El móvil: el cable y la brújula
+
+La brújula mide el campo de la Tierra, unos $50\ \mu \text{T}$. Un solo hilo con $2\ \text{A}$, a $2\ \text{cm}$, crearía $\dfrac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\ \text{A}}{0{,}02\ \text{m}} = 20\ \mu \text{T}$: la aguja se desviaría mucho.
+
+Pero el cable del cargador lleva **dos** hilos, el de ida y el de vuelta, con corrientes contrarias y muy juntos. Si están a $1\ \text{mm}$ uno de otro, en la misma recta que la brújula, sus campos son
+
+$$
+\frac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\ \text{A}}{0{,}020\ \text{m}} - \frac{2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2\ \text{A}}{0{,}021\ \text{m}} = 20\ \mu \text{T} - 19{,}05\ \mu \text{T} = 0{,}95\ \mu \text{T}
+$$
+
+Casi se anulan: la brújula apenas lo nota. Los imanes del altavoz y de algunas fundas molestan mucho más, y por eso el móvil pide a veces moverlo en forma de ocho: así aprende qué parte del campo viene de sí mismo y la resta.
+
+(Los números son inventados, pero de ese tamaño).
+
+## Para practicar
+
+- Dos cables paralelos llevan $3\ \text{A}$ en el mismo sentido. ¿Cuánto vale el campo justo en medio?
+- ¿Se atraen o se repelen dos vueltas vecinas de un solenoide?
+- Un cable coaxial lleva $I$ por el centro y la misma $I$ de vuelta por la malla de fuera. Con la ley de Ampère, ¿qué campo hay en el exterior?
+- Si a un solenoide se le da el doble de largo con el doble de vueltas, ¿cambia el campo de dentro?
