@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- energia-en-un-lc
+enunciado:
+  es: Un condensador de $80\ \mu \text{F}$ a $9\ \text{V}$ se une a una bobina de $200\ \text{mH}$, sin
+    resistencia. ¿En qué instante baja por primera vez a $4{,}5\ \text{V}$, y qué corriente pasa entonces?
+  en: A capacitor of $80\ \mu \text{F}$ at $9\ \text{V}$ is joined to a coil of $200\ \text{mH}$, with
+    no resistance. At what instant does it first fall to $4{,}5\ \text{V}$, and what current flows then?
+casillas:
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 4,19 ms
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 156 mA
+  tolerancia: 0.02
+pistas:
+- es: '$\cos ω_0 t = \dfrac{V}{V_0}$: el ángulo, en radianes.'
+  en: '$\cos ω_0 t = \dfrac{V}{V_0}$: the angle, in radians.'
+- es: Para la corriente, usa la energía o el seno del mismo ángulo.
+  en: For the current, use the energy or the sine of the same angle.
+explicacion:
+  es: $\cos ω_0 t = 0{,}5$, así que $ω_0 t = 1{,}05\ \text{rad}$ y $t = \dfrac{1{,}05\ \text{rad}}{250\
+    \text{rad}/\text{s}} = 4{,}19\ \text{ms}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t
+    = 156\ \text{mA}$ ([[circuito-lc|circuito LC]]).
+  en: $\cos ω_0 t = 0{,}5$, so $ω_0 t = 1{,}05\ \text{rad}$ and $t = \dfrac{1{,}05\ \text{rad}}{250\ \text{rad}/\text{s}}
+    = 4{,}19\ \text{ms}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t = 156\ \text{mA}$ ([[circuito-lc|LC
+    circuit]]).

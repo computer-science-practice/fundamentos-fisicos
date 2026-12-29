@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- amortiguamiento
+enunciado:
+  es: Un circuito RLC en serie tiene $R = 10\ \Omega $ y $L = 50\ \text{mH}$. ¿Cuánto vale su coeficiente
+    de amortiguamiento?
+  en: A series RLC circuit has $R = 10\ \Omega $ and $L = 50\ \text{mH}$. What is its damping coefficient?
+respuesta: 100 s^-1
+etiqueta:
+  es: $α =$
+  en: $α =$
+pistas:
+- es: $α = \dfrac{R}{2\,L}$.
+  en: $α = \dfrac{R}{2\,L}$.
+explicacion:
+  es: $α = \dfrac{10\ \Omega }{2 \cdot 50\ \text{mH}} = 100\ \text{s}^{-1}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = \dfrac{10\ \Omega }{2 \cdot 50\ \text{mH}} = 100\ \text{s}^{-1}$ ([[amortiguamiento|damping]]).

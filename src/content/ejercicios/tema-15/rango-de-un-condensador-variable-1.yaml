@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Con $C = 200\ \text{pF}$, un circuito LC oscila a $1\ \text{MHz}$. ¿Cuánto vale la bobina, y a qué
+    frecuencia oscila con $C = 50\ \text{pF}$?
+  en: With $C = 200\ \text{pF}$, an LC circuit oscillates at $1\ \text{MHz}$. What is the inductance of
+    the coil, and at what frequency does it oscillate with $C = 50\ \text{pF}$?
+casillas:
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 127 µH
+  tolerancia: 0.02
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 2 MHz
+  tolerancia: 0.02
+pistas:
+- es: $L = \dfrac{1}{(2\pi\,f)^2\,C}$.
+  en: $L = \dfrac{1}{(2\pi\,f)^2\,C}$.
+- es: 'La frecuencia nueva sale por proporción: va con $\dfrac{1}{\sqrt{C}}$.'
+  en: 'The new frequency comes from a proportion: it goes as $\dfrac{1}{\sqrt{C}}$.'
+explicacion:
+  es: $L = \dfrac{1}{(2\pi \cdot 1\ \text{MHz})^2 \cdot 200\ \text{pF}} = 127\ \mu \text{H}$. $1\ \text{MHz}
+    \cdot \sqrt{\dfrac{200\ \text{pF}}{50\ \text{pF}}} = 2\ \text{MHz}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $L = \dfrac{1}{(2\pi \cdot 1\ \text{MHz})^2 \cdot 200\ \text{pF}} = 127\ \mu \text{H}$. $1\ \text{MHz}
+    \cdot \sqrt{\dfrac{200\ \text{pF}}{50\ \text{pF}}} = 2\ \text{MHz}$ ([[frecuencia-propia|natural frequency]]).

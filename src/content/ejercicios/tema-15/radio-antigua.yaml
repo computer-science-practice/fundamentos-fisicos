@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: En una radio antigua, girar la rueda cambia la emisora. ¿Qué cambia por dentro?
+  en: On an old radio, turning the dial changes the station. What changes inside?
+opciones:
+- texto:
+    es: La resistencia de la antena
+    en: The resistance of the antenna
+  porque:
+    es: No fija la emisora.
+    en: It does not set the station.
+- texto:
+    es: La capacidad de un condensador
+    en: The capacitance of a capacitor
+  correcta: true
+  porque:
+    es: Con ella cambia la frecuencia propia.
+    en: With it the natural frequency changes.
+- texto:
+    es: El tamaño del altavoz
+    en: The size of the loudspeaker
+  porque:
+    es: Eso afecta al sonido.
+    en: That affects the sound.
+- texto:
+    es: La tensión de las pilas
+    en: The voltage of the batteries
+  porque:
+    es: No cambia la frecuencia.
+    en: It does not change the frequency.
+pistas:
+- es: Cada emisora tiene su frecuencia.
+  en: Each station has its own frequency.
+explicacion:
+  es: Al girarla se mueven las placas de un condensador, y el circuito LC pasa a oscilar a otra frecuencia
+    ([[frecuencia-propia|frecuencia propia]]).
+  en: Turning it moves the plates of a capacitor, and the LC circuit oscillates at another frequency ([[frecuencia-propia|natural
+    frequency]]).

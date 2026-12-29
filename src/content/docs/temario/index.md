@@ -36,7 +36,7 @@ Explicación completa de cada tema de la asignatura.
 ## Circuitos que cambian con el tiempo
 
 14. [Carga y descarga: RC y RL](tema-14/)
-15. Oscilaciones: LC y RLC
+15. [Oscilaciones: LC y RLC](tema-15/)
 16. Corriente alterna e impedancia
 17. Potencia, resonancia y filtros
 

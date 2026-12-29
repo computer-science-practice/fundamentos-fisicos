@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-lc
+enunciado:
+  es: ¿Verdadero o falso? En un circuito LC, la tensión y la corriente llegan a su máximo en el mismo
+    instante.
+  en: True or false? In an LC circuit, the voltage and the current reach their maximum at the same instant.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Una es un coseno y la otra, un seno.
+  en: One is a cosine and the other, a sine.
+explicacion:
+  es: 'Cuando una es máxima, la otra es cero: es la energía, que va de uno a otra ([[circuito-lc|circuito
+    LC]]).'
+  en: 'When one is largest, the other is zero: it is the energy, going from one to the other ([[circuito-lc|LC
+    circuit]]).'

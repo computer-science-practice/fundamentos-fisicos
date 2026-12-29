@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una oscilación tiene $f = 2{,}5\ \text{MHz}$. ¿Cuál es su frecuencia angular?
+  en: An oscillation has $f = 2{,}5\ \text{MHz}$. What is its angular frequency?
+respuesta: 1,57·10^7 rad/s
+etiqueta:
+  es: $ω =$
+  en: $ω =$
+pistas:
+- es: $ω = 2\pi\,f$.
+  en: $ω = 2\pi\,f$.
+explicacion:
+  es: $ω = 2\pi \cdot 2{,}5\ \text{MHz} = 1{,}57 \cdot 10^{7}\ \text{rad}/\text{s}$ ([[oscilacion|oscilación]]).
+  en: $ω = 2\pi \cdot 2{,}5\ \text{MHz} = 1{,}57 \cdot 10^{7}\ \text{rad}/\text{s}$ ([[oscilacion|oscillation]]).

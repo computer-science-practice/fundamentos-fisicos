@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-lc
+- ecuacion-diferencial
+enunciado:
+  es: ¿Por qué la tensión de un circuito LC es un **coseno** y no una exponencial que baja?
+  en: Why is the voltage of an LC circuit a **cosine** and not a falling exponential?
+opciones:
+- texto:
+    es: Su primera derivada es ella misma cambiada de signo
+    en: Its first derivative is itself with the sign changed
+  porque:
+    es: 'Eso da una exponencial: el circuito RC.'
+    en: 'That gives an exponential: the RC circuit.'
+- texto:
+    es: Su segunda derivada es ella misma cambiada de signo
+    en: Its second derivative is itself with the sign changed
+  correcta: true
+  porque:
+    es: Eso piden las dos leyes juntas.
+    en: That is what both laws together ask for.
+- texto:
+    es: El condensador está cargado con una tensión alterna
+    en: The capacitor is charged with an alternating voltage
+  porque:
+    es: Se carga con una tensión cualquiera.
+    en: It is charged with any voltage.
+- texto:
+    es: La resistencia hace que la tensión cambie de signo
+    en: The resistance makes the voltage change sign
+  porque:
+    es: Aquí no hay resistencia.
+    en: There is no resistance here.
+pistas:
+- es: Mira la ecuación $\dfrac{d^2V}{dt^2} = -\dfrac{V}{L\,C}$.
+  en: Look at the equation $\dfrac{d^2V}{dt^2} = -\dfrac{V}{L\,C}$.
+- es: Deriva dos veces $\cos ω t$.
+  en: Differentiate $\cos ω t$ twice.
+explicacion:
+  es: $\dfrac{d^2}{dt^2} \cos ω_0 t = -ω_0^2 \cos ω_0 t$, y encaja con $ω_0^2 = \dfrac{1}{L\,C}$ ([[circuito-lc|circuito
+    LC]]).
+  en: $\dfrac{d^2}{dt^2} \cos ω_0 t = -ω_0^2 \cos ω_0 t$, which fits with $ω_0^2 = \dfrac{1}{L\,C}$ ([[circuito-lc|LC
+    circuit]]).

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una tensión llega a su máximo $25$ veces en $5\ \text{ms}$. ¿Cuál es su frecuencia?
+  en: A voltage reaches its maximum $25$ times in $5\ \text{ms}$. What is its frequency?
+respuesta: 5 kHz
+pistas:
+- es: La frecuencia son las repeticiones por segundo.
+  en: The frequency is the number of repetitions per second.
+explicacion:
+  es: $f = \dfrac{25}{5\ \text{ms}} = 5\ \text{kHz}$ ([[oscilacion|oscilación]]).
+  en: $f = \dfrac{25}{5\ \text{ms}} = 5\ \text{kHz}$ ([[oscilacion|oscillation]]).

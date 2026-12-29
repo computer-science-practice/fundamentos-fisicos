@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC sin resistencia, $C = 2\ \mu \text{F}$, $L = 8\ \text{mH}$ y $V_0 = 10\ \text{V}$.
+    ¿Qué corriente pasa cuando el condensador está a $6\ \text{V}$?
+  en: In an LC circuit with no resistance, $C = 2\ \mu \text{F}$, $L = 8\ \text{mH}$ and $V_0 = 10\ \text{V}$.
+    What current flows when the capacitor is at $6\ \text{V}$?
+respuesta: 126 mA
+tolerancia: 0.02
+pistas:
+- es: Lo que le falta al condensador lo tiene la bobina.
+  en: What the capacitor is missing is in the coil.
+- es: $L\,I^2 = C\,(V_0^2 - V^2)$.
+  en: $L\,I^2 = C\,(V_0^2 - V^2)$.
+explicacion:
+  es: $I = \sqrt{\dfrac{2\ \mu \text{F} \cdot ((10\ \text{V})^2 - (6\ \text{V})^2)}{8\ \text{mH}}} = 126\
+    \text{mA}$ ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $I = \sqrt{\dfrac{2\ \mu \text{F} \cdot ((10\ \text{V})^2 - (6\ \text{V})^2)}{8\ \text{mH}}} = 126\
+    \text{mA}$ ([[energia-en-un-lc|energy in an LC circuit]]).

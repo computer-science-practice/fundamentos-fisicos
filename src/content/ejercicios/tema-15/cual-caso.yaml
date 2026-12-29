@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tres-regimenes
+enunciado:
+  es: Un circuito RLC tiene $R_c = 80\ \Omega $ y $R = 15\ \Omega $. ¿Qué hace al descargarse?
+  en: An RLC circuit has $R_c = 80\ \Omega $ and $R = 15\ \Omega $. What does it do when discharging?
+opciones:
+- texto:
+    es: Baja a cero sin oscilar
+    en: It falls to zero with no oscillation
+  porque:
+    es: Haría falta $80\ \Omega $ o más.
+    en: It would need $80\ \Omega $ or more.
+- texto:
+    es: Oscila, cada vez menos
+    en: It oscillates, less and less
+  correcta: true
+  porque:
+    es: $R < R_c$.
+    en: $R < R_c$.
+- texto:
+    es: Oscila cada vez más
+    en: It oscillates more and more
+  porque:
+    es: No hay quien le dé energía.
+    en: Nothing gives it energy.
+- texto:
+    es: Oscila siempre igual
+    en: It always oscillates the same
+  porque:
+    es: 'Hay resistencia: pierde energía.'
+    en: 'There is resistance: it loses energy.'
+pistas:
+- es: Compara $R$ con $R_c$.
+  en: Compare $R$ with $R_c$.
+explicacion:
+  es: Está subamortiguado ([[tres-regimenes|los tres casos]]).
+  en: It is underdamped ([[tres-regimenes|the three cases]]).

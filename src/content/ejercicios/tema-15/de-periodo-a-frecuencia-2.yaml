@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una tensión se repite cada $5\ \mu \text{s}$. ¿Cuál es su frecuencia?
+  en: A voltage repeats every $5\ \mu \text{s}$. What is its frequency?
+respuesta: 200 kHz
+etiqueta:
+  es: $f =$
+  en: $f =$
+pistas:
+- es: $f = \dfrac{1}{T}$.
+  en: $f = \dfrac{1}{T}$.
+explicacion:
+  es: $f = \dfrac{1}{5\ \mu \text{s}} = 200\ \text{kHz}$ ([[oscilacion|oscilación]]).
+  en: $f = \dfrac{1}{5\ \mu \text{s}} = 200\ \text{kHz}$ ([[oscilacion|oscillation]]).

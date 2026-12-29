@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- energia-en-un-lc
+enunciado:
+  es: Un condensador de $20\ \mu \text{F}$ a $12\ \text{V}$ se une a una bobina de $5\ \text{mH}$, sin
+    resistencia. ¿En qué instante baja por primera vez a $3\ \text{V}$, y qué corriente pasa entonces?
+  en: A capacitor of $20\ \mu \text{F}$ at $12\ \text{V}$ is joined to a coil of $5\ \text{mH}$, with
+    no resistance. At what instant does it first fall to $3\ \text{V}$, and what current flows then?
+casillas:
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 417 µs
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 735 mA
+  tolerancia: 0.02
+pistas:
+- es: '$\cos ω_0 t = \dfrac{V}{V_0}$: el ángulo, en radianes.'
+  en: '$\cos ω_0 t = \dfrac{V}{V_0}$: the angle, in radians.'
+- es: Para la corriente, usa la energía o el seno del mismo ángulo.
+  en: For the current, use the energy or the sine of the same angle.
+explicacion:
+  es: $\cos ω_0 t = 0{,}25$, así que $ω_0 t = 1{,}32\ \text{rad}$ y $t = \dfrac{1{,}32\ \text{rad}}{3160\
+    \text{rad}/\text{s}} = 417\ \mu \text{s}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t
+    = 735\ \text{mA}$ ([[circuito-lc|circuito LC]]).
+  en: $\cos ω_0 t = 0{,}25$, so $ω_0 t = 1{,}32\ \text{rad}$ and $t = \dfrac{1{,}32\ \text{rad}}{3160\
+    \text{rad}/\text{s}} = 417\ \mu \text{s}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t
+    = 735\ \text{mA}$ ([[circuito-lc|LC circuit]]).

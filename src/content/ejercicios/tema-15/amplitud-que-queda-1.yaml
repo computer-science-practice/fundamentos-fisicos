@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- amortiguamiento
+enunciado:
+  es: Un circuito RLC en serie, con $R = 2\ \Omega $ y $L = 10\ \text{mH}$, oscila con mucho menos que
+    la resistencia crítica. Empezó con $10\ \text{V}$ de amplitud. ¿Qué amplitud queda a los $5\ \text{ms}$?
+  en: A series RLC circuit, with $R = 2\ \Omega $ and $L = 10\ \text{mH}$, oscillates with much less than
+    the critical resistance. It started with an amplitude of $10\ \text{V}$. What amplitude is left after
+    $5\ \text{ms}$?
+respuesta: 6,07 V
+tolerancia: 0.02
+pistas:
+- es: $α = \dfrac{R}{2\,L}$.
+  en: $α = \dfrac{R}{2\,L}$.
+- es: La amplitud es $V_0\,e^{-α t}$.
+  en: The amplitude is $V_0\,e^{-α t}$.
+explicacion:
+  es: $α = \dfrac{2\ \Omega }{2 \cdot 10\ \text{mH}} = 100\ \text{s}^{-1}$, y $10\ \text{V} \cdot e^{-0{,}5}
+    = 6{,}07\ \text{V}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = \dfrac{2\ \Omega }{2 \cdot 10\ \text{mH}} = 100\ \text{s}^{-1}$, and $10\ \text{V} \cdot e^{-0{,}5}
+    = 6{,}07\ \text{V}$ ([[amortiguamiento|damping]]).

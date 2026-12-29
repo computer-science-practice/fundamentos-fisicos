@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- frecuencia-propia
+- inductancia-de-un-solenoide
+enunciado:
+  es: Se estira una bobina de un circuito LC hasta el **doble** de largo, con las mismas vueltas y la
+    misma sección. ¿Por cuánto se multiplica la frecuencia?
+  en: The coil of an LC circuit is stretched to **twice** its length, with the same turns and the same
+    cross-section. By what is the frequency multiplied?
+respuesta:
+  valor: raiz(2)
+pistas:
+- es: '$L = \dfrac{μ_0\,N^2\,A}{l}$: ¿qué le pasa a $L$?'
+  en: '$L = \dfrac{μ_0\,N^2\,A}{l}$: what happens to $L$?'
+- es: $f_0$ va con $\dfrac{1}{\sqrt{L}}$.
+  en: $f_0$ goes as $\dfrac{1}{\sqrt{L}}$.
+explicacion:
+  es: $L$ se queda en la mitad, y $\dfrac{1}{\sqrt{1/2}} = \sqrt{2}$. Así se afinan las bobinas de aire
+    de algunas radios ([[frecuencia-propia|frecuencia propia]]).
+  en: $L$ is halved, and $\dfrac{1}{\sqrt{1/2}} = \sqrt{2}$. That is how the air coils of some radios
+    are tuned ([[frecuencia-propia|natural frequency]]).

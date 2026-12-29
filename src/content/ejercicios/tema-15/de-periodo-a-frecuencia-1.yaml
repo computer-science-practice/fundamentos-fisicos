@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una tensión se repite cada $20\ \text{ms}$. ¿Cuál es su frecuencia?
+  en: A voltage repeats every $20\ \text{ms}$. What is its frequency?
+respuesta: 50 Hz
+etiqueta:
+  es: $f =$
+  en: $f =$
+pistas:
+- es: $f = \dfrac{1}{T}$.
+  en: $f = \dfrac{1}{T}$.
+explicacion:
+  es: $f = \dfrac{1}{20\ \text{ms}} = 50\ \text{Hz}$ ([[oscilacion|oscilación]]).
+  en: $f = \dfrac{1}{20\ \text{ms}} = 50\ \text{Hz}$ ([[oscilacion|oscillation]]).

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- amortiguamiento
+enunciado:
+  es: Una bobina de $1\ \text{nH}$ con $1\ \Omega $ de resistencia forma un circuito LC a $2{,}4\ \text{GHz}$.
+    ¿Cuántas oscilaciones **completas** da antes de que la amplitud baje al $37 \%$ ($e^{-1}$)?
+  en: A coil of $1\ \text{nH}$ with $1\ \Omega $ of resistance forms an LC circuit at $2{,}4\ \text{GHz}$.
+    How many **complete** oscillations does it make before the amplitude falls to $37 \%$ ($e^{-1}$)?
+respuesta:
+  valor: '4'
+pistas:
+- es: La amplitud baja a $e^{-1}$ en $t = \dfrac{1}{α} = \dfrac{2\,L}{R}$.
+  en: The amplitude falls to $e^{-1}$ at $t = \dfrac{1}{α} = \dfrac{2\,L}{R}$.
+- es: Multiplica ese tiempo por la frecuencia.
+  en: Multiply that time by the frequency.
+explicacion:
+  es: '$\dfrac{2 \cdot 1\ \text{nH}}{1\ \Omega } = 2\ \text{ns}$, y $2\ \text{ns} \cdot 2{,}4\ \text{GHz}
+    = 4{,}8$: cuatro completas. Sin un transistor que reponga energía, la radio se callaría enseguida
+    ([[amortiguamiento|amortiguamiento]]).'
+  en: '$\dfrac{2 \cdot 1\ \text{nH}}{1\ \Omega } = 2\ \text{ns}$, and $2\ \text{ns} \cdot 2{,}4\ \text{GHz}
+    = 4{,}8$: four complete ones. Without a transistor putting energy back, the radio would soon go silent
+    ([[amortiguamiento|damping]]).'

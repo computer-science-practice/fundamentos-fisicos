@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- tres-valores
+enunciado:
+  es: Una bobina de $100\ \text{mH}$ y un condensador vacío de $10\ \mu \text{F}$, en serie y sin resistencia,
+    se conectan a $3\ \text{V}$. ¿Qué tensión máxima alcanza el condensador, cuándo la alcanza por primera
+    vez y qué corriente máxima pasa?
+  en: A coil of $100\ \text{mH}$ and an empty capacitor of $10\ \mu \text{F}$, in series and with no resistance,
+    are connected to $3\ \text{V}$. What largest voltage does the capacitor reach, when does it reach
+    it for the first time, and what is the largest current?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 6 V
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 3,14 ms
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 30 mA
+  tolerancia: 0.02
+pistas:
+- es: Oscila alrededor de su valor final, $3\ \text{V}$, empezando en cero.
+  en: It oscillates around its final value, $3\ \text{V}$, starting at zero.
+- es: $V_C = V\,(1 - \cos ω_0 t)$. La corriente es la misma que si empezara a $3\ \text{V}$ y se descargara.
+  en: $V_C = V\,(1 - \cos ω_0 t)$. The current is the same as if it started at $3\ \text{V}$ and discharged.
+explicacion:
+  es: '$V_C = 3 - 3 \cos ω_0 t$, en voltios: llega a $6\ \text{V}$, el doble que la fuente, en medio periodo,
+    $\pi\,\sqrt{L\,C} = 3{,}14\ \text{ms}$. $I_{\text{máx}} = V\,\sqrt{\dfrac{C}{L}} = 30\ \text{mA}$
+    ([[circuito-lc|circuito LC]]).'
+  en: '$V_C = 3 - 3 \cos ω_0 t$, in volts: it reaches $6\ \text{V}$, twice the source, in half a period,
+    $\pi\,\sqrt{L\,C} = 3{,}14\ \text{ms}$. $I_{\text{max}} = V\,\sqrt{\dfrac{C}{L}} = 30\ \text{mA}$
+    ([[circuito-lc|LC circuit]]).'

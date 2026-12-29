@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- amortiguamiento
+- constante-de-tiempo
+enunciado:
+  es: Un circuito RLC en serie con $L = 40\ \text{mH}$ y $R = 16\ \Omega $ oscila. ¿Cuánto tarda su amplitud
+    en bajar al $37 \%$ ($e^{-1}$)?
+  en: A series RLC circuit with $L = 40\ \text{mH}$ and $R = 16\ \Omega $ oscillates. How long does its
+    amplitude take to fall to $37 \%$ ($e^{-1}$)?
+respuesta: 5 ms
+pistas:
+- es: La amplitud es $V_0\,e^{-α t}$.
+  en: The amplitude is $V_0\,e^{-α t}$.
+- es: Baja a $e^{-1}$ cuando $α\,t = 1$.
+  en: It falls to $e^{-1}$ when $α\,t = 1$.
+explicacion:
+  es: '$t = \dfrac{1}{α} = \dfrac{2\,L}{R} = \dfrac{2 \cdot 40\ \text{mH}}{16\ \Omega } = 5\ \text{ms}$:
+    el doble que en un circuito RL, porque la mitad del tiempo la energía está en el condensador, donde
+    no se pierde ([[amortiguamiento|amortiguamiento]]).'
+  en: '$t = \dfrac{1}{α} = \dfrac{2\,L}{R} = \dfrac{2 \cdot 40\ \text{mH}}{16\ \Omega } = 5\ \text{ms}$:
+    twice as long as in an RL circuit, because half the time the energy is in the capacitor, where it
+    is not lost ([[amortiguamiento|damping]]).'

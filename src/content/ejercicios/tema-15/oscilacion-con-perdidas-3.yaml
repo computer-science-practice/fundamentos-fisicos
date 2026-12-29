@@ -1,0 +1,77 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- amortiguamiento
+- frecuencia-propia
+enunciado:
+  es: El condensador está a $5\ \text{V}$ y se cierra $S$. ¿A qué frecuencia oscila el circuito, y qué
+    amplitud queda después de **tres** oscilaciones?
+  en: The capacitor is at $5\ \text{V}$ and $S$ is closed. At what frequency does the circuit oscillate,
+    and what amplitude is left after **three** oscillations?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2
+      nombre: C
+      valor: 10 µF
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 1 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 100 µH
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 4,97 kHz
+  tolerancia: 0.02
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 0,244 V
+  tolerancia: 0.03
+pistas:
+- es: $ω_d = \sqrt{ω_0^2 - α^2}$, con $α = \dfrac{R}{2\,L}$.
+  en: $ω_d = \sqrt{ω_0^2 - α^2}$, with $α = \dfrac{R}{2\,L}$.
+- es: Tres oscilaciones duran $\dfrac{3}{f}$; la amplitud es $V_0\,e^{-α t}$.
+  en: Three oscillations last $\dfrac{3}{f}$; the amplitude is $V_0\,e^{-α t}$.
+explicacion:
+  es: $α = 5000\ \text{s}^{-1}$ y $ω_0 = 31600\ \text{rad}/\text{s}$, así que $ω_d = 31200\ \text{rad}/\text{s}$
+    y $f = 4{,}97\ \text{kHz}$. Tres oscilaciones duran $604\ \mu \text{s}$, y $5\ \text{V} \cdot e^{-3{,}018}
+    = 0{,}244\ \text{V}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = 5000\ \text{s}^{-1}$ and $ω_0 = 31600\ \text{rad}/\text{s}$, so $ω_d = 31200\ \text{rad}/\text{s}$
+    and $f = 4{,}97\ \text{kHz}$. Three oscillations last $604\ \mu \text{s}$, and $5\ \text{V} \cdot
+    e^{-3{,}018} = 0{,}244\ \text{V}$ ([[amortiguamiento|damping]]).

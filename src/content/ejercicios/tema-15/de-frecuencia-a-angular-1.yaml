@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una oscilación tiene $f = 50\ \text{Hz}$. ¿Cuál es su frecuencia angular?
+  en: An oscillation has $f = 50\ \text{Hz}$. What is its angular frequency?
+respuesta: 314 rad/s
+etiqueta:
+  es: $ω =$
+  en: $ω =$
+pistas:
+- es: $ω = 2\pi\,f$.
+  en: $ω = 2\pi\,f$.
+explicacion:
+  es: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$ ([[oscilacion|oscilación]]).
+  en: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$ ([[oscilacion|oscillation]]).

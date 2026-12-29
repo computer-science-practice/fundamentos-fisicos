@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tres-regimenes
+enunciado:
+  es: ¿En qué caso llega antes un circuito RLC a su valor final **sin pasarse**?
+  en: In which case does an RLC circuit get to its final value soonest **without overshooting**?
+opciones:
+- texto:
+    es: En los tres igual
+    en: The same in all three
+  porque:
+    es: Mira las tres curvas.
+    en: Look at the three curves.
+- texto:
+    es: En el crítico
+    en: The critical one
+  correcta: true
+  porque:
+    es: Es la frontera.
+    en: It is the border.
+- texto:
+    es: En el subamortiguado
+    en: The underdamped one
+  porque:
+    es: Se pasa de largo.
+    en: It overshoots.
+- texto:
+    es: En el sobreamortiguado
+    en: The overdamped one
+  porque:
+    es: No se pasa, pero tarda más.
+    en: It does not overshoot, but takes longer.
+pistas:
+- es: Uno se pasa y otro va lento.
+  en: One overshoots and another is slow.
+explicacion:
+  es: Con $R = R_c$ no oscila y no se retrasa ([[tres-regimenes|los tres casos]]).
+  en: With $R = R_c$ it neither oscillates nor lags ([[tres-regimenes|the three cases]]).

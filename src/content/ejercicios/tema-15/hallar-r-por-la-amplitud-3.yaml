@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- amortiguamiento
+enunciado:
+  es: La bobina de un circuito RLC en serie tiene $10\ \text{mH}$. La tensión oscila cada $40\ \text{ms}$,
+    y en $4$ oscilaciones su amplitud baja al $30 \%$. ¿Qué resistencia hay?
+  en: The coil of a series RLC circuit has $10\ \text{mH}$. The voltage oscillates every $40\ \text{ms}$,
+    and in $4$ oscillations its amplitude falls to $30 \%$. What is the resistance?
+respuesta: 150 mΩ
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: $e^{-α t} = 0{,}3$, con $t = 4\,T$.
+  en: $e^{-α t} = 0{,}3$, with $t = 4\,T$.
+- es: Halla $α$ con un logaritmo, y después $R = 2\,L\,α$.
+  en: Find $α$ with a logarithm, and then $R = 2\,L\,α$.
+explicacion:
+  es: $α = \dfrac{\ln \dfrac{1}{0{,}3}}{4 \cdot 40\ \text{ms}} = 7{,}52\ \text{s}^{-1}$ y $R = 2 \cdot
+    10\ \text{mH} \cdot 7{,}52\ \text{s}^{-1} = 150\ \text{m}\Omega $ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = \dfrac{\ln \dfrac{1}{0{,}3}}{4 \cdot 40\ \text{ms}} = 7{,}52\ \text{s}^{-1}$ and $R = 2 \cdot
+    10\ \text{mH} \cdot 7{,}52\ \text{s}^{-1} = 150\ \text{m}\Omega $ ([[amortiguamiento|damping]]).

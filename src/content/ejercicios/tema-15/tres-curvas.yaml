@@ -1,0 +1,94 @@
+tipo: test
+dificultad: alta
+conceptos:
+- tres-regimenes
+enunciado:
+  es: Las tres curvas son de circuitos con la misma $L$ y la misma $C$. Ordena esos circuitos de **menor
+    a mayor** resistencia.
+  en: The three curves are from circuits with the same $L$ and the same $C$. Order those circuits from
+    **smallest to largest** resistance.
+figura:
+  grafica:
+    descripcion: 'Tres descargas desde 10 voltios: A baja sin pasarse y despacio, B oscila y C baja sin
+      pasarse más deprisa que A.|Three discharges from 10 volts: A falls slowly without overshooting,
+      B oscillates, and C falls without overshooting faster than A.'
+    x:
+    - 0
+    - 3
+    y:
+    - -8
+    - 12
+    paso:
+    - 1
+    - 4
+    ejes:
+    - t (ms)
+    - V (V)
+    curvas:
+    - f: 10*(47.913*e^(-2.087*x)-2.087*e^(-47.913*x))/45.826
+      desde: 0
+      hasta: 3
+      color: 0
+    - f: 10*e^(-x)*(cos(9.95*x)+0.1005*sin(9.95*x))
+      desde: 0
+      hasta: 3
+      color: 1
+    - f: 10*e^(-10*x)*(1+10*x)
+      desde: 0
+      hasta: 3
+      color: 2
+    puntos:
+    - en:
+      - 0.25
+      - 6.2
+      etiqueta: A
+      lado: ne
+      color: 0
+    - en:
+      - 0.63
+      - 5.32
+      etiqueta: B
+      lado: ne
+      color: 1
+    - en:
+      - 0.62
+      - 0.146
+      etiqueta: C
+      lado: s
+      color: 2
+opciones:
+- texto:
+    es: Primero C, después B y al final A
+    en: First C, then B and last A
+  porque:
+    es: El que oscila es el de menos resistencia.
+    en: The one that oscillates has the least resistance.
+- texto:
+    es: Primero B, después C y al final A
+    en: First B, then C and last A
+  correcta: true
+  porque:
+    es: Oscila, crítico y sobreamortiguado.
+    en: Oscillating, critical and overdamped.
+- texto:
+    es: Primero A, después C y al final B
+    en: First A, then C and last B
+  porque:
+    es: Está justo al revés.
+    en: It is exactly the other way round.
+- texto:
+    es: Primero B, después A y al final C
+    en: First B, then A and last C
+  porque:
+    es: De los que no oscilan, el lento tiene más.
+    en: Of those that do not oscillate, the slow one has more.
+pistas:
+- es: El que oscila tiene $R < R_c$.
+  en: The one that oscillates has $R < R_c$.
+- es: Pasada $R_c$, con más resistencia tarda más.
+  en: Beyond $R_c$, more resistance takes longer.
+explicacion:
+  es: El B oscila ($R < R_c$); de los otros dos, el más lento, el A, es el de más resistencia ([[tres-regimenes|los
+    tres casos]]).
+  en: B oscillates ($R < R_c$); of the other two, the slowest, A, has the most resistance ([[tres-regimenes|the
+    three cases]]).

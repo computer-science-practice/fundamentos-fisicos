@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- amortiguamiento
+enunciado:
+  es: ¿Qué hace que se apaguen las oscilaciones de un circuito LC real?
+  en: What makes the oscillations of a real LC circuit die out?
+opciones:
+- texto:
+    es: La resistencia de los cables
+    en: The resistance of the wires
+  correcta: true
+  porque:
+    es: En ella se pierde energía.
+    en: Energy is lost in it.
+- texto:
+    es: La inductancia de la bobina
+    en: The inductance of the coil
+  porque:
+    es: La bobina devuelve lo que guarda.
+    en: The coil gives back what it stores.
+- texto:
+    es: La capacidad del condensador
+    en: The capacitance of the capacitor
+  porque:
+    es: El condensador devuelve lo que guarda.
+    en: The capacitor gives back what it stores.
+- texto:
+    es: La frecuencia a la que oscila
+    en: The frequency at which it oscillates
+  porque:
+    es: Oscilar no gasta energía.
+    en: Oscillating does not use energy.
+pistas:
+- es: ¿Qué pieza convierte energía en calor?
+  en: Which component turns energy into heat?
+explicacion:
+  es: Cada vez que pasa la corriente, se va un poco en calor ([[amortiguamiento|amortiguamiento]]).
+  en: Each time the current flows, a little is lost as heat ([[amortiguamiento|damping]]).

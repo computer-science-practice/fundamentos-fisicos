@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- circuito-lc
+enunciado:
+  es: Un circuito LC con $ω_0 = 200\ \text{rad}/\text{s}$ empieza con el condensador a $7\ \text{V}$ y
+    sin corriente. Escribe $V(t)$, en voltios, con $t$ en segundos.
+  en: An LC circuit with $ω_0 = 200\ \text{rad}/\text{s}$ starts with the capacitor at $7\ \text{V}$ and
+    no current. Write $V(t)$, in volts, with $t$ in seconds.
+respuesta:
+  valor: 7cos(200t)
+variables:
+- t
+pistas:
+- es: $V = V_0 \cos ω_0 t$.
+  en: $V = V_0 \cos ω_0 t$.
+- es: En $t = 0$ tiene que dar $7$.
+  en: At $t = 0$ it must give $7$.
+explicacion:
+  es: '$V(t) = 7 \cos 200 t$: empieza en el máximo porque no hay corriente ([[circuito-lc|circuito LC]]).'
+  en: '$V(t) = 7 \cos 200 t$: it starts at the maximum because there is no current ([[circuito-lc|LC circuit]]).'

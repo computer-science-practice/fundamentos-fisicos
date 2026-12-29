@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- amortiguamiento
+enunciado:
+  es: A un circuito LC que oscila se le añade una resistencia pequeña. ¿Qué le pasa a la **frecuencia**?
+  en: A small resistor is added to an oscillating LC circuit. What happens to the **frequency**?
+opciones:
+- texto:
+    es: Se queda a cero en cuanto hay resistencia
+    en: It becomes zero as soon as there is resistance
+  porque:
+    es: Solo desde la resistencia crítica.
+    en: Only from the critical resistance on.
+- texto:
+    es: Baja igual de deprisa que la amplitud
+    en: It falls as fast as the amplitude
+  porque:
+    es: La frecuencia no cambia con el tiempo.
+    en: The frequency does not change with time.
+- texto:
+    es: Baja un poquito, casi sin notarse
+    en: It falls very slightly, hardly noticeable
+  correcta: true
+  porque:
+    es: $ω_d = \sqrt{ω_0^2 - α^2}$.
+    en: $ω_d = \sqrt{ω_0^2 - α^2}$.
+- texto:
+    es: Sube, porque la energía se pierde antes
+    en: It rises, because energy is lost sooner
+  porque:
+    es: Al cuadrado de $ω_0$ se le resta algo.
+    en: Something is subtracted from $ω_0$ squared.
+pistas:
+- es: Mira la fórmula de $ω_d$.
+  en: Look at the formula for $ω_d$.
+- es: Si $α$ es la décima parte de $ω_0$, su cuadrado es la centésima.
+  en: If $α$ is a tenth of $ω_0$, its square is a hundredth.
+explicacion:
+  es: Con $α = 0{,}1\,ω_0$, $ω_d = \sqrt{0{,}99}\,ω_0 = 0{,}995\,ω_0$ ([[amortiguamiento|amortiguamiento]]).
+  en: With $α = 0{,}1\,ω_0$, $ω_d = \sqrt{0{,}99}\,ω_0 = 0{,}995\,ω_0$ ([[amortiguamiento|damping]]).

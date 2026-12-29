@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- amortiguamiento
+enunciado:
+  es: ¿Por qué un oscilador de radio necesita un transistor, y no solo una bobina y un condensador?
+  en: Why does a radio oscillator need a transistor, and not only a coil and a capacitor?
+opciones:
+- texto:
+    es: Para fijar la frecuencia a la que oscila el circuito
+    en: To set the frequency at which the circuit oscillates
+  porque:
+    es: Esa la fijan $L$ y $C$.
+    en: That is set by $L$ and $C$.
+- texto:
+    es: Para reponer la energía que se pierde en cada vuelta
+    en: To put back the energy lost on each round
+  correcta: true
+  porque:
+    es: Sin él, la oscilación se apaga.
+    en: Without it, the oscillation dies out.
+- texto:
+    es: Para cargar el condensador solo la primera vez
+    en: To charge the capacitor only the first time
+  porque:
+    es: Con una vez no basta.
+    en: Once is not enough.
+- texto:
+    es: Para que el circuito no se caliente nada
+    en: So that the circuit does not heat up at all
+  porque:
+    es: La pérdida sigue ahí; se compensa.
+    en: The loss is still there; it is made up for.
+pistas:
+- es: La bobina real tiene resistencia.
+  en: The real coil has resistance.
+- es: ¿Qué le pasa a la amplitud si nadie hace nada?
+  en: What happens to the amplitude if nothing is done?
+explicacion:
+  es: 'Es como empujar un columpio en cada vuelta: la amplitud se mantiene ([[amortiguamiento|amortiguamiento]]).'
+  en: 'It is like pushing a swing on each round: the amplitude is kept ([[amortiguamiento|damping]]).'

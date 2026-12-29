@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: ¿Verdadero o falso? Si el condensador de un circuito LC se carga al doble de tensión, el circuito
+    oscila al doble de frecuencia.
+  en: True or false? If the capacitor of an LC circuit is charged to twice the voltage, the circuit oscillates
+    at twice the frequency.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Aparece $V_0$ en la fórmula de $f_0$?
+  en: Does $V_0$ appear in the formula for $f_0$?
+explicacion:
+  es: Cambia la amplitud, no el ritmo ([[frecuencia-propia|frecuencia propia]]).
+  en: The amplitude changes, not the pace ([[frecuencia-propia|natural frequency]]).

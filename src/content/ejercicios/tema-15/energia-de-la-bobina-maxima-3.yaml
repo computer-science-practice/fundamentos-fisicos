@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC sin resistencia, el condensador, de $300\ \text{pF}$, empieza a $2\ \text{V}$.
+    ¿Cuánta energía guarda la bobina cuando la tensión pasa por cero?
+  en: In an LC circuit with no resistance, the capacitor, of $300\ \text{pF}$, starts at $2\ \text{V}$.
+    How much energy does the coil store when the voltage goes through zero?
+respuesta: 600 pJ
+pistas:
+- es: 'No se pierde nada: ¿cuánta había al principio?'
+  en: 'Nothing is lost: how much was there at the start?'
+explicacion:
+  es: 'Toda la del principio: $\dfrac{1}{2} \cdot 300\ \text{pF} \cdot (2\ \text{V})^2 = 600\ \text{pJ}$
+    ([[energia-en-un-lc|energía en un circuito LC]]).'
+  en: 'All that was there at the start: $\dfrac{1}{2} \cdot 300\ \text{pF} \cdot (2\ \text{V})^2 = 600\
+    \text{pJ}$ ([[energia-en-un-lc|energy in an LC circuit]]).'

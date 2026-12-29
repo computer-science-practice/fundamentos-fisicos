@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- amortiguamiento
+enunciado:
+  es: Un circuito RLC tiene $ω_0 = 5000\ \text{rad}/\text{s}$ y $α = 3000\ \text{s}^{-1}$. ¿A qué frecuencia
+    angular oscila en realidad?
+  en: An RLC circuit has $ω_0 = 5000\ \text{rad}/\text{s}$ and $α = 3000\ \text{s}^{-1}$. At what angular
+    frequency does it actually oscillate?
+respuesta: 4000 rad/s
+etiqueta:
+  es: $ω_d =$
+  en: $ω_d =$
+pistas:
+- es: $ω_d = \sqrt{ω_0^2 - α^2}$.
+  en: $ω_d = \sqrt{ω_0^2 - α^2}$.
+- es: Es como un triángulo rectángulo de lados $3$, $4$ y $5$.
+  en: It is like a right triangle with sides $3$, $4$ and $5$.
+explicacion:
+  es: $ω_d = \sqrt{(5000\ \text{rad}/\text{s})^2 - (3000\ \text{rad}/\text{s})^2} = 4000\ \text{rad}/\text{s}$
+    ([[amortiguamiento|amortiguamiento]]).
+  en: $ω_d = \sqrt{(5000\ \text{rad}/\text{s})^2 - (3000\ \text{rad}/\text{s})^2} = 4000\ \text{rad}/\text{s}$
+    ([[amortiguamiento|damping]]).

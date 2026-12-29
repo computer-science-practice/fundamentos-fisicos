@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- oscilacion
+enunciado:
+  es: El cristal de un reloj vibra $32768$ veces por segundo. ¿Cuánto dura cada vibración?
+  en: The crystal of a clock vibrates $32768$ times a second. How long does each vibration last?
+respuesta: 30,5 µs
+tolerancia: 0.02
+pistas:
+- es: $T = \dfrac{1}{f}$.
+  en: $T = \dfrac{1}{f}$.
+- es: '$32768 = 2^{15}$: dividiendo quince veces entre dos sale un pulso por segundo.'
+  en: '$32768 = 2^{15}$: halving it fifteen times gives one pulse per second.'
+explicacion:
+  es: $T = \dfrac{1}{32768\ \text{Hz}} = 30{,}5\ \mu \text{s}$ ([[oscilacion|oscilación]]).
+  en: $T = \dfrac{1}{32768\ \text{Hz}} = 30{,}5\ \mu \text{s}$ ([[oscilacion|oscillation]]).

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tres-regimenes
+enunciado:
+  es: ¿Cuál es la resistencia crítica de un circuito RLC en serie con $L = 1\ \text{mH}$ y $C = 10\ \text{nF}$?
+  en: What is the critical resistance of a series RLC circuit with $L = 1\ \text{mH}$ and $C = 10\ \text{nF}$?
+respuesta: 632,5 Ω
+etiqueta:
+  es: $R_c =$
+  en: $R_c =$
+pistas:
+- es: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+  en: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+explicacion:
+  es: $R_c = 2 \cdot \sqrt{\dfrac{1\ \text{mH}}{10\ \text{nF}}} = 632{,}5\ \Omega $ ([[tres-regimenes|los
+    tres casos]]).
+  en: $R_c = 2 \cdot \sqrt{\dfrac{1\ \text{mH}}{10\ \text{nF}}} = 632{,}5\ \Omega $ ([[tres-regimenes|the
+    three cases]]).

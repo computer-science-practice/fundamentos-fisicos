@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- tres-regimenes
+- ecuacion-diferencial
+enunciado:
+  es: Una tensión es $V(t) = 6\,e^{-20 t} \cos 300 t$. ¿Qué amplitud le queda cuando han pasado $0{,}1\
+    \text{s}$, y cuál es su frecuencia?
+  en: A voltage is $V(t) = 6\,e^{-20 t} \cos 300 t$. What amplitude is left after $0{,}1\ \text{s}$, and
+    what is its frequency?
+casillas:
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 812 mV
+  tolerancia: 0.02
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 47,7 Hz
+  tolerancia: 0.02
+pistas:
+- es: La amplitud es todo lo que multiplica al coseno.
+  en: The amplitude is everything that multiplies the cosine.
+- es: $300$ es una frecuencia angular.
+  en: $300$ is an angular frequency.
+explicacion:
+  es: '$6\ \text{V} \cdot e^{-2} = 812\ \text{mV}$ y $f = \dfrac{300\ \text{rad}/\text{s}}{2\pi} = 47{,}7\
+    \text{Hz}$: es un circuito subamortiguado ([[tres-regimenes|los tres casos]]).'
+  en: '$6\ \text{V} \cdot e^{-2} = 812\ \text{mV}$ and $f = \dfrac{300\ \text{rad}/\text{s}}{2\pi} = 47{,}7\
+    \text{Hz}$: it is an underdamped circuit ([[tres-regimenes|the three cases]]).'

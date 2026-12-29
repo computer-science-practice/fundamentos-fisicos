@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: ¿Qué condensador hay que poner con una bobina de $100\ \text{mH}$ para que el circuito oscile a
+    $440\ \text{Hz}$?
+  en: What capacitor must be used with a coil of $100\ \text{mH}$ for the circuit to oscillate at $440\
+    \text{Hz}$?
+respuesta: 1,31 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+tolerancia: 0.02
+pistas:
+- es: Pasa a $ω_0 = 2\pi\,f_0$.
+  en: Turn it into $ω_0 = 2\pi\,f_0$.
+- es: '$L\,C = \dfrac{1}{ω_0^2}$: despeja $C$.'
+  en: '$L\,C = \dfrac{1}{ω_0^2}$: solve for $C$.'
+explicacion:
+  es: $ω_0 = 2\pi \cdot 440\ \text{Hz} = 2760\ \text{rad}/\text{s}$ y $C = \dfrac{1}{ω_0^2\,L} = 1{,}31\
+    \mu \text{F}$ ([[frecuencia-propia|frecuencia propia]]).
+  en: $ω_0 = 2\pi \cdot 440\ \text{Hz} = 2760\ \text{rad}/\text{s}$ and $C = \dfrac{1}{ω_0^2\,L} = 1{,}31\
+    \mu \text{F}$ ([[frecuencia-propia|natural frequency]]).

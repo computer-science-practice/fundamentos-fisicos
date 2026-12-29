@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: La frecuencia de un circuito LC es de $6\ \text{kHz}$. ¿Cuál es si se cambian la bobina por una
+    de **doble** inductancia y el condensador por uno de **ocho** veces más capacidad?
+  en: The frequency of an LC circuit is $6\ \text{kHz}$. What is it if the coil is replaced by one of
+    **twice** the inductance and the capacitor by one with **eight** times more capacitance?
+respuesta: 1,5 kHz
+pistas:
+- es: ¿Por cuánto se multiplica $L\,C$?
+  en: By what is $L\,C$ multiplied?
+- es: Después, la raíz.
+  en: Then, the square root.
+explicacion:
+  es: '$L\,C$ se multiplica por $2 \cdot 8 = 16$, y la frecuencia se divide entre $\sqrt{16} = 4$: $1{,}5\
+    \text{kHz}$ ([[frecuencia-propia|frecuencia propia]]).'
+  en: '$L\,C$ is multiplied by $2 \cdot 8 = 16$, and the frequency is divided by $\sqrt{16} = 4$: $1{,}5\
+    \text{kHz}$ ([[frecuencia-propia|natural frequency]]).'

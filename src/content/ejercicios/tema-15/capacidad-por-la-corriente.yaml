@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: Un circuito LC sin resistencia tiene $L = 5\ \text{mH}$. La tensión máxima es de $30\ \text{V}$
+    y la corriente máxima, de $0{,}6\ \text{A}$. ¿Cuál es la capacidad?
+  en: An LC circuit with no resistance has $L = 5\ \text{mH}$. The largest voltage is $30\ \text{V}$ and
+    the largest current, $0{,}6\ \text{A}$. What is the capacitance?
+respuesta: 2 µF
+etiqueta:
+  es: $C =$
+  en: $C =$
+pistas:
+- es: La energía máxima de los dos es la misma.
+  en: The largest energy of both is the same.
+- es: $C = L\,\left(\dfrac{I_{\text{máx}}}{V_0}\right)^2$.
+  en: $C = L\,\left(\dfrac{I_{\text{max}}}{V_0}\right)^2$.
+explicacion:
+  es: $C = 5\ \text{mH} \cdot \left(\dfrac{0{,}6\ \text{A}}{30\ \text{V}}\right)^2 = 2\ \mu \text{F}$
+    ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $C = 5\ \text{mH} \cdot \left(\dfrac{0{,}6\ \text{A}}{30\ \text{V}}\right)^2 = 2\ \mu \text{F}$
+    ([[energia-en-un-lc|energy in an LC circuit]]).

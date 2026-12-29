@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Un circuito LC tiene $L = 3\ \mu \text{H}$ y $C = 47\ \text{pF}$. ¿Cuántas veces por segundo oscila
+    y cuánto dura cada oscilación?
+  en: An LC circuit has $L = 3\ \mu \text{H}$ and $C = 47\ \text{pF}$. How many times a second does it
+    oscillate and how long does each oscillation last?
+casillas:
+- nombre:
+    es: $f_0$
+    en: $f_0$
+  respuesta: 13,4 MHz
+  tolerancia: 0.02
+- nombre:
+    es: $T$
+    en: $T$
+  respuesta: 74,6 ns
+  tolerancia: 0.02
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ y $f_0 = \dfrac{ω_0}{2\pi}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ and $f_0 = \dfrac{ω_0}{2\pi}$.
+- es: El periodo es $\dfrac{1}{f_0}$.
+  en: The period is $\dfrac{1}{f_0}$.
+explicacion:
+  es: $ω_0 = \dfrac{1}{\sqrt{3\ \mu \text{H} \cdot 47\ \text{pF}}} = 8{,}42 \cdot 10^{7}\ \text{rad}/\text{s}$.
+    $f_0 = \dfrac{ω_0}{2\pi} = 13{,}4\ \text{MHz}$ y $T = \dfrac{1}{f_0} = 74{,}6\ \text{ns}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $ω_0 = \dfrac{1}{\sqrt{3\ \mu \text{H} \cdot 47\ \text{pF}}} = 8{,}42 \cdot 10^{7}\ \text{rad}/\text{s}$.
+    $f_0 = \dfrac{ω_0}{2\pi} = 13{,}4\ \text{MHz}$ and $T = \dfrac{1}{f_0} = 74{,}6\ \text{ns}$ ([[frecuencia-propia|natural
+    frequency]]).

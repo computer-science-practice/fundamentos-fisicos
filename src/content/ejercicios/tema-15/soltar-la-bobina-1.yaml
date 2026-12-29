@@ -1,0 +1,36 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- energia-en-un-lc
+- circuito-rl
+enunciado:
+  es: Una bobina de $20\ \text{mH}$ lleva mucho rato en serie con $6\ \Omega $ a $12\ \text{V}$. De golpe,
+    se deja cerrada solo por un condensador vacío de $50\ \mu \text{F}$, sin resistencia. ¿A qué tensión
+    máxima llega el condensador, y cuánto tarda en llegar?
+  en: A coil of $20\ \text{mH}$ has been in series with $6\ \Omega $ at $12\ \text{V}$ for a long time.
+    Suddenly, it is left closed only through an empty capacitor of $50\ \mu \text{F}$, with no resistance.
+    What largest voltage does the capacitor reach, and how long does it take?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 40 V
+  tolerancia: 0.02
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 1,57 ms
+  tolerancia: 0.02
+pistas:
+- es: ¿Qué corriente llevaba la bobina? Toda su energía pasa al condensador.
+  en: What current was the coil carrying? All its energy goes to the capacitor.
+- es: De corriente máxima a tensión máxima hay un cuarto de periodo.
+  en: From largest current to largest voltage is a quarter of a period.
+explicacion:
+  es: Llevaba $\dfrac{12\ \text{V}}{6\ \Omega } = 2\ \text{A}$. $\dfrac{1}{2}\,C\,V^2 = \dfrac{1}{2}\,L\,I^2$
+    da $V = 2\ \text{A} \cdot \sqrt{\dfrac{20\ \text{mH}}{50\ \mu \text{F}}} = 40\ \text{V}$. Tarda $\dfrac{T}{4}
+    = \dfrac{\pi}{2}\,\sqrt{L\,C} = 1{,}57\ \text{ms}$ ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: It carried $\dfrac{12\ \text{V}}{6\ \Omega } = 2\ \text{A}$. $\dfrac{1}{2}\,C\,V^2 = \dfrac{1}{2}\,L\,I^2$
+    gives $V = 2\ \text{A} \cdot \sqrt{\dfrac{20\ \text{mH}}{50\ \mu \text{F}}} = 40\ \text{V}$. It takes
+    $\dfrac{T}{4} = \dfrac{\pi}{2}\,\sqrt{L\,C} = 1{,}57\ \text{ms}$ ([[energia-en-un-lc|energy in an
+    LC circuit]]).

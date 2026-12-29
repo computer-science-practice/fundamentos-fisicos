@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- frecuencia-propia
+- condensadores-en-serie
+enunciado:
+  es: A un circuito LC se le añade otro condensador igual **en serie** con el que tenía. ¿Qué pasa con
+    la frecuencia?
+  en: Another identical capacitor is added to an LC circuit **in series** with the one it had. What happens
+    to the frequency?
+opciones:
+- texto:
+    es: Se divide entre $\sqrt{2}$
+    en: It is divided by $\sqrt{2}$
+  porque:
+    es: Eso sería en paralelo.
+    en: That would be in parallel.
+- texto:
+    es: Se multiplica por $\sqrt{2}$
+    en: It is multiplied by $\sqrt{2}$
+  correcta: true
+  porque:
+    es: La capacidad se queda en la mitad.
+    en: The capacitance is halved.
+- texto:
+    es: No cambia nada
+    en: Nothing changes
+  porque:
+    es: Cambia la capacidad total.
+    en: The total capacitance changes.
+- texto:
+    es: Se multiplica por $2$
+    en: It is multiplied by $2$
+  porque:
+    es: Falta la raíz.
+    en: The square root is missing.
+pistas:
+- es: ¿Qué capacidad tienen dos iguales en serie?
+  en: What capacitance do two identical ones in series have?
+- es: $f_0$ va con $\dfrac{1}{\sqrt{C}}$.
+  en: $f_0$ goes as $\dfrac{1}{\sqrt{C}}$.
+explicacion:
+  es: Con $\dfrac{C}{2}$, $\dfrac{1}{\sqrt{1/2}} = \sqrt{2}$ ([[frecuencia-propia|frecuencia propia]]).
+  en: With $\dfrac{C}{2}$, $\dfrac{1}{\sqrt{1/2}} = \sqrt{2}$ ([[frecuencia-propia|natural frequency]]).

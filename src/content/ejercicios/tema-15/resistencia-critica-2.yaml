@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tres-regimenes
+enunciado:
+  es: ¿Cuál es la resistencia crítica de un circuito RLC en serie con $L = 200\ \text{mH}$ y $C = 5\ \mu
+    \text{F}$?
+  en: What is the critical resistance of a series RLC circuit with $L = 200\ \text{mH}$ and $C = 5\ \mu
+    \text{F}$?
+respuesta: 400 Ω
+etiqueta:
+  es: $R_c =$
+  en: $R_c =$
+pistas:
+- es: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+  en: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+explicacion:
+  es: $R_c = 2 \cdot \sqrt{\dfrac{200\ \text{mH}}{5\ \mu \text{F}}} = 400\ \Omega $ ([[tres-regimenes|los
+    tres casos]]).
+  en: $R_c = 2 \cdot \sqrt{\dfrac{200\ \text{mH}}{5\ \mu \text{F}}} = 400\ \Omega $ ([[tres-regimenes|the
+    three cases]]).

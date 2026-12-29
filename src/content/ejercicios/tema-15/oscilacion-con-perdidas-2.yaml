@@ -1,0 +1,77 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- amortiguamiento
+- frecuencia-propia
+enunciado:
+  es: El condensador está a $20\ \text{V}$ y se cierra $S$. ¿A qué frecuencia oscila el circuito, y qué
+    amplitud queda después de **tres** oscilaciones?
+  en: The capacitor is at $20\ \text{V}$ and $S$ is closed. At what frequency does the circuit oscillate,
+    and what amplitude is left after **three** oscillations?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2
+      nombre: C
+      valor: 2 µF
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 100 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 50 mH
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 477 Hz
+  tolerancia: 0.02
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 0,0373 V
+  tolerancia: 0.03
+pistas:
+- es: $ω_d = \sqrt{ω_0^2 - α^2}$, con $α = \dfrac{R}{2\,L}$.
+  en: $ω_d = \sqrt{ω_0^2 - α^2}$, with $α = \dfrac{R}{2\,L}$.
+- es: Tres oscilaciones duran $\dfrac{3}{f}$; la amplitud es $V_0\,e^{-α t}$.
+  en: Three oscillations last $\dfrac{3}{f}$; the amplitude is $V_0\,e^{-α t}$.
+explicacion:
+  es: $α = 1000\ \text{s}^{-1}$ y $ω_0 = 3160\ \text{rad}/\text{s}$, así que $ω_d = 3000\ \text{rad}/\text{s}$
+    y $f = 477\ \text{Hz}$. Tres oscilaciones duran $6{,}28\ \text{ms}$, y $20\ \text{V} \cdot e^{-6{,}283}
+    = 0{,}0373\ \text{V}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = 1000\ \text{s}^{-1}$ and $ω_0 = 3160\ \text{rad}/\text{s}$, so $ω_d = 3000\ \text{rad}/\text{s}$
+    and $f = 477\ \text{Hz}$. Three oscillations last $6{,}28\ \text{ms}$, and $20\ \text{V} \cdot e^{-6{,}283}
+    = 0{,}0373\ \text{V}$ ([[amortiguamiento|damping]]).

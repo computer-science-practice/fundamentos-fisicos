@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: ¿A qué frecuencia angular oscila un circuito LC con $L = 4\ \text{mH}$ y $C = 10\ \mu \text{F}$?
+  en: At what angular frequency does an LC circuit with $L = 4\ \text{mH}$ and $C = 10\ \mu \text{F}$
+    oscillate?
+respuesta: 5000 rad/s
+etiqueta:
+  es: $ω_0 =$
+  en: $ω_0 =$
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+explicacion:
+  es: $ω_0 = \dfrac{1}{\sqrt{4\ \text{mH} \cdot 10\ \mu \text{F}}} = 5000\ \text{rad}/\text{s}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $ω_0 = \dfrac{1}{\sqrt{4\ \text{mH} \cdot 10\ \mu \text{F}}} = 5000\ \text{rad}/\text{s}$ ([[frecuencia-propia|natural
+    frequency]]).

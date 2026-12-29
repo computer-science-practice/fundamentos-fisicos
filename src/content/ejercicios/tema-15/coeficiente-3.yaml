@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- amortiguamiento
+enunciado:
+  es: Un circuito RLC en serie tiene $R = 300\ \Omega $ y $L = 500\ \text{mH}$. ¿Cuánto vale su coeficiente
+    de amortiguamiento?
+  en: A series RLC circuit has $R = 300\ \Omega $ and $L = 500\ \text{mH}$. What is its damping coefficient?
+respuesta: 300 s^-1
+etiqueta:
+  es: $α =$
+  en: $α =$
+pistas:
+- es: $α = \dfrac{R}{2\,L}$.
+  en: $α = \dfrac{R}{2\,L}$.
+explicacion:
+  es: $α = \dfrac{300\ \Omega }{2 \cdot 500\ \text{mH}} = 300\ \text{s}^{-1}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = \dfrac{300\ \Omega }{2 \cdot 500\ \text{mH}} = 300\ \text{s}^{-1}$ ([[amortiguamiento|damping]]).

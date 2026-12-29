@@ -1,0 +1,56 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: El condensador está a $100\ \text{V}$ y se cierra $S$. No hay resistencia. ¿Cuál es la mayor corriente
+    que llega a pasar?
+  en: The capacitor is at $100\ \text{V}$ and $S$ is closed. There is no resistance. What is the largest
+    current that flows?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2
+      nombre: C
+      valor: 50 µF
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: bobina
+      de:
+      - 2
+      - 0
+      a:
+      - 2
+      - 2
+      nombre: L
+      valor: 20 mH
+    cables:
+    - - - 0
+        - 2
+      - - 2
+        - 2
+respuesta: 5 A
+tolerancia: 0.02
+pistas:
+- es: Toda la energía del condensador pasa a la bobina.
+  en: All the energy of the capacitor goes to the coil.
+- es: $\dfrac{1}{2}\,L\,I^2 = \dfrac{1}{2}\,C\,V_0^2$.
+  en: $\dfrac{1}{2}\,L\,I^2 = \dfrac{1}{2}\,C\,V_0^2$.
+explicacion:
+  es: $I_{\text{máx}} = V_0\,\sqrt{\dfrac{C}{L}} = 100\ \text{V} \cdot \sqrt{\dfrac{50\ \mu \text{F}}{20\
+    \text{mH}}} = 5\ \text{A}$ ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $I_{\text{max}} = V_0\,\sqrt{\dfrac{C}{L}} = 100\ \text{V} \cdot \sqrt{\dfrac{50\ \mu \text{F}}{20\
+    \text{mH}}} = 5\ \text{A}$ ([[energia-en-un-lc|energy in an LC circuit]]).

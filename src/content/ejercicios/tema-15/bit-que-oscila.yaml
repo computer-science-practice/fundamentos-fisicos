@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- tres-regimenes
+- amortiguamiento
+enunciado:
+  es: Un bit pasa de $0$ a $1$ por un cable largo y la tensión se pasa, baja y vuelve a subir varias veces.
+    ¿Qué lo arregla?
+  en: A bit goes from $0$ to $1$ along a long wire and the voltage overshoots, falls and rises again several
+    times. What fixes it?
+opciones:
+- texto:
+    es: Quitar toda la resistencia que tenga el cable
+    en: Removing all the resistance of the wire
+  porque:
+    es: Oscilaría sin parar.
+    en: It would oscillate for ever.
+- texto:
+    es: Una resistencia en serie, cerca de la crítica
+    en: A series resistor, close to the critical one
+  correcta: true
+  porque:
+    es: Apaga la oscilación.
+    en: It damps the oscillation.
+- texto:
+    es: Una bobina más grande en serie con el cable
+    en: A larger coil in series with the wire
+  porque:
+    es: 'Baja $α$: oscila más tiempo.'
+    en: 'It lowers $α$: it oscillates for longer.'
+- texto:
+    es: Subir la tensión con la que se manda el bit
+    en: Raising the voltage used to send the bit
+  porque:
+    es: Oscilaría igual, con más amplitud.
+    en: It would oscillate the same, with more amplitude.
+pistas:
+- es: El cable tiene algo de $L$ y de $C$, y poca $R$.
+  en: The wire has some $L$ and some $C$, and little $R$.
+- es: Hace falta que $R$ se acerque a $2\,\sqrt{\dfrac{L}{C}}$.
+  en: $R$ must get close to $2\,\sqrt{\dfrac{L}{C}}$.
+explicacion:
+  es: Es un circuito subamortiguado; con más $R$ se apaga antes, y por eso muchas placas llevan resistencias
+    pequeñas junto a los chips rápidos ([[tres-regimenes|los tres casos]]).
+  en: It is an underdamped circuit; with more $R$ it dies out sooner, and that is why many boards have
+    small resistors next to fast chips ([[tres-regimenes|the three cases]]).

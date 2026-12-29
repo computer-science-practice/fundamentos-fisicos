@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- frecuencia-propia
+- condensadores-en-paralelo
+enunciado:
+  es: Un circuito LC se ha calculado para $10\ \text{MHz}$ con un condensador de $96\ \text{pF}$, pero
+    los cables añaden $4\ \text{pF}$ en paralelo. ¿A qué frecuencia oscila de verdad?
+  en: An LC circuit was designed for $10\ \text{MHz}$ with a $96\ \text{pF}$ capacitor, but the wires
+    add $4\ \text{pF}$ in parallel. At what frequency does it really oscillate?
+respuesta: 9,8 MHz
+tolerancia: 0.003
+pistas:
+- es: La capacidad total es la suma.
+  en: The total capacitance is the sum.
+- es: $f_0$ va con $\dfrac{1}{\sqrt{C}}$.
+  en: $f_0$ goes as $\dfrac{1}{\sqrt{C}}$.
+explicacion:
+  es: $C = 100\ \text{pF}$, y $10\ \text{MHz} \cdot \sqrt{\dfrac{96\ \text{pF}}{100\ \text{pF}}} = 9{,}8\
+    \text{MHz}$. A frecuencias altas, hasta el cable cuenta ([[frecuencia-propia|frecuencia propia]]).
+  en: $C = 100\ \text{pF}$, and $10\ \text{MHz} \cdot \sqrt{\dfrac{96\ \text{pF}}{100\ \text{pF}}} = 9{,}8\
+    \text{MHz}$. At high frequencies, even the wire counts ([[frecuencia-propia|natural frequency]]).

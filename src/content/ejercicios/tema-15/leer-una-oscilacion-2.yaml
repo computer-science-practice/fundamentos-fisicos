@@ -1,0 +1,51 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- oscilacion
+- frecuencia-propia
+enunciado:
+  es: Esta es la tensión de un circuito LC. ¿Qué frecuencia tiene, y qué valor de $L\,C$ la da? (El producto,
+    en $s^2$).
+  en: This is the voltage of an LC circuit. What is its frequency, and what value of $L\,C$ gives it?
+    (The product, in $s^2$.)
+figura:
+  grafica:
+    descripcion: Un coseno de 3 voltios de amplitud que se repite cada 10 µs.|A cosine with an amplitude
+      of 3 volts that repeats every 10 µs.
+    x:
+    - 0
+    - 25.0
+    y:
+    - -4
+    - 4
+    paso:
+    - 5.0
+    - 2
+    ejes:
+    - t (µs)
+    - V (V)
+    curvas:
+    - f: 3*cos(0.628319*x)
+      desde: 0
+      hasta: 25.0
+casillas:
+- nombre:
+    es: $f_0$
+    en: $f_0$
+  respuesta: 100 kHz
+  tolerancia: 0.02
+- nombre:
+    es: $L\,C$
+    en: $L\,C$
+  respuesta: 2,53·10^-12 s^2
+  tolerancia: 0.03
+pistas:
+- es: Mide lo que hay de un máximo al siguiente.
+  en: Measure from one maximum to the next.
+- es: $T = 2\pi\,\sqrt{L\,C}$.
+  en: $T = 2\pi\,\sqrt{L\,C}$.
+explicacion:
+  es: 'De un máximo al siguiente hay $10\ \mu \text{s}$: $f_0 = \dfrac{1}{10\ \mu \text{s}} = 100\ \text{kHz}$.
+    $L\,C = \left(\dfrac{T}{2\pi}\right)^2 = 2{,}53 \cdot 10^{-12}\ \text{s}^2$ ([[oscilacion|oscilación]]).'
+  en: 'From one maximum to the next there are $10\ \mu \text{s}$: $f_0 = \dfrac{1}{10\ \mu \text{s}} =
+    100\ \text{kHz}$. $L\,C = \left(\dfrac{T}{2\pi}\right)^2 = 2{,}53 \cdot 10^{-12}\ \text{s}^2$ ([[oscilacion|oscillation]]).'

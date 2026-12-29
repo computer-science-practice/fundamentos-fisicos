@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Un circuito LC está a $90\ \text{MHz}$. Se quiere pasar a $100\ \text{MHz}$ sin tocar la bobina.
+    ¿Por cuánto hay que multiplicar la capacidad?
+  en: An LC circuit is at $90\ \text{MHz}$. It is to be moved to $100\ \text{MHz}$ without touching the
+    coil. By what must the capacitance be multiplied?
+respuesta:
+  valor: 81/100
+pistas:
+- es: $C$ es proporcional a $\dfrac{1}{f_0^2}$.
+  en: $C$ is proportional to $\dfrac{1}{f_0^2}$.
+- es: $\left(\dfrac{90}{100}\right)^2$.
+  en: $\left(\dfrac{90}{100}\right)^2$.
+explicacion:
+  es: $C = \dfrac{1}{(2\pi\,f_0)^2\,L}$, así que se multiplica por $\left(\dfrac{90}{100}\right)^2 = 0{,}81$
+    ([[frecuencia-propia|frecuencia propia]]).
+  en: $C = \dfrac{1}{(2\pi\,f_0)^2\,L}$, so it is multiplied by $\left(\dfrac{90}{100}\right)^2 = 0{,}81$
+    ([[frecuencia-propia|natural frequency]]).

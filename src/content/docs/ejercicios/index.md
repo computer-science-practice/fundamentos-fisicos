@@ -38,3 +38,4 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 ## Circuitos que cambian con el tiempo
 
 14. [Carga y descarga: RC y RL](tema-14/) · [examen](tema-14/examen/)
+15. [Oscilaciones: LC y RLC](tema-15/) · [examen](tema-15/examen/)

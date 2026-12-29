@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- amortiguamiento
+enunciado:
+  es: La bobina de un circuito RLC en serie tiene $10\ \text{mH}$. La tensión oscila cada $50\ \mu \text{s}$,
+    y en $10$ oscilaciones su amplitud baja al $10 \%$. ¿Qué resistencia hay?
+  en: The coil of a series RLC circuit has $10\ \text{mH}$. The voltage oscillates every $50\ \mu \text{s}$,
+    and in $10$ oscillations its amplitude falls to $10 \%$. What is the resistance?
+respuesta: 92,1 Ω
+etiqueta:
+  es: $R =$
+  en: $R =$
+tolerancia: 0.02
+pistas:
+- es: $e^{-α t} = 0{,}1$, con $t = 10\,T$.
+  en: $e^{-α t} = 0{,}1$, with $t = 10\,T$.
+- es: Halla $α$ con un logaritmo, y después $R = 2\,L\,α$.
+  en: Find $α$ with a logarithm, and then $R = 2\,L\,α$.
+explicacion:
+  es: $α = \dfrac{\ln \dfrac{1}{0{,}1}}{10 \cdot 50\ \mu \text{s}} = 4610\ \text{s}^{-1}$ y $R = 2 \cdot
+    10\ \text{mH} \cdot 4610\ \text{s}^{-1} = 92{,}1\ \Omega $ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = \dfrac{\ln \dfrac{1}{0{,}1}}{10 \cdot 50\ \mu \text{s}} = 4610\ \text{s}^{-1}$ and $R = 2 \cdot
+    10\ \text{mH} \cdot 4610\ \text{s}^{-1} = 92{,}1\ \Omega $ ([[amortiguamiento|damping]]).

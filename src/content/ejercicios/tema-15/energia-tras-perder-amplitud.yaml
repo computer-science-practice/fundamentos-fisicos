@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- amortiguamiento
+- energia-en-un-lc
+enunciado:
+  es: La amplitud de la tensión de un circuito RLC baja a la **mitad**. ¿Qué parte de la energía se ha
+    perdido?
+  en: The amplitude of the voltage of an RLC circuit falls by **half**. What fraction of the energy has
+    been lost?
+respuesta:
+  valor: 3/4
+pistas:
+- es: En los máximos de tensión, toda la energía está en el condensador.
+  en: At the voltage maxima, all the energy is in the capacitor.
+- es: Va con el cuadrado de la tensión.
+  en: It goes with the square of the voltage.
+explicacion:
+  es: Queda $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$, y se han perdido $\dfrac{3}{4}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $\left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}$ is left, and $\dfrac{3}{4}$ has been lost ([[amortiguamiento|damping]]).

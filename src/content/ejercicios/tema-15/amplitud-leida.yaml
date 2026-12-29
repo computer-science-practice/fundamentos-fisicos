@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una tensión es $V(t) = 8 \cos 300 t$, en voltios, con $t$ en segundos. ¿Cuál es su amplitud?
+  en: A voltage is $V(t) = 8 \cos 300 t$, in volts, with $t$ in seconds. What is its amplitude?
+respuesta: 8 V
+pistas:
+- es: Es lo más que llega a valer.
+  en: It is the largest value it reaches.
+explicacion:
+  es: El coseno va de $-1$ a $1$, así que la tensión va de $-8\ \text{V}$ a $8\ \text{V}$ ([[oscilacion|oscilación]]).
+  en: The cosine goes from $-1$ to $1$, so the voltage goes from $-8\ \text{V}$ to $8\ \text{V}$ ([[oscilacion|oscillation]]).

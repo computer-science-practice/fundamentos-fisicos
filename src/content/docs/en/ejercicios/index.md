@@ -38,3 +38,4 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 ## Circuits that change over time
 
 14. [Charging and discharging: RC and RL](tema-14/) · [exam](tema-14/examen/)
+15. [Oscillations: LC and RLC](tema-15/) · [exam](tema-15/examen/)

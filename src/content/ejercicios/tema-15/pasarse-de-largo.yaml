@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- amortiguamiento
+- tres-valores
+enunciado:
+  es: Un circuito RLC muy subamortiguado se conecta a $5\ \text{V}$ con el condensador vacío. El primer
+    pico llega a $8\ \text{V}$. ¿A cuánto llega, más o menos, el **segundo** pico por encima de $5\ \text{V}$?
+  en: A very underdamped RLC circuit is connected to $5\ \text{V}$ with the capacitor empty. The first
+    peak reaches $8\ \text{V}$. About how high does the **second** peak above $5\ \text{V}$ get?
+respuesta: 6,08 V
+tolerancia: 0.03
+pistas:
+- es: Empieza $5\ \text{V}$ por debajo del final. En **media** oscilación queda a $3\ \text{V}$ por encima.
+  en: It starts $5\ \text{V}$ below the end. In **half** an oscillation it is $3\ \text{V}$ above.
+- es: Cada media oscilación, la distancia al final se multiplica por lo mismo.
+  en: Each half oscillation multiplies the distance to the end by the same amount.
+explicacion:
+  es: 'Cada media oscilación multiplica la distancia por $\dfrac{3}{5} = 0{,}6$: $5\ \text{V}$, $3\ \text{V}$,
+    $1{,}8\ \text{V}$ y $1{,}08\ \text{V}$. El segundo pico está a $5\ \text{V} + 1{,}08\ \text{V} = 6{,}08\
+    \text{V}$ ([[amortiguamiento|amortiguamiento]]).'
+  en: 'Each half oscillation multiplies the distance by $\dfrac{3}{5} = 0{,}6$: $5\ \text{V}$, $3\ \text{V}$,
+    $1{,}8\ \text{V}$ and $1{,}08\ \text{V}$. The second peak is at $5\ \text{V} + 1{,}08\ \text{V} =
+    6{,}08\ \text{V}$ ([[amortiguamiento|damping]]).'

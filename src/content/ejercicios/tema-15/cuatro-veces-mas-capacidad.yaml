@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Se cambia el condensador de un circuito LC por otro **cuatro** veces mayor. La frecuencia…
+  en: The capacitor of an LC circuit is replaced by one **four** times larger. The frequency…
+opciones:
+- texto:
+    es: no cambia
+    en: does not change
+  porque:
+    es: Depende de $L$ y de $C$.
+    en: It depends on $L$ and $C$.
+- texto:
+    es: se queda en la mitad
+    en: becomes half
+  correcta: true
+  porque:
+    es: $\sqrt{4} = 2$.
+    en: $\sqrt{4} = 2$.
+- texto:
+    es: se queda en la cuarta parte
+    en: becomes a quarter
+  porque:
+    es: Falta la raíz.
+    en: The square root is missing.
+- texto:
+    es: se hace el doble
+    en: doubles
+  porque:
+    es: Con más capacidad va más lento.
+    en: With more capacitance it is slower.
+pistas:
+- es: $f_0 = \dfrac{1}{2\pi\,\sqrt{L\,C}}$.
+  en: $f_0 = \dfrac{1}{2\pi\,\sqrt{L\,C}}$.
+explicacion:
+  es: $\dfrac{1}{\sqrt{4}} = \dfrac{1}{2}$ ([[frecuencia-propia|frecuencia propia]]).
+  en: $\dfrac{1}{\sqrt{4}} = \dfrac{1}{2}$ ([[frecuencia-propia|natural frequency]]).

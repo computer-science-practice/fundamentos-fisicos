@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- tres-valores
+enunciado:
+  es: Una bobina de $1\ \text{mH}$ y un condensador vacío de $40\ \text{nF}$, en serie y sin resistencia,
+    se conectan a $12\ \text{V}$. ¿Qué tensión máxima alcanza el condensador, cuándo la alcanza por primera
+    vez y qué corriente máxima pasa?
+  en: A coil of $1\ \text{mH}$ and an empty capacitor of $40\ \text{nF}$, in series and with no resistance,
+    are connected to $12\ \text{V}$. What largest voltage does the capacitor reach, when does it reach
+    it for the first time, and what is the largest current?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 24 V
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 19,9 µs
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 75,9 mA
+  tolerancia: 0.02
+pistas:
+- es: Oscila alrededor de su valor final, $12\ \text{V}$, empezando en cero.
+  en: It oscillates around its final value, $12\ \text{V}$, starting at zero.
+- es: $V_C = V\,(1 - \cos ω_0 t)$. La corriente es la misma que si empezara a $12\ \text{V}$ y se descargara.
+  en: $V_C = V\,(1 - \cos ω_0 t)$. The current is the same as if it started at $12\ \text{V}$ and discharged.
+explicacion:
+  es: '$V_C = 12 - 12 \cos ω_0 t$, en voltios: llega a $24\ \text{V}$, el doble que la fuente, en medio
+    periodo, $\pi\,\sqrt{L\,C} = 19{,}9\ \mu \text{s}$. $I_{\text{máx}} = V\,\sqrt{\dfrac{C}{L}} = 75{,}9\
+    \text{mA}$ ([[circuito-lc|circuito LC]]).'
+  en: '$V_C = 12 - 12 \cos ω_0 t$, in volts: it reaches $24\ \text{V}$, twice the source, in half a period,
+    $\pi\,\sqrt{L\,C} = 19{,}9\ \mu \text{s}$. $I_{\text{max}} = V\,\sqrt{\dfrac{C}{L}} = 75{,}9\ \text{mA}$
+    ([[circuito-lc|LC circuit]]).'

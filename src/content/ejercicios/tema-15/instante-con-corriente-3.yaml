@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- energia-en-un-lc
+enunciado:
+  es: Un condensador de $10\ \text{nF}$ a $30\ \text{V}$ se une a una bobina de $100\ \mu \text{H}$, sin
+    resistencia. ¿En qué instante baja por primera vez a $22{,}5\ \text{V}$, y qué corriente pasa entonces?
+  en: A capacitor of $10\ \text{nF}$ at $30\ \text{V}$ is joined to a coil of $100\ \mu \text{H}$, with
+    no resistance. At what instant does it first fall to $22{,}5\ \text{V}$, and what current flows then?
+casillas:
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 723 ns
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 198 mA
+  tolerancia: 0.02
+pistas:
+- es: '$\cos ω_0 t = \dfrac{V}{V_0}$: el ángulo, en radianes.'
+  en: '$\cos ω_0 t = \dfrac{V}{V_0}$: the angle, in radians.'
+- es: Para la corriente, usa la energía o el seno del mismo ángulo.
+  en: For the current, use the energy or the sine of the same angle.
+explicacion:
+  es: $\cos ω_0 t = 0{,}75$, así que $ω_0 t = 0{,}723\ \text{rad}$ y $t = \dfrac{0{,}723\ \text{rad}}{10^{6}\
+    \text{rad}/\text{s}} = 723\ \text{ns}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t =
+    198\ \text{mA}$ ([[circuito-lc|circuito LC]]).
+  en: $\cos ω_0 t = 0{,}75$, so $ω_0 t = 0{,}723\ \text{rad}$ and $t = \dfrac{0{,}723\ \text{rad}}{10^{6}\
+    \text{rad}/\text{s}} = 723\ \text{ns}$. $I = V_0\,\sqrt{\dfrac{C}{L}}\,\operatorname{sen} ω_0 t =
+    198\ \text{mA}$ ([[circuito-lc|LC circuit]]).

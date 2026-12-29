@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Un circuito LC tiene $L = 2\ \text{mH}$ y $C = 50\ \text{nF}$. ¿Cuántas veces por segundo oscila
+    y cuánto dura cada oscilación?
+  en: An LC circuit has $L = 2\ \text{mH}$ and $C = 50\ \text{nF}$. How many times a second does it oscillate
+    and how long does each oscillation last?
+casillas:
+- nombre:
+    es: $f_0$
+    en: $f_0$
+  respuesta: 15,9 kHz
+  tolerancia: 0.02
+- nombre:
+    es: $T$
+    en: $T$
+  respuesta: 62,8 µs
+  tolerancia: 0.02
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ y $f_0 = \dfrac{ω_0}{2\pi}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ and $f_0 = \dfrac{ω_0}{2\pi}$.
+- es: El periodo es $\dfrac{1}{f_0}$.
+  en: The period is $\dfrac{1}{f_0}$.
+explicacion:
+  es: $ω_0 = \dfrac{1}{\sqrt{2\ \text{mH} \cdot 50\ \text{nF}}} = 10^{5}\ \text{rad}/\text{s}$. $f_0 =
+    \dfrac{ω_0}{2\pi} = 15{,}9\ \text{kHz}$ y $T = \dfrac{1}{f_0} = 62{,}8\ \mu \text{s}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $ω_0 = \dfrac{1}{\sqrt{2\ \text{mH} \cdot 50\ \text{nF}}} = 10^{5}\ \text{rad}/\text{s}$. $f_0 =
+    \dfrac{ω_0}{2\pi} = 15{,}9\ \text{kHz}$ and $T = \dfrac{1}{f_0} = 62{,}8\ \mu \text{s}$ ([[frecuencia-propia|natural
+    frequency]]).

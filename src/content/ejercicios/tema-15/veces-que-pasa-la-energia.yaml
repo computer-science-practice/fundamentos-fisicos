@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- energia-en-un-lc
+- oscilacion
+enunciado:
+  es: Un circuito LC oscila a $500\ \text{Hz}$. ¿Cuántas veces por segundo está **toda** la energía en
+    el condensador?
+  en: An LC circuit oscillates at $500\ \text{Hz}$. How many times a second is **all** the energy in the
+    capacitor?
+respuesta:
+  valor: '1000'
+pistas:
+- es: ¿Cuántas veces es máxima la tensión, sin mirar el signo, en cada oscilación?
+  en: How many times is the voltage largest, ignoring the sign, in each oscillation?
+- es: Una con cada signo.
+  en: Once with each sign.
+explicacion:
+  es: 'Dos veces por oscilación, con $+V_0$ y con $-V_0$: $2 \cdot 500 = 1000$ ([[energia-en-un-lc|energía
+    en un circuito LC]]).'
+  en: 'Twice per oscillation, at $+V_0$ and at $-V_0$: $2 \cdot 500 = 1000$ ([[energia-en-un-lc|energy
+    in an LC circuit]]).'

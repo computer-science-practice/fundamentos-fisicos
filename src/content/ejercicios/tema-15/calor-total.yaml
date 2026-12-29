@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-en-un-lc
+- amortiguamiento
+enunciado:
+  es: Un condensador de $30\ \mu \text{F}$ a $40\ \text{V}$ se descarga por una bobina de $2\ \text{mH}$
+    y una resistencia de $1\ \Omega $ en serie. ¿Cuánta energía se ha ido en calor cuando todo se para?
+  en: A capacitor of $30\ \mu \text{F}$ at $40\ \text{V}$ discharges through a coil of $2\ \text{mH}$
+    and a resistor of $1\ \Omega $ in series. How much energy has gone as heat once everything stops?
+respuesta: 24 mJ
+pistas:
+- es: Al final no queda nada en el condensador ni en la bobina.
+  en: At the end nothing is left in the capacitor or in the coil.
+- es: No hace falta saber cuántas veces oscila.
+  en: There is no need to know how many times it oscillates.
+explicacion:
+  es: 'Toda la del principio: $\dfrac{1}{2} \cdot 30\ \mu \text{F} \cdot (40\ \text{V})^2 = 24\ \text{mJ}$.
+    $L$ y $R$ solo cambian cuánto tarda ([[energia-en-un-lc|energía en un circuito LC]]).'
+  en: 'All that was there at the start: $\dfrac{1}{2} \cdot 30\ \mu \text{F} \cdot (40\ \text{V})^2 =
+    24\ \text{mJ}$. $L$ and $R$ only change how long it takes ([[energia-en-un-lc|energy in an LC circuit]]).'

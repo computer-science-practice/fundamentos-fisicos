@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC, la corriente es cero en un instante. ¿Dónde está la energía?
+  en: In an LC circuit, the current is zero at some instant. Where is the energy?
+opciones:
+- texto:
+    es: 'En ninguno: se ha perdido'
+    en: 'In neither: it is lost'
+  porque:
+    es: Sin resistencia no se pierde.
+    en: With no resistance none is lost.
+- texto:
+    es: Toda en el condensador
+    en: All in the capacitor
+  correcta: true
+  porque:
+    es: Su tensión es máxima.
+    en: Its voltage is largest.
+- texto:
+    es: Toda en la bobina
+    en: All in the coil
+  porque:
+    es: Sin corriente, la bobina no guarda nada.
+    en: With no current, the coil stores nothing.
+- texto:
+    es: La mitad en cada uno
+    en: Half in each one
+  porque:
+    es: Eso pasa en otros instantes.
+    en: That happens at other instants.
+pistas:
+- es: $\dfrac{1}{2}\,L\,I^2$ con $I = 0$.
+  en: $\dfrac{1}{2}\,L\,I^2$ with $I = 0$.
+explicacion:
+  es: La bobina tiene cero, y la suma no cambia ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: The coil has zero, and the sum does not change ([[energia-en-un-lc|energy in an LC circuit]]).

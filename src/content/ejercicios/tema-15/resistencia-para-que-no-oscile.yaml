@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- tres-regimenes
+enunciado:
+  es: Una pista de una placa tiene $20\ \text{nH}$ y $8\ \text{pF}$, y el chip que la mueve, $25\ \Omega
+    $. ¿Qué resistencia hay que **añadir** en serie para que la señal no oscile, sin frenarla más de la
+    cuenta?
+  en: A track on a board has $20\ \text{nH}$ and $8\ \text{pF}$, and the chip driving it, $25\ \Omega
+    $. What resistor must be **added** in series so that the signal does not oscillate, without slowing
+    it more than needed?
+respuesta: 75 Ω
+pistas:
+- es: 'Busca el caso crítico: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.'
+  en: 'Look for the critical case: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.'
+- es: El chip ya pone una parte.
+  en: The chip already provides part of it.
+explicacion:
+  es: $R_c = 2 \cdot \sqrt{\dfrac{20\ \text{nH}}{8\ \text{pF}}} = 100\ \Omega $; faltan $100\ \Omega  -
+    25\ \Omega  = 75\ \Omega $ ([[tres-regimenes|los tres casos]]).
+  en: $R_c = 2 \cdot \sqrt{\dfrac{20\ \text{nH}}{8\ \text{pF}}} = 100\ \Omega $; $100\ \Omega  - 25\ \Omega  =
+    75\ \Omega $ are missing ([[tres-regimenes|the three cases]]).

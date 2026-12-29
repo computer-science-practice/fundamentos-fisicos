@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC sin resistencia, el condensador, de $4\ \text{nF}$, empieza a $50\ \text{V}$.
+    ¿Cuánta energía guarda la bobina cuando la tensión pasa por cero?
+  en: In an LC circuit with no resistance, the capacitor, of $4\ \text{nF}$, starts at $50\ \text{V}$.
+    How much energy does the coil store when the voltage goes through zero?
+respuesta: 5 µJ
+pistas:
+- es: 'No se pierde nada: ¿cuánta había al principio?'
+  en: 'Nothing is lost: how much was there at the start?'
+explicacion:
+  es: 'Toda la del principio: $\dfrac{1}{2} \cdot 4\ \text{nF} \cdot (50\ \text{V})^2 = 5\ \mu \text{J}$
+    ([[energia-en-un-lc|energía en un circuito LC]]).'
+  en: 'All that was there at the start: $\dfrac{1}{2} \cdot 4\ \text{nF} \cdot (50\ \text{V})^2 = 5\ \mu
+    \text{J}$ ([[energia-en-un-lc|energy in an LC circuit]]).'

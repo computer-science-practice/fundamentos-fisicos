@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC sin resistencia, con $L = 4\ \text{mH}$ y $C = 10\ \mu \text{F}$, en un instante
+    el condensador está a $30\ \text{V}$ y pasan $2\ \text{A}$. ¿Qué tensión máxima llega a tener el condensador?
+  en: In an LC circuit with no resistance, with $L = 4\ \text{mH}$ and $C = 10\ \mu \text{F}$, at some
+    instant the capacitor is at $30\ \text{V}$ and $2\ \text{A}$ flow. What is the largest voltage the
+    capacitor reaches?
+respuesta: 50 V
+pistas:
+- es: Suma las dos energías de ese instante.
+  en: Add the two energies at that instant.
+- es: $V_0^2 = V^2 + \dfrac{L}{C}\,I^2$.
+  en: $V_0^2 = V^2 + \dfrac{L}{C}\,I^2$.
+explicacion:
+  es: $\dfrac{1}{2} \cdot 10\ \mu \text{F} \cdot (30\ \text{V})^2 + \dfrac{1}{2} \cdot 4\ \text{mH} \cdot
+    (2\ \text{A})^2 = 4{,}5\ \text{mJ} + 8\ \text{mJ} = 12{,}5\ \text{mJ}$, y $\sqrt{\dfrac{2 \cdot 12{,}5\
+    \text{mJ}}{10\ \mu \text{F}}} = 50\ \text{V}$ ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $\dfrac{1}{2} \cdot 10\ \mu \text{F} \cdot (30\ \text{V})^2 + \dfrac{1}{2} \cdot 4\ \text{mH} \cdot
+    (2\ \text{A})^2 = 4{,}5\ \text{mJ} + 8\ \text{mJ} = 12{,}5\ \text{mJ}$, and $\sqrt{\dfrac{2 \cdot
+    12{,}5\ \text{mJ}}{10\ \mu \text{F}}} = 50\ \text{V}$ ([[energia-en-un-lc|energy in an LC circuit]]).

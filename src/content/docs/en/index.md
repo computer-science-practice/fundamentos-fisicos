@@ -59,7 +59,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Circuits that change over time
 
 14. [Charging and discharging: RC and RL](temario/tema-14/) · [summary](resumen/tema-14/) · [exercises](ejercicios/tema-14/) · [exam](ejercicios/tema-14/examen/)
-15. Oscillations: LC and RLC
+15. [Oscillations: LC and RLC](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. Alternating current and impedance
 17. Power, resonance and filters
 

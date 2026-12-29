@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-lc
+enunciado:
+  es: En un circuito LC sin resistencia, $V = V_0 \cos ω_0 t$. ¿En qué momento **cambia de sentido** la
+    corriente?
+  en: In an LC circuit with no resistance, $V = V_0 \cos ω_0 t$. At what moment does the current **reverse**?
+opciones:
+- texto:
+    es: Cuando la tensión pasa por cero, de un signo al otro
+    en: When the voltage goes through zero, from one sign to the other
+  porque:
+    es: Ahí la corriente es máxima.
+    en: There the current is largest.
+- texto:
+    es: Solo la primera vez que se descarga el condensador
+    en: Only the first time the capacitor discharges
+  porque:
+    es: Se repite en cada oscilación.
+    en: It repeats on each oscillation.
+- texto:
+    es: 'Nunca: la corriente va siempre en el mismo sentido'
+    en: 'Never: the current always goes the same way'
+  porque:
+    es: La carga va y viene.
+    en: The charge goes back and forth.
+- texto:
+    es: Cuando la tensión llega a su mayor valor, de un signo o de otro
+    en: When the voltage reaches its largest value, of either sign
+  correcta: true
+  porque:
+    es: Ahí la corriente pasa por cero.
+    en: There the current goes through zero.
+pistas:
+- es: La corriente es la velocidad a la que cambia la tensión.
+  en: The current is the rate at which the voltage changes.
+- es: En un máximo, la derivada es cero y cambia de signo.
+  en: At a maximum, the derivative is zero and changes sign.
+explicacion:
+  es: $I$ es proporcional a $\dfrac{dV}{dt}$, que cambia de signo en los máximos y mínimos de $V$ ([[circuito-lc|circuito
+    LC]]).
+  en: $I$ is proportional to $\dfrac{dV}{dt}$, which changes sign at the maxima and minima of $V$ ([[circuito-lc|LC
+    circuit]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: Un condensador empezó a $10\ \text{V}$ en un circuito LC sin resistencia. ¿Qué tensión tiene cuando
+    la energía está repartida **a medias** entre él y la bobina?
+  en: A capacitor started at $10\ \text{V}$ in an LC circuit with no resistance. What voltage does it
+    have when the energy is shared **half and half** between it and the coil?
+respuesta: 7,07 V
+tolerancia: 0.02
+pistas:
+- es: La energía va con el cuadrado de la tensión.
+  en: The energy goes with the square of the voltage.
+- es: $V^2 = \dfrac{V_0^2}{2}$.
+  en: $V^2 = \dfrac{V_0^2}{2}$.
+explicacion:
+  es: $V = \dfrac{10\ \text{V}}{\sqrt{2}} = 7{,}07\ \text{V}$. Con la mitad de la tensión solo tendría
+    la cuarta parte de la energía ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $V = \dfrac{10\ \text{V}}{\sqrt{2}} = 7{,}07\ \text{V}$. With half the voltage it would only have
+    a quarter of the energy ([[energia-en-un-lc|energy in an LC circuit]]).

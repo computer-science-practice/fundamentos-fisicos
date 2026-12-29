@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Con $C = 4\ \text{pF}$, un circuito LC oscila a $2{,}4\ \text{GHz}$. ¿Cuánto vale la bobina, y a
+    qué frecuencia oscila con $C = 5\ \text{pF}$?
+  en: With $C = 4\ \text{pF}$, an LC circuit oscillates at $2{,}4\ \text{GHz}$. What is the inductance
+    of the coil, and at what frequency does it oscillate with $C = 5\ \text{pF}$?
+casillas:
+- nombre:
+    es: $L$
+    en: $L$
+  respuesta: 1,1 nH
+  tolerancia: 0.02
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 2,15 GHz
+  tolerancia: 0.02
+pistas:
+- es: $L = \dfrac{1}{(2\pi\,f)^2\,C}$.
+  en: $L = \dfrac{1}{(2\pi\,f)^2\,C}$.
+- es: 'La frecuencia nueva sale por proporción: va con $\dfrac{1}{\sqrt{C}}$.'
+  en: 'The new frequency comes from a proportion: it goes as $\dfrac{1}{\sqrt{C}}$.'
+explicacion:
+  es: $L = \dfrac{1}{(2\pi \cdot 2{,}4\ \text{GHz})^2 \cdot 4\ \text{pF}} = 1{,}1\ \text{nH}$. $2{,}4\
+    \text{GHz} \cdot \sqrt{\dfrac{4\ \text{pF}}{5\ \text{pF}}} = 2{,}15\ \text{GHz}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $L = \dfrac{1}{(2\pi \cdot 2{,}4\ \text{GHz})^2 \cdot 4\ \text{pF}} = 1{,}1\ \text{nH}$. $2{,}4\
+    \text{GHz} \cdot \sqrt{\dfrac{4\ \text{pF}}{5\ \text{pF}}} = 2{,}15\ \text{GHz}$ ([[frecuencia-propia|natural
+    frequency]]).

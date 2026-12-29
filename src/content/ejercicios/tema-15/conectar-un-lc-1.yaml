@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- circuito-lc
+- tres-valores
+enunciado:
+  es: Una bobina de $20\ \text{mH}$ y un condensador vacío de $2\ \mu \text{F}$, en serie y sin resistencia,
+    se conectan a $5\ \text{V}$. ¿Qué tensión máxima alcanza el condensador, cuándo la alcanza por primera
+    vez y qué corriente máxima pasa?
+  en: A coil of $20\ \text{mH}$ and an empty capacitor of $2\ \mu \text{F}$, in series and with no resistance,
+    are connected to $5\ \text{V}$. What largest voltage does the capacitor reach, when does it reach
+    it for the first time, and what is the largest current?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 10 V
+- nombre:
+    es: instante
+    en: instant
+  respuesta: 628 µs
+  tolerancia: 0.02
+- nombre:
+    es: corriente
+    en: current
+  respuesta: 50 mA
+  tolerancia: 0.02
+pistas:
+- es: Oscila alrededor de su valor final, $5\ \text{V}$, empezando en cero.
+  en: It oscillates around its final value, $5\ \text{V}$, starting at zero.
+- es: $V_C = V\,(1 - \cos ω_0 t)$. La corriente es la misma que si empezara a $5\ \text{V}$ y se descargara.
+  en: $V_C = V\,(1 - \cos ω_0 t)$. The current is the same as if it started at $5\ \text{V}$ and discharged.
+explicacion:
+  es: '$V_C = 5 - 5 \cos ω_0 t$, en voltios: llega a $10\ \text{V}$, el doble que la fuente, en medio
+    periodo, $\pi\,\sqrt{L\,C} = 628\ \mu \text{s}$. $I_{\text{máx}} = V\,\sqrt{\dfrac{C}{L}} = 50\ \text{mA}$
+    ([[circuito-lc|circuito LC]]).'
+  en: '$V_C = 5 - 5 \cos ω_0 t$, in volts: it reaches $10\ \text{V}$, twice the source, in half a period,
+    $\pi\,\sqrt{L\,C} = 628\ \mu \text{s}$. $I_{\text{max}} = V\,\sqrt{\dfrac{C}{L}} = 50\ \text{mA}$
+    ([[circuito-lc|LC circuit]]).'

@@ -1,0 +1,51 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- oscilacion
+- frecuencia-propia
+enunciado:
+  es: Esta es la tensión de un circuito LC. ¿Qué frecuencia tiene, y qué valor de $L\,C$ la da? (El producto,
+    en $s^2$).
+  en: This is the voltage of an LC circuit. What is its frequency, and what value of $L\,C$ gives it?
+    (The product, in $s^2$.)
+figura:
+  grafica:
+    descripcion: Un coseno de 5 voltios de amplitud que se repite cada 4 ms.|A cosine with an amplitude
+      of 5 volts that repeats every 4 ms.
+    x:
+    - 0
+    - 10.0
+    y:
+    - -6
+    - 6
+    paso:
+    - 2.0
+    - 2
+    ejes:
+    - t (ms)
+    - V (V)
+    curvas:
+    - f: 5*cos(1.570796*x)
+      desde: 0
+      hasta: 10.0
+casillas:
+- nombre:
+    es: $f_0$
+    en: $f_0$
+  respuesta: 250 Hz
+  tolerancia: 0.02
+- nombre:
+    es: $L\,C$
+    en: $L\,C$
+  respuesta: 4,05·10^-7 s^2
+  tolerancia: 0.03
+pistas:
+- es: Mide lo que hay de un máximo al siguiente.
+  en: Measure from one maximum to the next.
+- es: $T = 2\pi\,\sqrt{L\,C}$.
+  en: $T = 2\pi\,\sqrt{L\,C}$.
+explicacion:
+  es: 'De un máximo al siguiente hay $4\ \text{ms}$: $f_0 = \dfrac{1}{4\ \text{ms}} = 250\ \text{Hz}$.
+    $L\,C = \left(\dfrac{T}{2\pi}\right)^2 = 4{,}05 \cdot 10^{-7}\ \text{s}^2$ ([[oscilacion|oscilación]]).'
+  en: 'From one maximum to the next there are $4\ \text{ms}$: $f_0 = \dfrac{1}{4\ \text{ms}} = 250\ \text{Hz}$.
+    $L\,C = \left(\dfrac{T}{2\pi}\right)^2 = 4{,}05 \cdot 10^{-7}\ \text{s}^2$ ([[oscilacion|oscillation]]).'

@@ -1,0 +1,77 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- amortiguamiento
+- frecuencia-propia
+enunciado:
+  es: El condensador está a $8\ \text{V}$ y se cierra $S$. ¿A qué frecuencia oscila el circuito, y qué
+    amplitud queda después de **tres** oscilaciones?
+  en: The capacitor is at $8\ \text{V}$ and $S$ is closed. At what frequency does the circuit oscillate,
+    and what amplitude is left after **three** oscillations?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: condensador
+      de:
+      - 0
+      - 0
+      a:
+      - 0
+      - 2
+      nombre: C
+      valor: 1 µF
+    - tipo: interruptor
+      de:
+      - 0
+      - 0
+      a:
+      - 2
+      - 0
+      nombre: S
+    - tipo: resistencia
+      de:
+      - 2
+      - 0
+      a:
+      - 4
+      - 0
+      nombre: R
+      valor: 20 Ω
+    - tipo: bobina
+      de:
+      - 4
+      - 0
+      a:
+      - 4
+      - 2
+      nombre: L
+      valor: 10 mH
+    cables:
+    - - - 0
+        - 2
+      - - 4
+        - 2
+casillas:
+- nombre:
+    es: frecuencia
+    en: frequency
+  respuesta: 1,58 kHz
+  tolerancia: 0.02
+- nombre:
+    es: amplitud
+    en: amplitude
+  respuesta: 1,2 V
+  tolerancia: 0.03
+pistas:
+- es: $ω_d = \sqrt{ω_0^2 - α^2}$, con $α = \dfrac{R}{2\,L}$.
+  en: $ω_d = \sqrt{ω_0^2 - α^2}$, with $α = \dfrac{R}{2\,L}$.
+- es: Tres oscilaciones duran $\dfrac{3}{f}$; la amplitud es $V_0\,e^{-α t}$.
+  en: Three oscillations last $\dfrac{3}{f}$; the amplitude is $V_0\,e^{-α t}$.
+explicacion:
+  es: $α = 1000\ \text{s}^{-1}$ y $ω_0 = 10000\ \text{rad}/\text{s}$, así que $ω_d = 9950\ \text{rad}/\text{s}$
+    y $f = 1{,}58\ \text{kHz}$. Tres oscilaciones duran $1{,}89\ \text{ms}$, y $8\ \text{V} \cdot e^{-1{,}894}
+    = 1{,}2\ \text{V}$ ([[amortiguamiento|amortiguamiento]]).
+  en: $α = 1000\ \text{s}^{-1}$ and $ω_0 = 10000\ \text{rad}/\text{s}$, so $ω_d = 9950\ \text{rad}/\text{s}$
+    and $f = 1{,}58\ \text{kHz}$. Three oscillations last $1{,}89\ \text{ms}$, and $8\ \text{V} \cdot
+    e^{-1{,}894} = 1{,}2\ \text{V}$ ([[amortiguamiento|damping]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- tres-regimenes
+enunciado:
+  es: Una puerta con muelle va y viene varias veces antes de cerrarse. ¿Qué hay que hacerle para que cierre
+    lo antes posible sin pasarse?
+  en: A door with a spring swings back and forth several times before closing. What must be done so that
+    it closes as soon as possible without overshooting?
+opciones:
+- texto:
+    es: Ponerle más freno, hasta el punto crítico
+    en: Add more braking, up to the critical point
+  correcta: true
+  porque:
+    es: Pasa de subamortiguada a crítica.
+    en: It goes from underdamped to critical.
+- texto:
+    es: Poner un muelle más fuerte sin freno
+    en: Use a stronger spring with no braking
+  porque:
+    es: Iría y vendría más deprisa.
+    en: It would swing faster.
+- texto:
+    es: Ponerle todo el freno que se pueda
+    en: Add as much braking as possible
+  porque:
+    es: Cerraría muy despacio.
+    en: It would close very slowly.
+- texto:
+    es: Quitarle el freno que tenga ahora
+    en: Remove whatever braking it has now
+  porque:
+    es: Iría y vendría aún más.
+    en: It would swing even more.
+pistas:
+- es: ¿En cuál de los tres casos está?
+  en: Which of the three cases is it in?
+- es: El freno hace el papel de la resistencia.
+  en: The braking plays the role of the resistance.
+explicacion:
+  es: 'Está subamortiguada: le falta freno, pero no demasiado ([[tres-regimenes|los tres casos]]).'
+  en: 'It is underdamped: it needs braking, but not too much ([[tres-regimenes|the three cases]]).'

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- tres-regimenes
+enunciado:
+  es: ¿Cuál es la resistencia crítica de un circuito RLC en serie con $L = 40\ \mu \text{H}$ y $C = 100\
+    \text{nF}$?
+  en: What is the critical resistance of a series RLC circuit with $L = 40\ \mu \text{H}$ and $C = 100\
+    \text{nF}$?
+respuesta: 40 Ω
+etiqueta:
+  es: $R_c =$
+  en: $R_c =$
+pistas:
+- es: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+  en: $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+explicacion:
+  es: $R_c = 2 \cdot \sqrt{\dfrac{40\ \mu \text{H}}{100\ \text{nF}}} = 40\ \Omega $ ([[tres-regimenes|los
+    tres casos]]).
+  en: $R_c = 2 \cdot \sqrt{\dfrac{40\ \mu \text{H}}{100\ \text{nF}}} = 40\ \Omega $ ([[tres-regimenes|the
+    three cases]]).

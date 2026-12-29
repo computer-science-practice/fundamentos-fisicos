@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- energia-en-un-lc
+- frecuencia-propia
+enunciado:
+  es: Dos circuitos LC oscilan a la misma frecuencia y empiezan con la misma tensión. El primero tiene
+    un condensador **cuatro** veces mayor que el segundo. ¿Cuántas veces mayor es su corriente máxima?
+  en: Two LC circuits oscillate at the same frequency and start at the same voltage. The first has a capacitor
+    **four** times larger than the second. How many times larger is its largest current?
+respuesta:
+  valor: '4'
+pistas:
+- es: Con la misma $f_0$, si $C$ es cuatro veces mayor, $L$ es…
+  en: With the same $f_0$, if $C$ is four times larger, $L$ is…
+- es: $I_{\text{máx}} = V_0\,\sqrt{\dfrac{C}{L}}$.
+  en: $I_{\text{max}} = V_0\,\sqrt{\dfrac{C}{L}}$.
+explicacion:
+  es: $L$ es cuatro veces menor, $\dfrac{C}{L}$, dieciséis veces mayor, y su raíz, $4$. También sale de
+    $I_{\text{máx}} = ω_0\,C\,V_0$ ([[energia-en-un-lc|energía en un circuito LC]]).
+  en: $L$ is four times smaller, $\dfrac{C}{L}$, sixteen times larger, and its square root, $4$. It also
+    follows from $I_{\text{max}} = ω_0\,C\,V_0$ ([[energia-en-un-lc|energy in an LC circuit]]).

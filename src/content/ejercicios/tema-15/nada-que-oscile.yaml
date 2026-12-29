@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- circuito-lc
+enunciado:
+  es: Un condensador cargado se une a una **resistencia**, sin bobina. ¿Por qué no oscila?
+  en: A charged capacitor is joined to a **resistor**, with no coil. Why does it not oscillate?
+opciones:
+- texto:
+    es: El condensador se queda siempre cargado
+    en: The capacitor always stays charged
+  porque:
+    es: Se descarga del todo.
+    en: It discharges completely.
+- texto:
+    es: La resistencia da la vuelta a la corriente
+    en: The resistor turns the current round
+  porque:
+    es: Una resistencia no hace eso.
+    en: A resistor does not do that.
+- texto:
+    es: Al quedar vacío, nada mantiene la corriente
+    en: Once it is empty, nothing keeps the current going
+  correcta: true
+  porque:
+    es: Falta la bobina.
+    en: The coil is missing.
+- texto:
+    es: Sí oscila, pero demasiado deprisa para verlo
+    en: It does oscillate, but too fast to be seen
+  porque:
+    es: La tensión baja sin cambiar de signo.
+    en: The voltage falls without changing sign.
+pistas:
+- es: ¿Qué hace que un circuito LC se pase de cero?
+  en: What makes an LC circuit go past zero?
+- es: La corriente de una resistencia es cero si no hay tensión.
+  en: The current in a resistor is zero if there is no voltage.
+explicacion:
+  es: Con $V = 0$, $I = \dfrac{V}{R} = 0$ y todo se acaba. Con una bobina, la corriente seguiría ([[circuito-lc|circuito
+    LC]]).
+  en: With $V = 0$, $I = \dfrac{V}{R} = 0$ and it is all over. With a coil, the current would go on ([[circuito-lc|LC
+    circuit]]).

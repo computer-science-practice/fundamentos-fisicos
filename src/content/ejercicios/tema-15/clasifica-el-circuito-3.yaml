@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- tres-regimenes
+enunciado:
+  es: Un condensador cargado se descarga por una resistencia de $40\ \Omega $ y una bobina de $4\ \text{mH}$
+    en serie. $C = 10\ \mu \text{F}$. ¿Qué hace la tensión?
+  en: A charged capacitor discharges through a resistor of $40\ \Omega $ and a coil of $4\ \text{mH}$
+    in series. $C = 10\ \mu \text{F}$. What does the voltage do?
+opciones:
+- texto:
+    es: Oscila, cada vez con menos amplitud
+    en: It oscillates, with less and less amplitude
+  porque:
+    es: Eso pasa con $R < R_c$.
+    en: That happens with $R < R_c$.
+- texto:
+    es: Oscila siempre con la misma amplitud
+    en: It always oscillates with the same amplitude
+  porque:
+    es: Solo si no hubiera resistencia.
+    en: Only if there were no resistance.
+- texto:
+    es: Baja a cero lo antes posible sin oscilar
+    en: It falls to zero as soon as possible with no oscillation
+  correcta: true
+  porque:
+    es: Eso pasa justo con $R = R_c$.
+    en: That happens exactly at $R = R_c$.
+- texto:
+    es: Baja a cero sin oscilar, pero más despacio
+    en: It falls to zero with no oscillation, but more slowly
+  porque:
+    es: Eso pasa con $R > R_c$.
+    en: That happens with $R > R_c$.
+pistas:
+- es: Calcula $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+  en: Work out $R_c = 2\,\sqrt{\dfrac{L}{C}}$.
+- es: Compárala con $40\ \Omega $.
+  en: Compare it with $40\ \Omega $.
+explicacion:
+  es: '$R_c = 2 \cdot \sqrt{\dfrac{4\ \text{mH}}{10\ \mu \text{F}}} = 40\ \Omega $: es el caso crítico
+    ([[tres-regimenes|los tres casos]]).'
+  en: '$R_c = 2 \cdot \sqrt{\dfrac{4\ \text{mH}}{10\ \mu \text{F}}} = 40\ \Omega $: it is the critical
+    case ([[tres-regimenes|the three cases]]).'

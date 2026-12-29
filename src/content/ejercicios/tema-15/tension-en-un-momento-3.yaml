@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- circuito-lc
+enunciado:
+  es: Un condensador de $40\ \text{nF}$ a $12\ \text{V}$ se une en $t = 0$ a una bobina de $1\ \text{mH}$,
+    sin resistencia. ¿Qué tensión tiene en $t = 15\ \mu \text{s}$, con su signo?
+  en: A capacitor of $40\ \text{nF}$ at $12\ \text{V}$ is joined at $t = 0$ to a coil of $1\ \text{mH}$,
+    with no resistance. What voltage does it have at $t = 15\ \mu \text{s}$, with its sign?
+respuesta: -8,62 V
+tolerancia: 0.02
+pistas:
+- es: $V = V_0 \cos ω_0 t$.
+  en: $V = V_0 \cos ω_0 t$.
+- es: '$ω_0 t$ sale en radianes: pon así la calculadora.'
+  en: '$ω_0 t$ comes out in radians: set the calculator that way.'
+explicacion:
+  es: $ω_0 = 1{,}58 \cdot 10^{5}\ \text{rad}/\text{s}$ y $ω_0 t = 2{,}37\ \text{rad}$. $V = 12\ \text{V}
+    \cdot \cos 2{,}37 = -8{,}62\ \text{V}$ ([[circuito-lc|circuito LC]]).
+  en: $ω_0 = 1{,}58 \cdot 10^{5}\ \text{rad}/\text{s}$ and $ω_0 t = 2{,}37\ \text{rad}$. $V = 12\ \text{V}
+    \cdot \cos 2{,}37 = -8{,}62\ \text{V}$ ([[circuito-lc|LC circuit]]).

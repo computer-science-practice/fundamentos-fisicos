@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: Un circuito LC tiene $L = 100\ \text{mH}$ y $C = 20\ \mu \text{F}$. ¿Cuántas veces por segundo oscila
+    y cuánto dura cada oscilación?
+  en: An LC circuit has $L = 100\ \text{mH}$ and $C = 20\ \mu \text{F}$. How many times a second does
+    it oscillate and how long does each oscillation last?
+casillas:
+- nombre:
+    es: $f_0$
+    en: $f_0$
+  respuesta: 113 Hz
+  tolerancia: 0.02
+- nombre:
+    es: $T$
+    en: $T$
+  respuesta: 8,89 ms
+  tolerancia: 0.02
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ y $f_0 = \dfrac{ω_0}{2\pi}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$ and $f_0 = \dfrac{ω_0}{2\pi}$.
+- es: El periodo es $\dfrac{1}{f_0}$.
+  en: The period is $\dfrac{1}{f_0}$.
+explicacion:
+  es: $ω_0 = \dfrac{1}{\sqrt{100\ \text{mH} \cdot 20\ \mu \text{F}}} = 707\ \text{rad}/\text{s}$. $f_0
+    = \dfrac{ω_0}{2\pi} = 113\ \text{Hz}$ y $T = \dfrac{1}{f_0} = 8{,}89\ \text{ms}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $ω_0 = \dfrac{1}{\sqrt{100\ \text{mH} \cdot 20\ \mu \text{F}}} = 707\ \text{rad}/\text{s}$. $f_0
+    = \dfrac{ω_0}{2\pi} = 113\ \text{Hz}$ and $T = \dfrac{1}{f_0} = 8{,}89\ \text{ms}$ ([[frecuencia-propia|natural
+    frequency]]).

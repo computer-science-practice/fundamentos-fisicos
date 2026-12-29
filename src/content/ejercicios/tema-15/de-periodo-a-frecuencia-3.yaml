@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- oscilacion
+enunciado:
+  es: Una tensión se repite cada $800\ \text{ps}$. ¿Cuál es su frecuencia?
+  en: A voltage repeats every $800\ \text{ps}$. What is its frequency?
+respuesta: 1,25 GHz
+etiqueta:
+  es: $f =$
+  en: $f =$
+pistas:
+- es: $f = \dfrac{1}{T}$.
+  en: $f = \dfrac{1}{T}$.
+explicacion:
+  es: $f = \dfrac{1}{800\ \text{ps}} = 1{,}25\ \text{GHz}$ ([[oscilacion|oscilación]]).
+  en: $f = \dfrac{1}{800\ \text{ps}} = 1{,}25\ \text{GHz}$ ([[oscilacion|oscillation]]).

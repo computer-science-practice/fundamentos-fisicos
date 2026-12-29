@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: ¿A qué frecuencia angular oscila un circuito LC con $L = 1\ \mu \text{H}$ y $C = 100\ \text{pF}$?
+  en: At what angular frequency does an LC circuit with $L = 1\ \mu \text{H}$ and $C = 100\ \text{pF}$
+    oscillate?
+respuesta: 10^8 rad/s
+etiqueta:
+  es: $ω_0 =$
+  en: $ω_0 =$
+pistas:
+- es: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+explicacion:
+  es: $ω_0 = \dfrac{1}{\sqrt{1\ \mu \text{H} \cdot 100\ \text{pF}}} = 10^{8}\ \text{rad}/\text{s}$ ([[frecuencia-propia|frecuencia
+    propia]]).
+  en: $ω_0 = \dfrac{1}{\sqrt{1\ \mu \text{H} \cdot 100\ \text{pF}}} = 10^{8}\ \text{rad}/\text{s}$ ([[frecuencia-propia|natural
+    frequency]]).

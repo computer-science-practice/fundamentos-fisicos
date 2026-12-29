@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- circuito-lc
+- oscilacion
+enunciado:
+  es: Un circuito LC sin resistencia tarda $12\ \mu \text{s}$ en dar una oscilación completa. ¿Cuánto
+    tarda en descargarse el condensador la primera vez?
+  en: An LC circuit with no resistance takes $12\ \mu \text{s}$ for a full oscillation. How long does
+    the capacitor take to discharge the first time?
+respuesta: 3 µs
+pistas:
+- es: Una oscilación completa tiene cuatro partes iguales.
+  en: A full oscillation has four equal parts.
+explicacion:
+  es: 'De la tensión máxima a cero hay un cuarto de periodo: $\dfrac{12\ \mu \text{s}}{4} = 3\ \mu \text{s}$
+    ([[circuito-lc|circuito LC]]).'
+  en: 'From the largest voltage to zero is a quarter of a period: $\dfrac{12\ \mu \text{s}}{4} = 3\ \mu
+    \text{s}$ ([[circuito-lc|LC circuit]]).'

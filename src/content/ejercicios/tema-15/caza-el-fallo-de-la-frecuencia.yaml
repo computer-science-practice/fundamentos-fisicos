@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: 'Alguien escribe: "(1) $L\,C = 10^{-8}\ \text{s}^2$. (2) $\sqrt{L\,C} = 10^{-4}\ \text{s}$. (3)
+    $\dfrac{1}{\sqrt{L\,C}} = 10^4$. (4) El circuito oscila $10000$ veces por segundo". ¿Dónde está el
+    fallo?'
+  en: 'Someone writes: "(1) $L\,C = 10^{-8}\ \text{s}^2$. (2) $\sqrt{L\,C} = 10^{-4}\ \text{s}$. (3) $\dfrac{1}{\sqrt{L\,C}}
+    = 10^4$. (4) The circuit oscillates $10000$ times a second". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (2): la raíz es $10^{-16}\ \text{s}$'
+    en: 'In (2): the square root is $10^{-16}\ \text{s}$'
+  porque:
+    es: Eso es el cuadrado.
+    en: That is the square.
+- texto:
+    es: 'En (3): el inverso es $10^{-4}$'
+    en: 'In (3): the inverse is $10^{-4}$'
+  porque:
+    es: El inverso de $10^{-4}$ es $10^4$.
+    en: The inverse of $10^{-4}$ is $10^4$.
+- texto:
+    es: 'En (4): son radianes por segundo'
+    en: 'In (4): those are radians per second'
+  correcta: true
+  porque:
+    es: Falta dividir entre $2\pi$.
+    en: It must be divided by $2\pi$.
+- texto:
+    es: 'En (1): las unidades no son esas'
+    en: 'In (1): those are not the units'
+  porque:
+    es: $H \cdot F = s^2$.
+    en: $H \cdot F = s^2$.
+pistas:
+- es: ¿Es $ω_0$ o es $f_0$?
+  en: Is it $ω_0$ or $f_0$?
+- es: $f_0 = \dfrac{ω_0}{2\pi}$.
+  en: $f_0 = \dfrac{ω_0}{2\pi}$.
+explicacion:
+  es: $ω_0 = 10^4\ \text{rad}/\text{s}$, y $f_0 = \dfrac{10^4\ \text{rad}/\text{s}}{2\pi} = 1592\ \text{Hz}$
+    ([[frecuencia-propia|frecuencia propia]]).
+  en: $ω_0 = 10^4\ \text{rad}/\text{s}$, and $f_0 = \dfrac{10^4\ \text{rad}/\text{s}}{2\pi} = 1592\ \text{Hz}$
+    ([[frecuencia-propia|natural frequency]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- circuito-lc
+enunciado:
+  es: En un circuito LC, cuando el condensador se queda descargado, ¿qué pasa después?
+  en: In an LC circuit, when the capacitor is fully discharged, what happens next?
+opciones:
+- texto:
+    es: Se carga como al principio
+    en: It charges as at the start
+  porque:
+    es: Antes se carga al revés.
+    en: First it charges the other way.
+- texto:
+    es: Se queda a cero
+    en: It stays at zero
+  porque:
+    es: La corriente es máxima y no puede parar de golpe.
+    en: The current is largest and cannot stop suddenly.
+- texto:
+    es: La bobina se queda a cero
+    en: The coil is left at zero
+  porque:
+    es: En ese instante tiene toda la energía.
+    en: At that instant it has all the energy.
+- texto:
+    es: Se carga al revés
+    en: It charges the other way
+  correcta: true
+  porque:
+    es: La bobina mantiene la corriente.
+    en: The coil keeps the current going.
+pistas:
+- es: La corriente de la bobina no da saltos.
+  en: The current in the coil does not jump.
+explicacion:
+  es: La corriente sigue en el mismo sentido y lleva la carga a la otra placa ([[circuito-lc|circuito
+    LC]]).
+  en: The current goes on in the same direction and takes the charge to the other plate ([[circuito-lc|LC
+    circuit]]).

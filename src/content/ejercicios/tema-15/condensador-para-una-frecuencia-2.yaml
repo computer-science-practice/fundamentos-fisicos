@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- frecuencia-propia
+enunciado:
+  es: ¿Qué condensador hay que poner con una bobina de $50\ \text{nH}$ para que el circuito oscile a $100\
+    \text{MHz}$?
+  en: What capacitor must be used with a coil of $50\ \text{nH}$ for the circuit to oscillate at $100\
+    \text{MHz}$?
+respuesta: 50,7 pF
+etiqueta:
+  es: $C =$
+  en: $C =$
+tolerancia: 0.02
+pistas:
+- es: Pasa a $ω_0 = 2\pi\,f_0$.
+  en: Turn it into $ω_0 = 2\pi\,f_0$.
+- es: '$L\,C = \dfrac{1}{ω_0^2}$: despeja $C$.'
+  en: '$L\,C = \dfrac{1}{ω_0^2}$: solve for $C$.'
+explicacion:
+  es: $ω_0 = 2\pi \cdot 100\ \text{MHz} = 6{,}28 \cdot 10^{8}\ \text{rad}/\text{s}$ y $C = \dfrac{1}{ω_0^2\,L}
+    = 50{,}7\ \text{pF}$ ([[frecuencia-propia|frecuencia propia]]).
+  en: $ω_0 = 2\pi \cdot 100\ \text{MHz} = 6{,}28 \cdot 10^{8}\ \text{rad}/\text{s}$ and $C = \dfrac{1}{ω_0^2\,L}
+    = 50{,}7\ \text{pF}$ ([[frecuencia-propia|natural frequency]]).

@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- circuito-lc
+enunciado:
+  es: Un condensador de $20\ \mu \text{F}$ a $6\ \text{V}$ se une en $t = 0$ a una bobina de $500\ \text{mH}$,
+    sin resistencia. ¿Qué tensión tiene en $t = 2\ \text{ms}$, con su signo?
+  en: A capacitor of $20\ \mu \text{F}$ at $6\ \text{V}$ is joined at $t = 0$ to a coil of $500\ \text{mH}$,
+    with no resistance. What voltage does it have at $t = 2\ \text{ms}$, with its sign?
+respuesta: 4,84 V
+tolerancia: 0.02
+pistas:
+- es: $V = V_0 \cos ω_0 t$.
+  en: $V = V_0 \cos ω_0 t$.
+- es: '$ω_0 t$ sale en radianes: pon así la calculadora.'
+  en: '$ω_0 t$ comes out in radians: set the calculator that way.'
+explicacion:
+  es: $ω_0 = 316\ \text{rad}/\text{s}$ y $ω_0 t = 0{,}632\ \text{rad}$. $V = 6\ \text{V} \cdot \cos 0{,}632
+    = 4{,}84\ \text{V}$ ([[circuito-lc|circuito LC]]).
+  en: $ω_0 = 316\ \text{rad}/\text{s}$ and $ω_0 t = 0{,}632\ \text{rad}$. $V = 6\ \text{V} \cdot \cos
+    0{,}632 = 4{,}84\ \text{V}$ ([[circuito-lc|LC circuit]]).

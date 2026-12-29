@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- energia-en-un-lc
+enunciado:
+  es: En un circuito LC sin resistencia, el condensador, de $20\ \mu \text{F}$, empieza a $10\ \text{V}$.
+    ¿Cuánta energía guarda la bobina cuando la tensión pasa por cero?
+  en: In an LC circuit with no resistance, the capacitor, of $20\ \mu \text{F}$, starts at $10\ \text{V}$.
+    How much energy does the coil store when the voltage goes through zero?
+respuesta: 1 mJ
+pistas:
+- es: 'No se pierde nada: ¿cuánta había al principio?'
+  en: 'Nothing is lost: how much was there at the start?'
+explicacion:
+  es: 'Toda la del principio: $\dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (10\ \text{V})^2 = 1\ \text{mJ}$
+    ([[energia-en-un-lc|energía en un circuito LC]]).'
+  en: 'All that was there at the start: $\dfrac{1}{2} \cdot 20\ \mu \text{F} \cdot (10\ \text{V})^2 =
+    1\ \text{mJ}$ ([[energia-en-un-lc|energy in an LC circuit]]).'

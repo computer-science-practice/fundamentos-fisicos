@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- amortiguamiento
+- tres-regimenes
+enunciado:
+  es: Un circuito RLC en serie oscila un poco. Se cambia solo la bobina por una de **mucha más** inductancia.
+    ¿Qué pasa?
+  en: A series RLC circuit oscillates a little. Only the coil is replaced, by one of **much more** inductance.
+    What happens?
+opciones:
+- texto:
+    es: 'Deja de oscilar: pasa a sobreamortiguado'
+    en: 'It stops oscillating: it becomes overdamped'
+  porque:
+    es: $R_c$ sube con $L$, y se aleja.
+    en: $R_c$ rises with $L$, and gets further away.
+- texto:
+    es: 'No cambia: solo cuentan $R$ y $C$'
+    en: 'Nothing changes: only $R$ and $C$ matter'
+  porque:
+    es: $L$ está en todas las fórmulas.
+    en: $L$ is in all the formulas.
+- texto:
+    es: Oscila más deprisa y se apaga antes
+    en: It oscillates faster and dies out sooner
+  porque:
+    es: Más $L$ frena los cambios.
+    en: More $L$ slows changes down.
+- texto:
+    es: Oscila más despacio y tarda más en apagarse
+    en: It oscillates more slowly and takes longer to die out
+  correcta: true
+  porque:
+    es: $ω_0$ y $α$ bajan los dos.
+    en: Both $ω_0$ and $α$ fall.
+pistas:
+- es: $α = \dfrac{R}{2\,L}$ y $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+  en: $α = \dfrac{R}{2\,L}$ and $ω_0 = \dfrac{1}{\sqrt{L\,C}}$.
+- es: $R_c = 2\,\sqrt{\dfrac{L}{C}}$ también cambia.
+  en: $R_c = 2\,\sqrt{\dfrac{L}{C}}$ also changes.
+explicacion:
+  es: 'Con más $L$ baja $ω_0$, baja más todavía $α$, y sube $R_c$: oscila más tiempo ([[amortiguamiento|amortiguamiento]]).'
+  en: 'With more $L$, $ω_0$ falls, $α$ falls even more, and $R_c$ rises: it oscillates for longer ([[amortiguamiento|damping]]).'
