@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- producto-vectorial
+enunciado:
+  es: 'Dos lados de una placa de circuito inclinada son los vectores $(4; 0; 3)$ y $(0; 2; 0)$, en centímetros.
+    Es un paralelogramo: ¿qué área tiene?'
+  en: 'Two sides of a tilted circuit board are the vectors $(4; 0; 3)$ and $(0; 2; 0)$, in centimetres.
+    It is a parallelogram: what is its area?'
+respuesta: 10 cm²
+pistas:
+- es: Hay un producto de vectores cuyo módulo es justo un área.
+  en: There is a product of vectors whose magnitude is precisely an area.
+- es: Calcula $\vec a \times \vec b$ y después su módulo.
+  en: Find $\vec a \times \vec b$ and then its magnitude.
+explicacion:
+  es: El área es el módulo del [[producto-vectorial|producto vectorial]], $(-6; 0; 8)$, que mide $\approx
+    10\ \text{cm}^2$.
+  en: The area is the magnitude of the [[producto-vectorial|cross product]], $(-6; 0; 8)$, which is $\approx
+    10\ \text{cm}^2$.

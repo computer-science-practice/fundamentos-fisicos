@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dimensional
+enunciado:
+  es: Compruebas que las unidades de una fórmula cuadran. ¿Qué sabes con seguridad?
+  en: You check that the units of a formula match. What do you know for certain?
+opciones:
+- texto:
+    es: Que no se puede descartar por sus unidades, pero podría estar mal
+    en: That its units do not rule it out, but it could still be wrong
+  correcta: true
+  porque:
+    es: Un factor 2 de más no se nota.
+    en: An extra factor of 2 goes unnoticed.
+- texto:
+    es: Que la fórmula solo vale para esas unidades
+    en: That the formula only works for those units
+  porque:
+    es: Una fórmula vale en cualquier sistema coherente.
+    en: A formula works in any coherent system.
+- texto:
+    es: Que la fórmula es correcta, salvo un error de cálculo
+    en: That the formula is right, except for calculation errors
+  porque:
+    es: Podría faltar un número o haber otra magnitud con las mismas unidades.
+    en: A number could be missing, or another quantity with the same units.
+- texto:
+    es: Que la fórmula es correcta si los datos están en el SI
+    en: That the formula is right if the data are in SI
+  porque:
+    es: El sistema de unidades no arregla una fórmula mala.
+    en: The system of units does not fix a wrong formula.
+pistas:
+- es: Piensa en el área de un círculo, $\pi r^2$, y en $2 r^2$.
+  en: Think of the area of a circle, $\pi r^2$, and of $2 r^2$.
+- es: ¿Se distinguen por sus unidades?
+  en: Can their units tell them apart?
+explicacion:
+  es: El [[analisis-dimensional|análisis dimensional]] caza fórmulas malas, pero no ve los números sin
+    unidades ni los signos.
+  en: '[[analisis-dimensional|Dimensional analysis]] catches wrong formulas, but it cannot see numbers
+    without units or signs.'

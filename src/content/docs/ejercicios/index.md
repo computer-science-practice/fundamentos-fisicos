@@ -1,0 +1,15 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Fundamentos Físicos de la Informática.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Además de los de tipo test, en muchos escribes tú el resultado, con
+el número y la unidad juntos: `3,2 mA`, `0,0032 A` y `3,2·10^-3 A` valen lo mismo. Se admite un 1 % de diferencia por el redondeo, y si algo
+falla se te dice qué: el número, la unidad, el prefijo o el signo.
+
+## Herramientas
+
+1. [Magnitudes, unidades y vectores](tema-1/) · [examen](tema-1/examen/)

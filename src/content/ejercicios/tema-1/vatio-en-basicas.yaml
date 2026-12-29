@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- sistema-internacional
+- analisis-dimensional
+enunciado:
+  es: ¿A qué equivale un vatio en unidades básicas del SI?
+  en: What is a watt in SI base units?
+opciones:
+- texto:
+    es: Un `kg·m/s³`
+    en: One `kg·m/s³`
+  porque:
+    es: 'Falta un metro: un julio es newton por metro.'
+    en: 'A metre is missing: a joule is a newton times a metre.'
+- texto:
+    es: Un `kg·m²/s²`
+    en: One `kg·m²/s²`
+  porque:
+    es: 'Eso es un julio: falta dividir entre el tiempo.'
+    en: 'That is a joule: you still have to divide by time.'
+- texto:
+    es: Un `kg·m²/s³`
+    en: One `kg·m²/s³`
+  correcta: true
+  porque:
+    es: Es un julio, `kg·m²/s²`, entre un segundo.
+    en: It is a joule, `kg·m²/s²`, divided by a second.
+- texto:
+    es: Un `kg·m²/s`
+    en: One `kg·m²/s`
+  porque:
+    es: Al dividir entre segundos, el exponente de abajo crece.
+    en: Dividing by seconds makes the exponent below grow.
+pistas:
+- es: 'Ve por partes: vatio, julio, newton.'
+  en: 'Go step by step: watt, joule, newton.'
+- es: $1\ \text{W} = 1\ \text{J}/\text{s}$ y $1\ \text{J} = 1\ \text{N}\cdot \text{m}$.
+  en: $1\ \text{W} = 1\ \text{J}/\text{s}$ and $1\ \text{J} = 1\ \text{N}\cdot \text{m}$.
+explicacion:
+  es: $1\ \text{W} = 1\ \text{J}/\text{s} = 1\ \text{N}\cdot \text{m}/\text{s} = 1\ \text{kg}\cdot \text{m}^2/\text{s}^3$
+    ([[sistema-internacional|SI]]).
+  en: $1\ \text{W} = 1\ \text{J}/\text{s} = 1\ \text{N}\cdot \text{m}/\text{s} = 1\ \text{kg}\cdot \text{m}^2/\text{s}^3$
+    ([[sistema-internacional|SI]]).

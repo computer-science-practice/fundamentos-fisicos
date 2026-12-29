@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- producto-escalar
+enunciado:
+  es: ¿Qué ángulo forman los vectores $(2; 1)$ y $(-4; 2)$?
+  en: What is the angle between the vectors $(2; 1)$ and $(-4; 2)$?
+respuesta: 127°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+pistas:
+- es: Hay una fórmula que junta el producto escalar con los módulos.
+  en: There is a formula that joins the dot product and the magnitudes.
+- es: Despeja $\cos θ$.
+  en: Solve for $\cos θ$.
+explicacion:
+  es: $\vec a \cdot \vec b = -6$, así que $\cos θ = \dfrac{-6}{\sqrt{5} \cdot \sqrt{20}} \approx -0{,}6$
+    y $θ \approx 127^\circ $ ([[producto-escalar|producto escalar]]).
+  en: $\vec a \cdot \vec b = -6$, so $\cos θ = \dfrac{-6}{\sqrt{5} \cdot \sqrt{20}} \approx -0{,}6$ and
+    $θ \approx 127^\circ $ ([[producto-escalar|dot product]]).

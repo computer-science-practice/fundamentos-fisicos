@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Calcula $(5 \cdot 10^{-7}) \cdot (1{,}2 \cdot 10^{-4})$.
+  en: Find $(5 \cdot 10^{-7}) \cdot (1{,}2 \cdot 10^{-4})$.
+respuesta: 6·10^-11
+pistas:
+- es: Junta los números por un lado y las potencias por otro.
+  en: Group the numbers on one side and the powers on the other.
+explicacion:
+  es: $5 \cdot 1{,}2 = 6$ y los exponentes se suman, $-7 + (-4) = -11$. El resultado es $6 \cdot 10^{-11}$
+    ([[notacion-cientifica|notación científica]]).
+  en: $5 \cdot 1{,}2 = 6$ and the exponents are added, $-7 + (-4) = -11$. The result is $6 \cdot 10^{-11}$
+    ([[notacion-cientifica|scientific notation]]).

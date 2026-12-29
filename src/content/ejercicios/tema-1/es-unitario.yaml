@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector-unitario
+enunciado:
+  es: ¿Verdadero o falso? El vector $(0{,}6; 0{,}8)$ es unitario.
+  en: True or false? The vector $(0{,}6; 0{,}8)$ is a unit vector.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuánto mide?
+  en: How long is it?
+explicacion:
+  es: '$\sqrt{0{,}6^2 + 0{,}8^2} = \sqrt{0{,}36 + 0{,}64} = 1$: mide 1, así que es un [[vector-unitario|vector
+    unitario]].'
+  en: '$\sqrt{0{,}6^2 + 0{,}8^2} = \sqrt{0{,}36 + 0{,}64} = 1$: its length is 1, so it is a [[vector-unitario|unit
+    vector]].'

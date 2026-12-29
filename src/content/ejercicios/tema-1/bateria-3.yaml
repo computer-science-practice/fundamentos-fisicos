@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- cambio-de-unidades
+enunciado:
+  es: La batería de un reloj es de $850\ \text{mAh}$. ¿Cuántos culombios son?
+  en: The battery of a watch is rated at $850\ \text{mAh}$. How many coulombs is that?
+respuesta: 3060 C
+pistas:
+- es: Un culombio es un amperio durante un segundo.
+  en: A coulomb is an ampere for a second.
+- es: Pasa los miliamperios a amperios y la hora a segundos.
+  en: Convert milliamperes to amperes and the hour to seconds.
+explicacion:
+  es: $850\ \text{mAh} = 0{,}85\ \text{A} \cdot 3600\ \text{s} = 3060\ \text{C}$ ([[cambio-de-unidades|cambio
+    de unidades]]).
+  en: $850\ \text{mAh} = 0{,}85\ \text{A} \cdot 3600\ \text{s} = 3060\ \text{C}$ ([[cambio-de-unidades|unit
+    conversion]]).

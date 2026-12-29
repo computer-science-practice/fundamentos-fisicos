@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- cambio-de-unidades
+enunciado:
+  es: Un chip tiene una superficie de $45\ \text{mm}^2$. ¿Cuánto es en `m²`?
+  en: A chip has an area of $45\ \text{mm}^2$. How much is that in `m²`?
+respuesta: 4,5·10^-5 m²
+pide: m²
+pistas:
+- es: 'Es un cuadrado: ¿qué le pasa al factor?'
+  en: 'It is squared: what happens to the factor?'
+- es: Un milímetro cuadrado es un cuadrado de $1\ \text{mm}$ de lado.
+  en: A square millimetre is a square with sides of $1\ \text{mm}$.
+explicacion:
+  es: 'El factor también se eleva: $45\ \text{mm}^2 = 45 \cdot (10^{-3}\ \text{m})^2 = 4{,}5 \cdot 10^{-5}\
+    \text{m}^2$ ([[cambio-de-unidades|cambio de unidades]]).'
+  en: 'The factor is squared too: $45\ \text{mm}^2 = 45 \cdot (10^{-3}\ \text{m})^2 = 4{,}5 \cdot 10^{-5}\
+    \text{m}^2$ ([[cambio-de-unidades|unit conversion]]).'

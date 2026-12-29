@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cifras-significativas
+enunciado:
+  es: Hay que calcular $(\frac{1}{3})^{2} \cdot 900$. Alguien redondea $\frac{1}{3}$ a `0,3` y sigue.
+    ¿Qué error comete en el resultado?
+  en: We must find $(\frac{1}{3})^{2} \cdot 900$. Someone rounds $\frac{1}{3}$ to `0,3` and carries on.
+    What error do they make in the result?
+opciones:
+- texto:
+    es: Se queda un 19 % por debajo
+    en: They end up 19% too low
+  correcta: true
+  porque:
+    es: Le sale 81 y tendría que salir 100.
+    en: They get 81 and it should be 100.
+- texto:
+    es: 'No comete error: la segunda cifra da igual'
+    en: 'They make no error: the second digit does not matter'
+  porque:
+    es: '`0,3` y `0,333` se diferencian en un 10 %.'
+    en: '`0,3` and `0,333` differ by 10%.'
+- texto:
+    es: Se queda un 10 % por debajo
+    en: They end up 10% too low
+  porque:
+    es: Ese es el error de `0,3`; al elevar al cuadrado crece.
+    en: That is the error of `0,3`; squaring makes it grow.
+- texto:
+    es: Se queda un 3 % por debajo
+    en: They end up 3% too low
+  porque:
+    es: El error crece con cada operación.
+    en: The error grows with every operation.
+pistas:
+- es: Haz las dos cuentas, la exacta y la redondeada.
+  en: Do both calculations, the exact one and the rounded one.
+- es: La exacta da $\frac{900}{9}$.
+  en: The exact one gives $\frac{900}{9}$.
+explicacion:
+  es: La buena da $\frac{900}{9} = 100$ y la redondeada, $0{,}3^2 \cdot 900 = 81$. Por eso las [[cifras-significativas|cifras]]
+    se recortan solo al final.
+  en: The right one gives $\frac{900}{9} = 100$ and the rounded one, $0{,}3^2 \cdot 900 = 81$. That is
+    why [[cifras-significativas|figures]] are cut only at the end.

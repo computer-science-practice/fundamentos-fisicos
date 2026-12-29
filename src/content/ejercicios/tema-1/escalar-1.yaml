@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- producto-escalar
+enunciado:
+  es: Calcula el producto escalar $(3; 2) \cdot (4; -1)$.
+  en: Find the dot product $(3; 2) \cdot (4; -1)$.
+respuesta:
+  valor: '10'
+pistas:
+- es: Multiplica componente a componente. ¿Qué se hace después con los resultados?
+  en: Multiply component by component. What do you do with the results next?
+explicacion:
+  es: 'Se multiplican las componentes y se suman: $3 \cdot (4) + 2 \cdot (-1) = 10$. El [[producto-escalar|producto
+    escalar]] es un número.'
+  en: 'Multiply the components and add: $3 \cdot (4) + 2 \cdot (-1) = 10$. The [[producto-escalar|dot
+    product]] is a number.'

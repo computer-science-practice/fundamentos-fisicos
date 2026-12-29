@@ -1,0 +1,55 @@
+---
+title: Summary
+description: Physics for Computing summaries for revision.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A condensed version of each topic, for revision.
+
+## Tools
+
+1. [Quantities, units and vectors](tema-1/)
+
+## Electricity
+
+2. Charge, force and electric field
+3. Flux and Gauss's law
+4. Electric energy and potential
+5. Conductors, dielectrics and capacitors
+
+## Direct current circuits
+
+6. Current, resistance, Ohm's law and power
+7. Kirchhoff's laws and combining resistors
+8. Meshes and nodes
+9. Superposition, Thévenin and Norton
+
+## Magnetism
+
+10. Magnetic field and magnetic force
+11. The field created by a current: Ampère's law
+12. Induction: the Faraday-Lenz law
+13. Inductors, transformers and magnetic materials
+
+## Circuits that change over time
+
+14. Charging and discharging: RC and RL
+15. Oscillations: LC and RLC
+16. Alternating current and impedance
+17. Power, resonance and filters
+
+## Waves and light
+
+18. Waves and the electromagnetic spectrum
+19. Reflection, refraction and optical fibre
+20. Interference and diffraction
+21. Photons, light emission and lasers
+
+## Semiconductors
+
+22. Semiconductors: bands and doping
+23. The p-n junction: diodes, LEDs and photodiodes
+24. The MOSFET transistor
+25. From transistors to logic gates and memories

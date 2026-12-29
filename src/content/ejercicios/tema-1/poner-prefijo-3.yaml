@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $2{,}4 \cdot 10^{-11}\ \text{F}$ en picofaradios (pF).
+  en: Write $2{,}4 \cdot 10^{-11}\ \text{F}$ in picofarads (pF).
+respuesta: 24 pF
+pide: pF
+pistas:
+- es: ¿Cuántas veces cabe la unidad pequeña en la grande, o al revés?
+  en: How many times does one unit fit into the other?
+explicacion:
+  es: 'Se divide entre el factor del [[prefijos|prefijo]]: $2{,}4 \cdot 10^{-11}\ \text{F} = 24\ \text{pF}$.'
+  en: 'We divide by the factor of the [[prefijos|prefix]]: $2{,}4 \cdot 10^{-11}\ \text{F} = 24\ \text{pF}$.'

@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Calcula $(6 \cdot 10^{8}) \cdot (3 \cdot 10^{-2})$.
+  en: Find $(6 \cdot 10^{8}) \cdot (3 \cdot 10^{-2})$.
+respuesta: 1,8·10^7
+pistas:
+- es: Junta los números por un lado y las potencias por otro.
+  en: Group the numbers on one side and the powers on the other.
+explicacion:
+  es: $6 \cdot 3 = 18$ y los exponentes se suman, $8 + (-2) = 6$. El resultado es $18 \cdot 10^{6}$ ([[notacion-cientifica|notación
+    científica]]).
+  en: $6 \cdot 3 = 18$ and the exponents are added, $8 + (-2) = 6$. The result is $18 \cdot 10^{6}$ ([[notacion-cientifica|scientific
+    notation]]).

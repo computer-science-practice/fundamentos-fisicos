@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: ¿Cómo se escribe `0,0000000091` en notación científica?
+  en: How is `0,0000000091` written in scientific notation?
+opciones:
+- texto:
+    es: Como 9,1 · 10⁻⁸
+    en: As 9,1 · 10⁻⁸
+  porque:
+    es: Has contado un lugar de menos o de más.
+    en: You have miscounted by one place.
+- texto:
+    es: Como 9,1 · 10⁻¹⁰
+    en: As 9,1 · 10⁻¹⁰
+  porque:
+    es: Has contado un lugar de menos o de más.
+    en: You have miscounted by one place.
+- texto:
+    es: Como 9,1 · 10⁻⁹
+    en: As 9,1 · 10⁻⁹
+  correcta: true
+  porque:
+    es: La coma se mueve 9 lugares.
+    en: The decimal mark moves 9 places.
+- texto:
+    es: Como 9,1 · 10⁹
+    en: As 9,1 · 10⁹
+  porque:
+    es: El signo del exponente está al revés.
+    en: The sign of the exponent is the wrong way round.
+pistas:
+- es: Cuenta cuántos lugares se mueve la coma hasta dejar una sola cifra delante.
+  en: Count how many places the decimal mark moves until only one digit is left in front.
+explicacion:
+  es: La coma se mueve 9 lugares, y como el número es menor que 1, el exponente es negativo ([[notacion-cientifica|notación
+    científica]]).
+  en: The decimal mark moves 9 places, and since the number is less than 1, the exponent is negative ([[notacion-cientifica|scientific
+    notation]]).

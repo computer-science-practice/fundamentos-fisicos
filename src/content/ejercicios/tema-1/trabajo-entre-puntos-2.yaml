@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- producto-escalar
+- suma-de-vectores
+enunciado:
+  es: Una fuerza constante $\vec F = (-2; 5)$, en newtons, mueve un objeto en línea recta desde $A(1;
+    1)$ hasta $B(3; 5)$, en metros. ¿Qué trabajo hace?
+  en: A constant force $\vec F = (-2; 5)$, in newtons, moves an object in a straight line from $A(1; 1)$
+    to $B(3; 5)$, in metres. How much work does it do?
+respuesta: 16 J
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: ¿Qué vector va de $A$ a $B$?
+  en: Which vector goes from $A$ to $B$?
+- es: El trabajo es el producto escalar de la fuerza y ese vector.
+  en: The work is the dot product of the force and that vector.
+explicacion:
+  es: $\vec d = B - A = (2; 4)$, y $W = \vec F \cdot \vec d = -2 \cdot (2) + (5) \cdot (4) = 16$ julios
+    ([[producto-escalar|producto escalar]]).
+  en: $\vec d = B - A = (2; 4)$, and $W = \vec F \cdot \vec d = -2 \cdot (2) + (5) \cdot (4) = 16$ joules
+    ([[producto-escalar|dot product]]).

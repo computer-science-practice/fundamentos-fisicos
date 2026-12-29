@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- producto-vectorial
+- producto-escalar
+enunciado:
+  es: Dos vectores miden $5$ y $7$ y su producto escalar es $30{,}31$. ¿Cuánto mide su producto vectorial?
+  en: Two vectors have lengths $5$ and $7$ and their dot product is $30{,}31$. What is the magnitude of
+    their cross product?
+respuesta: 17,5
+pistas:
+- es: Los dos productos usan el mismo ángulo.
+  en: Both products use the same angle.
+- es: Saca el coseno del escalar, y de él el ángulo.
+  en: Get the cosine from the dot product, and from it the angle.
+explicacion:
+  es: Del [[producto-escalar|escalar]], $\cos θ = \dfrac{30{,}31}{5 \cdot 7} \approx 0{,}866$, así que
+    $θ = 30^\circ $. El [[producto-vectorial|vectorial]] mide $5 \cdot 7 \cdot \operatorname{sen} 30^\circ  =
+    17{,}5$.
+  en: From the [[producto-escalar|dot product]], $\cos θ = \dfrac{30{,}31}{5 \cdot 7} \approx 0{,}866$,
+    so $θ = 30^\circ $. The [[producto-vectorial|cross product]] measures $5 \cdot 7 \cdot \operatorname{sen}
+    30^\circ  = 17{,}5$.

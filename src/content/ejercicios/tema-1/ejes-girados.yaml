@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-la-mano-derecha
+- producto-vectorial
+enunciado:
+  es: ¿Cuánto vale $(\vec i \times \vec j) \times \vec i$?
+  en: What is $(\vec i \times \vec j) \times \vec i$?
+opciones:
+- texto:
+    es: El vector cero
+    en: The zero vector
+  porque:
+    es: Sería cero si el paréntesis fuera paralelo a $\vec i$.
+    en: It would be zero if the brackets were parallel to $\vec i$.
+- texto:
+    es: El vector $\vec k$
+    en: The vector $\vec k$
+  porque:
+    es: Ese es solo el paréntesis.
+    en: That is only the brackets.
+- texto:
+    es: El vector $-\vec j$
+    en: The vector $-\vec j$
+  porque:
+    es: Eso es $\vec i \times \vec k$, en el otro orden.
+    en: That is $\vec i \times \vec k$, in the other order.
+- texto:
+    es: El vector $\vec j$
+    en: The vector $\vec j$
+  correcta: true
+  porque:
+    es: El paréntesis es $\vec k$, y $\vec k \times \vec i = \vec j$.
+    en: The brackets give $\vec k$, and $\vec k \times \vec i = \vec j$.
+pistas:
+- es: Resuelve primero el paréntesis.
+  en: Do the brackets first.
+- es: $\vec i \times \vec j = \vec k$. Ahora, $\vec k \times \vec i$.
+  en: $\vec i \times \vec j = \vec k$. Now, $\vec k \times \vec i$.
+explicacion:
+  es: $\vec i \times \vec j = \vec k$ y $\vec k \times \vec i = \vec j$, siguiendo el orden $x \to y \to
+    z \to x$ ([[regla-de-la-mano-derecha|mano derecha]]).
+  en: $\vec i \times \vec j = \vec k$ and $\vec k \times \vec i = \vec j$, following the order $x \to
+    y \to z \to x$ ([[regla-de-la-mano-derecha|right hand]]).

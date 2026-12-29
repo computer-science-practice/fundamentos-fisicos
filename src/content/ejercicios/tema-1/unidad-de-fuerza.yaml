@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sistema-internacional
+enunciado:
+  es: ¿A qué equivale un newton en las unidades básicas del SI?
+  en: What is a newton in SI base units?
+opciones:
+- texto:
+    es: Un `kg·m/s²`
+    en: One `kg·m/s²`
+  correcta: true
+  porque:
+    es: Es masa por aceleración.
+    en: It is mass times acceleration.
+- texto:
+    es: Un `kg·m²/s²`
+    en: One `kg·m²/s²`
+  porque:
+    es: Eso es un julio.
+    en: That is a joule.
+- texto:
+    es: Un `kg·m/s`
+    en: One `kg·m/s`
+  porque:
+    es: 'Falta un segundo: eso es masa por velocidad.'
+    en: 'A second is missing: that is mass times velocity.'
+- texto:
+    es: Un `g·m/s²`
+    en: One `g·m/s²`
+  porque:
+    es: La unidad básica de masa es el kilogramo.
+    en: The base unit of mass is the kilogram.
+pistas:
+- es: Una fuerza es una masa por una aceleración.
+  en: A force is a mass times an acceleration.
+explicacion:
+  es: Una aceleración se mide en `m/s²`, así que $1\ \text{N} = 1\ \text{kg}\cdot \text{m}/\text{s}^2$
+    ([[sistema-internacional|SI]]).
+  en: An acceleration is measured in `m/s²`, so $1\ \text{N} = 1\ \text{kg}\cdot \text{m}/\text{s}^2$
+    ([[sistema-internacional|SI]]).

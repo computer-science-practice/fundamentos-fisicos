@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- producto-vectorial
+- producto-escalar
+enunciado:
+  es: Dos vectores miden $6$ y $6$ y su producto escalar es $-31{,}18$. ¿Cuánto mide su producto vectorial?
+  en: Two vectors have lengths $6$ and $6$ and their dot product is $-31{,}18$. What is the magnitude
+    of their cross product?
+respuesta: '18'
+pistas:
+- es: Los dos productos usan el mismo ángulo.
+  en: Both products use the same angle.
+- es: Saca el coseno del escalar, y de él el ángulo.
+  en: Get the cosine from the dot product, and from it the angle.
+explicacion:
+  es: Del [[producto-escalar|escalar]], $\cos θ = \dfrac{-31{,}18}{6 \cdot 6} \approx -0{,}866$, así que
+    $θ = 150^\circ $. El [[producto-vectorial|vectorial]] mide $6 \cdot 6 \cdot \operatorname{sen} 150^\circ  =
+    18$.
+  en: From the [[producto-escalar|dot product]], $\cos θ = \dfrac{-31{,}18}{6 \cdot 6} \approx -0{,}866$,
+    so $θ = 150^\circ $. The [[producto-vectorial|cross product]] measures $6 \cdot 6 \cdot \operatorname{sen}
+    150^\circ  = 18$.

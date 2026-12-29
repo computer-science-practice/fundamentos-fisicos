@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- cambio-de-unidades
+- prefijos
+enunciado:
+  es: Una conexión baja un archivo de $12 \text{ GB}$ a $30 \text{ MB}$ por segundo. ¿Cuántos minutos
+    tarda? Toma $1 \text{ GB} = 10^9$ bytes.
+  en: A connection downloads a $12 \text{ GB}$ file at $30 \text{ MB}$ per second. How many minutes does
+    it take? Take $1 \text{ GB} = 10^9$ bytes.
+respuesta: 6,67 min
+pide: min
+pistas:
+- es: Pasa las dos cantidades al mismo prefijo.
+  en: Convert both quantities to the same prefix.
+- es: Saca primero los segundos.
+  en: Find the seconds first.
+explicacion:
+  es: '$12 \text{ GB} = 12000 \text{ MB}$, que a $30 \text{ MB}$ por segundo tardan $\frac{12000}{30}
+    = 400$ segundos: $6{,}67\ \text{min}$ ([[prefijos|prefijos]]).'
+  en: '$12 \text{ GB} = 12000 \text{ MB}$, which at $30 \text{ MB}$ per second take $\frac{12000}{30}
+    = 400$ seconds: $6{,}67\ \text{min}$ ([[prefijos|prefixes]]).'

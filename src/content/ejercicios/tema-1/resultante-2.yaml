@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- suma-de-vectores
+- componentes-de-un-vector
+enunciado:
+  es: Dos cables tiran de un poste con fuerzas de $15\ \text{N}$ cada uno. Uno forma $0^\circ $ con el
+    eje $x$ y el otro, $120^\circ $. ¿Cuánto mide la fuerza total?
+  en: Two cables pull on a post with forces of $15\ \text{N}$ each. One makes $0^\circ $ with the $x$
+    axis and the other, $120^\circ $. What is the magnitude of the total force?
+respuesta: 15 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: 'No basta con sumar los módulos: van en direcciones distintas.'
+  en: 'Adding the magnitudes is not enough: they go in different directions.'
+- es: Descompón cada fuerza y suma por ejes.
+  en: Resolve each force and add along each axis.
+explicacion:
+  es: 'Se suman las [[componentes-de-un-vector|componentes]]: $F_x = 15\ \text{N} \cdot (\cos 0^\circ  +
+    \cos 120^\circ ) \approx 7{,}5\ \text{N}$ y $F_y = 15\ \text{N} \cdot (\operatorname{sen} 0^\circ  +
+    \operatorname{sen} 120^\circ ) \approx 13\ \text{N}$. El módulo es $\sqrt{F_x^2 + F_y^2} \approx 15\
+    \text{N}$.'
+  en: 'Add the [[componentes-de-un-vector|components]]: $F_x = 15\ \text{N} \cdot (\cos 0^\circ  + \cos
+    120^\circ ) \approx 7{,}5\ \text{N}$ and $F_y = 15\ \text{N} \cdot (\operatorname{sen} 0^\circ  +
+    \operatorname{sen} 120^\circ ) \approx 13\ \text{N}$. The magnitude is $\sqrt{F_x^2 + F_y^2} \approx
+    15\ \text{N}$.'

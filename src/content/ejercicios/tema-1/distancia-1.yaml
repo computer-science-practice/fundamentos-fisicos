@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- suma-de-vectores
+- componentes-de-un-vector
+enunciado:
+  es: En un plano medido en metros, ¿qué distancia hay de $A(1; 2)$ a $B(4; 6)$?
+  en: On a plan measured in metres, how far is it from $A(1; 2)$ to $B(4; 6)$?
+respuesta: 5 m
+pistas:
+- es: Busca primero el vector que va de $A$ a $B$.
+  en: First find the vector from $A$ to $B$.
+- es: La distancia es el módulo de ese vector.
+  en: The distance is the magnitude of that vector.
+explicacion:
+  es: $\vec{AB} = B - A = (3; 4)$, y su módulo es $\sqrt{(3\ \text{m})^2 + (4\ \text{m})^2} \approx 5\
+    \text{m}$ ([[suma-de-vectores|vector entre dos puntos]]).
+  en: $\vec{AB} = B - A = (3; 4)$, and its magnitude is $\sqrt{(3\ \text{m})^2 + (4\ \text{m})^2} \approx
+    5\ \text{m}$ ([[suma-de-vectores|vector between two points]]).

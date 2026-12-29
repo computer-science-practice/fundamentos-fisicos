@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- producto-escalar
+enunciado:
+  es: ¿Qué ángulo forman los vectores $(1; 0)$ y $(1; 1)$?
+  en: What is the angle between the vectors $(1; 0)$ and $(1; 1)$?
+respuesta: 45°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+pistas:
+- es: Hay una fórmula que junta el producto escalar con los módulos.
+  en: There is a formula that joins the dot product and the magnitudes.
+- es: Despeja $\cos θ$.
+  en: Solve for $\cos θ$.
+explicacion:
+  es: $\vec a \cdot \vec b = 1$, así que $\cos θ = \dfrac{1}{\sqrt{1} \cdot \sqrt{2}} \approx 0{,}7071$
+    y $θ \approx 45^\circ $ ([[producto-escalar|producto escalar]]).
+  en: $\vec a \cdot \vec b = 1$, so $\cos θ = \dfrac{1}{\sqrt{1} \cdot \sqrt{2}} \approx 0{,}7071$ and
+    $θ \approx 45^\circ $ ([[producto-escalar|dot product]]).

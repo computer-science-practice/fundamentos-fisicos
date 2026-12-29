@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-la-mano-derecha
+enunciado:
+  es: En un dibujo, ¿qué significa el símbolo $\odot$?
+  en: In a drawing, what does the symbol $\odot$ mean?
+opciones:
+- texto:
+    es: Un vector que da vueltas en el papel
+    en: A vector turning around on the page
+  porque:
+    es: 'Un vector no da vueltas: es una flecha recta.'
+    en: 'A vector does not turn: it is a straight arrow.'
+- texto:
+    es: Un vector que entra en el papel
+    en: A vector going into the page
+  porque:
+    es: Ese se dibuja con un aspa.
+    en: That one is drawn with a cross.
+- texto:
+    es: Un vector de módulo cero
+    en: A vector of magnitude zero
+  porque:
+    es: El tamaño no lo dice ese símbolo.
+    en: That symbol says nothing about its size.
+- texto:
+    es: Un vector que sale del papel hacia ti
+    en: A vector coming out of the page towards you
+  correcta: true
+  porque:
+    es: Se ve la punta de la flecha.
+    en: You see the tip of the arrow.
+pistas:
+- es: Imagina una flecha de verdad que viene hacia ti.
+  en: Imagine a real arrow coming towards you.
+explicacion:
+  es: El punto es la punta de la flecha; el aspa, sus plumas ([[regla-de-la-mano-derecha|mano derecha]]).
+  en: The dot is the tip of the arrow; the cross, its feathers ([[regla-de-la-mano-derecha|right hand]]).

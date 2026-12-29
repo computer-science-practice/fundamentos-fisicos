@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $470\ \text{nF}$ en faradios (F), sin prefijo.
+  en: Write $470\ \text{nF}$ in farads (F), with no prefix.
+respuesta: 4,7·10^-7 F
+pide: F
+pistas:
+- es: Cambia el prefijo por su potencia de diez.
+  en: Replace the prefix with its power of ten.
+explicacion:
+  es: 'El [[prefijos|prefijo]] se cambia por su factor: $470\ \text{nF} = 4{,}7 \cdot 10^{-7}\ \text{F}$.'
+  en: 'The [[prefijos|prefix]] is replaced with its factor: $470\ \text{nF} = 4{,}7 \cdot 10^{-7}\ \text{F}$.'

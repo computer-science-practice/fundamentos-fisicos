@@ -1,0 +1,79 @@
+---
+title: Fundamentos Físicos de la Informática
+description: Material de refuerzo para aprender la física de los ordenadores (electricidad, circuitos, magnetismo, ondas, luz y semiconductores), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+Un ordenador es física bien colocada: cargas que se mueven por un cable, corrientes que crean campos magnéticos, luz que
+viaja por una fibra y trozos de silicio que dejan pasar la corriente o la cortan. Esta asignatura explica cómo funciona todo
+eso, desde la carga eléctrica hasta los transistores con los que se hacen las puertas lógicas y las memorias.
+
+El hilo es un aparato que conoces, un **móvil que manda una foto**. Cada tema empieza con una pregunta sobre él (cómo nota tu
+dedo la pantalla, cómo se carga sin cable, cómo llega la foto al otro lado del mar) y la contesta al final.
+
+Todo se explica desde el principio, aunque no hayas dado física en el instituto. De matemáticas hacen falta los vectores, las
+derivadas y las integrales sencillas, y los números complejos. Si te falta soltura, repásalos en
+[Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/),
+[Álgebra](https://computer-science-practice.github.io/algebra/) y
+[Cálculo](https://computer-science-practice.github.io/calculo/).
+
+Según la universidad, esta materia tiene otros nombres, como "Física", "Fundamentos de Física" o "Electrónica". El contenido
+también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con dibujos y ejemplos resueltos paso a paso.
+- **Conceptos**: una ficha por ley, magnitud o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Herramientas
+
+1. [Magnitudes, unidades y vectores](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+
+### Electricidad
+
+2. Carga, fuerza y campo eléctrico
+3. Flujo y ley de Gauss
+4. Energía y potencial eléctrico
+5. Conductores, dieléctricos y condensadores
+
+### Circuitos de corriente continua
+
+6. Corriente, resistencia, ley de Ohm y potencia
+7. Leyes de Kirchhoff y asociación de resistencias
+8. Mallas y nudos
+9. Superposición, Thévenin y Norton
+
+### Magnetismo
+
+10. Campo magnético y fuerza magnética
+11. El campo que crea una corriente: ley de Ampère
+12. Inducción: ley de Faraday-Lenz
+13. Bobinas, transformadores y materiales magnéticos
+
+### Circuitos que cambian con el tiempo
+
+14. Carga y descarga: RC y RL
+15. Oscilaciones: LC y RLC
+16. Corriente alterna e impedancia
+17. Potencia, resonancia y filtros
+
+### Ondas y luz
+
+18. Ondas y espectro electromagnético
+19. Reflexión, refracción y fibra óptica
+20. Interferencia y difracción
+21. Fotones, emisión de luz y láser
+
+### Semiconductores
+
+22. Semiconductores: bandas y dopaje
+23. La unión p-n: diodos, LED y fotodiodos
+24. El transistor MOSFET
+25. De los transistores a las puertas lógicas y las memorias
+

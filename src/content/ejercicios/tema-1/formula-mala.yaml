@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dimensional
+enunciado:
+  es: $v$ es una velocidad, $a$ una aceleración, $d$ una distancia y $t$ un tiempo. ¿Qué fórmula es imposible
+    por sus unidades?
+  en: $v$ is a velocity, $a$ an acceleration, $d$ a distance and $t$ a time. Which formula is impossible
+    because of its units?
+opciones:
+- texto:
+    es: La que dice $v = \sqrt{a\,d}$
+    en: The one saying $v = \sqrt{a\,d}$
+  porque:
+    es: Las unidades cuadran, aunque le falte un número.
+    en: The units match, even if a number is missing.
+- texto:
+    es: La que dice $v^2 = 2\,a\,d$
+    en: The one saying $v^2 = 2\,a\,d$
+  porque:
+    es: Los dos lados se miden en `m²/s²`.
+    en: Both sides are measured in `m²/s²`.
+- texto:
+    es: La que dice $v = a\,d$
+    en: The one saying $v = a\,d$
+  correcta: true
+  porque:
+    es: A la derecha queda `m²/s²`, que no es una velocidad.
+    en: The right side gives `m²/s²`, which is not a velocity.
+- texto:
+    es: La que dice $d = v\,t$
+    en: The one saying $d = v\,t$
+  porque:
+    es: Los dos lados son metros.
+    en: Both sides are metres.
+pistas:
+- es: Escribe las unidades de cada lado.
+  en: Write the units of each side.
+- es: Una aceleración se mide en `m/s²`.
+  en: An acceleration is measured in `m/s²`.
+explicacion:
+  es: $a\,d$ se mide en $\frac{\text{m}}{\text{s}^2} \cdot \text{m} = \frac{\text{m}^2}{\text{s}^2}$,
+    que es una velocidad al cuadrado ([[analisis-dimensional|análisis dimensional]]).
+  en: $a\,d$ is measured in $\frac{\text{m}}{\text{s}^2} \cdot \text{m} = \frac{\text{m}^2}{\text{s}^2}$,
+    which is a velocity squared ([[analisis-dimensional|dimensional analysis]]).

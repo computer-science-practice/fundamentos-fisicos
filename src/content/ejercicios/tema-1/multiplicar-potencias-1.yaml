@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Calcula $(4 \cdot 10^{-3}) \cdot (2 \cdot 10^{5})$.
+  en: Find $(4 \cdot 10^{-3}) \cdot (2 \cdot 10^{5})$.
+respuesta: '800'
+pistas:
+- es: Junta los números por un lado y las potencias por otro.
+  en: Group the numbers on one side and the powers on the other.
+explicacion:
+  es: $4 \cdot 2 = 8$ y los exponentes se suman, $-3 + (5) = 2$. El resultado es $8 \cdot 10^{2}$ ([[notacion-cientifica|notación
+    científica]]).
+  en: $4 \cdot 2 = 8$ and the exponents are added, $-3 + (5) = 2$. The result is $8 \cdot 10^{2}$ ([[notacion-cientifica|scientific
+    notation]]).

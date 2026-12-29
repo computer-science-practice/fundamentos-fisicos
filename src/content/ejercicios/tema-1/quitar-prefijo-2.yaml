@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $32{,}5\ \text{mm}$ en metros (m), sin prefijo.
+  en: Write $32{,}5\ \text{mm}$ in metres (m), with no prefix.
+respuesta: 0,0325 m
+pide: m
+pistas:
+- es: Cambia el prefijo por su potencia de diez.
+  en: Replace the prefix with its power of ten.
+explicacion:
+  es: 'El [[prefijos|prefijo]] se cambia por su factor: $32{,}5\ \text{mm} = 0{,}0325\ \text{m}$.'
+  en: 'The [[prefijos|prefix]] is replaced with its factor: $32{,}5\ \text{mm} = 0{,}0325\ \text{m}$.'

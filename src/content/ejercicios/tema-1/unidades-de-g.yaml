@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- analisis-dimensional
+enunciado:
+  es: La fuerza con que se atraen dos masas es $F = G\,\dfrac{m_1 m_2}{r^2}$, donde $r$ es una distancia.
+    ¿En qué unidades se mide $G$?
+  en: The force between two masses is $F = G\,\dfrac{m_1 m_2}{r^2}$, where $r$ is a distance. In which
+    units is $G$ measured?
+opciones:
+- texto:
+    es: En `N/kg²`
+    en: In `N/kg²`
+  porque:
+    es: Faltan los metros cuadrados de $r^2$.
+    en: The square metres of $r^2$ are missing.
+- texto:
+    es: En `N·m²/kg²`
+    en: In `N·m²/kg²`
+  correcta: true
+  porque:
+    es: Al multiplicar por `kg²` y dividir entre `m²` quedan newtons.
+    en: Multiplying by `kg²` and dividing by `m²` leaves newtons.
+- texto:
+    es: En `N·m/kg`
+    en: In `N·m/kg`
+  porque:
+    es: Faltan los cuadrados.
+    en: The squares are missing.
+- texto:
+    es: En `N·kg²/m²`
+    en: In `N·kg²/m²`
+  porque:
+    es: 'Está al revés: no se irían ni los kilos ni los metros.'
+    en: 'It is upside down: neither kilograms nor metres would cancel.'
+pistas:
+- es: Despeja $G$ antes de mirar las unidades.
+  en: Solve for $G$ before looking at the units.
+- es: $G = \dfrac{F\,r^2}{m_1 m_2}$.
+  en: $G = \dfrac{F\,r^2}{m_1 m_2}$.
+explicacion:
+  es: Al despejar, $G = \dfrac{F\,r^2}{m_1 m_2}$, que se mide en `N·m²/kg²` ([[analisis-dimensional|análisis
+    dimensional]]).
+  en: Solving, $G = \dfrac{F\,r^2}{m_1 m_2}$, which is measured in `N·m²/kg²` ([[analisis-dimensional|dimensional
+    analysis]]).

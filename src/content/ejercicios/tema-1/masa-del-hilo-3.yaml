@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- cambio-de-unidades
+enunciado:
+  es: Un rollo de hilo de cobre tiene $40\ \text{m}$ de largo y $0{,}2\ \text{mm}^2$ de sección. La densidad
+    es $8{,}96 \text{ g/cm}^3$. ¿Cuánto pesa el hilo, en gramos?
+  en: A reel of copper wire is $40\ \text{m}$ long with a cross-section of $0{,}2\ \text{mm}^2$. The density
+    is $8{,}96 \text{ g/cm}^3$. What is the mass of the wire, in grams?
+respuesta: 71,7 g
+pide: g
+pistas:
+- es: El volumen es la sección por el largo, pero las unidades no casan.
+  en: The volume is the cross-section times the length, but the units do not match.
+- es: Pasa la sección y el largo a centímetros.
+  en: Convert the cross-section and the length to centimetres.
+explicacion:
+  es: 'En centímetros, la sección es $0{,}002\ \text{cm}^2$ y el largo, $4000\ \text{cm}$: el volumen
+    es $0{,}002\ \text{cm}^2 \cdot 4000\ \text{cm} = 8\ \text{cm}^3$. Por la densidad, $71{,}7\ \text{g}$
+    ([[cambio-de-unidades|cambio de unidades]]).'
+  en: 'In centimetres, the cross-section is $0{,}002\ \text{cm}^2$ and the length, $4000\ \text{cm}$:
+    the volume is $0{,}002\ \text{cm}^2 \cdot 4000\ \text{cm} = 8\ \text{cm}^3$. Times the density, $71{,}7\
+    \text{g}$ ([[cambio-de-unidades|unit conversion]]).'

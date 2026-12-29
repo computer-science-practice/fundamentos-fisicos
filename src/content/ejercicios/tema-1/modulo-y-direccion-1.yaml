@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- vector-unitario
+enunciado:
+  es: Una fuerza de $20\ \text{N}$ apunta en la dirección y el sentido de $(3; 4)$. Escribe sus componentes,
+    en newtons, como un punto.
+  en: A force of $20\ \text{N}$ points the same way as $(3; 4)$. Write its components, in newtons, as
+    a point.
+respuesta:
+  punto:
+  - '12'
+  - '16'
+pistas:
+- es: Primero hace falta un vector que solo diga la dirección.
+  en: First you need a vector that only gives the direction.
+- es: Halla el unitario y multiplícalo por el módulo.
+  en: Find the unit vector and multiply it by the magnitude.
+explicacion:
+  es: El vector mide $5$, así que el [[vector-unitario|unitario]] es $\frac{1}{5}(3; 4)$. Multiplicado
+    por 20 da $(12; 16)$.
+  en: The vector has length $5$, so the [[vector-unitario|unit vector]] is $\frac{1}{5}(3; 4)$. Multiplied
+    by 20 it gives $(12; 16)$.

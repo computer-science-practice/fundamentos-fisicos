@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: ¿Cómo se escribe `0,00056` en notación científica?
+  en: How is `0,00056` written in scientific notation?
+opciones:
+- texto:
+    es: Como 5,6 · 10⁻³
+    en: As 5,6 · 10⁻³
+  porque:
+    es: Has contado un lugar de menos o de más.
+    en: You have miscounted by one place.
+- texto:
+    es: Como 5,6 · 10⁻⁴
+    en: As 5,6 · 10⁻⁴
+  correcta: true
+  porque:
+    es: La coma se mueve 4 lugares.
+    en: The decimal mark moves 4 places.
+- texto:
+    es: Como 5,6 · 10⁴
+    en: As 5,6 · 10⁴
+  porque:
+    es: El signo del exponente está al revés.
+    en: The sign of the exponent is the wrong way round.
+- texto:
+    es: Como 5,6 · 10⁻⁵
+    en: As 5,6 · 10⁻⁵
+  porque:
+    es: Has contado un lugar de menos o de más.
+    en: You have miscounted by one place.
+pistas:
+- es: Cuenta cuántos lugares se mueve la coma hasta dejar una sola cifra delante.
+  en: Count how many places the decimal mark moves until only one digit is left in front.
+explicacion:
+  es: La coma se mueve 4 lugares, y como el número es menor que 1, el exponente es negativo ([[notacion-cientifica|notación
+    científica]]).
+  en: The decimal mark moves 4 places, and since the number is less than 1, the exponent is negative ([[notacion-cientifica|scientific
+    notation]]).

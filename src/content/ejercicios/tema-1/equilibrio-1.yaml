@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- suma-de-vectores
+enunciado:
+  es: Sobre un objeto actúan las fuerzas $(5; 0)$ y $(-2; 6)$, en newtons. ¿Qué módulo tiene la fuerza
+    que hay que añadir para que la total sea cero?
+  en: The forces $(5; 0)$ and $(-2; 6)$, in newtons, act on an object. What is the magnitude of the force
+    that must be added to make the total zero?
+respuesta: 6,71 N
+pistas:
+- es: Suma primero las dos que hay.
+  en: First add the two you have.
+- es: La que falta es la opuesta de esa suma.
+  en: The missing one is the opposite of that sum.
+explicacion:
+  es: 'La suma es $(3; 6)$; la que la anula es la opuesta, $(-3; -6)$, que mide lo mismo: $\approx 6{,}71\
+    \text{N}$ ([[suma-de-vectores|suma de vectores]]).'
+  en: 'The sum is $(3; 6)$; the one that cancels it is the opposite, $(-3; -6)$, with the same length:
+    $\approx 6{,}71\ \text{N}$ ([[suma-de-vectores|vector addition]]).'

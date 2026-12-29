@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-de-vectores
+enunciado:
+  es: Calcula $(-4; 6) + (1; -2)$. Escribe el resultado como un punto.
+  en: Find $(-4; 6) + (1; -2)$. Write the result as a point.
+respuesta:
+  punto:
+  - '-3'
+  - '4'
+pistas:
+- es: Cada eje va por su cuenta.
+  en: Each axis goes on its own.
+explicacion:
+  es: 'Se [[suma-de-vectores|suman]] las componentes $x$ por un lado y las $y$ por otro: $(-3; 4)$.'
+  en: 'The $x$ components are [[suma-de-vectores|added]] on one side and the $y$ ones on the other: $(-3;
+    4)$.'

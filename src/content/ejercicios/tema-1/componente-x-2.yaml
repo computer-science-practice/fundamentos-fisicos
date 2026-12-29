@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- componentes-de-un-vector
+enunciado:
+  es: Una fuerza de $8\ \text{N}$ forma un ángulo de $60^\circ $ con el eje $x$. ¿Cuánto vale su componente
+    $F_x$?
+  en: A force of $8\ \text{N}$ makes an angle of $60^\circ $ with the $x$ axis. What is its component
+    $F_x$?
+respuesta: 4 N
+etiqueta:
+  es: $F_x =$
+  en: $F_x =$
+pistas:
+- es: 'Dibuja el triángulo: el ángulo está pegado al eje $x$.'
+  en: 'Draw the triangle: the angle is next to the $x$ axis.'
+explicacion:
+  es: 'La [[componentes-de-un-vector|componente]] pegada al ángulo lleva el coseno: $F_x = 8\ \text{N}
+    \cdot \cos 60^\circ  \approx 4\ \text{N}$.'
+  en: 'The [[componentes-de-un-vector|component]] next to the angle takes the cosine: $F_x = 8\ \text{N}
+    \cdot \cos 60^\circ  \approx 4\ \text{N}$.'

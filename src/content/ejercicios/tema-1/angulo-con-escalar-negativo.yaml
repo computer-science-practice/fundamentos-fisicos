@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- producto-escalar
+enunciado:
+  es: El producto escalar de dos vectores es negativo. ¿Qué se puede decir de su ángulo?
+  en: The dot product of two vectors is negative. What can be said about their angle?
+opciones:
+- texto:
+    es: Está entre $90^\circ $ y $180^\circ $
+    en: It is between $90^\circ $ and $180^\circ $
+  correcta: true
+  porque:
+    es: Ahí el coseno es negativo.
+    en: The cosine is negative there.
+- texto:
+    es: Vale justo $90^\circ $
+    en: It is exactly $90^\circ $
+  porque:
+    es: Entonces el producto sería cero.
+    en: Then the product would be zero.
+- texto:
+    es: Está entre $0^\circ $ y $90^\circ $
+    en: It is between $0^\circ $ and $90^\circ $
+  porque:
+    es: Ahí el coseno es positivo.
+    en: The cosine is positive there.
+- texto:
+    es: Vale justo $180^\circ $
+    en: It is exactly $180^\circ $
+  porque:
+    es: Puede ser, pero no es el único caso.
+    en: It can be, but it is not the only case.
+pistas:
+- es: 'Los módulos son positivos: el signo lo pone el coseno.'
+  en: 'Magnitudes are positive: the sign comes from the cosine.'
+- es: El ángulo entre dos vectores va de $0^\circ $ a $180^\circ $.
+  en: The angle between two vectors goes from $0^\circ $ to $180^\circ $.
+explicacion:
+  es: En $a\,b \cos θ$ solo puede ser negativo el coseno, y lo es entre $90^\circ $ y $180^\circ $ ([[producto-escalar|producto
+    escalar]]).
+  en: In $a\,b \cos θ$ only the cosine can be negative, and it is between $90^\circ $ and $180^\circ $
+    ([[producto-escalar|dot product]]).

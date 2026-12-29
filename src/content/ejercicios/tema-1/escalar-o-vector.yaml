@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- vector
+- magnitud-fisica
+enunciado:
+  es: ¿Cuál de estas magnitudes es un vector?
+  en: Which of these quantities is a vector?
+opciones:
+- texto:
+    es: La temperatura de un procesador
+    en: The temperature of a processor
+  porque:
+    es: No apunta hacia ningún lado.
+    en: It does not point anywhere.
+- texto:
+    es: La velocidad de un coche en una curva
+    en: The velocity of a car on a bend
+  correcta: true
+  porque:
+    es: Importa hacia dónde va, no solo a cuánto.
+    en: It matters which way it goes, not only how fast.
+- texto:
+    es: La carga guardada en una batería
+    en: The charge stored in a battery
+  porque:
+    es: Queda descrita con un número y su unidad.
+    en: One number and its unit describe it.
+- texto:
+    es: La energía que gasta una pantalla
+    en: The energy a screen uses
+  porque:
+    es: No tiene dirección.
+    en: It has no direction.
+pistas:
+- es: ¿En cuál hace falta decir también "hacia dónde"?
+  en: For which one must you also say "which way"?
+explicacion:
+  es: Un [[vector|vector]] tiene módulo, dirección y sentido. Carga, temperatura y energía son escalares.
+  en: A [[vector|vector]] has magnitude, direction and sense. Charge, temperature and energy are scalars.

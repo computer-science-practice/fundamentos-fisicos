@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- suma-de-vectores
+- componentes-de-un-vector
+enunciado:
+  es: En un plano medido en metros, ¿qué distancia hay de $A(-2; 3)$ a $B(3; -9)$?
+  en: On a plan measured in metres, how far is it from $A(-2; 3)$ to $B(3; -9)$?
+respuesta: 13 m
+pistas:
+- es: Busca primero el vector que va de $A$ a $B$.
+  en: First find the vector from $A$ to $B$.
+- es: La distancia es el módulo de ese vector.
+  en: The distance is the magnitude of that vector.
+explicacion:
+  es: $\vec{AB} = B - A = (5; -12)$, y su módulo es $\sqrt{(5\ \text{m})^2 + (-12\ \text{m})^2} \approx
+    13\ \text{m}$ ([[suma-de-vectores|vector entre dos puntos]]).
+  en: $\vec{AB} = B - A = (5; -12)$, and its magnitude is $\sqrt{(5\ \text{m})^2 + (-12\ \text{m})^2}
+    \approx 13\ \text{m}$ ([[suma-de-vectores|vector between two points]]).

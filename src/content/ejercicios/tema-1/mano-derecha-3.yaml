@@ -1,0 +1,69 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-la-mano-derecha
+enunciado:
+  es: ¿Hacia dónde apunta $\vec a \times \vec b$?
+  en: Which way does $\vec a \times \vec b$ point?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: a apunta hacia arriba y b hacia la derecha|a points up and b points right
+    x:
+    - -2
+    - 2
+    y:
+    - -2
+    - 2
+    vectores:
+    - en:
+      - 0
+      - 0
+      v:
+      - 0.0
+      - 1.6
+      nombre: a
+    - en:
+      - 0
+      - 0
+      v:
+      - 1.6
+      - 0.0
+      nombre: b
+      color: b
+opciones:
+- texto:
+    es: Sale del papel
+    en: Out of the page
+  porque:
+    es: Has cerrado los dedos al revés, de $\vec b$ a $\vec a$.
+    en: You have closed your fingers the other way, from $\vec b$ to $\vec a$.
+- texto:
+    es: A ningún lado, porque da cero
+    en: Nowhere, because it is zero
+  porque:
+    es: Es cero si son paralelos, y aquí son perpendiculares.
+    en: It is zero if they are parallel, and here they are perpendicular.
+- texto:
+    es: Entra en el papel
+    en: Into the page
+  correcta: true
+  porque:
+    es: Al cerrar los dedos de $\vec a$ a $\vec b$, ahí queda el pulgar.
+    en: Closing the fingers from $\vec a$ to $\vec b$, that is where the thumb points.
+- texto:
+    es: En diagonal, entre los dos vectores
+    en: Diagonally, between the two vectors
+  porque:
+    es: Esa es la dirección de la suma.
+    en: That is the direction of the sum.
+pistas:
+- es: Pon la mano derecha con los dedos en la dirección de $\vec a$.
+  en: Put your right hand with the fingers along $\vec a$.
+- es: Cierra los dedos hacia $\vec b$ y mira el pulgar.
+  en: Close your fingers towards $\vec b$ and look at the thumb.
+explicacion:
+  es: El [[producto-vectorial|producto vectorial]] es perpendicular al papel, y la [[regla-de-la-mano-derecha|mano
+    derecha]] dice que entra.
+  en: The [[producto-vectorial|cross product]] is perpendicular to the page, and the [[regla-de-la-mano-derecha|right
+    hand]] says that it goes in.

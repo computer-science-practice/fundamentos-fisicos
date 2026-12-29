@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- suma-de-vectores
+enunciado:
+  es: Dos fuerzas miden $6\ \text{N}$ y $8\ \text{N}$, pero no sabes hacia dónde apunta cada una. ¿Cuál
+    de estos valores **no** puede ser el módulo de su suma?
+  en: Two forces measure $6\ \text{N}$ and $8\ \text{N}$, but you do not know which way each one points.
+    Which of these values **cannot** be the magnitude of their sum?
+opciones:
+- texto:
+    es: El valor 2 N
+    en: The value 2 N
+  porque:
+    es: Sale si van en sentidos opuestos.
+    en: That happens if they go opposite ways.
+- texto:
+    es: El valor 1 N
+    en: The value 1 N
+  correcta: true
+  porque:
+    es: Como poco, la suma mide $8 - 6 = 2$ newtons.
+    en: The sum measures at least $8 - 6 = 2$ newtons.
+- texto:
+    es: El valor 10 N
+    en: The value 10 N
+  porque:
+    es: Sale si son perpendiculares.
+    en: That happens if they are perpendicular.
+- texto:
+    es: El valor 14 N
+    en: The value 14 N
+  porque:
+    es: Sale si van hacia el mismo lado.
+    en: That happens if they go the same way.
+pistas:
+- es: ¿Cuánto mide la suma si van hacia el mismo lado? ¿Y en sentidos opuestos?
+  en: How long is the sum if they go the same way? And in opposite ways?
+- es: Todos los casos están entre esos dos extremos.
+  en: All cases lie between those two extremes.
+explicacion:
+  es: El módulo de la [[suma-de-vectores|suma]] va desde $8\ \text{N} - 6\ \text{N} = 2\ \text{N}$ hasta
+    $8\ \text{N} + 6\ \text{N} = 14\ \text{N}$, según el ángulo.
+  en: The magnitude of the [[suma-de-vectores|sum]] goes from $8\ \text{N} - 6\ \text{N} = 2\ \text{N}$
+    to $8\ \text{N} + 6\ \text{N} = 14\ \text{N}$, depending on the angle.

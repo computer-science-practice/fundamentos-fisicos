@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- cambio-de-unidades
+enunciado:
+  es: Un dron vuela a $54 \text{ km/h}$. ¿Cuántos metros recorre en un segundo? Da su velocidad en `m/s`.
+  en: A drone flies at $54 \text{ km/h}$. How many metres does it cover in one second? Give its speed
+    in `m/s`.
+respuesta: 15 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: ¿Cuántos metros son un kilómetro y cuántos segundos una hora?
+  en: How many metres are in a kilometre and how many seconds in an hour?
+- es: Multiplica por 1000 y divide entre 3600.
+  en: Multiply by 1000 and divide by 3600.
+explicacion:
+  es: $54 \cdot \frac{1000\ \text{m}}{3600\ \text{s}} = 15\ \text{m}/\text{s}$ ([[cambio-de-unidades|cambio
+    de unidades]]).
+  en: $54 \cdot \frac{1000\ \text{m}}{3600\ \text{s}} = 15\ \text{m}/\text{s}$ ([[cambio-de-unidades|unit
+    conversion]]).

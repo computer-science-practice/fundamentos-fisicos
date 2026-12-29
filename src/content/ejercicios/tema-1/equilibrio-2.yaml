@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- suma-de-vectores
+enunciado:
+  es: Sobre un objeto actúan las fuerzas $(3; -4)$ y $(4; 1)$, en newtons. ¿Qué módulo tiene la fuerza
+    que hay que añadir para que la total sea cero?
+  en: The forces $(3; -4)$ and $(4; 1)$, in newtons, act on an object. What is the magnitude of the force
+    that must be added to make the total zero?
+respuesta: 7,62 N
+pistas:
+- es: Suma primero las dos que hay.
+  en: First add the two you have.
+- es: La que falta es la opuesta de esa suma.
+  en: The missing one is the opposite of that sum.
+explicacion:
+  es: 'La suma es $(7; -3)$; la que la anula es la opuesta, $(-7; 3)$, que mide lo mismo: $\approx 7{,}62\
+    \text{N}$ ([[suma-de-vectores|suma de vectores]]).'
+  en: 'The sum is $(7; -3)$; the one that cancels it is the opposite, $(-7; 3)$, with the same length:
+    $\approx 7{,}62\ \text{N}$ ([[suma-de-vectores|vector addition]]).'

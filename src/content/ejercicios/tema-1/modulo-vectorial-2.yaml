@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- producto-vectorial
+- producto-escalar
+enunciado:
+  es: Dos vectores miden $10$ y $4$ y su producto escalar es $0$. ¿Cuánto mide su producto vectorial?
+  en: Two vectors have lengths $10$ and $4$ and their dot product is $0$. What is the magnitude of their
+    cross product?
+respuesta: '40'
+pistas:
+- es: Los dos productos usan el mismo ángulo.
+  en: Both products use the same angle.
+- es: Saca el coseno del escalar, y de él el ángulo.
+  en: Get the cosine from the dot product, and from it the angle.
+explicacion:
+  es: Del [[producto-escalar|escalar]], $\cos θ = \dfrac{0}{10 \cdot 4} \approx 0$, así que $θ = 90^\circ
+    $. El [[producto-vectorial|vectorial]] mide $10 \cdot 4 \cdot \operatorname{sen} 90^\circ  = 40$.
+  en: From the [[producto-escalar|dot product]], $\cos θ = \dfrac{0}{10 \cdot 4} \approx 0$, so $θ = 90^\circ
+    $. The [[producto-vectorial|cross product]] measures $10 \cdot 4 \cdot \operatorname{sen} 90^\circ  =
+    40$.

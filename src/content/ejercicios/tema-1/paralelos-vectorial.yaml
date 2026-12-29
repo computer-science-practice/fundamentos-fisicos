@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-vectorial
+enunciado:
+  es: Dos vectores no nulos cumplen $\vec a \times \vec b = \vec 0$. ¿Qué se puede asegurar?
+  en: Two non-zero vectors satisfy $\vec a \times \vec b = \vec 0$. What is certain?
+opciones:
+- texto:
+    es: Que miden lo mismo
+    en: That they have the same length
+  porque:
+    es: El módulo de cada uno da igual.
+    en: The magnitude of each does not matter.
+- texto:
+    es: Que apuntan los dos hacia el mismo lado
+    en: That both point the same way
+  porque:
+    es: También pueden ir en sentidos opuestos.
+    en: They can also go opposite ways.
+- texto:
+    es: Que son perpendiculares
+    en: That they are perpendicular
+  porque:
+    es: Entonces el producto vectorial es máximo.
+    en: Then the cross product is largest.
+- texto:
+    es: Que son paralelos
+    en: That they are parallel
+  correcta: true
+  porque:
+    es: El seno es cero a $0^\circ $ y a $180^\circ $.
+    en: The sine is zero at $0^\circ $ and $180^\circ $.
+pistas:
+- es: $a\,b \operatorname{sen} θ$ tiene que valer cero.
+  en: $a\,b \operatorname{sen} θ$ must be zero.
+- es: ¿Para qué ángulos es cero el seno?
+  en: For which angles is the sine zero?
+explicacion:
+  es: 'Como $a$ y $b$ no son cero, tiene que serlo $\operatorname{sen} θ$: $0^\circ $ o $180^\circ $ ([[producto-vectorial|producto
+    vectorial]]).'
+  en: 'As $a$ and $b$ are not zero, $\operatorname{sen} θ$ must be: $0^\circ $ or $180^\circ $ ([[producto-vectorial|cross
+    product]]).'

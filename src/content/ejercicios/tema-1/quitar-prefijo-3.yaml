@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $6{,}8\ \text{MHz}$ en hercios (Hz), sin prefijo.
+  en: Write $6{,}8\ \text{MHz}$ in hertz (Hz), with no prefix.
+respuesta: 6,8·10^6 Hz
+pide: Hz
+pistas:
+- es: Cambia el prefijo por su potencia de diez.
+  en: Replace the prefix with its power of ten.
+explicacion:
+  es: 'El [[prefijos|prefijo]] se cambia por su factor: $6{,}8\ \text{MHz} = 6{,}8 \cdot 10^{6}\ \text{Hz}$.'
+  en: 'The [[prefijos|prefix]] is replaced with its factor: $6{,}8\ \text{MHz} = 6{,}8 \cdot 10^{6}\ \text{Hz}$.'

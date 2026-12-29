@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Calcula $\dfrac{9 \cdot 10^{9}}{3 \cdot 10^{-4}}$.
+  en: Find $\dfrac{9 \cdot 10^{9}}{3 \cdot 10^{-4}}$.
+respuesta: 3·10^13
+pistas:
+- es: Divide los números. ¿Qué pasa con los exponentes al dividir?
+  en: Divide the numbers. What happens to the exponents when dividing?
+- es: Restar un exponente negativo es sumarlo.
+  en: Subtracting a negative exponent means adding it.
+explicacion:
+  es: '$\frac{9}{3} = 3$ y los exponentes se restan: $9 - (-4) = 13$. Queda $3 \cdot 10^{13} = 3 \cdot
+    10^{13}$ ([[notacion-cientifica|notación científica]]).'
+  en: '$\frac{9}{3} = 3$ and the exponents are subtracted: $9 - (-4) = 13$. We get $3 \cdot 10^{13} =
+    3 \cdot 10^{13}$ ([[notacion-cientifica|scientific notation]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-escalar
+enunciado:
+  es: ¿Para qué valor de $k$ son perpendiculares los vectores $(3; k)$ y $(4; -2)$?
+  en: For which value of $k$ are the vectors $(3; k)$ and $(4; -2)$ perpendicular?
+respuesta:
+  valor: '6'
+pistas:
+- es: ¿Cuánto vale el producto escalar de dos vectores perpendiculares?
+  en: What is the dot product of two perpendicular vectors?
+- es: Iguálalo a cero y despeja.
+  en: Set it equal to zero and solve.
+explicacion:
+  es: 'El [[producto-escalar|producto escalar]] tiene que ser cero: $12 - 2k = 0$, así que $k = 6$.'
+  en: 'The [[producto-escalar|dot product]] must be zero: $12 - 2k = 0$, so $k = 6$.'

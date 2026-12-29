@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- vector-unitario
+enunciado:
+  es: Escribe el vector unitario que apunta como $(-5; 12)$.
+  en: Write the unit vector that points like $(-5; 12)$.
+respuesta:
+  punto:
+  - -5/13
+  - 12/13
+pistas:
+- es: ¿Cuánto mide el vector?
+  en: How long is the vector?
+- es: Divide cada componente entre el módulo.
+  en: Divide each component by the magnitude.
+explicacion:
+  es: Su módulo es $\sqrt{(-5)^2 + (12)^2} = 13$. Al dividir cada componente entre 13 sale el [[vector-unitario|unitario]].
+  en: Its magnitude is $\sqrt{(-5)^2 + (12)^2} = 13$. Dividing each component by 13 gives the [[vector-unitario|unit
+    vector]].

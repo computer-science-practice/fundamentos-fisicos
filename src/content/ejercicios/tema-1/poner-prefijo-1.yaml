@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $3{,}6 \cdot 10^{-4}\ \text{A}$ en microamperios (µA).
+  en: Write $3{,}6 \cdot 10^{-4}\ \text{A}$ in microamperes (µA).
+respuesta: 360 µA
+pide: µA
+pistas:
+- es: ¿Cuántas veces cabe la unidad pequeña en la grande, o al revés?
+  en: How many times does one unit fit into the other?
+explicacion:
+  es: 'Se divide entre el factor del [[prefijos|prefijo]]: $3{,}6 \cdot 10^{-4}\ \text{A} = 360\ \mu \text{A}$.'
+  en: 'We divide by the factor of the [[prefijos|prefix]]: $3{,}6 \cdot 10^{-4}\ \text{A} = 360\ \mu \text{A}$.'

@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- suma-de-vectores
+- componentes-de-un-vector
+enunciado:
+  es: Dos cables tiran de un poste con fuerzas de $40\ \text{N}$ cada uno. Uno forma $20^\circ $ con el
+    eje $x$ y el otro, $65^\circ $. ¿Cuánto mide la fuerza total?
+  en: Two cables pull on a post with forces of $40\ \text{N}$ each. One makes $20^\circ $ with the $x$
+    axis and the other, $65^\circ $. What is the magnitude of the total force?
+respuesta: 73,9 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: 'No basta con sumar los módulos: van en direcciones distintas.'
+  en: 'Adding the magnitudes is not enough: they go in different directions.'
+- es: Descompón cada fuerza y suma por ejes.
+  en: Resolve each force and add along each axis.
+explicacion:
+  es: 'Se suman las [[componentes-de-un-vector|componentes]]: $F_x = 40\ \text{N} \cdot (\cos 20^\circ  +
+    \cos 65^\circ ) \approx 54{,}5\ \text{N}$ y $F_y = 40\ \text{N} \cdot (\operatorname{sen} 20^\circ  +
+    \operatorname{sen} 65^\circ ) \approx 49{,}9\ \text{N}$. El módulo es $\sqrt{F_x^2 + F_y^2} \approx
+    73{,}9\ \text{N}$.'
+  en: 'Add the [[componentes-de-un-vector|components]]: $F_x = 40\ \text{N} \cdot (\cos 20^\circ  + \cos
+    65^\circ ) \approx 54{,}5\ \text{N}$ and $F_y = 40\ \text{N} \cdot (\operatorname{sen} 20^\circ  +
+    \operatorname{sen} 65^\circ ) \approx 49{,}9\ \text{N}$. The magnitude is $\sqrt{F_x^2 + F_y^2} \approx
+    73{,}9\ \text{N}$.'

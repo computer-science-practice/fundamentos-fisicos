@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dimensional
+enunciado:
+  es: El tiempo que tarda un péndulo en ir y volver depende de su longitud $l$ y de $g$, que se mide en
+    `m/s²`. ¿Cuál de estas fórmulas puede ser la buena?
+  en: The time a pendulum takes to swing back and forth depends on its length $l$ and on $g$, measured
+    in `m/s²`. Which of these formulas can be right?
+opciones:
+- texto:
+    es: La que dice $T = 2\pi\,l/g$
+    en: The one saying $T = 2\pi\,l/g$
+  porque:
+    es: Sale en `s²`.
+    en: It gives `s²`.
+- texto:
+    es: La que dice $T = 2\pi \sqrt{g/l}$
+    en: The one saying $T = 2\pi \sqrt{g/l}$
+  porque:
+    es: Sale en `1/s`.
+    en: It gives `1/s`.
+- texto:
+    es: La que dice $T = 2\pi \sqrt{l/g}$
+    en: The one saying $T = 2\pi \sqrt{l/g}$
+  correcta: true
+  porque:
+    es: $l/g$ se mide en `s²`, y su raíz, en segundos.
+    en: $l/g$ is measured in `s²`, and its root, in seconds.
+- texto:
+    es: La que dice $T = 2\pi \sqrt{l\,g}$
+    en: The one saying $T = 2\pi \sqrt{l\,g}$
+  porque:
+    es: Sale en `m/s`, una velocidad.
+    en: It gives `m/s`, a velocity.
+pistas:
+- es: 'Un tiempo se mide en segundos: mira qué fórmula los da.'
+  en: 'A time is measured in seconds: see which formula gives them.'
+- es: ¿En qué se mide $l/g$?
+  en: What are the units of $l/g$?
+explicacion:
+  es: $\dfrac{\text{m}}{\text{m/s}^2} = \text{s}^2$, y la raíz son segundos ([[analisis-dimensional|análisis
+    dimensional]]). El $2\pi$ no se puede comprobar así.
+  en: $\dfrac{\text{m}}{\text{m/s}^2} = \text{s}^2$, and the root is seconds ([[analisis-dimensional|dimensional
+    analysis]]). The $2\pi$ cannot be checked this way.

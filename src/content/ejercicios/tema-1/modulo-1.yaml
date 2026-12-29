@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- componentes-de-un-vector
+enunciado:
+  es: Una fuerza tiene componentes $(6; 8)$, en newtons. ¿Cuánto vale su módulo?
+  en: A force has components $(6; 8)$, in newtons. What is its magnitude?
+respuesta: 10 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Las dos componentes son los catetos de un triángulo rectángulo.
+  en: The two components are the legs of a right triangle.
+explicacion:
+  es: Por Pitágoras, $F = \sqrt{(6\ \text{N})^2 + (8\ \text{N})^2} = 10\ \text{N}$. El [[componentes-de-un-vector|módulo]]
+    nunca es negativo.
+  en: By Pythagoras, $F = \sqrt{(6\ \text{N})^2 + (8\ \text{N})^2} = 10\ \text{N}$. The [[componentes-de-un-vector|magnitude]]
+    is never negative.

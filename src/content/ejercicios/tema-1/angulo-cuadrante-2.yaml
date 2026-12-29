@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- componentes-de-un-vector
+enunciado:
+  es: ¿Qué ángulo forma el vector $(-3; -5)$ con el eje $x$ positivo? Da un ángulo entre $0^\circ $ y
+    $360^\circ $.
+  en: What angle does the vector $(-3; -5)$ make with the positive $x$ axis? Give an angle between $0^\circ
+    $ and $360^\circ $.
+respuesta: 239°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+tolerancia: 0.005
+pistas:
+- es: 'Dibuja el vector: ¿en qué cuadrante cae?'
+  en: 'Draw the vector: which quadrant is it in?'
+- es: La calculadora da un ángulo entre $-90^\circ $ y $90^\circ $; puede que haya que sumarle media vuelta
+    o una entera.
+  en: The calculator gives an angle between $-90^\circ $ and $90^\circ $; you may have to add half a turn
+    or a whole one.
+explicacion:
+  es: $\operatorname{arctg}\left(\frac{-5}{-3}\right) \approx 59^\circ $. Como el vector está en el tercer
+    cuadrante, se suman $180^\circ $ y queda $239^\circ $ ([[componentes-de-un-vector|componentes]]).
+  en: $\operatorname{arctg}\left(\frac{-5}{-3}\right) \approx 59^\circ $. As the vector is in the third
+    quadrant, we add $180^\circ $ and get $239^\circ $ ([[componentes-de-un-vector|components]]).

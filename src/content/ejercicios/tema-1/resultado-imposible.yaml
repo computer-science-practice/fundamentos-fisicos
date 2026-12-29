@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- producto-escalar
+- producto-vectorial
+enunciado:
+  es: ¿Cuál de estas expresiones no tiene sentido?
+  en: Which of these expressions makes no sense?
+opciones:
+- texto:
+    es: La que pone $(\vec a \times \vec b) \cdot \vec c$
+    en: The one with $(\vec a \times \vec b) \cdot \vec c$
+  porque:
+    es: 'Es un vector por otro: da un número.'
+    en: 'It is a vector times another: it gives a number.'
+- texto:
+    es: La que pone $(\vec a \cdot \vec b) \times \vec c$
+    en: The one with $(\vec a \cdot \vec b) \times \vec c$
+  correcta: true
+  porque:
+    es: El paréntesis es un número, y el producto vectorial necesita dos vectores.
+    en: The brackets give a number, and the cross product needs two vectors.
+- texto:
+    es: La que pone $(\vec a \cdot \vec b)\,\vec c$
+    en: The one with $(\vec a \cdot \vec b)\,\vec c$
+  porque:
+    es: Es un número por un vector.
+    en: It is a number times a vector.
+- texto:
+    es: La que pone $(\vec a \times \vec b) \times \vec c$
+    en: The one with $(\vec a \times \vec b) \times \vec c$
+  porque:
+    es: Los dos son vectores.
+    en: Both are vectors.
+pistas:
+- es: 'Mira qué da cada paréntesis: ¿un número o un vector?'
+  en: 'Look at what each pair of brackets gives: a number or a vector?'
+- es: El producto escalar da un número.
+  en: The dot product gives a number.
+explicacion:
+  es: El [[producto-escalar|producto escalar]] da un número, y con un número no se puede hacer un [[producto-vectorial|producto
+    vectorial]].
+  en: The [[producto-escalar|dot product]] gives a number, and a number cannot take part in a [[producto-vectorial|cross
+    product]].

@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- analisis-dimensional
+- sistema-internacional
+enunciado:
+  es: Una magnitud $X$ cumple $F = X\,I\,L$, con $F$ una fuerza, $I$ una corriente y $L$ una longitud.
+    ¿Cuáles son las unidades básicas de $X$?
+  en: A quantity $X$ satisfies $F = X\,I\,L$, with $F$ a force, $I$ a current and $L$ a length. What are
+    the base units of $X$?
+opciones:
+- texto:
+    es: Son `A·s²/kg`
+    en: They are `A·s²/kg`
+  porque:
+    es: Está al revés.
+    en: It is upside down.
+- texto:
+    es: Son `kg/(A·s)`
+    en: They are `kg/(A·s)`
+  porque:
+    es: El newton lleva segundos al cuadrado.
+    en: The newton has seconds squared.
+- texto:
+    es: Son `kg/(A·s²)`
+    en: They are `kg/(A·s²)`
+  correcta: true
+  porque:
+    es: El metro del newton se va con el de la longitud.
+    en: The metre in the newton cancels with the length.
+- texto:
+    es: Son `kg·m/(A·s²)`
+    en: They are `kg·m/(A·s²)`
+  porque:
+    es: Falta dividir entre los metros de $L$.
+    en: You still have to divide by the metres of $L$.
+pistas:
+- es: Despeja $X$.
+  en: Solve for $X$.
+- es: Cambia el newton por sus unidades básicas.
+  en: Replace the newton with its base units.
+explicacion:
+  es: $X = \dfrac{F}{I\,L}$, y sus unidades son $\dfrac{\text{kg} \cdot \text{m/s}^2}{\text{A} \cdot \text{m}}
+    = \dfrac{\text{kg}}{\text{A} \cdot \text{s}^2}$ ([[analisis-dimensional|análisis dimensional]]). En
+    el tema 10 verás que esa unidad se llama tesla.
+  en: $X = \dfrac{F}{I\,L}$, and its units are $\dfrac{\text{kg} \cdot \text{m/s}^2}{\text{A} \cdot \text{m}}
+    = \dfrac{\text{kg}}{\text{A} \cdot \text{s}^2}$ ([[analisis-dimensional|dimensional analysis]]). In
+    topic 10 you will see that this unit is called the tesla.

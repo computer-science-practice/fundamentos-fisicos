@@ -1,0 +1,79 @@
+---
+title: Physics for Computing
+description: Study material for learning the physics behind computers (electricity, circuits, magnetism, waves, light and semiconductors), for Computer Science degree students.
+tableOfContents: false
+---
+
+A computer is physics put in the right place: charges moving along a wire, currents creating magnetic fields, light
+travelling through a fibre and pieces of silicon that let current through or cut it off. This subject explains how all of
+that works, from electric charge to the transistors that logic gates and memories are made of.
+
+The common thread is a device you know, a **phone sending a photo**. Each topic starts with a question about it (how the screen
+notices your finger, how it charges without a cable, how the photo gets across the sea) and answers it at the end.
+
+Everything is explained from the beginning, even if you did no physics at school. From maths you need vectors, simple
+derivatives and integrals, and complex numbers. If you are not comfortable with them, review them in
+[Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/),
+[Algebra](https://computer-science-practice.github.io/algebra/en/) and
+[Calculus](https://computer-science-practice.github.io/calculo/en/).
+
+Depending on the university, this subject has other names, such as "Física", "Fundamentos de Física" or "Electrónica" in
+Spanish. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with drawings and examples solved step by step.
+- **Concepts**: one card per law, quantity or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Tools
+
+1. [Quantities, units and vectors](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+
+### Electricity
+
+2. Charge, force and electric field
+3. Flux and Gauss's law
+4. Electric energy and potential
+5. Conductors, dielectrics and capacitors
+
+### Direct current circuits
+
+6. Current, resistance, Ohm's law and power
+7. Kirchhoff's laws and combining resistors
+8. Meshes and nodes
+9. Superposition, Thévenin and Norton
+
+### Magnetism
+
+10. Magnetic field and magnetic force
+11. The field created by a current: Ampère's law
+12. Induction: the Faraday-Lenz law
+13. Inductors, transformers and magnetic materials
+
+### Circuits that change over time
+
+14. Charging and discharging: RC and RL
+15. Oscillations: LC and RLC
+16. Alternating current and impedance
+17. Power, resonance and filters
+
+### Waves and light
+
+18. Waves and the electromagnetic spectrum
+19. Reflection, refraction and optical fibre
+20. Interference and diffraction
+21. Photons, light emission and lasers
+
+### Semiconductors
+
+22. Semiconductors: bands and doping
+23. The p-n junction: diodes, LEDs and photodiodes
+24. The MOSFET transistor
+25. From transistors to logic gates and memories
+

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- producto-vectorial
+enunciado:
+  es: Calcula el producto vectorial $(2; 0; 1) \times (1; 1; 0)$. Escribe el resultado como un punto.
+  en: Find the cross product $(2; 0; 1) \times (1; 1; 0)$. Write the result as a point.
+respuesta:
+  punto:
+  - '-1'
+  - '1'
+  - '2'
+pistas:
+- es: Para cada componente se usan las de los otros dos ejes.
+  en: Each component uses those of the other two axes.
+- es: La primera es $a_y b_z - a_z b_y$, y las otras salen girando las letras.
+  en: The first is $a_y b_z - a_z b_y$, and the others follow by rotating the letters.
+explicacion:
+  es: 'Con la fórmula por componentes: $0 \cdot (0) - (1) \cdot 1 = -1$; $(1) \cdot 1 - 2 \cdot (0) =
+    1$; $2 \cdot 1 - 0 \cdot 1 = 2$ ([[producto-vectorial|producto vectorial]]).'
+  en: 'With the component formula: $0 \cdot (0) - (1) \cdot 1 = -1$; $(1) \cdot 1 - 2 \cdot (0) = 1$;
+    $2 \cdot 1 - 0 \cdot 1 = 2$ ([[producto-vectorial|cross product]]).'

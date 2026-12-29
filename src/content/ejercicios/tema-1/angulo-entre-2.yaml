@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- producto-escalar
+enunciado:
+  es: ¿Qué ángulo forman los vectores $(3; 1)$ y $(-1; 3)$?
+  en: What is the angle between the vectors $(3; 1)$ and $(-1; 3)$?
+respuesta: 90°
+etiqueta:
+  es: $θ =$
+  en: $θ =$
+pistas:
+- es: Hay una fórmula que junta el producto escalar con los módulos.
+  en: There is a formula that joins the dot product and the magnitudes.
+- es: Despeja $\cos θ$.
+  en: Solve for $\cos θ$.
+explicacion:
+  es: $\vec a \cdot \vec b = 0$, así que $\cos θ = \dfrac{0}{\sqrt{10} \cdot \sqrt{10}} \approx 0$ y $θ
+    \approx 90^\circ $ ([[producto-escalar|producto escalar]]).
+  en: $\vec a \cdot \vec b = 0$, so $\cos θ = \dfrac{0}{\sqrt{10} \cdot \sqrt{10}} \approx 0$ and $θ \approx
+    90^\circ $ ([[producto-escalar|dot product]]).

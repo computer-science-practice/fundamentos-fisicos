@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- magnitud-fisica
+- analisis-dimensional
+enunciado:
+  es: ¿Cuál de estas operaciones no tiene sentido?
+  en: Which of these operations makes no sense?
+opciones:
+- texto:
+    es: Multiplicar 3 metros por 2 metros
+    en: Multiplying 3 metres by 2 metres
+  porque:
+    es: Da un área.
+    en: It gives an area.
+- texto:
+    es: Dividir 3 metros entre 2 segundos
+    en: Dividing 3 metres by 2 seconds
+  porque:
+    es: Da una velocidad.
+    en: It gives a velocity.
+- texto:
+    es: Sumar 3 metros y 2 segundos
+    en: Adding 3 metres and 2 seconds
+  correcta: true
+  porque:
+    es: Son cantidades de distinta clase.
+    en: They are quantities of different kinds.
+- texto:
+    es: Sumar 3 metros y 20 centímetros
+    en: Adding 3 metres and 20 centimetres
+  porque:
+    es: 'Son dos longitudes: basta con pasarlas a la misma unidad.'
+    en: 'They are two lengths: just convert them to the same unit.'
+pistas:
+- es: Multiplicar y dividir se puede siempre. ¿Y sumar?
+  en: You can always multiply and divide. What about adding?
+explicacion:
+  es: Solo se suman cantidades de la misma clase ([[analisis-dimensional|análisis dimensional]]).
+  en: Only quantities of the same kind can be added ([[analisis-dimensional|dimensional analysis]]).

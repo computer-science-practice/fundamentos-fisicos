@@ -1,0 +1,55 @@
+---
+title: Temario
+description: Temario de Fundamentos Físicos de la Informática, tema a tema.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Explicación completa de cada tema de la asignatura.
+
+## Herramientas
+
+1. [Magnitudes, unidades y vectores](tema-1/)
+
+## Electricidad
+
+2. Carga, fuerza y campo eléctrico
+3. Flujo y ley de Gauss
+4. Energía y potencial eléctrico
+5. Conductores, dieléctricos y condensadores
+
+## Circuitos de corriente continua
+
+6. Corriente, resistencia, ley de Ohm y potencia
+7. Leyes de Kirchhoff y asociación de resistencias
+8. Mallas y nudos
+9. Superposición, Thévenin y Norton
+
+## Magnetismo
+
+10. Campo magnético y fuerza magnética
+11. El campo que crea una corriente: ley de Ampère
+12. Inducción: ley de Faraday-Lenz
+13. Bobinas, transformadores y materiales magnéticos
+
+## Circuitos que cambian con el tiempo
+
+14. Carga y descarga: RC y RL
+15. Oscilaciones: LC y RLC
+16. Corriente alterna e impedancia
+17. Potencia, resonancia y filtros
+
+## Ondas y luz
+
+18. Ondas y espectro electromagnético
+19. Reflexión, refracción y fibra óptica
+20. Interferencia y difracción
+21. Fotones, emisión de luz y láser
+
+## Semiconductores
+
+22. Semiconductores: bandas y dopaje
+23. La unión p-n: diodos, LED y fotodiodos
+24. El transistor MOSFET
+25. De los transistores a las puertas lógicas y las memorias

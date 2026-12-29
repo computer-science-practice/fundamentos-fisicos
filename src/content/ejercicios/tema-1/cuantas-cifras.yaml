@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cifras-significativas
+enunciado:
+  es: ¿Cuántas cifras significativas tiene `0,00405 m`?
+  en: How many significant figures does `0,00405 m` have?
+respuesta:
+  valor: '3'
+pistas:
+- es: Los ceros de la izquierda solo colocan la coma. ¿Y los de en medio?
+  en: Zeros on the left only place the decimal mark. What about those in the middle?
+explicacion:
+  es: 'Son tres: 4, 0 y 5. Los ceros de la izquierda no cuentan, pero el de en medio sí ([[cifras-significativas|cifras
+    significativas]]).'
+  en: 'Three: 4, 0 and 5. Zeros on the left do not count, but the one in the middle does ([[cifras-significativas|significant
+    figures]]).'

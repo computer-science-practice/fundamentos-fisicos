@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- notacion-cientifica
+enunciado:
+  es: Calcula $\dfrac{1{,}6 \cdot 10^{-19}}{8 \cdot 10^{-7}}$.
+  en: Find $\dfrac{1{,}6 \cdot 10^{-19}}{8 \cdot 10^{-7}}$.
+respuesta: 2·10^-13
+pistas:
+- es: Divide los números. ¿Qué pasa con los exponentes al dividir?
+  en: Divide the numbers. What happens to the exponents when dividing?
+- es: Restar un exponente negativo es sumarlo.
+  en: Subtracting a negative exponent means adding it.
+explicacion:
+  es: '$\frac{1{,}6}{8} = 0{,}2$ y los exponentes se restan: $-19 - (-7) = -12$. Queda $0{,}2 \cdot 10^{-12}
+    = 2 \cdot 10^{-13}$ ([[notacion-cientifica|notación científica]]).'
+  en: '$\frac{1{,}6}{8} = 0{,}2$ and the exponents are subtracted: $-19 - (-7) = -12$. We get $0{,}2 \cdot
+    10^{-12} = 2 \cdot 10^{-13}$ ([[notacion-cientifica|scientific notation]]).'

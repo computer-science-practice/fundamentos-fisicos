@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- prefijos
+enunciado:
+  es: Escribe $52000\ \Omega $ en kiloohmios (kΩ).
+  en: Write $52000\ \Omega $ in kiloohms (kΩ).
+respuesta: 52 kΩ
+pide: kΩ
+pistas:
+- es: ¿Cuántas veces cabe la unidad pequeña en la grande, o al revés?
+  en: How many times does one unit fit into the other?
+explicacion:
+  es: 'Se divide entre el factor del [[prefijos|prefijo]]: $52000\ \Omega  = 52\ \text{k}\Omega $.'
+  en: 'We divide by the factor of the [[prefijos|prefix]]: $52000\ \Omega  = 52\ \text{k}\Omega $.'

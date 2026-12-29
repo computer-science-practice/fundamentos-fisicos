@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- producto-escalar
+enunciado:
+  es: Tiras de una maleta con una fuerza de $120\ \text{N}$ que forma $25^\circ $ con el suelo, y la arrastras
+    $0{,}8\ \text{m}$ en horizontal. ¿Qué trabajo hace tu fuerza?
+  en: You pull a suitcase with a force of $120\ \text{N}$ at $25^\circ $ to the floor, and drag it $0{,}8\
+    \text{m}$ horizontally. How much work does your force do?
+respuesta: 87 J
+etiqueta:
+  es: $W =$
+  en: $W =$
+pistas:
+- es: Solo cuenta la parte de la fuerza que va en la dirección del movimiento.
+  en: Only the part of the force along the motion counts.
+- es: $W = F\,d \cos θ$.
+  en: $W = F\,d \cos θ$.
+explicacion:
+  es: 'Es un [[producto-escalar|producto escalar]]: $W = 120\ \text{N} \cdot 0{,}8\ \text{m} \cdot \cos
+    25^\circ  \approx 87\ \text{J}$.'
+  en: 'It is a [[producto-escalar|dot product]]: $W = 120\ \text{N} \cdot 0{,}8\ \text{m} \cdot \cos 25^\circ  \approx
+    87\ \text{J}$.'
