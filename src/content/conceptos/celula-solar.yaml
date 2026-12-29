@@ -1,0 +1,8 @@
+nombre: { es: "Célula solar", en: "Solar cell" }
+tipo: definicion
+definicion:
+  es: "Un fotodiodo grande que entrega potencia sin batería."
+  en: "A large photodiode that delivers power with no battery."
+formula: "$I = I_L - I_S\\,(e^{V/V_T} - 1)$"
+alias: { es: ["panel solar"], en: ["solar panel"] }
+relacionados: [fotodiodo, ecuacion-del-diodo, potencia-electrica]

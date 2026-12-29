@@ -1,0 +1,8 @@
+nombre: { es: "LED", en: "LED" }
+tipo: definicion
+definicion:
+  es: "Un diodo que da luz al recombinarse electrones y huecos en la unión. El gap pone el color."
+  en: "A diode that gives light when electrons and holes recombine at the junction. The gap sets the colour."
+formula: "$λ \\approx \\dfrac{1240}{E_g}$"
+alias: { es: ["diodo emisor de luz", "diodo láser"], en: ["light-emitting diode", "laser diode"] }
+relacionados: [generacion-y-recombinacion, foton, laser]

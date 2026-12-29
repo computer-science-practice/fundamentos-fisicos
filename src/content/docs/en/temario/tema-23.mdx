@@ -1,0 +1,221 @@
+---
+title: 'Topic 23. The p-n junction: diodes, LEDs and photodiodes'
+description: 'The p-n junction and its barrier, the diode in forward and reverse bias, the diode equation, circuits with diodes, rectifiers, LEDs, photodiodes and solar cells.'
+sidebar:
+  label: '23. The p-n junction: diodes, LEDs and photodiodes'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The phone's flash turns current into light. The camera does the opposite: it turns light into current. And it turns out that the same component does both. How can that be?
+
+The component comes from joining a p-type piece and an n-type one.
+
+## The p-n junction
+
+On the n side there are spare electrons; on the p side, spare holes. When joined, those of each side slip into the other, just as a drop of ink spreads in a glass of water: this is **diffusion**. Nothing pushes them; simply, where there are many, more leave than come in.
+
+When they meet, electrons and holes recombine. And next to the border the ions of the dopants are left, unable to move and with nothing to balance them any more.
+
+<Explica concepto="zona-de-carga">
+
+Around the junction there is a strip **with no carriers**, the **depletion region**: **negative** ions on the p side and **positive** ones on the n side.
+
+<Diagrama nombre="tema-23/union" />
+
+Those ions create an electric field that goes from the n side to the p side and holds back diffusion: it pushes electrons back to the n side and holes to the p side. The strip grows until both things balance.
+
+As the whole is neutral, there is the same charge on each side: $N_A\,x_p = N_D\,x_n$. The strip goes further into the **less** doped side.
+
+**Example.** With $N_A$ ten times larger than $N_D$, the part on the n side is ten times wider than that on the p side.
+
+</Explica>
+
+<Explica concepto="barrera-de-potencial">
+
+The field means a potential difference between the two sides, the **potential barrier**:
+
+$$
+V_{bi} = \frac{k_B T}{e} \ln \frac{N_A\,N_D}{n_i^2}
+$$
+
+At room temperature, $\dfrac{k_B T}{e} = 25,9 mV$.
+
+**Example.** Silicon ($n_i = 10¹⁶ 1/m³$) with $N_A = 10²³ 1/m³$ and $N_D = 10²² 1/m³$:
+
+$$
+V_{bi} = 0{,}0259\ \text{V} \cdot \ln \frac{10^{45}}{10^{32}} = 0{,}775\ \text{V}
+$$
+
+</Explica>
+
+That voltage cannot be used as a battery: on closing the circuit, the contacts with the metal have their own barriers and everything adds up to zero.
+
+## The diode
+
+A p-n junction with a wire on each side is a **diode**. What it does depends on which way round the battery is connected.
+
+<Explica concepto="diodo">
+
+- **Forward biased**, with the positive terminal on the p side: the battery **lowers** the barrier. Carriers cross in droves and current flows.
+- **Reverse biased**, with the positive terminal on the n side: it **raises** it. The depletion region widens and hardly anything flows.
+
+<Diagrama nombre="tema-23/directa" />
+
+<Diagrama nombre="tema-23/inversa" />
+
+In the symbol, the triangle points the way current is let through: from the **anode** (p) to the **cathode** (n).
+
+**Example.** It is a valve: with the battery the right way round current flows; the other way round, it does not.
+
+</Explica>
+
+With a very large reverse voltage, the field rips electrons out of the bonds and the diode suddenly conducts: this is **breakdown**. In an ordinary diode it must be avoided; **Zener diodes** are made to work there and give a fixed voltage.
+
+<Explica concepto="ecuacion-del-diodo">
+
+Current grows exponentially with voltage:
+
+$$
+I = I_S \left(e^{V/V_T} - 1\right) \qquad V_T = \frac{k_B T}{e} = 25{,}9\ \text{mV}
+$$
+
+$I_S$ is the **saturation current**, which is tiny: the one left in reverse bias.
+
+**Example.** With $I_S = 10⁻¹⁴ A$ and $V = 0,7 V$, the exponent is $\dfrac{0,7}{0,0259} = 27$, and $I = 5,5 mA$. With $0,6 V$, just $0,115 mA$. And in reverse, $-10⁻¹⁴ A$.
+
+</Explica>
+
+For every extra $60 mV$, the current is multiplied by **ten**. That is why the diode seems to be off up to some $0,6 V$ and, from there on, it does not matter how much current flows: the voltage hardly moves.
+
+<Grafica
+	descripcion="Current of a silicon diode against voltage. It is almost zero up to 0.6 volts and from there it rises almost vertically. At 0.7 volts, 5.5 milliamperes flow"
+	x={[0, 0.9]} y={[0, 20]} paso={[0.2, 5]} alto={240}
+	ejes={['V (V)', 'I (mA)']}
+	curvas={[{ f: '0.00000000001*(e^(38.61*x)-1)', desde: 0, hasta: 0.7335 }]}
+	puntos={[{ x: 0.7, y: 5.47, etiqueta: 'A', lado: 'o' }]}
+/>
+
+In the graph, point A is that of $0,7 V$ and $5,5 mA$.
+
+## Circuits with diodes
+
+<Explica concepto="modelo-del-diodo">
+
+A simple model is used for working by hand. A silicon diode:
+
+- **Conducts**, and then it has $0,7 V$ between its ends, whatever the current.
+- **Does not conduct**, and then it is an open circuit.
+
+One of the two cases is assumed, the circuit is solved and then **checked**: if it conducts, the current must come out the way the arrow points; if not, the voltage must be less than $0,7 V$.
+
+<Diagrama nombre="tema-23/circuito" />
+
+**Example.** In the drawing, the resistor takes what is left: $I = \dfrac{5 V - 0,7 V}{1 kΩ} = 4,3 mA$. It comes out positive, so the assumption was right.
+
+</Explica>
+
+A diode **needs** something to limit the current. Connected directly to $5 V$, the exponential makes it shoot up and it burns out.
+
+<Explica concepto="rectificador">
+
+A **rectifier** turns alternating current into current in one direction only.
+
+- **Half-wave:** a diode in series. Only the positive half gets through, and the peak is $V_0 - 0,7 V$.
+- **Full-wave:** a **bridge** of four diodes, which turns the negative half round. The current goes through two of them: $V_0 - 1,4 V$.
+
+A capacitor at the output charges at the peaks and holds the voltage between one and the next.
+
+<Diagrama nombre="tema-23/media" />
+
+**Example.** An alternating voltage with a peak of $10 V$ gives $9,3 V$ with one diode and $8,6 V$ with the bridge.
+
+</Explica>
+
+It is the first thing the phone's charger does with the voltage from the socket. The fast conversion of topic 13 comes afterwards.
+
+## Diodes that give light
+
+<Explica concepto="led">
+
+In forward bias, electrons and holes meet at the junction and recombine. In some semiconductors, the energy leaves as a photon: this is an **LED**. Its colour is set by the gap:
+
+$$
+λ \approx \frac{1240}{E_g}
+$$
+
+in nanometres, with $E_g$ in electronvolts. And to take the electrons up there, the voltage must be roughly $V \approx \dfrac{E_g}{e}$.
+
+**Example.** A red LED with $E_g = 1{,}9\ \text{eV}$ gives light of $\dfrac{1240}{1{,}9} = 653$ nanometres and works at about $1{,}9\ \text{V}$. A blue one, of $2{,}7\ \text{eV}$, at about $2{,}7\ \text{V}$.
+
+</Explica>
+
+Silicon is **no good** for LEDs: because of the way its bands are, almost all the energy ends up as heat on recombination. Gallium compounds are used.
+
+A white LED is a blue one covered with a substance that turns part of that light into yellow. The eye sees blue plus yellow as white.
+
+With two mirrors and a lot of current, the light of the LED is amplified by stimulated emission (topic 21): this is the **laser diode** of fibres. The current acts as the pump.
+
+## Diodes that receive light
+
+<Explica concepto="fotodiodo">
+
+A photon with $h\,f \geq E_g$ that falls in the depletion region creates an electron and a hole. The field there **separates** them before they recombine: the electron to the n side; the hole to the p side. It is a **reverse** current, proportional to the light:
+
+$$
+I_L = η\,e\,\frac{P}{h\,f}
+$$
+
+$\dfrac{P}{h f}$ is the photons per second, and $η$ the **quantum efficiency**: the share that gives an electron.
+
+It is usually connected in reverse bias, because the depletion region is wider and collects more.
+
+**Example.** $1 mW$ of $620 nm$ light ($2 eV$ per photon) with $η = 0,8$. One milliwatt over two volts is $0,5 mA$, and $80$% of that is $0,4 mA$.
+
+</Explica>
+
+The shortcut: the power in watts over the photon's energy in electronvolts gives the largest possible current in amperes.
+
+<Explica concepto="celula-solar">
+
+A **solar cell** is a huge photodiode with no battery connected: light acts as the battery. What leaks through the diode itself is subtracted from the current due to light:
+
+$$
+I = I_L - I_S \left(e^{V/V_T} - 1\right)
+$$
+
+- In **short circuit** ($V = 0$) it gives all the current, $I_L$, and no power.
+- In **open circuit** ($I = 0$) it gives about $0{,}6\ \text{V}$, and no power either.
+- In between is the point at which $P = V\,I$ is largest.
+
+**Example.** A cell giving $9\ \text{A}$ at $0{,}55\ \text{V}$ delivers $4{,}95\ \text{W}$. With $60$ in series, $33\ \text{V}$ and $297\ \text{W}$.
+
+</Explica>
+
+A silicon cell cannot use all the light. Photons of less than $1{,}12\ \text{eV}$ go straight through, and of the others what is left over is lost. The limit is around $33$%; good panels are at about $22$%.
+
+## The phone: the flash and the camera
+
+**The flash** is a white LED. It works at about $3\ \text{V}$ and, in a photo, $1\ \text{A}$ flows through it: that is $3\ \text{W}$. The battery gives $3{,}7\ \text{V}$, and a circuit takes care of the $0{,}7\ \text{V}$ left over and of keeping the current from shooting up.
+
+**The camera** has a photodiode in each dot. By day, $5500$ photons reached it in $0{,}5\ \text{ms}$ (topic 21). With $η = 0{,}8$, $4400$ electrons come out:
+
+$$
+Q = 4400 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 7{,}04 \cdot 10^{-16}\ \text{C}
+$$
+
+They are kept in a $1 fF$ capacitor, which is left with $\dfrac{7,04·10⁻¹⁶ C}{1 fF} = 0,704 V$. That voltage is the brightness of the dot, and a transistor reads it.
+
+The same component does both things because it is the same process in both directions: an electron and a hole that meet give a photon, and a photon gives an electron and a hole. An LED in the light gives a little current: it can be checked with a voltmeter.
+
+(The figures are made up, but of that size. On top of each photodiode there is also a red, green or blue filter: the photodiode only counts photons, it cannot tell colours apart.)
+
+## Practice
+
+- What is the sign of the fixed charge on the p side of the junction?
+- Why can an LED not be connected directly to a $9 V$ battery?
+- How many diodes does the current go through in a bridge rectifier?
+- Why does a blue LED need more voltage than a red one?

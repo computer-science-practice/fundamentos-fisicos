@@ -1,0 +1,7 @@
+nombre: { es: "Diodo", en: "Diode" }
+tipo: definicion
+definicion:
+  es: "Una unión p-n con dos terminales. Deja pasar la corriente del lado p al n, y no al revés."
+  en: "A p-n junction with two terminals. It lets current through from the p side to the n side, and not the other way."
+alias: { es: ["polarización directa", "polarización inversa", "ánodo", "cátodo", "diodo Zener"], en: ["forward bias", "reverse bias", "anode", "cathode", "Zener diode"] }
+relacionados: [zona-de-carga, ecuacion-del-diodo, modelo-del-diodo]

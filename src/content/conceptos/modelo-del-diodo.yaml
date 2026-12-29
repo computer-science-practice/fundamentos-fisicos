@@ -1,0 +1,10 @@
+nombre: { es: "Diodo de 0,7 V", en: "0.7 V diode model" }
+tipo: metodo
+definicion:
+  es: "Para calcular a mano: si conduce, tiene 0,7 V; si no, es un circuito abierto. Se supone y se comprueba."
+  en: "For working by hand: if it conducts, it has 0.7 V; if not, it is an open circuit. Assume and check."
+alias: { es: ["tensión umbral"], en: ["threshold voltage"] }
+relacionados: [diodo, cortocircuito-y-circuito-abierto]
+errores:
+  - es: "No comprobar el signo de la corriente después de suponer que conduce."
+    en: "Not checking the sign of the current after assuming that it conducts."

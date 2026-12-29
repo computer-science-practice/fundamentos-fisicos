@@ -1,0 +1,8 @@
+nombre: { es: "Ecuación del diodo", en: "Diode equation" }
+tipo: teorema
+definicion:
+  es: "La corriente crece de forma exponencial con la tensión: se multiplica por diez cada 60 mV."
+  en: "Current grows exponentially with voltage: it is multiplied by ten every 60 mV."
+formula: "$I = I_S\\,(e^{V/V_T} - 1)$"
+alias: { es: ["corriente de saturación"], en: ["saturation current"] }
+relacionados: [diodo, modelo-del-diodo]

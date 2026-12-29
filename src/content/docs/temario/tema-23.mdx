@@ -1,0 +1,221 @@
+---
+title: 'Tema 23. La unión p-n: diodos, LED y fotodiodos'
+description: 'La unión p-n y su barrera, el diodo en directa y en inversa, la ecuación del diodo, circuitos con diodos, rectificadores, LED, fotodiodos y células solares.'
+sidebar:
+  label: '23. La unión p-n: diodos, LED y fotodiodos'
+  order: 23
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El flash del móvil convierte corriente en luz. La cámara hace lo contrario: convierte luz en corriente. Y resulta que las dos cosas las hace la misma pieza. ¿Cómo puede ser?
+
+La pieza sale de juntar un trozo de tipo p con uno de tipo n.
+
+## La unión p-n
+
+En el lado n sobran electrones; en el p, huecos. Al juntarlos, los de cada lado se cuelan en el otro, igual que se reparte una gota de tinta en un vaso de agua: es la **difusión**. Nada los empuja; simplemente, donde hay muchos salen más de los que entran.
+
+Al encontrarse, electrones y huecos se recombinan. Y junto a la frontera quedan los iones de los dopantes, que no se pueden mover y ya no tienen quien los compense.
+
+<Explica concepto="zona-de-carga">
+
+Alrededor de la unión queda una franja **sin portadores**, la **zona de carga**: iones **negativos** en el lado p y **positivos** en el n.
+
+<Diagrama nombre="tema-23/union" />
+
+Esos iones crean un campo eléctrico que va del lado n al p y frena la difusión: empuja a los electrones de vuelta al n y a los huecos, al p. La franja crece hasta que las dos cosas se igualan.
+
+Como el conjunto es neutro, hay la misma carga a cada lado: $N_A\,x_p = N_D\,x_n$. La franja entra más en el lado **menos** dopado.
+
+**Ejemplo.** Con $N_A$ diez veces mayor que $N_D$, la parte del lado n es diez veces más ancha que la del p.
+
+</Explica>
+
+<Explica concepto="barrera-de-potencial">
+
+El campo supone una diferencia de potencial entre los dos lados, la **barrera de potencial**:
+
+$$
+V_{bi} = \frac{k_B T}{e} \ln \frac{N_A\,N_D}{n_i^2}
+$$
+
+A temperatura ambiente, $\dfrac{k_B T}{e} = 25{,}9\ \text{mV}$.
+
+**Ejemplo.** Silicio ($n_i = 10^{16}\ 1/\text{m}^3$) con $N_A = 10^{23}\ 1/\text{m}^3$ y $N_D = 10^{22}\ 1/\text{m}^3$:
+
+$$
+V_{bi} = 0{,}0259\ \text{V} \cdot \ln \frac{10^{45}}{10^{32}} = 0{,}775\ \text{V}
+$$
+
+</Explica>
+
+Esa tensión no se puede usar como pila: al cerrar el circuito, los contactos con el metal tienen sus propias barreras y todo suma cero.
+
+## El diodo
+
+Una unión p-n con un cable en cada lado es un **diodo**. Lo que hace depende de hacia dónde se conecte la batería.
+
+<Explica concepto="diodo">
+
+- **En directa**, con el positivo en el lado p: la batería **baja** la barrera. Los portadores cruzan en masa y pasa corriente.
+- **En inversa**, con el positivo en el lado n: la **sube**. La zona de carga se ensancha y no pasa casi nada.
+
+<Diagrama nombre="tema-23/directa" />
+
+<Diagrama nombre="tema-23/inversa" />
+
+En el símbolo, el triángulo apunta hacia donde deja pasar la corriente: del **ánodo** (p) al **cátodo** (n).
+
+**Ejemplo.** Es una válvula: con la pila al derecho pasa corriente; al revés, no.
+
+</Explica>
+
+Con una tensión inversa muy grande, el campo arranca electrones de los enlaces y el diodo conduce de golpe: es la **ruptura**. En un diodo normal hay que evitarla; los **diodos Zener** están hechos para trabajar ahí y dan una tensión fija.
+
+<Explica concepto="ecuacion-del-diodo">
+
+La corriente crece de forma exponencial con la tensión:
+
+$$
+I = I_S \left(e^{V/V_T} - 1\right) \qquad V_T = \frac{k_B T}{e} = 25{,}9\ \text{mV}
+$$
+
+$I_S$ es la **corriente de saturación**, diminuta: la que queda en inversa.
+
+**Ejemplo.** Con $I_S = 10^{-14}\ \text{A}$ y $V = 0{,}7\ \text{V}$, el exponente es $\dfrac{0{,}7}{0{,}0259} = 27$, e $I = 5{,}5\ \text{mA}$. Con $0{,}6\ \text{V}$, solo $0{,}115\ \text{mA}$. Y en inversa, $-10^{-14}\ \text{A}$.
+
+</Explica>
+
+Cada $60\ \text{mV}$ de más, la corriente se multiplica por **diez**. Por eso el diodo parece estar apagado hasta unos $0{,}6\ \text{V}$ y, a partir de ahí, da igual cuánta corriente pase: la tensión casi no se mueve.
+
+<Grafica
+	descripcion="Corriente de un diodo de silicio según la tensión. Es casi cero hasta 0,6 voltios y a partir de ahí sube casi en vertical. A 0,7 voltios pasan 5,5 miliamperios"
+	x={[0, 0.9]} y={[0, 20]} paso={[0.2, 5]} alto={240}
+	ejes={['V (V)', 'I (mA)']}
+	curvas={[{ f: '0.00000000001*(e^(38.61*x)-1)', desde: 0, hasta: 0.7335 }]}
+	puntos={[{ x: 0.7, y: 5.47, etiqueta: 'A', lado: 'o' }]}
+/>
+
+En la gráfica, el punto A es el de $0{,}7\ \text{V}$ y $5{,}5\ \text{mA}$.
+
+## Circuitos con diodos
+
+<Explica concepto="modelo-del-diodo">
+
+Para calcular a mano se usa un modelo sencillo. Un diodo de silicio:
+
+- **Conduce**, y entonces tiene $0{,}7\ \text{V}$ entre sus extremos, sea cual sea la corriente.
+- **No conduce**, y entonces es un circuito abierto.
+
+Se supone uno de los dos casos, se resuelve y se **comprueba**: si conduce, la corriente tiene que salir hacia donde apunta la flecha; si no, la tensión tiene que ser menor de $0{,}7\ \text{V}$.
+
+<Diagrama nombre="tema-23/circuito" />
+
+**Ejemplo.** En el dibujo, la resistencia se queda con lo que sobra: $I = \dfrac{5\ \text{V} - 0{,}7\ \text{V}}{1\ \text{k}\Omega } = 4{,}3\ \text{mA}$. Sale positiva, así que la suposición era buena.
+
+</Explica>
+
+Un diodo **necesita** algo que limite la corriente. Conectado directamente a $5\ \text{V}$, la exponencial la dispara y se quema.
+
+<Explica concepto="rectificador">
+
+Un **rectificador** convierte la alterna en corriente de un solo sentido.
+
+- **De media onda:** un diodo en serie. Solo pasa la mitad positiva, y el pico queda en $V_0 - 0{,}7\ \text{V}$.
+- **De onda completa:** un **puente** de cuatro diodos, que da la vuelta a la mitad negativa. La corriente cruza dos: $V_0 - 1{,}4\ \text{V}$.
+
+Un condensador a la salida se carga en los picos y sostiene la tensión entre uno y otro.
+
+<Diagrama nombre="tema-23/media" />
+
+**Ejemplo.** Una alterna de $10\ \text{V}$ de pico da $9{,}3\ \text{V}$ con un diodo y $8{,}6\ \text{V}$ con el puente.
+
+</Explica>
+
+Es lo primero que hace el cargador del móvil con la tensión del enchufe. La conversión rápida del tema 13 viene después.
+
+## Diodos que dan luz
+
+<Explica concepto="led">
+
+En directa, electrones y huecos se encuentran en la unión y se recombinan. En algunos semiconductores, la energía sale como un fotón: es un **LED**. Su color lo pone el *gap*:
+
+$$
+λ \approx \frac{1240}{E_g}
+$$
+
+en nanómetros, con $E_g$ en electronvoltios. Y para llevar a los electrones hasta ahí, la tensión tiene que ser, más o menos, $V \approx \dfrac{E_g}{e}$.
+
+**Ejemplo.** Un LED rojo de $E_g = 1{,}9\ \text{eV}$ da luz de $\dfrac{1240}{1{,}9} = 653$ nanómetros y trabaja a unos $1{,}9\ \text{V}$. Uno azul, de $2{,}7\ \text{eV}$, a unos $2{,}7\ \text{V}$.
+
+</Explica>
+
+El silicio **no sirve** para LED: por cómo son sus bandas, al recombinarse casi toda la energía acaba en calor. Se usan compuestos de galio.
+
+Un LED blanco es uno azul cubierto de una sustancia que convierte parte de esa luz en amarilla. Azul más amarillo, el ojo lo ve blanco.
+
+Con dos espejos y mucha corriente, la luz del LED se amplifica por emisión estimulada (tema 21): es el **diodo láser** de las fibras. La corriente hace de bombeo.
+
+## Diodos que reciben luz
+
+<Explica concepto="fotodiodo">
+
+Un fotón con $h\,f \geq E_g$ que cae en la zona de carga crea un electrón y un hueco. El campo que hay allí los **separa** antes de que se recombinen: el electrón, al lado n; el hueco, al p. Es una corriente **en inversa**, proporcional a la luz:
+
+$$
+I_L = η\,e\,\frac{P}{h\,f}
+$$
+
+$\dfrac{P}{h f}$ son los fotones por segundo, y $η$, la **eficiencia cuántica**: la parte que da un electrón.
+
+Se suele conectar en inversa, porque la zona de carga es más ancha y recoge más.
+
+**Ejemplo.** $1\ \text{mW}$ de luz de $620\ \text{nm}$ ($2\ \text{eV}$ por fotón) con $η = 0{,}8$. Un milivatio entre dos voltios son $0{,}5\ \text{mA}$, y el $80$ % es $0{,}4\ \text{mA}$.
+
+</Explica>
+
+El atajo: la potencia en vatios entre la energía del fotón en electronvoltios da la corriente máxima en amperios.
+
+<Explica concepto="celula-solar">
+
+Una **célula solar** es un fotodiodo enorme al que no se le pone batería: la luz hace de batería. A la corriente de la luz se le resta la que se escapa por el propio diodo:
+
+$$
+I = I_L - I_S \left(e^{V/V_T} - 1\right)
+$$
+
+- En **cortocircuito** ($V = 0$) da toda la corriente, $I_L$, y ninguna potencia.
+- En **circuito abierto** ($I = 0$) da unos $0{,}6\ \text{V}$, y tampoco potencia.
+- Entre los dos está el punto en el que $P = V\,I$ es máxima.
+
+**Ejemplo.** Una célula que da $9\ \text{A}$ a $0{,}55\ \text{V}$ entrega $4{,}95\ \text{W}$. Con $60$ en serie, $33\ \text{V}$ y $297\ \text{W}$.
+
+</Explica>
+
+Una célula de silicio no puede aprovechar toda la luz. Los fotones de menos de $1{,}12\ \text{eV}$ pasan de largo, y de los demás se pierde lo que les sobra. El límite está en torno al $33$ %; los paneles buenos andan por el $22$ %.
+
+## El móvil: el flash y la cámara
+
+**El flash** es un LED blanco. Trabaja a unos $3\ \text{V}$ y, en una foto, pasan por él $1\ \text{A}$: son $3\ \text{W}$. La batería da $3{,}7\ \text{V}$, y un circuito se encarga de los $0{,}7\ \text{V}$ que sobran y de que la corriente no se dispare.
+
+**La cámara** tiene un fotodiodo en cada punto. De día le llegaban $5500$ fotones en $0{,}5\ \text{ms}$ (tema 21). Con $η = 0{,}8$ salen $4400$ electrones:
+
+$$
+Q = 4400 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} = 7{,}04 \cdot 10^{-16}\ \text{C}
+$$
+
+Se guardan en un condensador de $1\ \text{fF}$, que se queda con $\dfrac{7{,}04 \cdot 10^{-16}\ \text{C}}{1\ \text{fF}} = 0{,}704\ \text{V}$. Esa tensión es el brillo del punto, y un transistor la lee.
+
+La misma pieza hace las dos cosas porque es el mismo proceso en los dos sentidos: un electrón y un hueco que se juntan dan un fotón, y un fotón da un electrón y un hueco. Un LED iluminado da un poco de corriente: se puede comprobar con un voltímetro.
+
+(Las cifras son inventadas, pero de ese tamaño. Encima de cada fotodiodo hay además un filtro rojo, verde o azul: el fotodiodo solo cuenta fotones, no distingue el color).
+
+## Para practicar
+
+- ¿Qué signo tiene la carga fija en el lado p de la unión?
+- ¿Por qué no se puede conectar un LED directamente a una pila de $9\ \text{V}$?
+- ¿Cuántos diodos cruza la corriente en un puente rectificador?
+- ¿Por qué un LED azul necesita más tensión que uno rojo?

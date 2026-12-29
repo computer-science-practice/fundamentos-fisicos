@@ -1,0 +1,8 @@
+nombre: { es: "Fotodiodo", en: "Photodiode" }
+tipo: definicion
+definicion:
+  es: "Un diodo que da una corriente proporcional a la luz que recibe."
+  en: "A diode that gives a current proportional to the light it receives."
+formula: "$I_L = η\\,e\\,\\dfrac{P}{h\\,f}$"
+alias: { es: ["eficiencia cuántica", "sensor de luz"], en: ["quantum efficiency", "light sensor"] }
+relacionados: [flujo-de-fotones, generacion-y-recombinacion, celula-solar]

@@ -1,0 +1,10 @@
+nombre: { es: "Rectificador", en: "Rectifier" }
+tipo: metodo
+definicion:
+  es: "Convierte la corriente alterna en corriente de un solo sentido con uno o cuatro diodos."
+  en: "It turns alternating current into current in one direction with one or four diodes."
+alias: { es: ["puente de diodos", "media onda"], en: ["diode bridge", "half-wave"] }
+relacionados: [modelo-del-diodo, tension-alterna]
+errores:
+  - es: "Restar un solo diodo en un puente: la corriente cruza dos."
+    en: "Subtracting just one diode in a bridge: the current goes through two."

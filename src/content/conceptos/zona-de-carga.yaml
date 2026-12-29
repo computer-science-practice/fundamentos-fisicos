@@ -1,0 +1,8 @@
+nombre: { es: "Zona de carga", en: "Depletion region" }
+tipo: definicion
+definicion:
+  es: "La franja sin portadores que queda en una unión p-n, con los iones fijos de los dopantes: negativos en el lado p y positivos en el n."
+  en: "The strip with no carriers in a p-n junction, with the fixed ions of the dopants: negative on the p side and positive on the n side."
+formula: "$N_A\\,x_p = N_D\\,x_n$"
+alias: { es: ["unión p-n", "zona de vaciado", "difusión"], en: ["p-n junction", "diffusion"] }
+relacionados: [semiconductor-tipo-n, semiconductor-tipo-p, barrera-de-potencial]

@@ -1,0 +1,7 @@
+nombre: { es: "Barrera de potencial", en: "Potential barrier" }
+tipo: teorema
+definicion:
+  es: "La tensión que aparece entre los dos lados de una unión p-n y frena la difusión."
+  en: "The voltage that appears between the two sides of a p-n junction and holds back diffusion."
+formula: "$V_{bi} = \\dfrac{k_B T}{e} \\ln \\dfrac{N_A\\,N_D}{n_i^2}$"
+relacionados: [zona-de-carga, diodo]
