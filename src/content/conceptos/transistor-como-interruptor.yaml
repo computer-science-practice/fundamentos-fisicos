@@ -1,0 +1,7 @@
+nombre: { es: "Transistor como interruptor", en: "Transistor as a switch" }
+tipo: metodo
+definicion:
+  es: "Cortado es un circuito abierto; con la puerta a tope, una resistencia pequeña."
+  en: "Off, it is an open circuit; with the gate at the maximum, a small resistance."
+formula: "$R_{on} \\approx \\dfrac{1}{k\\,(V_{GS} - V_T)}$"
+relacionados: [corriente-de-un-mosfet, cortocircuito-y-circuito-abierto]

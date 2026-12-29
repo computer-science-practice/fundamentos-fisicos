@@ -1,0 +1,7 @@
+nombre: { es: "MOSFET de canal p", en: "P-channel MOSFET" }
+tipo: definicion
+definicion:
+  es: "El canal es de huecos y conduce cuando la puerta está por debajo de la fuente. Hace lo contrario que el de canal n."
+  en: "Its channel is made of holes and it conducts when the gate is below the source. It does the opposite of the n-channel one."
+alias: { es: ["pMOS", "nMOS"], en: ["pMOS", "nMOS"] }
+relacionados: [mosfet, hueco, tension-umbral]

@@ -1,0 +1,40 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 3
+  a:
+  - 0
+  - 0
+  nombre: V
+  valor: 5 V
+- tipo: resistencia
+  de:
+  - 3
+  - 0
+  a:
+  - 3
+  - 1
+  nombre: R
+  lado: e
+- tipo: nmos
+  en:
+  - 3
+  - 2
+cables:
+- - - 0
+    - 0
+  - - 3
+    - 0
+- - - 0
+    - 3
+  - - 3
+    - 3
+nudos:
+- en:
+  - 2
+  - 2
+  nombre: V_{GS}
+  lado: o
+  terminal: true

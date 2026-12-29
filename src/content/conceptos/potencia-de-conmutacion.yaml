@@ -1,0 +1,8 @@
+nombre: { es: "Potencia de conmutación", en: "Switching power" }
+tipo: regla
+definicion:
+  es: "Lo que se gasta en cargar y descargar las puertas de un chip. Crece con el cuadrado de la tensión."
+  en: "What is used in charging and discharging the gates of a chip. It grows with the square of the voltage."
+formula: "$P = C\\,V^2\\,f$"
+alias: { es: ["consumo de un procesador", "fugas"], en: ["power use of a processor", "leakage"] }
+relacionados: [energia-de-un-condensador, potencia-electrica, mosfet]

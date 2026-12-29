@@ -1,0 +1,8 @@
+nombre: { es: "Tensión umbral", en: "Threshold voltage" }
+tipo: definicion
+definicion:
+  es: "La tensión entre puerta y fuente a partir de la cual se forma el canal."
+  en: "The voltage between gate and source above which the channel forms."
+formula: "$V_{GS} > V_T$"
+alias: { es: ["canal de un MOSFET"], en: ["MOSFET channel"] }
+relacionados: [mosfet, corriente-de-un-mosfet]

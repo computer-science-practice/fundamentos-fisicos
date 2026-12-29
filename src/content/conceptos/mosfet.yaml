@@ -1,0 +1,10 @@
+nombre: { es: "MOSFET", en: "MOSFET" }
+tipo: definicion
+definicion:
+  es: "Un transistor en el que la tensión de una puerta aislada decide si pasa corriente entre la fuente y el drenador."
+  en: "A transistor in which the voltage of an insulated gate decides whether current flows between source and drain."
+alias: { es: ["transistor", "puerta", "fuente", "drenador"], en: ["transistor", "gate", "source", "drain"] }
+relacionados: [tension-umbral, semiconductor-tipo-n, condensador-de-placas]
+errores:
+  - es: "Creer que por la puerta pasa corriente continua."
+    en: "Believing that direct current flows through the gate."

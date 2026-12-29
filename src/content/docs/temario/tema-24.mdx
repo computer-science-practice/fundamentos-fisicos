@@ -1,0 +1,173 @@
+---
+title: 'Tema 24. El transistor MOSFET'
+description: 'El MOSFET por dentro, la tensión umbral, la corriente según las tensiones, los canales n y p, el transistor como interruptor y la potencia que gasta al conmutar.'
+sidebar:
+  label: '24. El transistor MOSFET'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+El procesador del móvil tiene unos diez mil millones de interruptores que se abren y se cierran hasta tres mil millones de veces por segundo. No hay nada que se mueva. ¿Cómo es uno de esos interruptores? ¿Y por qué se calientan?
+
+El interruptor es un transistor, y casi todos los de un chip son del mismo tipo: **MOSFET**.
+
+## Un interruptor sin contactos
+
+<Explica concepto="mosfet">
+
+Un **MOSFET** de canal n es un trozo de silicio de tipo p con dos islas de tipo n: la **fuente** (S) y el **drenador** (D). Entre las dos, encima, hay una placa conductora, la **puerta** (G), separada del silicio por una capa finísima de **óxido**, que es aislante.
+
+<Diagrama nombre="tema-24/apagado" />
+
+De la fuente al drenador hay dos uniones p-n enfrentadas. Se conecte como se conecte, una de las dos queda en inversa: **no pasa corriente**.
+
+La puerta, el óxido y el silicio forman un **condensador**. Por la puerta no pasa corriente continua: solo carga o descarga ese condensador.
+
+</Explica>
+
+<Explica concepto="tension-umbral">
+
+Al poner la puerta positiva, su campo echa a los huecos que tiene debajo y atrae electrones. Cuando la tensión entre la puerta y la fuente, $V_{GS}$, pasa de la **tensión umbral**, $V_T$, junto al óxido hay tantos electrones que esa capa se comporta como si fuera de tipo n: es el **canal**, y une las dos islas.
+
+<Diagrama nombre="tema-24/formado" />
+
+- $V_{GS} < V_T$: **cortado**, no pasa corriente.
+- $V_{GS} > V_T$: **conduce**.
+
+**Ejemplo.** Con $V_T = 0{,}5\ \text{V}$, está cortado con $0\ \text{V}$ en la puerta y conduce con $1\ \text{V}$.
+
+</Explica>
+
+Es lo que no se podía hacer con el cobre (tema 22): cambiar con un campo el número de portadores de una zona.
+
+No confundas esta $V_T$ con la $V_T = 25{,}9\ \text{mV}$ del diodo. Es costumbre llamarlas igual y no tienen nada que ver.
+
+## Cuánta corriente pasa
+
+<Explica concepto="corriente-de-un-mosfet">
+
+Con $V_{GS} > V_T$, la corriente depende también de la tensión entre el drenador y la fuente, $V_{DS}$:
+
+- **Zona óhmica**, con $V_{DS}$ pequeña: el canal es una resistencia.
+
+$$
+I = k \left((V_{GS} - V_T)\,V_{DS} - \frac{V_{DS}^2}{2}\right)
+$$
+
+- **Saturación**, con $V_{DS} \geq V_{GS} - V_T$: el canal se estrecha tanto junto al drenador que la corriente ya no sube.
+
+$$
+I = \frac{k}{2}\,(V_{GS} - V_T)^2
+$$
+
+$k$ depende del transistor: es mayor cuanto más **ancho** y más **corto** es el canal y cuanto más fino es el óxido.
+
+**Ejemplo.** $k = 2\ \text{mA}/\text{V}^2$, $V_T = 0{,}5\ \text{V}$ y $V_{GS} = 1{,}5\ \text{V}$. A partir de $V_{DS} = 1\ \text{V}$ está saturado y pasa $\dfrac{2\ \text{mA}/\text{V}^2}{2} \cdot (1\ \text{V})^2 = 1\ \text{mA}$.
+
+</Explica>
+
+<Grafica
+	descripcion="Corriente de un MOSFET según la tensión entre drenador y fuente, para tres tensiones de puerta. Cada curva sube y después se queda plana: con 1 voltio en la puerta, en 0,25 miliamperios; con 1,5, en 1 miliamperio, y con 2, en 2,25"
+	x={[0, 3]} y={[0, 3]} paso={[1, 1]} alto={240}
+	ejes={['V (V)', 'I (mA)']}
+	curvas={[{ f: '2*(0.5*x-x^2/2)', desde: 0, hasta: 0.5, color: 0 }, { f: '0.25', desde: 0.5, hasta: 3, color: 0 }, { f: '2*(x-x^2/2)', desde: 0, hasta: 1, color: 1 }, { f: '1', desde: 1, hasta: 3, color: 1 }, { f: '2*(1.5*x-x^2/2)', desde: 0, hasta: 1.5, color: 2 }, { f: '2.25', desde: 1.5, hasta: 3, color: 2 }]}
+	puntos={[{ x: 2.5, y: 0.25, etiqueta: '1 V', lado: 'n', color: 0 }, { x: 2.5, y: 1, etiqueta: '1,5 V', lado: 'n', color: 1 }, { x: 2.5, y: 2.25, etiqueta: '2 V', lado: 'n', color: 2 }]}
+/>
+
+El eje horizontal es $V_{DS}$, y en cada curva se indica $V_{GS}$: son las del transistor del ejemplo. En saturación, una tensión pequeña en la puerta manda sobre la corriente del drenador. Eso es **amplificar**, y así refuerza el móvil la señal débil de la antena.
+
+## Canal n y canal p
+
+<Explica concepto="mosfet-de-canal-p">
+
+El MOSFET de **canal p** es igual, con los tipos cambiados: dos islas p en silicio n. El canal es de **huecos**, y la fuente va al positivo de la alimentación. Conduce cuando la puerta está bastante **por debajo** de la fuente.
+
+<Diagrama nombre="tema-24/pmos" />
+
+| | Puerta a $0\ \text{V}$ | Puerta al positivo |
+|---|---|---|
+| Canal n, con la fuente a $0\ \text{V}$ | Cortado | Conduce |
+| Canal p, con la fuente al positivo | Conduce | Cortado |
+
+**Ejemplo.** Con una alimentación de $1\ \text{V}$ y la puerta a $0\ \text{V}$, el de canal p conduce y el de canal n no. Con la puerta a $1\ \text{V}$, al revés.
+
+</Explica>
+
+Siempre hacen lo **contrario** el uno del otro. Con esa pareja se construyen todas las puertas lógicas del tema 25.
+
+Los huecos se mueven peor que los electrones, así que, a igual tamaño, el de canal p deja pasar menos corriente. Se suele hacer más ancho.
+
+## El transistor como interruptor
+
+<Explica concepto="transistor-como-interruptor">
+
+En un circuito digital o en un cargador, la puerta se pone a cero o a tope, sin medias tintas:
+
+- **Abierto:** cortado, un circuito abierto.
+- **Cerrado:** zona óhmica, una resistencia pequeña
+
+$$
+R_{on} \approx \frac{1}{k\,(V_{GS} - V_T)}
+$$
+
+<Diagrama nombre="tema-24/interruptor" />
+
+**Ejemplo.** El transistor de antes, con $V_{GS} = 1{,}5\ \text{V}$, tiene $R_{on} = \dfrac{1}{2\ \text{mA}/\text{V}^2 \cdot 1\ \text{V}} = 500\ \Omega $. Uno de potencia, con miles de canales en paralelo, baja a unos pocos miliohmios.
+
+</Explica>
+
+Es el interruptor que cortaba la corriente en el cargador (tema 13) y el que empujaba al columpio de la carga sin cable (tema 15). Casi no gasta: abierto no pasa corriente, y cerrado casi no hay tensión.
+
+Hay otro tipo de transistor, el **bipolar**, que se maneja con una corriente en vez de con una tensión. Fue el primero en usarse mucho; en los chips digitales lo ha sustituido el MOSFET, cuya puerta no gasta nada mientras está quieta.
+
+## Por qué se calienta un procesador
+
+<Explica concepto="potencia-de-conmutacion">
+
+Cada vez que un transistor cambia, hay que cargar o descargar la puerta de los siguientes: un condensador $C$. En una carga y una descarga, la alimentación pone $C\,V^2$, que acaba en calor en los transistores. Con $f$ cambios completos por segundo:
+
+$$
+P = C\,V^2\,f
+$$
+
+En un chip, $C$ es la suma de los condensadores que **de verdad** se mueven en cada ciclo.
+
+**Ejemplo.** $2\ \text{nF}$ en total, a $0{,}7\ \text{V}$ y $3\ \text{GHz}$: $P = 2\ \text{nF} \cdot (0{,}7\ \text{V})^2 \cdot 3\ \text{GHz} = 2{,}94\ \text{W}$.
+
+</Explica>
+
+La tensión va al **cuadrado**. Bajarla un $20$ % ahorra un $36$ %. Por eso los chips trabajan con menos de un voltio, y por eso bajan a la vez la frecuencia y la tensión cuando no hay prisa.
+
+¿Y por qué no bajarla más? Porque se acerca a la umbral. Entonces el transistor conduce mal cuando debería conducir y, si se baja también la umbral, no se corta del todo: aparecen **fugas**, una corriente que gasta batería aunque el móvil no haga nada.
+
+## El móvil: diez mil millones de interruptores
+
+Uno de los transistores del procesador tiene un canal de unos $20\ \text{nm}$ y una puerta de $0{,}1\ \text{fF}$. Para cambiarlo a $0{,}7\ \text{V}$ hacen falta
+
+$$
+Q = 0{,}1\ \text{fF} \cdot 0{,}7\ \text{V} = 7 \cdot 10^{-17}\ \text{C}
+$$
+
+es decir, unos $440$ electrones. Y la energía de una carga y una descarga es $0{,}1\ \text{fF} \cdot (0{,}7\ \text{V})^2 = 4{,}9 \cdot 10^{-17}\ \text{J}$.
+
+Es poquísimo, pero hay diez mil millones. Si cambiaran **todos** en cada ciclo, a $3\ \text{GHz}$:
+
+$$
+P = 10^{10} \cdot 4{,}9 \cdot 10^{-17}\ \text{J} \cdot 3\ \text{GHz} = 1470\ \text{W}
+$$
+
+como un radiador, en la palma de la mano. En realidad, en cada ciclo solo cambian unos dos de cada mil, y la potencia queda en unos $3\ \text{W}$. Un móvil sin ventilador puede sacar poco más: cuando se calienta, baja la frecuencia y la tensión.
+
+Los interruptores del chip no son rápidos porque algo corra mucho, sino porque son **diminutos**: hay muy poca carga que mover.
+
+(Las cifras son inventadas, pero de ese orden. En los chips actuales la puerta rodea el canal por varios lados, para controlarlo mejor; la idea es la misma).
+
+## Para practicar
+
+- ¿Por qué no pasa corriente entre la fuente y el drenador si la puerta está a cero?
+- ¿Qué portadores forman el canal de un MOSFET de canal p?
+- ¿En qué zona trabaja un MOSFET que hace de interruptor cerrado?
+- ¿Cuánto baja la potencia si la tensión se reduce a la mitad?

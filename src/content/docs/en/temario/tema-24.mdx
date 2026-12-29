@@ -1,0 +1,173 @@
+---
+title: 'Topic 24. The MOSFET transistor'
+description: 'Inside the MOSFET, threshold voltage, current against voltages, n and p channels, the transistor as a switch and the power it uses when switching.'
+sidebar:
+  label: '24. The MOSFET transistor'
+  order: 24
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The phone's processor has some ten billion switches that open and close up to three billion times per second. Nothing moves. What is one of those switches like? And why do they get hot?
+
+The switch is a transistor, and almost all those in a chip are of the same type: **MOSFET**.
+
+## A switch with no contacts
+
+<Explica concepto="mosfet">
+
+An n-channel **MOSFET** is a piece of p-type silicon with two n-type islands: the **source** (S) and the **drain** (D). Between the two, on top, there is a conducting plate, the **gate** (G), separated from the silicon by an extremely thin layer of **oxide**, which is an insulator.
+
+<Diagrama nombre="tema-24/apagado" />
+
+From source to drain there are two p-n junctions facing opposite ways. Whichever way it is connected, one of the two is reverse biased: **no current flows**.
+
+Gate, oxide and silicon form a **capacitor**. No direct current flows through the gate: it only charges or discharges that capacitor.
+
+</Explica>
+
+<Explica concepto="tension-umbral">
+
+When the gate is made positive, its field drives out the holes underneath and attracts electrons. When the voltage between gate and source, $V_{GS}$, exceeds the **threshold voltage**, $V_T$, there are so many electrons next to the oxide that this layer behaves as if it were n-type: it is the **channel**, and it joins the two islands.
+
+<Diagrama nombre="tema-24/formado" />
+
+- $V_{GS} < V_T$: **off**, no current flows.
+- $V_{GS} > V_T$: **it conducts**.
+
+**Example.** With $V_T = 0{,}5\ \text{V}$, it is off with $0\ \text{V}$ at the gate and conducts with $1\ \text{V}$.
+
+</Explica>
+
+This is what could not be done with copper (topic 22): changing the number of carriers in an area with a field.
+
+Do not confuse this $V_T$ with the $V_T = 25{,}9\ \text{mV}$ of the diode. They are usually given the same name and have nothing to do with each other.
+
+## How much current flows
+
+<Explica concepto="corriente-de-un-mosfet">
+
+With $V_{GS} > V_T$, the current also depends on the voltage between drain and source, $V_{DS}$:
+
+- **Ohmic region**, with a small $V_{DS}$: the channel is a resistor.
+
+$$
+I = k \left((V_{GS} - V_T)\,V_{DS} - \frac{V_{DS}^2}{2}\right)
+$$
+
+- **Saturation**, with $V_{DS} \geq V_{GS} - V_T$: the channel gets so narrow next to the drain that the current no longer rises.
+
+$$
+I = \frac{k}{2}\,(V_{GS} - V_T)^2
+$$
+
+$k$ depends on the transistor: it is larger the **wider** and **shorter** the channel is, and the thinner the oxide.
+
+**Example.** $k = 2\ \text{mA}/\text{V}^2$, $V_T = 0{,}5\ \text{V}$ and $V_{GS} = 1{,}5\ \text{V}$. From $V_{DS} = 1\ \text{V}$ on it is saturated and $\dfrac{2\ \text{mA}/\text{V}^2}{2} \cdot (1\ \text{V})^2 = 1\ \text{mA}$ flows.
+
+</Explica>
+
+<Grafica
+	descripcion="Current of a MOSFET against the voltage between drain and source, for three gate voltages. Each curve rises and then stays flat: with 1 volt at the gate, at 0.25 milliamperes; with 1.5, at 1 milliampere, and with 2, at 2.25"
+	x={[0, 3]} y={[0, 3]} paso={[1, 1]} alto={240}
+	ejes={['V (V)', 'I (mA)']}
+	curvas={[{ f: '2*(0.5*x-x^2/2)', desde: 0, hasta: 0.5, color: 0 }, { f: '0.25', desde: 0.5, hasta: 3, color: 0 }, { f: '2*(x-x^2/2)', desde: 0, hasta: 1, color: 1 }, { f: '1', desde: 1, hasta: 3, color: 1 }, { f: '2*(1.5*x-x^2/2)', desde: 0, hasta: 1.5, color: 2 }, { f: '2.25', desde: 1.5, hasta: 3, color: 2 }]}
+	puntos={[{ x: 2.5, y: 0.25, etiqueta: '1 V', lado: 'n', color: 0 }, { x: 2.5, y: 1, etiqueta: '1,5 V', lado: 'n', color: 1 }, { x: 2.5, y: 2.25, etiqueta: '2 V', lado: 'n', color: 2 }]}
+/>
+
+The horizontal axis is $V_{DS}$, and each curve is marked with $V_{GS}$: they are those of the transistor in the example. In saturation, a small voltage at the gate controls the current at the drain. That is **amplifying**, and it is how the phone boosts the weak signal from the antenna.
+
+## N-channel and p-channel
+
+<Explica concepto="mosfet-de-canal-p">
+
+The **p-channel** MOSFET is the same, with the types swapped: two p islands in n silicon. The channel is made of **holes**, and the source goes to the positive supply. It conducts when the gate is far enough **below** the source.
+
+<Diagrama nombre="tema-24/pmos" />
+
+| | Gate at $0\ \text{V}$ | Gate at the positive supply |
+|---|---|---|
+| N-channel, with the source at $0\ \text{V}$ | Off | Conducts |
+| P-channel, with the source at the positive supply | Conducts | Off |
+
+**Example.** With a $1\ \text{V}$ supply and the gate at $0\ \text{V}$, the p-channel one conducts and the n-channel one does not. With the gate at $1\ \text{V}$, the other way round.
+
+</Explica>
+
+They always do the **opposite** of each other. All the logic gates of topic 25 are built with that pair.
+
+Holes move worse than electrons, so, for the same size, the p-channel one lets less current through. It is usually made wider.
+
+## The transistor as a switch
+
+<Explica concepto="transistor-como-interruptor">
+
+In a digital circuit or a charger, the gate is set to zero or to the maximum, with no half measures:
+
+- **Open:** off, an open circuit.
+- **Closed:** ohmic region, a small resistance
+
+$$
+R_{on} \approx \frac{1}{k\,(V_{GS} - V_T)}
+$$
+
+<Diagrama nombre="tema-24/interruptor" />
+
+**Example.** The transistor above, with $V_{GS} = 1,5 V$, has $R_{on} = \dfrac{1}{2 mA/V² · 1 V} = 500 Ω$. A power one, with thousands of channels in parallel, goes down to a few milliohms.
+
+</Explica>
+
+It is the switch that cut the current in the charger (topic 13) and the one that pushed the swing in wireless charging (topic 15). It uses hardly anything: open, no current flows; closed, there is hardly any voltage.
+
+There is another type of transistor, the **bipolar** one, controlled by a current instead of a voltage. It was the first to be widely used; in digital chips it has been replaced by the MOSFET, whose gate uses nothing while it stays still.
+
+## Why a processor gets hot
+
+<Explica concepto="potencia-de-conmutacion">
+
+Each time a transistor changes, the gates of the next ones must be charged or discharged: a capacitor $C$. In one charge and one discharge, the supply gives $C\,V^2$, which ends up as heat in the transistors. With $f$ full changes per second:
+
+$$
+P = C\,V^2\,f
+$$
+
+In a chip, $C$ is the sum of the capacitors that **really** change in each cycle.
+
+**Example.** $2\ \text{nF}$ in all, at $0{,}7\ \text{V}$ and $3\ \text{GHz}$: $P = 2\ \text{nF} \cdot (0{,}7\ \text{V})^2 \cdot 3\ \text{GHz} = 2{,}94\ \text{W}$.
+
+</Explica>
+
+Voltage goes **squared**. Lowering it by $20$% saves $36$%. That is why chips work with less than one volt, and why they lower frequency and voltage together when there is no hurry.
+
+And why not lower it further? Because it gets close to the threshold. Then the transistor conducts badly when it should conduct and, if the threshold is lowered too, it does not switch off completely: **leakage** appears, a current that uses battery even if the phone does nothing.
+
+## The phone: ten billion switches
+
+One of the processor's transistors has a channel of some $20\ \text{nm}$ and a gate of $0{,}1\ \text{fF}$. Switching it at $0{,}7\ \text{V}$ takes
+
+$$
+Q = 0{,}1\ \text{fF} \cdot 0{,}7\ \text{V} = 7 \cdot 10^{-17}\ \text{C}
+$$
+
+that is, some $440$ electrons. And the energy of one charge and one discharge is $0,1 fF · (0,7 V)^2 = 4,9·10⁻¹⁷ J$.
+
+That is next to nothing, but there are ten billion of them. If **all** of them changed in each cycle, at $3 GHz$:
+
+$$
+P = 10^{10} \cdot 4{,}9 \cdot 10^{-17}\ \text{J} \cdot 3\ \text{GHz} = 1470\ \text{W}
+$$
+
+like a heater, in the palm of your hand. In fact, only some two in every thousand change in each cycle, and the power is about $3\ \text{W}$. A phone with no fan can get rid of little more: when it heats up, it lowers frequency and voltage.
+
+The switches in the chip are fast not because something runs very fast, but because they are **tiny**: there is very little charge to move.
+
+(The figures are made up, but of that order. In today's chips the gate wraps the channel on several sides, to control it better; the idea is the same.)
+
+## Practice
+
+- Why does no current flow between source and drain if the gate is at zero?
+- Which carriers form the channel of a p-channel MOSFET?
+- In which region does a MOSFET acting as a closed switch work?
+- By how much does power drop if the voltage is halved?

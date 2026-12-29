@@ -1,0 +1,11 @@
+nombre: { es: "Corriente de un MOSFET", en: "Current of a MOSFET" }
+tipo: teorema
+definicion:
+  es: "En la zona óhmica el canal es una resistencia; en saturación, la corriente solo depende de la puerta."
+  en: "In the ohmic region the channel is a resistor; in saturation, the current depends only on the gate."
+formula: "$I = \\dfrac{k}{2}\\,(V_{GS} - V_T)^2$"
+alias: { es: ["zona óhmica", "saturación"], en: ["ohmic region", "saturation"] }
+relacionados: [tension-umbral, transistor-como-interruptor]
+errores:
+  - es: "Usar la fórmula de saturación con una tensión de drenador pequeña."
+    en: "Using the saturation formula with a small drain voltage."
