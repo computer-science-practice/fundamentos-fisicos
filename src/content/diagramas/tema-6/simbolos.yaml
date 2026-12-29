@@ -1,0 +1,67 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 0
+  a:
+  - 1.4
+  - 0
+  nombre: pila|battery
+- tipo: resistencia
+  de:
+  - 2
+  - 0
+  a:
+  - 3.4
+  - 0
+  nombre: resistencia|resistor
+- tipo: resistencia
+  de:
+  - 4
+  - 0
+  a:
+  - 5.4
+  - 0
+  nombre: con zigzag|as a zigzag
+  zigzag: true
+- tipo: bombilla
+  de:
+  - 0
+  - 1.2
+  a:
+  - 1.4
+  - 1.2
+  nombre: bombilla|bulb
+- tipo: interruptor
+  de:
+  - 2
+  - 1.2
+  a:
+  - 3.4
+  - 1.2
+  nombre: interruptor|switch
+- tipo: condensador
+  de:
+  - 4
+  - 1.2
+  a:
+  - 5.4
+  - 1.2
+  nombre: condensador|capacitor
+- tipo: amperimetro
+  de:
+  - 0
+  - 2.4
+  a:
+  - 1.4
+  - 2.4
+  nombre: amperímetro|ammeter
+- tipo: voltimetro
+  de:
+  - 2
+  - 2.4
+  a:
+  - 3.4
+  - 2.4
+  nombre: voltímetro|voltmeter

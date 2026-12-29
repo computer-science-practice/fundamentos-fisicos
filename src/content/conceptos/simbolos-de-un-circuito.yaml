@@ -1,0 +1,10 @@
+nombre: { es: "Símbolos de un circuito", en: "Circuit symbols" }
+tipo: regla
+definicion:
+  es: "Dibujos de cada pieza. Los cables son perfectos: todo lo que une un cable está al mismo potencial."
+  en: "Drawings for each part. Wires are perfect: everything joined by a wire is at the same potential."
+alias: { es: ["amperímetro", "voltímetro", "esquema", "zigzag"], en: ["ammeter", "voltmeter", "diagram", "zigzag"] }
+relacionados: [cortocircuito-y-circuito-abierto, resistencia]
+errores:
+  - es: "Conectar un amperímetro como un voltímetro, entre dos puntos: hace un cortocircuito."
+    en: "Connecting an ammeter like a voltmeter, across two points: it makes a short circuit."

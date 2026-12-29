@@ -1,0 +1,56 @@
+tipo: electrico
+piezas:
+- tipo: bateria
+  de:
+  - 0
+  - 2
+  a:
+  - 0
+  - 1
+  nombre: ε
+- tipo: resistencia
+  de:
+  - 0
+  - 1
+  a:
+  - 0
+  - 0
+  nombre: r
+  lado: o
+- tipo: resistencia
+  de:
+  - 2.4
+  - 0
+  a:
+  - 2.4
+  - 2
+  nombre: R
+  corriente: I
+cables:
+- - - 0
+    - 0
+  - - 2.4
+    - 0
+- - - 0
+    - 2
+  - - 2.4
+    - 2
+nudos:
+- en:
+  - 1.2
+  - 0
+  nombre: A
+  lado: n
+- en:
+  - 1.2
+  - 2
+  nombre: B
+  lado: s
+recuadros:
+- de:
+  - -0.75
+  - -0.25
+  a:
+  - 0.8
+  - 2.25
+  nombre: pila|battery

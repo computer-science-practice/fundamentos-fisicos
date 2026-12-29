@@ -1,0 +1,225 @@
+---
+title: 'Tema 6. Corriente, resistencia, ley de Ohm y potencia'
+description: 'Corriente eléctrica, velocidad de deriva, resistencia, ley de Ohm, resistividad, símbolos de los circuitos, potencia, efecto Joule, energía en kWh y resistencia interna de una pila.'
+sidebar:
+  label: '6. Corriente, resistencia, ley de Ohm y potencia'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Al jugar un rato, el móvil se calienta y la batería se acaba mucho antes. Las dos cosas tienen la misma causa: por dentro pasa más **corriente**.
+
+## Corriente
+
+<Explica concepto="corriente-electrica">
+
+Una **corriente** es carga en movimiento. Se mide contando la que cruza una sección del cable cada segundo:
+
+$$
+I = \frac{ΔQ}{Δt} \qquad \text{y si cambia con el tiempo,} \quad I = \frac{dQ}{dt}
+$$
+
+La unidad es el **amperio**: $1\ \text{A} = 1\ \text{C}/\text{s}$.
+
+En los cables se mueven los electrones, que son negativos. Aun así, el sentido de la corriente se escribe como si se movieran **cargas positivas**: del polo $+$ al polo $-$ por fuera de la pila. Los electrones van al revés.
+
+Si el sentido no cambia, es **corriente continua**, la de las pilas. La de los enchufes cambia de sentido 100 veces por segundo, y es del tema 16.
+
+**Ejemplo.** Un cargador que da $2\ \text{A}$ durante un minuto pasa $Q = 2\ \text{A} \cdot 60\ \text{s} = 120\ \text{C}$.
+
+</Explica>
+
+En un cable sin ramas la corriente es **la misma en todos los puntos**: la carga ni se crea, ni se pierde, ni se amontona. Una bombilla no gasta corriente; gasta energía.
+
+<Explica concepto="velocidad-de-deriva">
+
+Los electrones de un metal se mueven muy deprisa y en todas direcciones, chocando sin parar. Al poner un campo, además se desplazan poco a poco hacia un lado: es la **velocidad de deriva**. Con $n$ electrones libres por metro cúbico y un cable de sección $S$:
+
+$$
+I = n\,e\,v\,S
+$$
+
+**Ejemplo.** En el cobre, $n = 8{,}5 \cdot 10^{28}\ 1/\text{m}^3$. Con $1\ \text{A}$ por un cable de $1\ \text{mm}^2$:
+
+$$
+v = \frac{1\ \text{A}}{8{,}5 \cdot 10^{28}\ 1/\text{m}^3 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{-6}\ \text{m}^2} = 7{,}35 \cdot 10^{-5}\ \text{m}/\text{s}
+$$
+
+Menos de una décima de milímetro por segundo. La luz se enciende al momento porque lo que corre es el **campo**, que empuja casi a la vez a los electrones de todo el cable.
+
+</Explica>
+
+## Resistencia
+
+<Explica concepto="resistencia">
+
+Los electrones chocan con los átomos del material, y eso frena la corriente. La **resistencia** dice cuántos voltios hacen falta por cada amperio:
+
+$$
+R = \frac{V}{I}
+$$
+
+Se mide en **ohmios**: $1\ \Omega  = 1\ \text{V}/\text{A}$. También se llama **resistencia** la pieza que se pone en un circuito para limitar la corriente.
+
+</Explica>
+
+<Explica concepto="ley-de-ohm">
+
+En muchos materiales, a temperatura constante, la resistencia es siempre la misma. Entonces la corriente es proporcional a la tensión:
+
+$$
+V = I\,R \qquad I = \frac{V}{R}
+$$
+
+<Grafica
+	descripcion="Corriente según la tensión. Una resistencia da una recta que sale del origen. Una bombilla de filamento da una curva que se va tumbando, porque al calentarse su resistencia sube."
+	x={[0, 10]} y={[0, 6]} paso={[2, 1]}
+	ejes={['V (V)', 'I (A)']}
+	curvas={[
+		{ f: 'x/2', desde: 0, hasta: 10, etiqueta: 'resistencia' },
+		{ f: 'x/(1 + 0.2*x)', desde: 0, hasta: 10, etiqueta: 'bombilla', color: 1 },
+	]}
+/>
+
+**Ejemplo.** Una resistencia de $220\ \Omega $ a $5\ \text{V}$ deja pasar $I = \dfrac{5\ \text{V}}{220\ \Omega } = 22{,}7\ \text{mA}$.
+
+No es una ley de la naturaleza como la de Coulomb: hay cosas que no la cumplen. El filamento de una bombilla sube de resistencia al calentarse, y un diodo (tema 23) solo deja pasar corriente hacia un lado.
+
+En una resistencia, la corriente va del potencial **alto** al **bajo**: es una caída de tensión.
+
+</Explica>
+
+<Explica concepto="resistividad">
+
+La resistencia de un cable depende del material y de su forma. Más largo, más choques; más grueso, más sitio:
+
+$$
+R = ρ\,\frac{L}{S}
+$$
+
+$ρ$ (ro) es la **resistividad** del material, en `Ω·m`.
+
+| Material (a 20 °C) | $ρ$ |
+|---|---|
+| Cobre | $1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Aluminio | $2{,}8 \cdot 10^{-8}\ \Omega \cdot \text{m}$ |
+| Nicromo (hornillos) | $1{,}1 \cdot 10^{-6}\ \Omega \cdot \text{m}$ |
+| Silicio puro | $2 \cdot 10^3\ \Omega \cdot \text{m}$, más o menos |
+| Vidrio | más de $10^{10}\ \Omega \cdot \text{m}$ |
+
+**Ejemplo.** $10\ \text{m}$ de cable de cobre de $1{,}5\ \text{mm}^2$: $R = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot \dfrac{10\ \text{m}}{1{,}5 \cdot 10^{-6}\ \text{m}^2} = 0{,}113\ \Omega $.
+
+En los metales sube con la **temperatura**: los átomos vibran más y estorban más. Para cambios que no sean enormes, $R = R_0\,(1 + α\,ΔT)$, con $α = 0{,}0039\ 1/\text{K}$ en el cobre: un 0,39 % por grado. En el silicio puro pasa lo contrario (tema 22).
+
+</Explica>
+
+## Dibujar circuitos
+
+<Explica concepto="simbolos-de-un-circuito">
+
+Un circuito se dibuja con símbolos. Los cables se consideran perfectos, sin resistencia: todo lo que une un cable está **al mismo potencial**.
+
+<Diagrama nombre="tema-6/simbolos" />
+
+- En la **pila**, la raya larga y fina es el polo $+$.
+- Aquí la **resistencia** es un rectángulo, como en Europa. En muchos libros americanos es un zigzag: significa lo mismo.
+- El **amperímetro** mide la corriente que lo atraviesa: se pone en medio del camino, y su resistencia es casi cero.
+- El **voltímetro** mide la tensión entre dos puntos: se conecta a los dos, sin cortar nada, y su resistencia es enorme.
+
+</Explica>
+
+<Explica concepto="cortocircuito-y-circuito-abierto">
+
+- **Circuito abierto:** el camino está cortado. No pasa corriente, $I = 0$, pero entre los dos lados del corte puede haber tensión.
+- **Cortocircuito:** los dos puntos están unidos por un cable. La tensión entre ellos es cero, y la corriente puede ser enorme.
+
+Unir los polos de una pila con un cable es un cortocircuito: solo la frena su pequeña resistencia interna, y se calienta mucho. En una batería de litio puede acabar en fuego.
+
+</Explica>
+
+## Potencia
+
+<Explica concepto="potencia-electrica">
+
+Cada culombio que cae $V$ voltios deja $V$ julios. Si pasan $I$ culombios por segundo, la energía por segundo, la **potencia**, es:
+
+$$
+P = V\,I
+$$
+
+Se mide en **vatios**: $1\ \text{W} = 1\ \text{J}/\text{s} = 1\ \text{V} \cdot 1\ \text{A}$. Vale para cualquier pieza, cumpla o no la ley de Ohm. Una pila **da** potencia; una bombilla la **gasta**.
+
+</Explica>
+
+<Explica concepto="efecto-joule">
+
+En una resistencia, toda esa energía acaba en **calor**. Con la ley de Ohm se puede escribir de tres formas:
+
+$$
+P = V\,I = I^2 R = \frac{V^2}{R}
+$$
+
+**Ejemplo.** Una resistencia de $100\ \Omega $ a $5\ \text{V}$ gasta $P = \dfrac{(5\ \text{V})^2}{100\ \Omega } = 0{,}25\ \text{W}$. Si solo aguanta $0{,}125\ \text{W}$, se quema.
+
+¿Más resistencia es más calor o menos? Depende de qué no cambie. Con la misma **corriente**, más ($I^2 R$). Con la misma **tensión**, menos ($V^2/R$).
+
+Por eso la electricidad viaja a cientos de miles de voltios: para llevar la misma potencia hace falta menos corriente, y en los cables se pierde $I^2 R$.
+
+</Explica>
+
+<Explica concepto="energia-electrica-consumida">
+
+La energía es potencia por tiempo:
+
+$$
+E = P\,t
+$$
+
+En julios salen números enormes, así que en casa se usa el **kilovatio hora**: lo que gasta $1\ \text{kW}$ en una hora.
+
+$$
+1\ \text{kWh} = 1000\ \text{W} \cdot 3600\ \text{s} = 3{,}6 \cdot 10^6\ \text{J}
+$$
+
+En las baterías se dan los `Wh`, o los `mAh`, que son **carga**, no energía. Multiplicados por la tensión dan la energía: $2\ \text{Ah} \cdot 3{,}7\ \text{V} = 7{,}4\ \text{Wh}$.
+
+</Explica>
+
+## Las pilas de verdad
+
+<Explica concepto="resistencia-interna">
+
+Una pila ideal da siempre la misma tensión. Una de verdad se comporta como una pila ideal de **fuerza electromotriz** $ε$ (que es una tensión, no una fuerza) con una pequeña **resistencia interna** $r$ detrás:
+
+<Diagrama nombre="tema-6/pila-real" />
+
+La tensión en los bornes, entre A y B, baja cuanta más corriente se le pide:
+
+$$
+V = ε - I\,r \qquad I = \frac{ε}{R + r}
+$$
+
+**Ejemplo.** Una pila de $1{,}5\ \text{V}$ con $r = 0{,}3\ \Omega $ y una bombilla de $2{,}7\ \Omega $: $I = \dfrac{1{,}5\ \text{V}}{2{,}7\ \Omega  + 0{,}3\ \Omega } = 0{,}5\ \text{A}$, y en los bornes hay $V = 1{,}5\ \text{V} - 0{,}5\ \text{A} \cdot 0{,}3\ \Omega  = 1{,}35\ \text{V}$.
+
+Sin conectar nada, $I = 0$ y el voltímetro marca $ε$. Al gastarse, sube sobre todo la resistencia interna: por eso una pila vieja parece buena al medirla sola y no mueve nada.
+
+</Explica>
+
+## El móvil: por qué se calienta al jugar
+
+La batería de nuestro móvil es de $4000\ \text{mAh}$ y $3{,}85\ \text{V}$: guarda $4\ \text{Ah} \cdot 3{,}85\ \text{V} = 15{,}4\ \text{Wh}$.
+
+- Leyendo un mensaje gasta $1\ \text{W}$: la corriente es $\dfrac{1\ \text{W}}{3{,}85\ \text{V}} = 0{,}26\ \text{A}$, y dura $\dfrac{15{,}4\ \text{Wh}}{1\ \text{W}} = 15{,}4\ \text{h}$.
+- Jugando gasta $5\ \text{W}$: $\dfrac{5\ \text{W}}{3{,}85\ \text{V}} = 1{,}3\ \text{A}$, y dura $\dfrac{15{,}4\ \text{Wh}}{5\ \text{W}} = 3{,}08\ \text{h}$.
+
+Un poco de esa energía sale en forma de luz, sonido y ondas de radio. Todo lo demás acaba en **calor** dentro del móvil. Con cinco veces más potencia, se calienta cinco veces más deprisa, y si se pasa, el procesador baja el ritmo él solo. (Los números son inventados, del tamaño de los de verdad).
+
+## Para practicar
+
+- ¿Cuántos electrones por segundo son $1\ \text{mA}$?
+- Un cable se estira hasta el doble de largo sin perder material. ¿Qué le pasa a su resistencia?
+- ¿Cuánto cuesta tener encendido un año un aparato de $5\ \text{W}$, a 0,20 € el `kWh`?
+- Una bombilla de $60\ \text{W}$ y otra de $100\ \text{W}$ para el mismo enchufe: ¿cuál tiene más resistencia?

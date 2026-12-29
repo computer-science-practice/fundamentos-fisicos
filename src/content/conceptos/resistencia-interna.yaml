@@ -1,0 +1,8 @@
+nombre: { es: "Resistencia interna y fuerza electromotriz", en: "Internal resistance and electromotive force" }
+tipo: teorema
+definicion:
+  es: "Una pila de verdad es una ideal de tensión $ε$ con una pequeña resistencia $r$ detrás. Cuanta más corriente da, menos tensión queda en sus bornes."
+  en: "A real battery is an ideal one of voltage $ε$ with a small resistance $r$ behind it. The more current it gives, the less voltage is left at its terminals."
+formula: "$V = ε - I\\,r$"
+alias: { es: ["pila real", "fem", "bornes"], en: ["real battery", "emf", "terminals"] }
+relacionados: [ley-de-ohm, cortocircuito-y-circuito-abierto]

@@ -1,0 +1,11 @@
+nombre: { es: "Energía eléctrica consumida", en: "Electrical energy used" }
+tipo: metodo
+definicion:
+  es: "Potencia por tiempo. En casa se mide en kilovatios hora; en las baterías, en vatios hora."
+  en: "Power times time. At home it is measured in kilowatt hours; in batteries, in watt hours."
+formula: "$E = P\\,t \\qquad 1\\ \\text{kWh} = 3{,}6 \\cdot 10^6\\ \\text{J}$"
+alias: { es: ["kWh", "Wh", "mAh", "duración de una batería", "factura de la luz"], en: ["kWh", "Wh", "mAh", "battery life", "electricity bill"] }
+relacionados: [potencia-electrica, conservacion-de-la-energia]
+errores:
+  - es: "Confundir el kilovatio (potencia) con el kilovatio hora (energía)."
+    en: "Confusing the kilowatt (power) with the kilowatt hour (energy)."

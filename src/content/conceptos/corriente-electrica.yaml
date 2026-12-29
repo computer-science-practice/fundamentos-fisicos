@@ -1,0 +1,11 @@
+nombre: { es: "Corriente eléctrica", en: "Electric current" }
+tipo: definicion
+definicion:
+  es: "Carga que cruza una sección de un cable cada segundo. Se mide en amperios."
+  en: "Charge that crosses a section of a wire each second. It is measured in amperes."
+formula: "$I = \\dfrac{ΔQ}{Δt} \\qquad 1\\ \\text{A} = 1\\ \\text{C}/\\text{s}$"
+alias: { es: ["intensidad", "amperio", "corriente continua", "sentido de la corriente"], en: ["intensity", "ampere", "direct current", "direction of the current"] }
+relacionados: [velocidad-de-deriva, ley-de-ohm, carga-electrica]
+errores:
+  - es: "Creer que se gasta al pasar por una bombilla: sale la misma que entra."
+    en: "Believing that it is used up in a bulb: as much comes out as goes in."

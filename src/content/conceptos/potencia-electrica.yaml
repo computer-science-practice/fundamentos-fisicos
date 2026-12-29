@@ -1,0 +1,8 @@
+nombre: { es: "Potencia eléctrica", en: "Electric power" }
+tipo: teorema
+definicion:
+  es: "Energía que una pieza da o gasta cada segundo. Se mide en vatios."
+  en: "Energy a part supplies or uses each second. It is measured in watts."
+formula: "$P = V\\,I \\qquad 1\\ \\text{W} = 1\\ \\text{J}/\\text{s}$"
+alias: { es: ["vatio", "consumo"], en: ["watt", "consumption"] }
+relacionados: [efecto-joule, energia-electrica-consumida, diferencia-de-potencial]

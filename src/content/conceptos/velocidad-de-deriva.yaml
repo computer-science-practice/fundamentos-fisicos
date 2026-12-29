@@ -1,0 +1,11 @@
+nombre: { es: "Velocidad de deriva", en: "Drift velocity" }
+tipo: teorema
+definicion:
+  es: "Velocidad media, muy pequeña, con la que se desplazan los electrones de un cable por el que pasa corriente."
+  en: "The very small average velocity at which the electrons in a wire carrying a current shift along."
+formula: "$I = n\\,e\\,v\\,S$"
+alias: { es: ["electrones libres", "velocidad de los electrones"], en: ["free electrons", "speed of electrons"] }
+relacionados: [corriente-electrica, conductor-y-aislante]
+errores:
+  - es: "Creer que los electrones van del interruptor a la bombilla en un instante: lo que llega enseguida es el campo."
+    en: "Believing that electrons go from the switch to the bulb in an instant: what arrives at once is the field."

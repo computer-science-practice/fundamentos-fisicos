@@ -1,0 +1,11 @@
+nombre: { es: "Ley de Ohm", en: "Ohm's law" }
+tipo: teorema
+definicion:
+  es: "En muchos materiales, a temperatura constante, la corriente es proporcional a la tensión."
+  en: "In many materials, at constant temperature, the current is proportional to the voltage."
+formula: "$V = I\\,R$"
+alias: { es: ["material óhmico", "caída de tensión"], en: ["ohmic material", "voltage drop"] }
+relacionados: [resistencia, corriente-electrica, diferencia-de-potencial]
+errores:
+  - es: "Usarla con cosas cuya resistencia cambia, como una bombilla que se calienta, sin mirar en qué punto está."
+    en: "Using it with things whose resistance changes, such as a bulb heating up, without checking the operating point."

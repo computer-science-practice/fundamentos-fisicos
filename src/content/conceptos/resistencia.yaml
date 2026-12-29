@@ -1,0 +1,8 @@
+nombre: { es: "Resistencia", en: "Resistance" }
+tipo: definicion
+definicion:
+  es: "Voltios que hacen falta por cada amperio. También, la pieza que se pone para limitar la corriente."
+  en: "Volts needed per ampere. The part used to limit the current is a resistor."
+formula: "$R = \\dfrac{V}{I} \\qquad 1\\ \\Omega  = 1\\ \\text{V}/\\text{A}$"
+alias: { es: ["ohmio"], en: ["ohm", "resistor"] }
+relacionados: [ley-de-ohm, resistividad, efecto-joule]

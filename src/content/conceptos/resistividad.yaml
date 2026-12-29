@@ -1,0 +1,11 @@
+nombre: { es: "Resistividad", en: "Resistivity" }
+tipo: teorema
+definicion:
+  es: "Lo que un material frena la corriente, sin contar su forma. Con ella se calcula la resistencia de un cable. En los metales sube con la temperatura."
+  en: "How much a material slows current down, leaving its shape aside. It is used to work out the resistance of a wire. In metals it rises with temperature."
+formula: "$R = ρ\\,\\dfrac{L}{S} \\qquad R = R_0\\,(1 + α\\,ΔT)$"
+alias: { es: ["resistencia de un cable", "coeficiente de temperatura"], en: ["resistance of a wire", "temperature coefficient"] }
+relacionados: [resistencia, conductor-y-aislante]
+errores:
+  - es: "Olvidar que, al doblar el diámetro, la sección se multiplica por 4."
+    en: "Forgetting that doubling the diameter multiplies the cross-section by 4."

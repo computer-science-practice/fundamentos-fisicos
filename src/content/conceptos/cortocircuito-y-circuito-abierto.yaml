@@ -1,0 +1,8 @@
+nombre: { es: "Cortocircuito y circuito abierto", en: "Short circuit and open circuit" }
+tipo: definicion
+definicion:
+  es: "Con el camino cortado no hay corriente, pero puede haber tensión. Con dos puntos unidos por un cable no hay tensión entre ellos, pero puede haber mucha corriente."
+  en: "With the path cut there is no current, but there may be a voltage. With two points joined by a wire there is no voltage between them, but there may be a lot of current."
+formula: "$\\text{abierto: } I = 0 \\qquad \\text{cortocircuito: }\\ \\text{V} = 0$ || $\\text{open: } I = 0 \\qquad \\text{short circuit: }\\ \\text{V} = 0$"
+alias: { es: ["interruptor", "corto"], en: ["switch", "short"] }
+relacionados: [simbolos-de-un-circuito, resistencia-interna]

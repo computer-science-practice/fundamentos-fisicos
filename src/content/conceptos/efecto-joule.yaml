@@ -1,0 +1,11 @@
+nombre: { es: "Efecto Joule", en: "Joule heating" }
+tipo: teorema
+definicion:
+  es: "El calor que suelta una resistencia cuando pasa corriente por ella."
+  en: "The heat a resistor gives off when current goes through it."
+formula: "$P = I^2 R = \\dfrac{V^2}{R}$"
+alias: { es: ["calor", "pérdidas en los cables"], en: ["heat", "losses in wires"] }
+relacionados: [potencia-electrica, resistencia]
+errores:
+  - es: "Decir que más resistencia es siempre más calor: a la misma tensión, es menos."
+    en: "Saying that more resistance always means more heat: at the same voltage, it means less."

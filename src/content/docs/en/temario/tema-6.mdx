@@ -1,0 +1,225 @@
+---
+title: 'Topic 6. Current, resistance, Ohm''s law and power'
+description: 'Electric current, drift velocity, resistance, Ohm''s law, resistivity, circuit symbols, power, Joule heating, energy in kWh and the internal resistance of a battery.'
+sidebar:
+  label: '6. Current, resistance, Ohm''s law and power'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+After playing for a while, the phone gets hot and the battery runs out much sooner. Both things have the same cause: more **current** flows inside.
+
+## Current
+
+<Explica concepto="corriente-electrica">
+
+A **current** is moving charge. It is measured by counting how much crosses a section of the wire each second:
+
+$$
+I = \frac{ΔQ}{Δt} \qquad \text{and if it changes over time,} \quad I = \frac{dQ}{dt}
+$$
+
+The unit is the **ampere**: $1\ \text{A} = 1\ \text{C}/\text{s}$.
+
+In wires it is electrons that move, and they are negative. Even so, the direction of the current is written as if **positive charges** were moving: from the $+$ terminal to the $-$ terminal outside the battery. Electrons go the other way.
+
+If the direction does not change, it is **direct current**, that of batteries. The one in sockets changes direction 100 times a second, and belongs to topic 16.
+
+**Example.** A charger giving $2\ \text{A}$ for one minute passes $Q = 2\ \text{A} \cdot 60\ \text{s} = 120\ \text{C}$.
+
+</Explica>
+
+In a wire with no branches the current is **the same at every point**: charge is not created, lost or piled up. A bulb does not use up current; it uses up energy.
+
+<Explica concepto="velocidad-de-deriva">
+
+The electrons in a metal move very fast and in every direction, colliding all the time. When a field is applied, they also shift little by little to one side: this is the **drift velocity**. With $n$ free electrons per cubic metre and a wire of cross-section $S$:
+
+$$
+I = n\,e\,v\,S
+$$
+
+**Example.** In copper, $n = 8,5·10²⁸ 1/m³$. With $1 A$ along a $1 mm²$ wire:
+
+$$
+v = \frac{1\ \text{A}}{8{,}5 \cdot 10^{28}\ 1/\text{m}^3 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 10^{-6}\ \text{m}^2} = 7{,}35 \cdot 10^{-5}\ \text{m}/\text{s}
+$$
+
+Less than a tenth of a millimetre per second. The light comes on at once because what travels fast is the **field**, which pushes the electrons of the whole wire almost at the same time.
+
+</Explica>
+
+## Resistance
+
+<Explica concepto="resistencia">
+
+Electrons collide with the atoms of the material, and that slows the current down. **Resistance** tells how many volts are needed per ampere:
+
+$$
+R = \frac{V}{I}
+$$
+
+It is measured in **ohms**: $1 Ω = 1 V/A$. The part placed in a circuit to limit the current is called a **resistor**.
+
+</Explica>
+
+<Explica concepto="ley-de-ohm">
+
+In many materials, at constant temperature, the resistance is always the same. The current is then proportional to the voltage:
+
+$$
+V = I\,R \qquad I = \frac{V}{R}
+$$
+
+<Grafica
+	descripcion="Current against voltage. A resistor gives a straight line from the origin. A filament bulb gives a curve that flattens, because its resistance rises as it heats up."
+	x={[0, 10]} y={[0, 6]} paso={[2, 1]}
+	ejes={['V (V)', 'I (A)']}
+	curvas={[
+		{ f: 'x/2', desde: 0, hasta: 10, etiqueta: 'resistor' },
+		{ f: 'x/(1 + 0.2*x)', desde: 0, hasta: 10, etiqueta: 'bulb', color: 1 },
+	]}
+/>
+
+**Example.** A $220\ \Omega $ resistor at $5\ \text{V}$ lets through $I = \dfrac{5\ \text{V}}{220\ \Omega } = 22{,}7\ \text{mA}$.
+
+It is not a law of nature like Coulomb's: some things do not obey it. The resistance of a bulb filament rises as it heats up, and a diode (topic 23) only lets current through one way.
+
+In a resistor, the current goes from the **high** potential to the **low** one: it is a voltage drop.
+
+</Explica>
+
+<Explica concepto="resistividad">
+
+The resistance of a wire depends on the material and on its shape. Longer, more collisions; thicker, more room:
+
+$$
+R = ρ\,\frac{L}{S}
+$$
+
+$ρ$ (rho) is the **resistivity** of the material, in `Ω \cdot m`.
+
+| Material (at 20 °C) | $ρ$ |
+|---|---|
+| Copper | $1,7·10⁻⁸ Ω·m$ |
+| Aluminium | $2,8·10⁻⁸ Ω·m$ |
+| Nichrome (heaters) | $1,1·10⁻⁶ Ω·m$ |
+| Pure silicon | $2·10^3 Ω·m$, more or less |
+| Glass | more than $10¹⁰ Ω·m$ |
+
+**Example.** $10 m$ of copper wire of $1,5 mm²$: $R = 1,7·10⁻⁸ Ω·m · \dfrac{10 m}{1,5·10⁻⁶ m²} = 0,113 Ω$.
+
+In metals it rises with **temperature**: the atoms vibrate more and get in the way more. For changes that are not huge, $R = R_0\,(1 + α\,ΔT)$, with $α = 0,0039 1/K$ in copper: 0\{,\}39\ \% per degree. In pure silicon the opposite happens (topic 22).
+
+</Explica>
+
+## Drawing circuits
+
+<Explica concepto="simbolos-de-un-circuito">
+
+A circuit is drawn with symbols. Wires are taken to be perfect, with no resistance: everything joined by a wire is **at the same potential**.
+
+<Diagrama nombre="tema-6/simbolos" />
+
+- In the **battery**, the long thin line is the $+$ terminal.
+- Here the **resistor** is a rectangle, as in Europe. In many American books it is a zigzag: it means the same.
+- The **ammeter** measures the current that goes through it: it is placed in the middle of the path, and its resistance is almost zero.
+- The **voltmeter** measures the voltage between two points: it is connected to both, without cutting anything, and its resistance is huge.
+
+</Explica>
+
+<Explica concepto="cortocircuito-y-circuito-abierto">
+
+- **Open circuit:** the path is cut. No current flows, $I = 0$, but there may be a voltage between the two sides of the cut.
+- **Short circuit:** the two points are joined by a wire. The voltage between them is zero, and the current can be huge.
+
+Joining the terminals of a battery with a wire is a short circuit: only its small internal resistance limits it, and it gets very hot. In a lithium battery it can end in a fire.
+
+</Explica>
+
+## Power
+
+<Explica concepto="potencia-electrica">
+
+Each coulomb that drops $V$ volts leaves $V$ joules. If $I$ coulombs pass per second, the energy per second, the **power**, is:
+
+$$
+P = V\,I
+$$
+
+It is measured in **watts**: $1\ \text{W} = 1\ \text{J}/\text{s} = 1\ \text{V} \cdot 1\ \text{A}$. It holds for any part, whether or not it obeys Ohm's law. A battery **supplies** power; a bulb **uses** it.
+
+</Explica>
+
+<Explica concepto="efecto-joule">
+
+In a resistor, all that energy ends up as **heat**. With Ohm's law it can be written in three ways:
+
+$$
+P = V\,I = I^2 R = \frac{V^2}{R}
+$$
+
+**Example.** A $100 Ω$ resistor at $5 V$ uses $P = \dfrac{(5 V)^2}{100 Ω} = 0,25 W$. If it only withstands $0,125 W$, it burns out.
+
+Does more resistance mean more heat or less? It depends on what does not change. With the same **current**, more ($I^2 R$). With the same **voltage**, less ($V^2/R$).
+
+That is why electricity travels at hundreds of thousands of volts: carrying the same power takes less current, and $I^2 R$ is what is lost in the wires.
+
+</Explica>
+
+<Explica concepto="energia-electrica-consumida">
+
+Energy is power times time:
+
+$$
+E = P\,t
+$$
+
+In joules the numbers are huge, so at home the **kilowatt hour** is used: what $1\ \text{kW}$ uses in one hour.
+
+$$
+1\ \text{kWh} = 1000\ \text{W} \cdot 3600\ \text{s} = 3{,}6 \cdot 10^6\ \text{J}
+$$
+
+Batteries are given in `Wh`, or in `mAh`, which are **charge**, not energy. Multiplied by the voltage they give the energy: $2 Ah · 3,7 V = 7,4 Wh$.
+
+</Explica>
+
+## Real batteries
+
+<Explica concepto="resistencia-interna">
+
+An ideal battery always gives the same voltage. A real one behaves like an ideal battery of **electromotive force** $ε$ (which is a voltage, not a force) with a small **internal resistance** $r$ behind it:
+
+<Diagrama nombre="tema-6/pila-real" />
+
+The voltage at the terminals, between A and B, falls the more current is asked of it:
+
+$$
+V = ε - I\,r \qquad I = \frac{ε}{R + r}
+$$
+
+**Example.** A $1{,}5\ \text{V}$ battery with $r = 0{,}3\ \Omega $ and a $2{,}7\ \Omega $ bulb: $I = \dfrac{1{,}5\ \text{V}}{2{,}7\ \Omega  + 0{,}3\ \Omega } = 0{,}5\ \text{A}$, and at the terminals there are $V = 1{,}5\ \text{V} - 0{,}5\ \text{A} \cdot 0{,}3\ \Omega  = 1{,}35\ \text{V}$.
+
+With nothing connected, $I = 0$ and the voltmeter reads $ε$. As it wears out, it is mostly the internal resistance that rises: that is why an old battery looks fine when measured alone and cannot run anything.
+
+</Explica>
+
+## The phone: why it gets hot when you play
+
+The battery of our phone is $4000\ \text{mAh}$ and $3{,}85\ \text{V}$: it stores $4\ \text{Ah} \cdot 3{,}85\ \text{V} = 15{,}4\ \text{Wh}$.
+
+- Reading a message it uses $1\ \text{W}$: the current is $\dfrac{1\ \text{W}}{3{,}85\ \text{V}} = 0{,}26\ \text{A}$, and it lasts $\dfrac{15{,}4\ \text{Wh}}{1\ \text{W}} = 15{,}4\ \text{h}$.
+- Playing it uses $5\ \text{W}$: $\dfrac{5\ \text{W}}{3{,}85\ \text{V}} = 1{,}3\ \text{A}$, and it lasts $\dfrac{15{,}4\ \text{Wh}}{5\ \text{W}} = 3{,}08\ \text{h}$.
+
+A little of that energy leaves as light, sound and radio waves. All the rest ends up as **heat** inside the phone. With five times more power, it heats up five times faster, and if it goes too far, the processor slows itself down. (The numbers are made up, of the same size as the real ones.)
+
+## Practice
+
+- How many electrons per second are $1\ \text{mA}$?
+- A wire is stretched to twice its length without losing material. What happens to its resistance?
+- How much does it cost to keep a $5\ \text{W}$ device on for a year, at €0,20 per `kWh`?
+- A $60\ \text{W}$ bulb and a $100\ \text{W}$ one for the same socket: which has more resistance?
