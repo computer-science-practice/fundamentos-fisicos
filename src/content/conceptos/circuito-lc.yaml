@@ -1,0 +1,10 @@
+nombre: { es: "Circuito LC", en: "LC circuit" }
+tipo: ley
+definicion:
+  es: "Un condensador cargado unido a una bobina oscila: la carga va y viene sin fuente."
+  en: "A charged capacitor joined to a coil oscillates: the charge goes back and forth with no source."
+formula: "$V = V_0 \\cos ω_0 t$"
+relacionados: [oscilacion, frecuencia-propia, energia-en-un-lc, ecuacion-diferencial]
+errores:
+  - es: "Creer que el condensador se queda en cero al descargarse: la bobina lo carga al revés."
+    en: "Believing that the capacitor stays at zero once discharged: the coil charges it the other way."

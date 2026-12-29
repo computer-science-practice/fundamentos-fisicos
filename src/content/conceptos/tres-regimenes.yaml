@@ -1,0 +1,11 @@
+nombre: { es: "Los tres casos de un circuito RLC", en: "The three cases of an RLC circuit" }
+tipo: regla
+definicion:
+  es: "Con poca resistencia oscila; con la crítica llega al final lo antes posible sin pasarse; con más, tarda más."
+  en: "With little resistance it oscillates; with the critical one it gets to the end as soon as possible without overshooting; with more, it takes longer."
+formula: "$R_c = 2\\,\\sqrt{\\dfrac{L}{C}}$"
+alias: { es: ["subamortiguado", "crítico", "sobreamortiguado", "resistencia crítica"], en: ["underdamped", "critical", "overdamped", "critical resistance"] }
+relacionados: [amortiguamiento, frecuencia-propia]
+errores:
+  - es: "Creer que con más resistencia se llega siempre antes al valor final."
+    en: "Believing that more resistance always gets to the final value sooner."

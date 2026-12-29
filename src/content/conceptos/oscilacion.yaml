@@ -1,0 +1,11 @@
+nombre: { es: "Oscilación", en: "Oscillation" }
+tipo: definicion
+definicion:
+  es: "Un cambio que se repite siempre igual. Se describe con su amplitud, su periodo y su frecuencia."
+  en: "A change that repeats in the same way over and over. It is described by its amplitude, its period and its frequency."
+formula: "$x(t) = A \\cos ω t \\qquad f = \\dfrac{1}{T} \\qquad ω = 2\\pi\\,f$"
+alias: { es: ["amplitud", "periodo", "frecuencia", "hercio", "frecuencia angular"], en: ["amplitude", "period", "frequency", "hertz", "angular frequency"] }
+relacionados: [circuito-lc, frecuencia-propia]
+errores:
+  - es: "Confundir la frecuencia con la frecuencia angular."
+    en: "Mixing up the frequency and the angular frequency."

@@ -1,0 +1,7 @@
+nombre: { es: "Energía en un circuito LC", en: "Energy in an LC circuit" }
+tipo: ley
+definicion:
+  es: "La suma de la energía del condensador y la de la bobina no cambia: pasa de uno a otra."
+  en: "The sum of the energy in the capacitor and in the coil does not change: it goes from one to the other."
+formula: "$\\dfrac{1}{2}\\,C\\,V^2 + \\dfrac{1}{2}\\,L\\,I^2 = \\dfrac{1}{2}\\,C\\,V_0^2$"
+relacionados: [energia-de-un-condensador, energia-de-una-bobina, circuito-lc]

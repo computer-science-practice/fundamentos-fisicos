@@ -1,0 +1,177 @@
+---
+title: 'Tema 15. Oscilaciones: LC y RLC'
+description: 'Oscilaciones, circuito LC, frecuencia propia, energía que va y viene, circuito RLC, amortiguamiento y los tres casos: oscila, crítico y sobreamortiguado.'
+sidebar:
+  label: '15. Oscilaciones: LC y RLC'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La antena del wifi sube y baja su tensión unos $2400$ millones de veces por segundo. Ningún botón se pulsa a esa velocidad. ¿Qué late dentro del móvil tan deprisa, y siempre al mismo ritmo?
+
+Un condensador y una bobina, por separado, llegan a su valor final poco a poco. **Juntos** se pasan de largo, vuelven, y se pasan otra vez.
+
+## Algo que se repite
+
+<Explica concepto="oscilacion">
+
+Una **oscilación** es un cambio que se repite siempre igual. La más sencilla es la de un coseno:
+
+$$
+x(t) = A \cos ω t
+$$
+
+- $A$ es la **amplitud**: lo más que se aleja de cero.
+- $T$, el **periodo**: lo que dura una repetición.
+- $f = \dfrac{1}{T}$, la **frecuencia**: las repeticiones por segundo, en **hercios** (Hz).
+- $ω = 2\pi\,f$, la **frecuencia angular**, en radianes por segundo.
+
+**Ejemplo.** Si se repite cada $4\ \text{ms}$, $f = \dfrac{1}{4\ \text{ms}} = 250\ \text{Hz}$ y $ω = 2\pi \cdot 250\ \text{Hz} = 1571\ \text{rad}/\text{s}$.
+
+</Explica>
+
+## Un condensador y una bobina
+
+<Diagrama nombre="tema-15/lc" />
+
+El condensador está cargado a $V_0$ y se cierra el interruptor:
+
+1. El condensador empieza a descargarse, pero la bobina no deja que la corriente salte: sube poco a poco.
+2. Cuando el condensador se queda **a cero**, la corriente es **máxima**, y la bobina no deja que se pare.
+3. Esa corriente sigue y carga el condensador **al revés**, hasta $-V_0$.
+4. Vuelve a empezar, en sentido contrario.
+
+<Explica concepto="circuito-lc">
+
+La tensión es la misma en los dos, $V = L\,\dfrac{dI}{dt}$, y la corriente sale del condensador, $I = -C\,\dfrac{dV}{dt}$. Juntándolas:
+
+$$
+\frac{d^2V}{dt^2} = -\frac{1}{L\,C}\,V
+$$
+
+Es otra [[ecuacion-diferencial|ecuación diferencial]], esta vez con la derivada de la derivada. Pide una función que, al derivarla dos veces, salga ella misma **cambiada de signo**: un coseno. Empezando en $V_0$ y sin corriente,
+
+$$
+V = V_0 \cos ω_0 t \qquad I = V_0\,\sqrt{\frac{C}{L}}\,\operatorname{sen} ω_0 t
+$$
+
+<Grafica
+	descripcion="Tensión y corriente de un circuito LC según el tiempo. La tensión empieza en 5 voltios y la corriente, en cero. Cuando la tensión pasa por cero, la corriente es máxima, 50 miliamperios"
+	x={[0, 1.3]} y={[-6, 6]} paso={[0.2, 2]} alto={220}
+	ejes={['t (ms)', '']}
+	curvas={[
+		{ f: '5*cos(10*x)', desde: 0, hasta: 1.3 },
+		{ f: '5*sin(10*x)', desde: 0, hasta: 1.3 },
+	]}
+	puntos={[{ x: 0.628, y: 5, etiqueta: 'V', lado: 'n' }, { x: 0.785, y: 5, etiqueta: 'I', lado: 'ne', color: 1 }]}
+/>
+
+(La tensión, en voltios; la corriente, en decenas de miliamperios. Con $C = 1\ \mu \text{F}$ y $L = 10\ \text{mH}$).
+
+</Explica>
+
+<Explica concepto="frecuencia-propia">
+
+Cada circuito LC oscila a su ritmo, la **frecuencia propia**, que solo depende de sus piezas y no de cuánto se ha cargado:
+
+$$
+ω_0 = \frac{1}{\sqrt{L\,C}} \qquad f_0 = \frac{1}{2\pi\,\sqrt{L\,C}}
+$$
+
+Para ir el **doble** de rápido, $L\,C$ tiene que ser **cuatro** veces menor.
+
+**Ejemplo.** Con $L = 10\ \text{mH}$ y $C = 1\ \mu \text{F}$, $ω_0 = \dfrac{1}{\sqrt{10\ \text{mH} \cdot 1\ \mu \text{F}}} = 10^4\ \text{rad}/\text{s}$ y $f_0 = \dfrac{10^4\ \text{rad}/\text{s}}{2\pi} = 1592\ \text{Hz}$: se repite cada $0{,}628\ \text{ms}$.
+
+</Explica>
+
+<Explica concepto="energia-en-un-lc">
+
+Sin resistencia no se pierde nada. La energía pasa del campo eléctrico del condensador al magnético de la bobina, y al revés:
+
+$$
+\frac{1}{2}\,C\,V^2 + \frac{1}{2}\,L\,I^2 = \frac{1}{2}\,C\,V_0^2
+$$
+
+Con ella se halla la corriente en cualquier punto sin saber el instante. La máxima, cuando $V = 0$: $I_{\text{máx}} = V_0\,\sqrt{\dfrac{C}{L}}$.
+
+**Ejemplo.** Con $V_0 = 5\ \text{V}$, $C = 1\ \mu \text{F}$ y $L = 10\ \text{mH}$, la energía es $\dfrac{1}{2} \cdot 1\ \mu \text{F} \cdot (5\ \text{V})^2 = 12{,}5\ \mu \text{J}$ y la corriente máxima, $5\ \text{V} \cdot \sqrt{\dfrac{1\ \mu \text{F}}{10\ \text{mH}}} = 50\ \text{mA}$.
+
+</Explica>
+
+En cada oscilación completa la energía pasa **dos veces** por el condensador: una con la tensión positiva y otra con la negativa.
+
+## Con resistencia
+
+Todos los circuitos reales tienen resistencia, y en ella se pierde un poco de energía en cada vuelta. La oscilación se **amortigua**.
+
+<Explica concepto="amortiguamiento">
+
+En un circuito RLC en serie con poca resistencia, la amplitud baja como una exponencial. El ritmo al que baja es el **coeficiente de amortiguamiento** $α$:
+
+$$
+α = \frac{R}{2\,L} \qquad \text{amplitud} = V_0\,e^{-α t}
+$$
+
+La oscilación también va algo más lenta: $ω_d = \sqrt{ω_0^2 - α^2}$. Si $R$ es pequeña, casi no se nota.
+
+**Ejemplo.** Al de antes se le ponen $20\ \Omega $: $α = \dfrac{20\ \Omega }{2 \cdot 10\ \text{mH}} = 1000\ \text{s}^{-1}$. En $1\ \text{ms}$ la amplitud baja al $37 \%$. Y $ω_d = \sqrt{(10^4\ \text{rad}/\text{s})^2 - (10^3\ \text{rad}/\text{s})^2} = 9950\ \text{rad}/\text{s}$, un $0{,}5 \%$ menos que $ω_0$.
+
+</Explica>
+
+<Explica concepto="tres-regimenes">
+
+Con mucha resistencia, el circuito ya no llega a oscilar. La frontera está en $α = ω_0$, que da la **resistencia crítica**:
+
+$$
+R_c = 2\,\sqrt{\frac{L}{C}}
+$$
+
+| Caso | Cuándo | Qué hace |
+|---|---|---|
+| **subamortiguado** | $R < R_c$ | oscila, cada vez menos |
+| **crítico** | $R = R_c$ | llega al final lo antes posible sin pasarse |
+| **sobreamortiguado** | $R > R_c$ | llega sin pasarse, pero más despacio |
+
+<Grafica
+	descripcion="Tres descargas desde 5 voltios. Con 20 ohmios la tensión oscila y se apaga; con 200, el valor crítico, baja a cero sin pasarse en medio milisegundo; con 500 baja sin pasarse, más despacio"
+	x={[0, 3]} y={[-4, 6]} paso={[1, 2]} alto={240}
+	ejes={['t (ms)', 'V (V)']}
+	curvas={[
+		{ f: '5*e^(-x)*(cos(9.95*x)+0.1005*sin(9.95*x))', desde: 0, hasta: 3 },
+		{ f: '5*e^(-10*x)*(1+10*x)', desde: 0, hasta: 3 },
+		{ f: '5*(47.913*e^(-2.087*x)-2.087*e^(-47.913*x))/45.826', desde: 0, hasta: 3 },
+	]}
+	puntos={[{ x: 0.63, y: 2.66, etiqueta: '20 Ω', lado: 'ne' }, { x: 0.62, y: 0.073, etiqueta: '200 Ω', lado: 's', color: 1 }, { x: 0.25, y: 3.1, etiqueta: '500 Ω', lado: 'ne', color: 2 }]}
+/>
+
+**Ejemplo.** Para $L = 10\ \text{mH}$ y $C = 1\ \mu \text{F}$, $R_c = 2 \cdot \sqrt{\dfrac{10\ \text{mH}}{1\ \mu \text{F}}} = 200\ \Omega $.
+
+</Explica>
+
+Si en el circuito hay además una fuente, pasa lo mismo alrededor de otro valor final. Al conectarlo a $5\ \text{V}$, un circuito subamortiguado se **pasa** de $5\ \text{V}$, vuelve por debajo, y se queda ahí tras unas cuantas oscilaciones. En un chip eso es un problema: el cable de una señal tiene algo de $L$ y de $C$, y un bit que oscila puede leerse mal.
+
+## El móvil: el latido de la radio
+
+Una radio necesita un circuito LC pequeñísimo. Con una bobina de $1\ \text{nH}$, dibujada en espiral dentro del chip, y un condensador de $4{,}4\ \text{pF}$:
+
+$$
+f_0 = \frac{1}{2\pi \cdot \sqrt{1\ \text{nH} \cdot 4{,}4\ \text{pF}}} = 2{,}4\ \text{GHz}
+$$
+
+Es la frecuencia del wifi. Para cambiar de canal, el chip pone o quita condensadores diminutos y la frecuencia se mueve un poco.
+
+El cable de la bobina tiene resistencia, así que la oscilación se apagaría en unas cuantas vueltas. Un transistor (tema 24) repone en cada vuelta lo que se ha perdido, como quien empuja un columpio.
+
+Para saber la hora hace falta más precisión. El reloj del móvil usa un **cristal de cuarzo** que vibra. Desde fuera se porta como un circuito LC con una pérdida pequeñísima, y falla como mucho un par de segundos al día.
+
+(Los números son inventados, pero de ese tamaño).
+
+## Para practicar
+
+- En un circuito LC, ¿dónde está la energía cuando la corriente es cero?
+- Si pones un condensador cuatro veces mayor, ¿qué pasa con la frecuencia?
+- ¿Cambia la frecuencia si cargas el condensador al doble de tensión?
+- Una puerta con muelle que se cierra sin dar golpes ni ir y venir, ¿a cuál de los tres casos se parece?

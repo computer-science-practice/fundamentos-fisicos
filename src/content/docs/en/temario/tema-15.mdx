@@ -1,0 +1,177 @@
+---
+title: 'Topic 15. Oscillations: LC and RLC'
+description: 'Oscillations, the LC circuit, natural frequency, energy going back and forth, the RLC circuit, damping and the three cases: oscillating, critical and overdamped.'
+sidebar:
+  label: '15. Oscillations: LC and RLC'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The wifi antenna raises and lowers its voltage about $2400$ million times a second. No button is pressed that fast. What beats inside the phone so quickly, and always at the same pace?
+
+A capacitor and a coil, separately, reach their final value little by little. **Together** they overshoot, come back, and overshoot again.
+
+## Something that repeats
+
+<Explica concepto="oscilacion">
+
+An **oscillation** is a change that repeats in the same way over and over. The simplest one is a cosine:
+
+$$
+x(t) = A \cos ω t
+$$
+
+- $A$ is the **amplitude**: the furthest it gets from zero.
+- $T$, the **period**: how long one repetition lasts.
+- $f = \dfrac{1}{T}$, the **frequency**: the repetitions per second, in **hertz** (Hz).
+- $ω = 2\pi\,f$, the **angular frequency**, in radians per second.
+
+**Example.** If it repeats every $4 ms$, $f = \dfrac{1}{4 ms} = 250 Hz$ and $ω = 2\pi · 250 Hz = 1571 rad/s$.
+
+</Explica>
+
+## A capacitor and a coil
+
+<Diagrama nombre="tema-15/lc" />
+
+The capacitor is charged to $V_0$ and the switch is closed:
+
+1. The capacitor starts to discharge, but the coil does not let the current jump: it rises little by little.
+2. When the capacitor is **at zero**, the current is **largest**, and the coil does not let it stop.
+3. That current goes on and charges the capacitor **the other way**, up to $-V_0$.
+4. It starts again, in the opposite direction.
+
+<Explica concepto="circuito-lc">
+
+The voltage is the same across both, $V = L\,\dfrac{dI}{dt}$, and the current comes out of the capacitor, $I = -C\,\dfrac{dV}{dt}$. Putting them together:
+
+$$
+\frac{d^2V}{dt^2} = -\frac{1}{L\,C}\,V
+$$
+
+It is another [[ecuacion-diferencial|differential equation]], this time with the derivative of the derivative. It asks for a function that, when differentiated twice, gives itself with the **opposite sign**: a cosine. Starting at $V_0$ and with no current,
+
+$$
+V = V_0 \cos ω_0 t \qquad I = V_0\,\sqrt{\frac{C}{L}}\,\operatorname{sen} ω_0 t
+$$
+
+<Grafica
+	descripcion="Voltage and current of an LC circuit against time. The voltage starts at 5 volts and the current at zero. When the voltage goes through zero, the current is largest, 50 milliamperes"
+	x={[0, 1.3]} y={[-6, 6]} paso={[0.2, 2]} alto={220}
+	ejes={['t (ms)', '']}
+	curvas={[
+		{ f: '5*cos(10*x)', desde: 0, hasta: 1.3 },
+		{ f: '5*sin(10*x)', desde: 0, hasta: 1.3 },
+	]}
+	puntos={[{ x: 0.628, y: 5, etiqueta: 'V', lado: 'n' }, { x: 0.785, y: 5, etiqueta: 'I', lado: 'ne', color: 1 }]}
+/>
+
+(The voltage, in volts; the current, in tens of milliamperes. With $C = 1 µF$ and $L = 10 mH$.)
+
+</Explica>
+
+<Explica concepto="frecuencia-propia">
+
+Each LC circuit oscillates at its own pace, the **natural frequency**, which only depends on its components and not on how much it was charged:
+
+$$
+ω_0 = \frac{1}{\sqrt{L\,C}} \qquad f_0 = \frac{1}{2\pi\,\sqrt{L\,C}}
+$$
+
+To go **twice** as fast, $L\,C$ must be **four** times smaller.
+
+**Example.** With $L = 10\ \text{mH}$ and $C = 1\ \mu \text{F}$, $ω_0 = \dfrac{1}{\sqrt{10\ \text{mH} \cdot 1\ \mu \text{F}}} = 10^4\ \text{rad}/\text{s}$ and $f_0 = \dfrac{10^4\ \text{rad}/\text{s}}{2\pi} = 1592\ \text{Hz}$: it repeats every $0{,}628\ \text{ms}$.
+
+</Explica>
+
+<Explica concepto="energia-en-un-lc">
+
+With no resistance nothing is lost. The energy goes from the electric field of the capacitor to the magnetic field of the coil, and back:
+
+$$
+\frac{1}{2}\,C\,V^2 + \frac{1}{2}\,L\,I^2 = \frac{1}{2}\,C\,V_0^2
+$$
+
+It gives the current at any point without knowing the instant. The largest, when $V = 0$: $I_{\text{max}} = V_0\,\sqrt{\dfrac{C}{L}}$.
+
+**Example.** With $V_0 = 5 V$, $C = 1 µF$ and $L = 10 mH$, the energy is $\dfrac{1}{2} · 1 µF · (5 V)^2 = 12,5 µJ$ and the largest current, $5 V · \sqrt{\dfrac{1 µF}{10 mH}} = 50 mA$.
+
+</Explica>
+
+In each full oscillation the energy goes **twice** through the capacitor: once with the voltage positive and once with it negative.
+
+## With resistance
+
+All real circuits have resistance, and a little energy is lost in it on each round. The oscillation is **damped**.
+
+<Explica concepto="amortiguamiento">
+
+In a series RLC circuit with little resistance, the amplitude falls like an exponential. The pace at which it falls is the **damping coefficient** $α$:
+
+$$
+α = \frac{R}{2\,L} \qquad \text{amplitude} = V_0\,e^{-α t}
+$$
+
+The oscillation is also somewhat slower: $ω_d = \sqrt{ω_0^2 - α^2}$. If $R$ is small, it is hardly noticeable.
+
+**Example.** $20 Ω$ are added to the one above: $α = \dfrac{20 Ω}{2 · 10 mH} = 1000 s^{-1}$. In $1 ms$ the amplitude falls to $37 \%$. And $ω_d = \sqrt{(10^4 rad/s)^2 - (10^3 rad/s)^2} = 9950 rad/s$, $0,5 \%$ less than $ω_0$.
+
+</Explica>
+
+<Explica concepto="tres-regimenes">
+
+With a lot of resistance, the circuit no longer oscillates. The border is at $α = ω_0$, which gives the **critical resistance**:
+
+$$
+R_c = 2\,\sqrt{\frac{L}{C}}
+$$
+
+| Case | When | What it does |
+|---|---|---|
+| **underdamped** | $R < R_c$ | oscillates, less and less |
+| **critical** | $R = R_c$ | gets to the end as soon as possible without overshooting |
+| **overdamped** | $R > R_c$ | gets there without overshooting, but more slowly |
+
+<Grafica
+	descripcion="Three discharges from 5 volts. With 20 ohms the voltage oscillates and dies away; with 200, the critical value, it falls to zero without overshooting in half a millisecond; with 500 it falls without overshooting, more slowly"
+	x={[0, 3]} y={[-4, 6]} paso={[1, 2]} alto={240}
+	ejes={['t (ms)', 'V (V)']}
+	curvas={[
+		{ f: '5*e^(-x)*(cos(9.95*x)+0.1005*sin(9.95*x))', desde: 0, hasta: 3 },
+		{ f: '5*e^(-10*x)*(1+10*x)', desde: 0, hasta: 3 },
+		{ f: '5*(47.913*e^(-2.087*x)-2.087*e^(-47.913*x))/45.826', desde: 0, hasta: 3 },
+	]}
+	puntos={[{ x: 0.63, y: 2.66, etiqueta: '20 Ω', lado: 'ne' }, { x: 0.62, y: 0.073, etiqueta: '200 Ω', lado: 's', color: 1 }, { x: 0.25, y: 3.1, etiqueta: '500 Ω', lado: 'ne', color: 2 }]}
+/>
+
+**Example.** For $L = 10\ \text{mH}$ and $C = 1\ \mu \text{F}$, $R_c = 2 \cdot \sqrt{\dfrac{10\ \text{mH}}{1\ \mu \text{F}}} = 200\ \Omega $.
+
+</Explica>
+
+If the circuit also has a source, the same happens around another final value. When connected to $5\ \text{V}$, an underdamped circuit **overshoots** $5\ \text{V}$, comes back below, and settles there after a few oscillations. In a chip that is a problem: the wire of a signal has some $L$ and some $C$, and a bit that oscillates can be read wrongly.
+
+## The phone: the heartbeat of the radio
+
+A radio needs a tiny LC circuit. With a coil of $1\ \text{nH}$, drawn as a spiral inside the chip, and a capacitor of $4{,}4\ \text{pF}$:
+
+$$
+f_0 = \frac{1}{2\pi \cdot \sqrt{1\ \text{nH} \cdot 4{,}4\ \text{pF}}} = 2{,}4\ \text{GHz}
+$$
+
+That is the frequency of wifi. To change channel, the chip adds or removes minute capacitors and the frequency moves a little.
+
+The wire of the coil has resistance, so the oscillation would die out in a few rounds. A transistor (topic 24) puts back on each round what has been lost, like someone pushing a swing.
+
+To tell the time more precision is needed. The phone's clock uses a **quartz crystal** that vibrates. From outside it behaves like an LC circuit with a tiny loss, and is off by a couple of seconds a day at most.
+
+(The numbers are made up, but of that size.)
+
+## Practice
+
+- In an LC circuit, where is the energy when the current is zero?
+- If you use a capacitor four times larger, what happens to the frequency?
+- Does the frequency change if you charge the capacitor to twice the voltage?
+- A door with a spring that closes without slamming or swinging back and forth: which of the three cases is it like?

@@ -1,0 +1,33 @@
+tipo: electrico
+piezas:
+- tipo: condensador
+  de:
+  - 0
+  - 0
+  a:
+  - 0
+  - 2
+  nombre: C
+  tension: V
+- tipo: interruptor
+  de:
+  - 0
+  - 0
+  a:
+  - 2
+  - 0
+  nombre: S
+  corriente: I
+- tipo: bobina
+  de:
+  - 2
+  - 0
+  a:
+  - 2
+  - 2
+  nombre: L
+cables:
+- - - 0
+    - 2
+  - - 2
+    - 2

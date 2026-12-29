@@ -1,0 +1,11 @@
+nombre: { es: "Frecuencia propia", en: "Natural frequency" }
+tipo: ley
+definicion:
+  es: "El ritmo al que oscila un circuito LC si se le deja solo. Depende solo de L y de C."
+  en: "The pace at which an LC circuit oscillates if left alone. It only depends on L and C."
+formula: "$ω_0 = \\dfrac{1}{\\sqrt{L\\,C}} \\qquad f_0 = \\dfrac{1}{2\\pi\\,\\sqrt{L\\,C}}$"
+alias: { es: ["frecuencia natural", "frecuencia de resonancia"], en: ["resonant frequency"] }
+relacionados: [circuito-lc, oscilacion, amortiguamiento]
+errores:
+  - es: "Olvidar la raíz: con el doble de C no se tiene la mitad de frecuencia."
+    en: "Forgetting the square root: twice the C does not give half the frequency."

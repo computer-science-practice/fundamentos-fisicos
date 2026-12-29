@@ -1,0 +1,8 @@
+nombre: { es: "Amortiguamiento", en: "Damping" }
+tipo: definicion
+definicion:
+  es: "La resistencia hace que la amplitud de las oscilaciones baje como una exponencial."
+  en: "Resistance makes the amplitude of the oscillations fall like an exponential."
+formula: "$α = \\dfrac{R}{2\\,L} \\qquad ω_d = \\sqrt{ω_0^2 - α^2}$"
+alias: { es: ["circuito RLC", "coeficiente de amortiguamiento"], en: ["RLC circuit", "damping coefficient"] }
+relacionados: [tres-regimenes, frecuencia-propia, circuito-lc]
