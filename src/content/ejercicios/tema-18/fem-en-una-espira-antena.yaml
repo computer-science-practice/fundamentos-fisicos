@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-electromagnetica
+- ley-de-faraday
+enunciado:
+  es: Una onda de $100\ \text{MHz}$ tiene $B = 2\ \text{nT}$ de amplitud. Una espira de $50\ \text{cm}^2$,
+    pequeña frente a $λ$, está perpendicular a $\vec{B}$. ¿Qué amplitud tiene su fem?
+  en: A $100\ \text{MHz}$ wave has $B = 2\ \text{nT}$ of amplitude. A loop of $50\ \text{cm}^2$, small
+    compared with $λ$, is perpendicular to $\vec{B}$. What is the amplitude of its emf?
+respuesta: 6,28 mV
+tolerancia: 0.02
+pistas:
+- es: El flujo es $B\,S \cos ω t$.
+  en: The flux is $B\,S \cos ω t$.
+- es: Al derivar sale un factor $ω$.
+  en: Differentiating brings out a factor $ω$.
+explicacion:
+  es: $ω\,B\,S = 2\pi \cdot 100\ \text{MHz} \cdot 2\ \text{nT} \cdot 50\ \text{cm}^2 = 6{,}28\ \text{mV}$.
+    Así recibe una antena de espira ([[onda-electromagnetica|onda electromagnética]]).
+  en: $ω\,B\,S = 2\pi \cdot 100\ \text{MHz} \cdot 2\ \text{nT} \cdot 50\ \text{cm}^2 = 6{,}28\ \text{mV}$.
+    This is how a loop antenna receives ([[onda-electromagnetica|electromagnetic wave]]).

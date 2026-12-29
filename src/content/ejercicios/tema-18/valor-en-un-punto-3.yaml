@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: En la onda $y = 6 \cos(0{,}5 x - 4 t)$, con $x$ en metros, $t$ en segundos e $y$ en centímetros,
+    ¿cuánto vale $y$ en $x = 3\ \text{m}$ y $t = 0{,}2\ \text{s}$? El ángulo va en radianes.
+  en: In the wave $y = 6 \cos(0{,}5 x - 4 t)$, with $x$ in metres, $t$ in seconds and $y$ in centimetres,
+    what is $y$ at $x = 3\ \text{m}$ and $t = 0{,}2\ \text{s}$? The angle is in radians.
+respuesta: 4,59 cm
+tolerancia: 0.02
+pistas:
+- es: Primero lo de dentro del coseno.
+  en: First what is inside the cosine.
+- es: La calculadora, en **radianes**.
+  en: The calculator, in **radians**.
+explicacion:
+  es: $0{,}5 \cdot 3 - 4 \cdot 0{,}2 = 0{,}7$, y $6 \cos(0{,}7\ \text{rad}) = 4{,}59$ ([[funcion-de-onda|función
+    de onda]]).
+  en: $0{,}5 \cdot 3 - 4 \cdot 0{,}2 = 0{,}7$, and $6 \cos(0{,}7\ \text{rad}) = 4{,}59$ ([[funcion-de-onda|wave
+    function]]).

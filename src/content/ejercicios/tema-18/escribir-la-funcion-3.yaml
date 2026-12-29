@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: Una onda de $10\ \text{mm}$ de amplitud y $4\ \text{m}$ de longitud de onda avanza a $6\ \text{m}/\text{s}$.
+    ¿Cuánto valen $k$ y $ω$ en $y = A \cos(k\,x - ω t)$?
+  en: A wave of $10\ \text{mm}$ of amplitude and $4\ \text{m}$ of wavelength moves at $6\ \text{m}/\text{s}$.
+    What are $k$ and $ω$ in $y = A \cos(k\,x - ω t)$?
+casillas:
+- nombre:
+    es: $k$
+    en: $k$
+  respuesta: 1,57 rad/m
+  tolerancia: 0.02
+- nombre:
+    es: $ω$
+    en: $ω$
+  respuesta: 9,42 rad/s
+  tolerancia: 0.02
+pistas:
+- es: $k = \dfrac{2\pi}{λ}$.
+  en: $k = \dfrac{2\pi}{λ}$.
+- es: $ω = v\,k$.
+  en: $ω = v\,k$.
+explicacion:
+  es: $k = \dfrac{2\pi}{4\ \text{m}} = 1{,}571\ \text{rad}/\text{m}$ y $ω = 6\ \text{m}/\text{s} \cdot
+    1{,}571\ \text{rad}/\text{m} = 9{,}42\ \text{rad}/\text{s}$ ([[funcion-de-onda|función de onda]]).
+  en: $k = \dfrac{2\pi}{4\ \text{m}} = 1{,}571\ \text{rad}/\text{m}$ and $ω = 6\ \text{m}/\text{s} \cdot
+    1{,}571\ \text{rad}/\text{m} = 9{,}42\ \text{rad}/\text{s}$ ([[funcion-de-onda|wave function]]).

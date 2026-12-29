@@ -41,3 +41,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 15. [Oscilaciones: LC y RLC](tema-15/) · [examen](tema-15/examen/)
 16. [Corriente alterna e impedancia](tema-16/) · [examen](tema-16/examen/)
 17. [Potencia, resonancia y filtros](tema-17/) · [examen](tema-17/examen/)
+
+## Ondas y luz
+
+18. [Ondas y espectro electromagnético](tema-18/) · [examen](tema-18/examen/)

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espectro-electromagnetico
+enunciado:
+  es: ¿Cuál tiene la **mayor** longitud de onda?
+  en: Which one has the **longest** wavelength?
+opciones:
+- texto:
+    es: El infrarrojo
+    en: Infrared
+  correcta: true
+  porque:
+    es: Es la primera de estas cuatro.
+    en: It is the first of these four.
+- texto:
+    es: El ultravioleta
+    en: Ultraviolet
+  porque:
+    es: Es más corta que la visible.
+    en: It is shorter than visible light.
+- texto:
+    es: La luz verde
+    en: Green light
+  porque:
+    es: Es más corta que el infrarrojo.
+    en: It is shorter than infrared.
+- texto:
+    es: Los rayos X
+    en: X-rays
+  porque:
+    es: Son los más cortos de los cuatro.
+    en: They are the shortest of the four.
+pistas:
+- es: Radio, microondas, infrarrojo, visible, ultravioleta, rayos X, gamma.
+  en: Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma.
+explicacion:
+  es: Esa lista va de mayor a menor longitud de onda ([[espectro-electromagnetico|espectro]]).
+  en: That list goes from longest to shortest wavelength ([[espectro-electromagnetico|spectrum]]).

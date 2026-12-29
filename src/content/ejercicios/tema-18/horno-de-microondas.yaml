@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- onda-electromagnetica
+- espectro-electromagnetico
+- jaula-de-faraday
+enunciado:
+  es: La puerta de un horno de microondas ($2{,}45\ \text{GHz}$) tiene una rejilla con agujeros de $1\
+    \text{mm}$. Se ve el interior, pero las microondas no salen. ¿Por qué?
+  en: The door of a microwave oven ($2{,}45\ \text{GHz}$) has a grid with $1\ \text{mm}$ holes. The inside
+    can be seen, but the microwaves do not get out. Why?
+opciones:
+- texto:
+    es: La luz no es una onda electromagnética
+    en: Light is not an electromagnetic wave
+  porque:
+    es: Lo es, con $λ$ mucho menor.
+    en: It is, with a much shorter $λ$.
+- texto:
+    es: El cristal absorbe las microondas y no la luz
+    en: The glass absorbs microwaves and not light
+  porque:
+    es: Quien las para es la rejilla.
+    en: It is the grid that stops them.
+- texto:
+    es: Los agujeros son pequeños para ondas de $12\ \text{cm}$
+    en: The holes are small for waves of $12\ \text{cm}$
+  correcta: true
+  porque:
+    es: Para la luz, de $500\ \text{nm}$, son enormes.
+    en: For light, of $500\ \text{nm}$, they are huge.
+- texto:
+    es: Las microondas van más despacio que la luz
+    en: Microwaves go slower than light
+  porque:
+    es: Van igual de rápido.
+    en: They go just as fast.
+pistas:
+- es: Calcula las dos longitudes de onda y compáralas con el agujero.
+  en: Work out both wavelengths and compare them with the hole.
+- es: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}45\ \text{GHz}} = 12{,}2\ \text{cm}$.
+  en: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}45\ \text{GHz}} = 12{,}2\ \text{cm}$.
+explicacion:
+  es: Con agujeros mucho menores que $λ$, la rejilla se comporta como una jaula de Faraday cerrada ([[espectro-electromagnetico|espectro]]).
+  en: With holes much smaller than $λ$, the grid behaves like a closed Faraday cage ([[espectro-electromagnetico|spectrum]]).

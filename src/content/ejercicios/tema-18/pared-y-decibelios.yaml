@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+- decibelio
+enunciado:
+  es: Un router da $-40$ dB respecto a cierta referencia a $5\ \text{m}$. Al otro lado de una pared que
+    quita $6$ dB, a $20\ \text{m}$, ¿cuántos decibelios se reciben? Escribe solo el número.
+  en: A router gives $-40$ dB relative to some reference at $5\ \text{m}$. On the other side of a wall
+    that takes off $6$ dB, at $20\ \text{m}$, how many decibels are received? Write only the number.
+respuesta: '-58'
+tolerancia: 0.01
+pistas:
+- es: Cuatro veces más lejos, el campo es cuatro veces menor.
+  en: Four times further, the field is four times smaller.
+- es: $20 \log_{10} \dfrac{1}{4} = -12$.
+  en: $20 \log_{10} \dfrac{1}{4} = -12$.
+explicacion:
+  es: '$-40 - 12 - 6 = -58$: los decibelios de la distancia y los de la pared se suman ([[intensidad-de-una-onda|intensidad]]).'
+  en: '$-40 - 12 - 6 = -58$: the decibels of the distance and of the wall add up ([[intensidad-de-una-onda|intensity]]).'

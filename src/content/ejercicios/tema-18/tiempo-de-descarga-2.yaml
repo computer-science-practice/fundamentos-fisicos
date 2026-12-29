@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- modulacion
+enunciado:
+  es: Un canal ocupa $10\ \text{MHz}$ y usa $4$ símbolos distintos. ¿Cuántos bits por segundo da, más
+    o menos, y cuánto tarda un archivo de $5 MB$? ($1 MB = 8\ \text{Mbit}$).
+  en: A channel takes up $10\ \text{MHz}$ and uses $4$ different symbols. Roughly how many bits per second
+    does it give, and how long does a $5 MB$ file take? ($1 MB = 8\ \text{Mbit}$).
+casillas:
+- nombre:
+    es: velocidad
+    en: rate
+  respuesta: 20 Mbit/s
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 2 s
+  tolerancia: 0.02
+pistas:
+- es: $Δf \cdot \log_2 M$.
+  en: $Δf \cdot \log_2 M$.
+- es: 'Pasa el archivo a bits: por $8$.'
+  en: 'Turn the file into bits: times $8$.'
+explicacion:
+  es: '$\log_2 4 = 2$, así que $10\ \text{MHz} \cdot 2\ \text{bits} = 20\ \text{Mbit}/\text{s}$. El archivo
+    son $40\ \text{Mbit}$: $\dfrac{40\ \text{Mbit}}{20\ \text{Mbit}/\text{s}} = 2\ \text{s}$ ([[modulacion|modulación]]).'
+  en: '$\log_2 4 = 2$, so $10\ \text{MHz} \cdot 2\ \text{bits} = 20\ \text{Mbit}/\text{s}$. The file is
+    $40\ \text{Mbit}$: $\dfrac{40\ \text{Mbit}}{20\ \text{Mbit}/\text{s}} = 2\ \text{s}$ ([[modulacion|modulation]]).'

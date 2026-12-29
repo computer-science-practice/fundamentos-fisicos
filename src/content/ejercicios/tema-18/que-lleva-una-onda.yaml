@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- onda
+enunciado:
+  es: Una onda en el mar pasa por debajo de un corcho que flota lejos de la orilla. ¿Qué hace el corcho?
+  en: A wave at sea passes under a cork floating far from the shore. What does the cork do?
+opciones:
+- texto:
+    es: No se mueve nada en absoluto
+    en: It does not move at all
+  porque:
+    es: La onda mueve el agua en su sitio.
+    en: The wave moves the water in place.
+- texto:
+    es: Avanza con la onda hasta la orilla
+    en: It moves with the wave to the shore
+  porque:
+    es: Se movería el agua entera.
+    en: All the water would move.
+- texto:
+    es: Sube y baja casi en el mismo sitio
+    en: It goes up and down almost in place
+  correcta: true
+  porque:
+    es: La onda lleva energía, no agua.
+    en: The wave carries energy, not water.
+- texto:
+    es: Avanza en sentido contrario
+    en: It moves the opposite way
+  porque:
+    es: No hay transporte de materia.
+    en: No matter is carried.
+pistas:
+- es: ¿Qué transporta una onda?
+  en: What does a wave carry?
+explicacion:
+  es: Energía, pero no materia ([[onda|onda]]).
+  en: Energy, but not matter ([[onda|wave]]).

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-electromagnetica
+enunciado:
+  es: Un satélite de televisión está a $36\,000\ \text{km}$. ¿Cuánto tarda una señal en subir y bajar?
+    ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A television satellite is $36\,000\ \text{km}$ away. How long does a signal take to go up and down?
+    ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 240 ms
+pistas:
+- es: El camino es doble.
+  en: The way is double.
+- es: $t = \dfrac{d}{c}$.
+  en: $t = \dfrac{d}{c}$.
+explicacion:
+  es: $\dfrac{2 \cdot 3{,}6 \cdot 10^7\ \text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 240\ \text{ms}$.
+    Por eso las videollamadas por satélite se cortan al hablar a la vez ([[onda-electromagnetica|onda
+    electromagnética]]).
+  en: $\dfrac{2 \cdot 3{,}6 \cdot 10^7\ \text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 240\ \text{ms}$.
+    That is why in satellite video calls people talk over each other ([[onda-electromagnetica|electromagnetic
+    wave]]).

@@ -1,0 +1,27 @@
+tipo: circuito
+dificultad: baja
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: Una onda es $y = 0{,}1 \cos(10 x - 3400 t)$, en metros y segundos. ¿Cuáles son su longitud de onda
+    y su velocidad?
+  en: A wave is $y = 0{,}1 \cos(10 x - 3400 t)$, in metres and seconds. What are its wavelength and its
+    speed?
+casillas:
+- nombre:
+    es: $λ$
+    en: $λ$
+  respuesta: 0,628 m
+  tolerancia: 0.02
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 340 m/s
+pistas:
+- es: $k = \dfrac{2\pi}{λ}$ y $v = \dfrac{ω}{k}$.
+  en: $k = \dfrac{2\pi}{λ}$ and $v = \dfrac{ω}{k}$.
+explicacion:
+  es: $λ = \dfrac{2\pi}{10} = 0{,}628$ metros y $v = \dfrac{3400}{10} = 340$ metros por segundo ([[funcion-de-onda|función
+    de onda]]).
+  en: $λ = \dfrac{2\pi}{10} = 0{,}628$ metres and $v = \dfrac{3400}{10} = 340$ metres per second ([[funcion-de-onda|wave
+    function]]).

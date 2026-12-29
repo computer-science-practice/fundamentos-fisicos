@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- modulacion
+enunciado:
+  es: Un wifi pasa de $64$ a $128$ símbolos con el mismo ancho de banda. ¿Cuánto sube la velocidad?
+  en: A wifi network goes from $64$ to $128$ symbols with the same bandwidth. How much does the rate rise?
+opciones:
+- texto:
+    es: El doble, como los símbolos
+    en: It doubles, like the symbols
+  porque:
+    es: Va con el logaritmo.
+    en: It goes with the logarithm.
+- texto:
+    es: 'Nada: el ancho es el mismo'
+    en: 'Not at all: the width is the same'
+  porque:
+    es: Cada símbolo lleva un bit más.
+    en: Each symbol carries one more bit.
+- texto:
+    es: La mitad, porque son más
+    en: It halves, because there are more
+  porque:
+    es: Más símbolos, más bits en cada uno.
+    en: More symbols, more bits in each.
+- texto:
+    es: Un $17$ %, de $6$ a $7$ bits
+    en: By $17$%, from $6$ to $7$ bits
+  correcta: true
+  porque:
+    es: $\dfrac{7}{6} = 1{,}17$.
+    en: $\dfrac{7}{6} = 1{,}17$.
+pistas:
+- es: $\log_2 64 = 6$.
+  en: $\log_2 64 = 6$.
+- es: Doblar $M$ suma un bit.
+  en: Doubling $M$ adds one bit.
+explicacion:
+  es: $\log_2 128 = 7$ ([[modulacion|modulación]]).
+  en: $\log_2 128 = 7$ ([[modulacion|modulation]]).

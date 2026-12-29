@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- onda-electromagnetica
+enunciado:
+  es: ¿Por qué la luz de una estrella llega hasta aquí y el sonido de su superficie no?
+  en: Why does the light of a star reach us and the sound of its surface not?
+opciones:
+- texto:
+    es: La luz no necesita un medio y el sonido sí
+    en: Light needs no medium and sound does
+  correcta: true
+  porque:
+    es: El espacio está casi vacío.
+    en: Space is almost empty.
+- texto:
+    es: La luz es longitudinal y el sonido transversal
+    en: Light is longitudinal and sound transverse
+  porque:
+    es: Es al revés.
+    en: It is the other way round.
+- texto:
+    es: La luz lleva mucha más energía que el sonido
+    en: Light carries much more energy than sound
+  porque:
+    es: No es cuestión de energía.
+    en: It is not a matter of energy.
+- texto:
+    es: La luz es mucho más rápida que el sonido
+    en: Light is much faster than sound
+  porque:
+    es: Lento también llegaría.
+    en: Something slow would arrive too.
+pistas:
+- es: ¿Qué hay entre la estrella y nosotros?
+  en: What is there between the star and us?
+- es: El sonido es aire que se mueve.
+  en: Sound is moving air.
+explicacion:
+  es: Los campos se sostienen el uno al otro; el sonido necesita algo que oscile ([[onda-electromagnetica|onda
+    electromagnética]]).
+  en: The fields keep each other going; sound needs something that oscillates ([[onda-electromagnetica|electromagnetic
+    wave]]).

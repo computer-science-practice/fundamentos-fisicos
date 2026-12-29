@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- modulacion
+enunciado:
+  es: Un canal ocupa $80\ \text{MHz}$ y usa $1024$ símbolos distintos. ¿Cuántos bits por segundo da, más
+    o menos, y cuánto tarda un archivo de $500 MB$? ($1 MB = 8\ \text{Mbit}$).
+  en: A channel takes up $80\ \text{MHz}$ and uses $1024$ different symbols. Roughly how many bits per
+    second does it give, and how long does a $500 MB$ file take? ($1 MB = 8\ \text{Mbit}$).
+casillas:
+- nombre:
+    es: velocidad
+    en: rate
+  respuesta: 800 Mbit/s
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 5 s
+  tolerancia: 0.02
+pistas:
+- es: $Δf \cdot \log_2 M$.
+  en: $Δf \cdot \log_2 M$.
+- es: 'Pasa el archivo a bits: por $8$.'
+  en: 'Turn the file into bits: times $8$.'
+explicacion:
+  es: '$\log_2 1024 = 10$, así que $80\ \text{MHz} \cdot 10\ \text{bits} = 800\ \text{Mbit}/\text{s}$.
+    El archivo son $4000\ \text{Mbit}$: $\dfrac{4000\ \text{Mbit}}{800\ \text{Mbit}/\text{s}} = 5\ \text{s}$
+    ([[modulacion|modulación]]).'
+  en: '$\log_2 1024 = 10$, so $80\ \text{MHz} \cdot 10\ \text{bits} = 800\ \text{Mbit}/\text{s}$. The
+    file is $4000\ \text{Mbit}$: $\dfrac{4000\ \text{Mbit}}{800\ \text{Mbit}/\text{s}} = 5\ \text{s}$
+    ([[modulacion|modulation]]).'

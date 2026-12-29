@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- modulacion
+enunciado:
+  es: 'Una onda lleva los datos $1, 0, 1$ así: con un $1$ oscila deprisa, y con un $0$, más despacio,
+    siempre con la misma altura. ¿Qué se modula?'
+  en: 'A wave carries the data $1, 0, 1$ like this: for a $1$ it oscillates fast, and for a $0$, more
+    slowly, always with the same height. What is being modulated?'
+opciones:
+- texto:
+    es: La velocidad
+    en: The speed
+  porque:
+    es: Es siempre $c$.
+    en: It is always $c$.
+- texto:
+    es: La polarización
+    en: The polarization
+  porque:
+    es: No se dice nada de la dirección.
+    en: Nothing is said about the direction.
+- texto:
+    es: La frecuencia
+    en: The frequency
+  correcta: true
+  porque:
+    es: Cambia lo deprisa que oscila.
+    en: How fast it oscillates changes.
+- texto:
+    es: La amplitud
+    en: The amplitude
+  porque:
+    es: La altura no cambia.
+    en: The height does not change.
+pistas:
+- es: ¿Qué cambia de un bit al siguiente?
+  en: What changes from one bit to the next?
+- es: 'Deprisa y despacio: ciclos por segundo.'
+  en: 'Fast and slow: cycles per second.'
+explicacion:
+  es: 'Es lo que hace la radio FM, y de ahí su nombre: frecuencia modulada ([[modulacion|modulación]]).'
+  en: 'That is what FM radio does, hence its name: frequency modulation ([[modulacion|modulation]]).'

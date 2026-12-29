@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Del sol llegan $1000\ \text{W}/\text{m}^2$ a un día despejado. ¿Qué amplitud tiene su campo eléctrico?
+    ($μ_0\,c = 377\ \Omega $).
+  en: On a clear day $1000\ \text{W}/\text{m}^2$ arrive from the sun. What is the amplitude of its electric
+    field? ($μ_0\,c = 377\ \Omega $).
+respuesta: 868 V/m
+etiqueta:
+  es: $E =$
+  en: $E =$
+tolerancia: 0.02
+pistas:
+- es: $I = \dfrac{E^2}{2\,μ_0\,c}$.
+  en: $I = \dfrac{E^2}{2\,μ_0\,c}$.
+- es: Despeja $E^2$ y haz la raíz.
+  en: Solve for $E^2$ and take the square root.
+explicacion:
+  es: $E = \sqrt{2 \cdot 377\ \Omega \cdot 1000\ \text{W}/\text{m}^2} = 868\ \text{V}/\text{m}$ ([[intensidad-de-una-onda|intensidad]]).
+  en: $E = \sqrt{2 \cdot 377\ \Omega \cdot 1000\ \text{W}/\text{m}^2} = 868\ \text{V}/\text{m}$ ([[intensidad-de-una-onda|intensity]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- onda-electromagnetica
+- producto-vectorial
+enunciado:
+  es: En un punto y un instante, $\vec{E}$ apunta hacia el norte y $\vec{B}$, hacia arriba. ¿Hacia dónde
+    avanza la onda?
+  en: At one point and instant, $\vec{E}$ points north and $\vec{B}$, up. Which way does the wave move?
+opciones:
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: Es la dirección de $\vec{B}$, y la onda es transversal.
+    en: That is the direction of $\vec{B}$, and the wave is transverse.
+- texto:
+    es: Hacia el norte
+    en: North
+  porque:
+    es: Es la dirección de $\vec{E}$, y la onda es transversal.
+    en: That is the direction of $\vec{E}$, and the wave is transverse.
+- texto:
+    es: Hacia el este
+    en: East
+  correcta: true
+  porque:
+    es: Es el sentido de $\vec{E} \times \vec{B}$.
+    en: It is the direction of $\vec{E} \times \vec{B}$.
+- texto:
+    es: Hacia el oeste
+    en: West
+  porque:
+    es: Eso es $\vec{B} \times \vec{E}$.
+    en: That is $\vec{B} \times \vec{E}$.
+pistas:
+- es: El avance es perpendicular a los dos campos.
+  en: The motion is perpendicular to both fields.
+- es: Regla de la mano derecha con $\vec{E} \times \vec{B}$.
+  en: Right-hand rule with $\vec{E} \times \vec{B}$.
+explicacion:
+  es: Con el este en $x$, el norte en $y$ y arriba en $z$, el producto $\vec{E} \times \vec{B}$ apunta
+    hacia el este ([[onda-electromagnetica|onda electromagnética]]).
+  en: With east as $x$, north as $y$ and up as $z$, the product $\vec{E} \times \vec{B}$ points east ([[onda-electromagnetica|electromagnetic
+    wave]]).

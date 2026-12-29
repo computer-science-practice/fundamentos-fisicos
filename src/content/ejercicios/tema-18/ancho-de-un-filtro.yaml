@@ -1,0 +1,29 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- modulacion
+- factor-de-calidad
+enunciado:
+  es: Un canal de $20\ \text{MHz}$ está centrado en $5{,}2\ \text{GHz}$. ¿Qué factor de calidad tiene
+    un filtro que deja pasar justo ese canal, y cuántos bits por segundo caben con $4$ símbolos?
+  en: A $20\ \text{MHz}$ channel is centred at $5{,}2\ \text{GHz}$. What is the quality factor of a filter
+    that lets just that channel through, and how many bits per second fit with $4$ symbols?
+casillas:
+- nombre:
+    es: $Q$
+    en: $Q$
+  respuesta: '260'
+- nombre:
+    es: velocidad
+    en: rate
+  respuesta: 40 Mbit/s
+pistas:
+- es: $Q = \dfrac{f_0}{Δf}$, del tema 17.
+  en: $Q = \dfrac{f_0}{Δf}$, from topic 17.
+- es: $\log_2 4 = 2$ bits en cada símbolo.
+  en: $\log_2 4 = 2$ bits in each symbol.
+explicacion:
+  es: $\dfrac{5{,}2\ \text{GHz}}{20\ \text{MHz}} = 260$ y $20\ \text{MHz} \cdot 2\ \text{bits} = 40\ \text{Mbit}/\text{s}$
+    ([[modulacion|modulación]]).
+  en: $\dfrac{5{,}2\ \text{GHz}}{20\ \text{MHz}} = 260$ and $20\ \text{MHz} \cdot 2\ \text{bits} = 40\
+    \text{Mbit}/\text{s}$ ([[modulacion|modulation]]).

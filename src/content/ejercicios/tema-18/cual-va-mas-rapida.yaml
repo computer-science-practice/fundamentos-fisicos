@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- onda-electromagnetica
+- espectro-electromagnetico
+enunciado:
+  es: 'En el vacío, ¿qué va más rápido: la radio, la luz azul o los rayos X?'
+  en: 'In a vacuum, what goes faster: radio, blue light or X-rays?'
+opciones:
+- texto:
+    es: Los rayos X
+    en: X-rays
+  porque:
+    es: Tienen más frecuencia, no más velocidad.
+    en: They have more frequency, not more speed.
+- texto:
+    es: La luz azul
+    en: Blue light
+  porque:
+    es: No es más rápida que otras.
+    en: It is no faster than others.
+- texto:
+    es: La radio
+    en: Radio
+  porque:
+    es: Tiene más longitud de onda, no más velocidad.
+    en: It has a longer wavelength, not more speed.
+- texto:
+    es: Las tres igual
+    en: All three the same
+  correcta: true
+  porque:
+    es: Todas van a $c$.
+    en: They all go at $c$.
+pistas:
+- es: ¿Depende $c$ de la frecuencia?
+  en: Does $c$ depend on the frequency?
+explicacion:
+  es: $c = 3 \cdot 10^8\ \text{m}/\text{s}$ para todo el espectro ([[onda-electromagnetica|onda electromagnética]]).
+  en: $c = 3 \cdot 10^8\ \text{m}/\text{s}$ for the whole spectrum ([[onda-electromagnetica|electromagnetic
+    wave]]).

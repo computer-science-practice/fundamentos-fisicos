@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+- espectro-electromagnetico
+enunciado:
+  es: Una emisora de radio FM usa ondas de $100\ \text{MHz}$. ¿Cuál es su longitud de onda? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+  en: An FM radio station uses waves of $100\ \text{MHz}$. What is their wavelength? ($c = 3 \cdot 10^8\
+    \text{m}/\text{s}$).
+respuesta: 3 m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $c = λ\,f$.
+  en: $c = λ\,f$.
+explicacion:
+  es: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{100\ \text{MHz}} = 3\ \text{m}$ ([[longitud-de-onda|longitud
+    de onda]]).
+  en: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{100\ \text{MHz}} = 3\ \text{m}$ ([[longitud-de-onda|wavelength]]).

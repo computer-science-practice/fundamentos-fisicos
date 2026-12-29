@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: ¿Verdadero o falso? La onda $y = 3 \cos(4 x + 8 t)$ avanza hacia la derecha.
+  en: True or false? The wave $y = 3 \cos(4 x + 8 t)$ moves to the right.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira el signo que hay entre los dos términos.
+  en: Look at the sign between the two terms.
+explicacion:
+  es: 'Con un más avanza hacia la izquierda: al crecer $t$, para seguir en la misma cresta $x$ tiene que
+    bajar ([[funcion-de-onda|función de onda]]).'
+  en: 'With a plus it moves to the left: as $t$ grows, to stay on the same crest $x$ must fall ([[funcion-de-onda|wave
+    function]]).'

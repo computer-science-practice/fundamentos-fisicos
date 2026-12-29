@@ -42,7 +42,7 @@ A condensed version of each topic, for revision.
 
 ## Waves and light
 
-18. Waves and the electromagnetic spectrum
+18. [Waves and the electromagnetic spectrum](tema-18/)
 19. Reflection, refraction and optical fibre
 20. Interference and diffraction
 21. Photons, light emission and lasers

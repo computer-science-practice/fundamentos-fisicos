@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- modulacion
+enunciado:
+  es: Un canal de $20\ \text{MHz}$ con $16$ símbolos se queda corto. ¿Qué da **más** velocidad?
+  en: A $20\ \text{MHz}$ channel with $16$ symbols is not enough. What gives **more** speed?
+opciones:
+- texto:
+    es: Dejar el ancho y pasar a $64$ símbolos
+    en: Keep the width and go to $64$ symbols
+  porque:
+    es: $20 \cdot 6 = 120$.
+    en: $20 \cdot 6 = 120$.
+- texto:
+    es: Dejar el ancho y pasar a $32$ símbolos
+    en: Keep the width and go to $32$ symbols
+  porque:
+    es: $20 \cdot 5 = 100$.
+    en: $20 \cdot 5 = 100$.
+- texto:
+    es: Cambiar a $5\ \text{GHz}$ con el mismo ancho y símbolos
+    en: Move to $5\ \text{GHz}$ with the same width and symbols
+  porque:
+    es: Lo que cuenta es el ancho, no el centro.
+    en: What counts is the width, not the centre.
+- texto:
+    es: Doblar el ancho y dejar los $16$ símbolos
+    en: Double the width and keep the $16$ symbols
+  correcta: true
+  porque:
+    es: $40 \cdot 4 = 160$.
+    en: $40 \cdot 4 = 160$.
+pistas:
+- es: Calcula $Δf \cdot \log_2 M$ en cada caso.
+  en: Work out $Δf \cdot \log_2 M$ in each case.
+- es: Ahora son $20 \cdot 4 = 80$.
+  en: Now it is $20 \cdot 4 = 80$.
+explicacion:
+  es: El ancho cuenta entero y los símbolos, solo por su logaritmo. Por eso las bandas nuevas, con canales
+    más anchos, son tan rápidas ([[modulacion|modulación]]).
+  en: The width counts in full and the symbols only through their logarithm. That is why the new bands,
+    with wider channels, are so fast ([[modulacion|modulation]]).

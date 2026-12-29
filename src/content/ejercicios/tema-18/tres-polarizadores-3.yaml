@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz **sin polarizar** de $40\ \text{W}/\text{m}^2$ pasa por tres polarizadores. El segundo está
+    girado $60^\circ $ respecto al primero, y el tercero, $60^\circ $ respecto al primero, en el mismo
+    sentido. ¿Qué intensidad sale?
+  en: '**Unpolarized** light of $40\ \text{W}/\text{m}^2$ goes through three polarizers. The second is
+    turned $60^\circ $ from the first, and the third, $60^\circ $ from the first, the same way. What intensity
+    comes out?'
+respuesta: 5 W/m²
+tolerancia: 0.02
+pistas:
+- es: El primero deja la mitad.
+  en: The first one leaves half.
+- es: En cada uno de los otros, el ángulo que cuenta es el que forma con el **anterior**.
+  en: In each of the others, the angle that counts is the one with the **previous** one.
+explicacion:
+  es: Tras el primero, $20\ \text{W}/\text{m}^2$. Después, $20\ \text{W}/\text{m}^2 \cdot (\cos 60^\circ
+    )^2 \cdot (\cos 0^\circ )^2 = 5\ \text{W}/\text{m}^2$ ([[polarizacion|polarización]]).
+  en: After the first, $20\ \text{W}/\text{m}^2$. Then, $20\ \text{W}/\text{m}^2 \cdot (\cos 60^\circ
+    )^2 \cdot (\cos 0^\circ )^2 = 5\ \text{W}/\text{m}^2$ ([[polarizacion|polarization]]).

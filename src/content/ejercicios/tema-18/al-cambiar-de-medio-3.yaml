@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: Una onda de $100\ \text{MHz}$ pasa de el vacío, donde va a $3 \cdot 10^{8}\ \text{m}/\text{s}$,
+    a un cable, donde va a $2 \cdot 10^{8}\ \text{m}/\text{s}$. ¿Cuánto vale su longitud de onda en cada
+    sitio?
+  en: A wave of $100\ \text{MHz}$ goes from a vacuum, where it travels at $3 \cdot 10^{8}\ \text{m}/\text{s}$,
+    into a cable, where it travels at $2 \cdot 10^{8}\ \text{m}/\text{s}$. What is its wavelength in each
+    place?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 3 m
+  tolerancia: 0.02
+- nombre:
+    es: después
+    en: after
+  respuesta: 2 m
+  tolerancia: 0.02
+pistas:
+- es: La frecuencia no cambia.
+  en: The frequency does not change.
+- es: $λ = \dfrac{v}{f}$ en cada medio.
+  en: $λ = \dfrac{v}{f}$ in each medium.
+explicacion:
+  es: $\dfrac{3 \cdot 10^{8}\ \text{m}/\text{s}}{100\ \text{MHz}} = 3\ \text{m}$ y $\dfrac{2 \cdot 10^{8}\
+    \text{m}/\text{s}}{100\ \text{MHz}} = 2\ \text{m}$ ([[longitud-de-onda|longitud de onda]]).
+  en: $\dfrac{3 \cdot 10^{8}\ \text{m}/\text{s}}{100\ \text{MHz}} = 3\ \text{m}$ and $\dfrac{2 \cdot 10^{8}\
+    \text{m}/\text{s}}{100\ \text{MHz}} = 2\ \text{m}$ ([[longitud-de-onda|wavelength]]).

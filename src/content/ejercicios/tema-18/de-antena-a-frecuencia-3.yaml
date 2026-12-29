@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- antena
+- longitud-de-onda
+enunciado:
+  es: Una antena de $500\ \text{mm}$ mide la mitad de la longitud de onda. ¿Para qué frecuencia está hecha?
+    ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: An antenna of $500\ \text{mm}$ measures half of the wavelength. What frequency is it made for? ($c
+    = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 300 MHz
+etiqueta:
+  es: $f =$
+  en: $f =$
+tolerancia: 0.02
+pistas:
+- es: Primero $λ$, que es mayor que la antena.
+  en: First $λ$, which is longer than the antenna.
+- es: $f = \dfrac{c}{λ}$.
+  en: $f = \dfrac{c}{λ}$.
+explicacion:
+  es: $λ = 2 \cdot 500\ \text{mm} = 1\ \text{m}$ y $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1\ \text{m}}
+    = 300\ \text{MHz}$ ([[antena|antena]]).
+  en: $λ = 2 \cdot 500\ \text{mm} = 1\ \text{m}$ and $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1\ \text{m}}
+    = 300\ \text{MHz}$ ([[antena|antenna]]).

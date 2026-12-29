@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- espectro-electromagnetico
+enunciado:
+  es: La luz visible va de $400\ \text{nm}$ a $750\ \text{nm}$. ¿Entre qué frecuencias está?
+  en: Visible light goes from $400\ \text{nm}$ to $750\ \text{nm}$. Between what frequencies is it?
+casillas:
+- nombre:
+    es: la menor
+    en: the lowest
+  respuesta: 4·10^14 Hz
+- nombre:
+    es: la mayor
+    en: the highest
+  respuesta: 7,5·10^14 Hz
+pistas:
+- es: La frecuencia menor es la de la onda más larga.
+  en: The lowest frequency is that of the longest wave.
+- es: $f = \dfrac{c}{λ}$.
+  en: $f = \dfrac{c}{λ}$.
+explicacion:
+  es: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{750\ \text{nm}} = 4 \cdot 10^{14}\ \text{Hz}$ (rojo) y
+    $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{400\ \text{nm}} = 7{,}5 \cdot 10^{14}\ \text{Hz}$ (violeta)
+    ([[espectro-electromagnetico|espectro]]).
+  en: $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{750\ \text{nm}} = 4 \cdot 10^{14}\ \text{Hz}$ (red) and
+    $\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{400\ \text{nm}} = 7{,}5 \cdot 10^{14}\ \text{Hz}$ (violet)
+    ([[espectro-electromagnetico|spectrum]]).

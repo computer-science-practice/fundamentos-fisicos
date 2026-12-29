@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- polarizacion
+enunciado:
+  es: Entre dos polarizadores cruzados, que no dejan pasar nada, se mete un tercero a $45^\circ $. ¿Qué
+    pasa?
+  en: Between two crossed polarizers, which let nothing through, a third one is placed at $45^\circ $.
+    What happens?
+opciones:
+- texto:
+    es: Sigue sin pasar nada
+    en: Still nothing gets through
+  porque:
+    es: El segundo deja la luz a $45^\circ $, y el tercero ya deja una parte.
+    en: The second leaves the light at $45^\circ $, and the third then lets some through.
+- texto:
+    es: Pasa algo de luz
+    en: Some light gets through
+  correcta: true
+  porque:
+    es: El del medio gira la polarización.
+    en: The middle one turns the polarization.
+- texto:
+    es: Pasa toda la luz
+    en: All the light gets through
+  porque:
+    es: Cada uno se queda con una parte.
+    en: Each one keeps a part.
+- texto:
+    es: Pasa la mitad de la luz
+    en: Half the light gets through
+  porque:
+    es: Se pierde en los tres.
+    en: Some is lost in all three.
+pistas:
+- es: La luz que sale de un polarizador va según el eje de **ese** polarizador.
+  en: The light leaving a polarizer follows the axis of **that** polarizer.
+- es: $\cos^2 45^\circ $ dos veces.
+  en: $\cos^2 45^\circ $ twice.
+explicacion:
+  es: $\dfrac{1}{2} \cdot \dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{1}{8}$ de la luz sin polarizar del
+    principio ([[polarizacion|polarización]]).
+  en: $\dfrac{1}{2} \cdot \dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{1}{8}$ of the initial unpolarized light
+    ([[polarizacion|polarization]]).

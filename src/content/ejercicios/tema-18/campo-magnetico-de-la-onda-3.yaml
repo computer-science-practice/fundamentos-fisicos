@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- onda-electromagnetica
+enunciado:
+  es: El campo eléctrico de una onda electromagnética tiene $0{,}9\ \text{V}/\text{m}$ de amplitud. ¿Cuál
+    es la amplitud del campo magnético? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: The electric field of an electromagnetic wave has an amplitude of $0{,}9\ \text{V}/\text{m}$. What
+    is the amplitude of the magnetic field? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 3 nT
+etiqueta:
+  es: $B =$
+  en: $B =$
+tolerancia: 0.02
+pistas:
+- es: $E = c\,B$.
+  en: $E = c\,B$.
+explicacion:
+  es: $B = \dfrac{0{,}9\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 3\ \text{nT}$ ([[onda-electromagnetica|onda
+    electromagnética]]).
+  en: $B = \dfrac{0{,}9\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 3\ \text{nT}$ ([[onda-electromagnetica|electromagnetic
+    wave]]).

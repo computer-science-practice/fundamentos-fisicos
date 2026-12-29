@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: ¿Cuál es la frecuencia de una luz roja de $650\ \text{nm}$ en el vacío? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: What is the frequency of red light of $650\ \text{nm}$ in a vacuum? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 4,62·10^14 Hz
+etiqueta:
+  es: $f =$
+  en: $f =$
+tolerancia: 0.02
+pistas:
+- es: Despeja $f$ en $c = λ\,f$.
+  en: Solve $c = λ\,f$ for $f$.
+explicacion:
+  es: $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{650\ \text{nm}} = 4{,}62 \cdot 10^{14}\ \text{Hz}$
+    ([[longitud-de-onda|longitud de onda]]).
+  en: $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{650\ \text{nm}} = 4{,}62 \cdot 10^{14}\ \text{Hz}$
+    ([[longitud-de-onda|wavelength]]).

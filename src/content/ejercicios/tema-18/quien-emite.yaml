@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- onda-electromagnetica
+enunciado:
+  es: ¿Qué emite ondas electromagnéticas?
+  en: What emits electromagnetic waves?
+opciones:
+- texto:
+    es: Un electrón parado junto a otro
+    en: An electron at rest next to another
+  porque:
+    es: Su campo no cambia.
+    en: Its field does not change.
+- texto:
+    es: Un electrón que va y viene por un cable
+    en: An electron going back and forth in a wire
+  correcta: true
+  porque:
+    es: Se acelera todo el rato.
+    en: It accelerates all the time.
+- texto:
+    es: Un imán quieto sobre una mesa
+    en: A magnet at rest on a table
+  porque:
+    es: Su campo no cambia.
+    en: Its field does not change.
+- texto:
+    es: Una corriente continua en un cable
+    en: A direct current in a wire
+  porque:
+    es: Su campo magnético es constante.
+    en: Its magnetic field is constant.
+pistas:
+- es: Hace falta que las cargas se aceleren.
+  en: The charges must accelerate.
+explicacion:
+  es: Ir y venir es cambiar de velocidad sin parar ([[onda-electromagnetica|onda electromagnética]]).
+  en: Going back and forth is changing speed all the time ([[onda-electromagnetica|electromagnetic wave]]).

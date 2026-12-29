@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: ¿Cuál es la frecuencia de una luz infrarroja de $1{,}55\ \mu \text{m}$ en el vacío? ($c = 3 \cdot
+    10^8\ \text{m}/\text{s}$).
+  en: What is the frequency of infrared light of $1{,}55\ \mu \text{m}$ in a vacuum? ($c = 3 \cdot 10^8\
+    \text{m}/\text{s}$).
+respuesta: 1,94·10^14 Hz
+etiqueta:
+  es: $f =$
+  en: $f =$
+tolerancia: 0.02
+pistas:
+- es: Despeja $f$ en $c = λ\,f$.
+  en: Solve $c = λ\,f$ for $f$.
+explicacion:
+  es: $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1{,}55\ \mu \text{m}} = 1{,}94 \cdot 10^{14}\ \text{Hz}$
+    ([[longitud-de-onda|longitud de onda]]).
+  en: $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{1{,}55\ \mu \text{m}} = 1{,}94 \cdot 10^{14}\ \text{Hz}$
+    ([[longitud-de-onda|wavelength]]).

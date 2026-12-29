@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- espectro-electromagnetico
+- onda
+enunciado:
+  es: Al calentar la cena en el microondas, el wifi de $2{,}4\ \text{GHz}$ se corta, y el de $5\ \text{GHz}$
+    no. ¿Por qué?
+  en: When dinner is heated in the microwave oven, the $2{,}4\ \text{GHz}$ wifi drops, and the $5\ \text{GHz}$
+    one does not. Why?
+opciones:
+- texto:
+    es: El de $5\ \text{GHz}$ no es una onda electromagnética
+    en: The $5\ \text{GHz}$ one is not an electromagnetic wave
+  porque:
+    es: Lo son los dos.
+    en: Both are.
+- texto:
+    es: El horno gasta la electricidad del router
+    en: The oven uses up the electricity of the router
+  porque:
+    es: Entonces fallarían los dos.
+    en: Then both would fail.
+- texto:
+    es: El horno usa casi la misma frecuencia que el primero
+    en: The oven uses almost the same frequency as the first
+  correcta: true
+  porque:
+    es: Trabaja a unos $2{,}45\ \text{GHz}$.
+    en: It works at about $2{,}45\ \text{GHz}$.
+- texto:
+    es: El de $5\ \text{GHz}$ va más rápido y llega antes
+    en: The $5\ \text{GHz}$ one is faster and arrives first
+  porque:
+    es: Los dos van a $c$.
+    en: Both go at $c$.
+pistas:
+- es: ¿Qué filtro lleva el móvil detrás de la antena?
+  en: What filter does the phone have behind the antenna?
+- es: Un filtro no puede separar dos señales de la misma frecuencia.
+  en: A filter cannot separate two signals of the same frequency.
+explicacion:
+  es: Lo poco que se escapa del horno entra por el mismo filtro que la señal ([[espectro-electromagnetico|espectro]]).
+  en: The little that leaks from the oven gets through the same filter as the signal ([[espectro-electromagnetico|spectrum]]).

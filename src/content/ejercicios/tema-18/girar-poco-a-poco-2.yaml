@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz **polarizada** pasa por $2$ polarizadores, cada uno girado $30^\circ $ respecto al anterior;
+    el primero, respecto a la luz. ¿Qué **porcentaje** de la intensidad sale, con la polarización girada
+    $60^\circ $?
+  en: '**Polarized** light goes through $2$ polarizers, each one turned $30^\circ $ from the previous
+    one; the first, from the light. What **percentage** of the intensity comes out, with the polarization
+    turned by $60^\circ $?'
+respuesta: 56,3 %
+tolerancia: 0.02
+pistas:
+- es: Cada uno deja $\cos^2 30^\circ $ de lo que recibe.
+  en: Each one leaves $\cos^2 30^\circ $ of what it receives.
+- es: Se multiplica por ese factor $2$ veces.
+  en: It is multiplied by that factor $2$ times.
+explicacion:
+  es: $0{,}75^{2} = 0{,}563$ ([[polarizacion|polarización]]).
+  en: $0{,}75^{2} = 0{,}563$ ([[polarizacion|polarization]]).

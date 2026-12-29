@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- longitud-de-onda
+- antena
+enunciado:
+  es: ¿En qué se diferencian en el aire las ondas del wifi de $2{,}4\ \text{GHz}$ y las del de $6\ \text{GHz}$?
+  en: How do the waves of $2{,}4\ \text{GHz}$ wifi and of $6\ \text{GHz}$ wifi differ in air?
+opciones:
+- texto:
+    es: Las de $6\ \text{GHz}$ son longitudinales
+    en: Those of $6\ \text{GHz}$ are longitudinal
+  porque:
+    es: Todas son transversales.
+    en: They are all transverse.
+- texto:
+    es: Las de $6\ \text{GHz}$ no tienen campo magnético
+    en: Those of $6\ \text{GHz}$ have no magnetic field
+  porque:
+    es: Siempre van los dos juntos.
+    en: Both always go together.
+- texto:
+    es: Las de $6\ \text{GHz}$ van más rápidas
+    en: Those of $6\ \text{GHz}$ go faster
+  porque:
+    es: Todas van a $c$.
+    en: They all go at $c$.
+- texto:
+    es: Las de $6\ \text{GHz}$ son más cortas
+    en: Those of $6\ \text{GHz}$ are shorter
+  correcta: true
+  porque:
+    es: $5\ \text{cm}$ frente a $12{,}5\ \text{cm}$.
+    en: $5\ \text{cm}$ against $12{,}5\ \text{cm}$.
+pistas:
+- es: $λ = \dfrac{c}{f}$.
+  en: $λ = \dfrac{c}{f}$.
+- es: ¿Cambia $c$?
+  en: Does $c$ change?
+explicacion:
+  es: '$\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{6\ \text{GHz}} = 5\ \text{cm}$: antenas más pequeñas,
+    y también peor paso por las paredes ([[longitud-de-onda|longitud de onda]]).'
+  en: '$\dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{6\ \text{GHz}} = 5\ \text{cm}$: smaller antennas, and
+    also worse at getting through walls ([[longitud-de-onda|wavelength]]).'

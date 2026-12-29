@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: 'Alguien escribe: "(1) Un sonido de $680\ \text{Hz}$ va por el aire a $340\ \text{m}/\text{s}$:
+    $λ = 0{,}5\ \text{m}$. (2) Entra en el agua, donde va a $1480\ \text{m}/\text{s}$. (3) $λ$ sigue siendo
+    $0{,}5\ \text{m}$. (4) Así que la frecuencia pasa a ser $\dfrac{1480\ \text{m}/\text{s}}{0{,}5\ \text{m}}
+    = 2960\ \text{Hz}$". ¿Dónde está el fallo?'
+  en: 'Someone writes: "(1) A $680\ \text{Hz}$ sound goes through air at $340\ \text{m}/\text{s}$: $λ
+    = 0{,}5\ \text{m}$. (2) It enters water, where it goes at $1480\ \text{m}/\text{s}$. (3) $λ$ is still
+    $0{,}5\ \text{m}$. (4) So the frequency becomes $\dfrac{1480\ \text{m}/\text{s}}{0{,}5\ \text{m}}
+    = 2960\ \text{Hz}$". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (3): lo que se mantiene es la frecuencia'
+    en: 'In (3): what stays the same is the frequency'
+  correcta: true
+  porque:
+    es: $λ$ pasa a $2{,}18\ \text{m}$.
+    en: $λ$ becomes $2{,}18\ \text{m}$.
+- texto:
+    es: 'En (4): la división está mal hecha'
+    en: 'In (4): the division is wrong'
+  porque:
+    es: Está bien; falla lo de antes.
+    en: It is right; the previous step fails.
+- texto:
+    es: 'En (2): el sonido es más lento en el agua'
+    en: 'In (2): sound is slower in water'
+  porque:
+    es: Es más rápido.
+    en: It is faster.
+- texto:
+    es: 'En (1): la longitud de onda sería de $2\ \text{m}$'
+    en: 'In (1): the wavelength would be $2\ \text{m}$'
+  porque:
+    es: $\dfrac{340}{680} = 0{,}5$.
+    en: $\dfrac{340}{680} = 0{,}5$.
+pistas:
+- es: ¿Quién decide la frecuencia?
+  en: Who sets the frequency?
+- es: A la superficie llegan $680$ crestas por segundo. ¿Cuántas pueden salir de ella?
+  en: $680$ crests reach the surface each second. How many can leave it?
+explicacion:
+  es: $\dfrac{1480\ \text{m}/\text{s}}{680\ \text{Hz}} = 2{,}18\ \text{m}$ ([[longitud-de-onda|longitud
+    de onda]]).
+  en: $\dfrac{1480\ \text{m}/\text{s}}{680\ \text{Hz}} = 2{,}18\ \text{m}$ ([[longitud-de-onda|wavelength]]).

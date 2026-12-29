@@ -1,0 +1,26 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz mezcla $40\ \text{W}/\text{m}^2$ sin polarizar y $60\ \text{W}/\text{m}^2$ polarizados.
+    Se gira un polarizador delante de ella. ¿Cuáles son la mayor y la menor intensidad que pasan?
+  en: A light mixes $40\ \text{W}/\text{m}^2$ unpolarized and $60\ \text{W}/\text{m}^2$ polarized. A polarizer
+    is turned in front of it. What are the largest and the smallest intensity getting through?
+casillas:
+- nombre:
+    es: mayor
+    en: largest
+  respuesta: 80 W/m²
+- nombre:
+    es: menor
+    en: smallest
+  respuesta: 20 W/m²
+pistas:
+- es: De la parte sin polarizar pasa siempre la mitad.
+  en: Half of the unpolarized part always gets through.
+- es: De la polarizada, entre nada y todo.
+  en: Of the polarized part, between nothing and all.
+explicacion:
+  es: $20 + 60 = 80$ con el eje paralelo y $20 + 0 = 20$ con el eje cruzado ([[polarizacion|polarización]]).
+  en: $20 + 60 = 80$ with the axis parallel and $20 + 0 = 20$ with it crossed ([[polarizacion|polarization]]).

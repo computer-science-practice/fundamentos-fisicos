@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz **polarizada** pasa por $6$ polarizadores, cada uno girado $15^\circ $ respecto al anterior;
+    el primero, respecto a la luz. ¿Qué **porcentaje** de la intensidad sale, con la polarización girada
+    $90^\circ $?
+  en: '**Polarized** light goes through $6$ polarizers, each one turned $15^\circ $ from the previous
+    one; the first, from the light. What **percentage** of the intensity comes out, with the polarization
+    turned by $90^\circ $?'
+respuesta: 66 %
+tolerancia: 0.02
+pistas:
+- es: Cada uno deja $\cos^2 15^\circ $ de lo que recibe.
+  en: Each one leaves $\cos^2 15^\circ $ of what it receives.
+- es: Se multiplica por ese factor $6$ veces.
+  en: It is multiplied by that factor $6$ times.
+explicacion:
+  es: $0{,}933^{6} = 0{,}66$ ([[polarizacion|polarización]]).
+  en: $0{,}933^{6} = 0{,}66$ ([[polarizacion|polarization]]).

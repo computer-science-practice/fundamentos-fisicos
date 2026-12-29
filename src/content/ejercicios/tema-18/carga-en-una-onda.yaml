@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- onda-electromagnetica
+- fuerza-de-lorentz
+enunciado:
+  es: Una onda empuja un electrón que va a $3 \cdot 10^6\ \text{m}/\text{s}$. ¿Cuántas veces mayor es,
+    como mínimo, la fuerza del campo eléctrico que la del magnético?
+  en: A wave pushes an electron moving at $3 \cdot 10^6\ \text{m}/\text{s}$. At least how many times larger
+    is the force of the electric field than that of the magnetic one?
+respuesta: '100'
+pistas:
+- es: Las fuerzas son $q\,E$ y, como mucho, $q\,v\,B$.
+  en: The forces are $q\,E$ and, at most, $q\,v\,B$.
+- es: $B = \dfrac{E}{c}$.
+  en: $B = \dfrac{E}{c}$.
+explicacion:
+  es: '$\dfrac{q\,E}{q\,v\,B} = \dfrac{c}{v} = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{3 \cdot 10^6\ \text{m}/\text{s}}
+    = 100$: en una antena manda el campo eléctrico ([[onda-electromagnetica|onda electromagnética]]).'
+  en: '$\dfrac{q\,E}{q\,v\,B} = \dfrac{c}{v} = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{3 \cdot 10^6\ \text{m}/\text{s}}
+    = 100$: in an antenna the electric field rules ([[onda-electromagnetica|electromagnetic wave]]).'

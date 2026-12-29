@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- antena
+- longitud-de-onda
+enunciado:
+  es: Una antena de $75\ \text{mm}$ mide un cuarto de la longitud de onda. ¿Para qué frecuencia está hecha?
+    ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: An antenna of $75\ \text{mm}$ measures a quarter of the wavelength. What frequency is it made for?
+    ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 1 GHz
+etiqueta:
+  es: $f =$
+  en: $f =$
+tolerancia: 0.02
+pistas:
+- es: Primero $λ$, que es mayor que la antena.
+  en: First $λ$, which is longer than the antenna.
+- es: $f = \dfrac{c}{λ}$.
+  en: $f = \dfrac{c}{λ}$.
+explicacion:
+  es: $λ = 4 \cdot 75\ \text{mm} = 300\ \text{mm}$ y $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{300\
+    \text{mm}} = 1\ \text{GHz}$ ([[antena|antena]]).
+  en: $λ = 4 \cdot 75\ \text{mm} = 300\ \text{mm}$ and $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{300\
+    \text{mm}} = 1\ \text{GHz}$ ([[antena|antenna]]).

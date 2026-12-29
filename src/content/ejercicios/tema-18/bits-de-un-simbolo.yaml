@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- modulacion
+enunciado:
+  es: Una modulación tiene $16$ símbolos distintos. ¿Cuántos bits lleva cada uno?
+  en: A modulation has $16$ different symbols. How many bits does each one carry?
+respuesta: 4 bits
+pistas:
+- es: $\log_2 M$.
+  en: $\log_2 M$.
+explicacion:
+  es: '$2^4 = 16$: cuatro bits ([[modulacion|modulación]]).'
+  en: '$2^4 = 16$: four bits ([[modulacion|modulation]]).'

@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz **sin polarizar** de $50\ \text{W}/\text{m}^2$ llega a un polarizador. ¿Qué intensidad pasa?
+  en: '**Unpolarized** light of $50\ \text{W}/\text{m}^2$ reaches a polarizer. What intensity gets through?'
+respuesta: 25 W/m²
+pistas:
+- es: Lleva todas las direcciones por igual.
+  en: It has all directions equally.
+explicacion:
+  es: 'La media de $\cos^2 θ$ es $\dfrac{1}{2}$: pasa la mitad ([[polarizacion|polarización]]).'
+  en: 'The average of $\cos^2 θ$ is $\dfrac{1}{2}$: half gets through ([[polarizacion|polarization]]).'

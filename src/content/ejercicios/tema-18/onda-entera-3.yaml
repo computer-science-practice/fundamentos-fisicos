@@ -1,0 +1,43 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- onda-electromagnetica
+- funcion-de-onda
+- intensidad-de-una-onda
+enunciado:
+  es: Una onda en el vacío tiene $E = 900 \cos(k\,x - 3 \cdot 10^{15}\, t)$, en unidades del sistema internacional.
+    ¿Cuáles son su longitud de onda, la amplitud de $B$ y su intensidad? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$,
+    $μ_0\,c = 377\ \Omega $).
+  en: A wave in a vacuum has $E = 900 \cos(k\,x - 3 \cdot 10^{15}\, t)$, in SI units. What are its wavelength,
+    the amplitude of $B$ and its intensity? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$, $μ_0\,c = 377\ \Omega
+    $).
+casillas:
+- nombre:
+    es: $λ$
+    en: $λ$
+  respuesta: 628 nm
+  tolerancia: 0.02
+- nombre:
+    es: $B$
+    en: $B$
+  respuesta: 3 µT
+  tolerancia: 0.02
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 1,07 kW/m²
+  tolerancia: 0.02
+pistas:
+- es: $f = \dfrac{ω}{2\pi}$ y $λ = \dfrac{c}{f}$.
+  en: $f = \dfrac{ω}{2\pi}$ and $λ = \dfrac{c}{f}$.
+- es: $B = \dfrac{E}{c}$ e $I = \dfrac{E^2}{2\,μ_0\,c}$.
+  en: $B = \dfrac{E}{c}$ and $I = \dfrac{E^2}{2\,μ_0\,c}$.
+explicacion:
+  es: $λ = \dfrac{2\pi \cdot 3 \cdot 10^8\ \text{m}/\text{s}}{3 \cdot 10^{15}\ \text{rad}/\text{s}} =
+    628\ \text{nm}$, $B = \dfrac{900\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 3\ \mu \text{T}$
+    e $I = \dfrac{(900\ \text{V}/\text{m})^2}{2 \cdot 377\ \Omega } = 1{,}07\ \text{kW}/\text{m}^2$ ([[onda-electromagnetica|onda
+    electromagnética]]).
+  en: $λ = \dfrac{2\pi \cdot 3 \cdot 10^8\ \text{m}/\text{s}}{3 \cdot 10^{15}\ \text{rad}/\text{s}} =
+    628\ \text{nm}$, $B = \dfrac{900\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 3\ \mu \text{T}$
+    and $I = \dfrac{(900\ \text{V}/\text{m})^2}{2 \cdot 377\ \Omega } = 1{,}07\ \text{kW}/\text{m}^2$
+    ([[onda-electromagnetica|electromagnetic wave]]).

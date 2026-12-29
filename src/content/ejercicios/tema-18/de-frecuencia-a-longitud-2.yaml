@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+- espectro-electromagnetico
+enunciado:
+  es: Una red wifi usa ondas de $5\ \text{GHz}$. ¿Cuál es su longitud de onda? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A wifi network uses waves of $5\ \text{GHz}$. What is their wavelength? ($c = 3 \cdot 10^8\ \text{m}/\text{s}$).
+respuesta: 60 mm
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $c = λ\,f$.
+  en: $c = λ\,f$.
+explicacion:
+  es: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{5\ \text{GHz}} = 60\ \text{mm}$ ([[longitud-de-onda|longitud
+    de onda]]).
+  en: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{5\ \text{GHz}} = 60\ \text{mm}$ ([[longitud-de-onda|wavelength]]).

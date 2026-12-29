@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: Una onda de $2\ \text{kHz}$ pasa de el aire, donde va a $340\ \text{m}/\text{s}$, a el acero, donde
+    va a $5000\ \text{m}/\text{s}$. ¿Cuánto vale su longitud de onda en cada sitio?
+  en: A wave of $2\ \text{kHz}$ goes from air, where it travels at $340\ \text{m}/\text{s}$, into steel,
+    where it travels at $5000\ \text{m}/\text{s}$. What is its wavelength in each place?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 0,17 m
+  tolerancia: 0.02
+- nombre:
+    es: después
+    en: after
+  respuesta: 2,5 m
+  tolerancia: 0.02
+pistas:
+- es: La frecuencia no cambia.
+  en: The frequency does not change.
+- es: $λ = \dfrac{v}{f}$ en cada medio.
+  en: $λ = \dfrac{v}{f}$ in each medium.
+explicacion:
+  es: $\dfrac{340\ \text{m}/\text{s}}{2\ \text{kHz}} = 0{,}17\ \text{m}$ y $\dfrac{5000\ \text{m}/\text{s}}{2\
+    \text{kHz}} = 2{,}5\ \text{m}$ ([[longitud-de-onda|longitud de onda]]).
+  en: $\dfrac{340\ \text{m}/\text{s}}{2\ \text{kHz}} = 0{,}17\ \text{m}$ and $\dfrac{5000\ \text{m}/\text{s}}{2\
+    \text{kHz}} = 2{,}5\ \text{m}$ ([[longitud-de-onda|wavelength]]).

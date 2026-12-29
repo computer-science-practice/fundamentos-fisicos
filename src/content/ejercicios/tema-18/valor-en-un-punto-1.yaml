@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: En la onda $y = 4 \cos(2 x - 10 t)$, con $x$ en metros, $t$ en segundos e $y$ en centímetros, ¿cuánto
+    vale $y$ en $x = 1\ \text{m}$ y $t = 0{,}3\ \text{s}$? El ángulo va en radianes.
+  en: In the wave $y = 4 \cos(2 x - 10 t)$, with $x$ in metres, $t$ in seconds and $y$ in centimetres,
+    what is $y$ at $x = 1\ \text{m}$ and $t = 0{,}3\ \text{s}$? The angle is in radians.
+respuesta: 2,16 cm
+tolerancia: 0.02
+pistas:
+- es: Primero lo de dentro del coseno.
+  en: First what is inside the cosine.
+- es: La calculadora, en **radianes**.
+  en: The calculator, in **radians**.
+explicacion:
+  es: $2 \cdot 1 - 10 \cdot 0{,}3 = -1$, y $4 \cos(-1\ \text{rad}) = 2{,}16$ ([[funcion-de-onda|función
+    de onda]]).
+  en: $2 \cdot 1 - 10 \cdot 0{,}3 = -1$, and $4 \cos(-1\ \text{rad}) = 2{,}16$ ([[funcion-de-onda|wave
+    function]]).

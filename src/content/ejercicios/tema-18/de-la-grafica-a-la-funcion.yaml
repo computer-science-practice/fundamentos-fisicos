@@ -1,0 +1,78 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: La gráfica es una foto en $t = 0$ de una onda que avanza hacia la **izquierda** a $4\ \text{m}/\text{s}$.
+    ¿Cuál es su función, en unidades del sistema internacional?
+  en: The graph is a photo at $t = 0$ of a wave moving to the **left** at $4\ \text{m}/\text{s}$. What
+    is its function, in SI units?
+figura:
+  grafica:
+    descripcion: Foto de una onda de 2 centímetros de amplitud con crestas en 0, 2 y 4 metros.|Photo of
+      a wave with an amplitude of 2 centimetres and crests at 0, 2 and 4 metres.
+    x:
+    - 0
+    - 6
+    y:
+    - -3.0
+    - 3.0
+    paso:
+    - 1.0
+    - 2
+    ejes:
+    - x (m)
+    - y (cm)
+    curvas:
+    - f: 2*cos(3.141593*x)
+      desde: 0
+      hasta: 6
+      color: 0
+    puntos:
+    - en:
+      - 2
+      - 2
+      etiqueta: '2'
+      lado: n
+      color: 0
+    - en:
+      - 4
+      - 2
+      etiqueta: '4'
+      lado: n
+      color: 0
+opciones:
+- texto:
+    es: La función $0{,}02 \cos(\pi x + 4\pi t)$
+    en: The function $0{,}02 \cos(\pi x + 4\pi t)$
+  correcta: true
+  porque:
+    es: $k = \pi$ y $ω = 4\pi$.
+    en: $k = \pi$ and $ω = 4\pi$.
+- texto:
+    es: La función $0{,}02 \cos(\pi x - 4\pi t)$
+    en: The function $0{,}02 \cos(\pi x - 4\pi t)$
+  porque:
+    es: Esa va hacia la derecha.
+    en: That one goes to the right.
+- texto:
+    es: La función $0{,}02 \cos(4\pi x + \pi t)$
+    en: The function $0{,}02 \cos(4\pi x + \pi t)$
+  porque:
+    es: Están cambiados $k$ y $ω$.
+    en: $k$ and $ω$ are swapped.
+- texto:
+    es: La función $0{,}02 \cos(2 x + 4 t)$
+    en: The function $0{,}02 \cos(2 x + 4 t)$
+  porque:
+    es: $k$ no es la longitud de onda.
+    en: $k$ is not the wavelength.
+pistas:
+- es: '$λ = 2\ \text{m}$: $k = \dfrac{2\pi}{2}$.'
+  en: '$λ = 2\ \text{m}$: $k = \dfrac{2\pi}{2}$.'
+- es: $ω = v\,k$, y el signo dice el sentido.
+  en: $ω = v\,k$, and the sign gives the direction.
+explicacion:
+  es: $k = \pi$, $ω = 4\pi$ y un signo más, porque va hacia la izquierda ([[funcion-de-onda|función de
+    onda]]).
+  en: $k = \pi$, $ω = 4\pi$ and a plus sign, because it goes to the left ([[funcion-de-onda|wave function]]).

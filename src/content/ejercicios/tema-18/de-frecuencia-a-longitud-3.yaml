@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+- espectro-electromagnetico
+enunciado:
+  es: Una tarjeta sin contacto usa ondas de $13{,}6\ \text{MHz}$. ¿Cuál es su longitud de onda? ($c =
+    3 \cdot 10^8\ \text{m}/\text{s}$).
+  en: A contactless card uses waves of $13{,}6\ \text{MHz}$. What is their wavelength? ($c = 3 \cdot 10^8\
+    \text{m}/\text{s}$).
+respuesta: 22,1 m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+tolerancia: 0.02
+pistas:
+- es: $c = λ\,f$.
+  en: $c = λ\,f$.
+explicacion:
+  es: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{13{,}6\ \text{MHz}} = 22{,}1\ \text{m}$ ([[longitud-de-onda|longitud
+    de onda]]).
+  en: $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{13{,}6\ \text{MHz}} = 22{,}1\ \text{m}$ ([[longitud-de-onda|wavelength]]).

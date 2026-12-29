@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+- modulacion
+enunciado:
+  es: Un móvil emite $200\ \text{mW}$ mientras manda datos a $50\ \text{Mbit}/\text{s}$. ¿Cuánta energía
+    gasta la antena por cada bit, y cuánta en una foto de $5 MB$? ($1 MB = 8\ \text{Mbit}$).
+  en: A phone emits $200\ \text{mW}$ while sending data at $50\ \text{Mbit}/\text{s}$. How much energy
+    does the antenna spend on each bit, and on a $5 MB$ photo? ($1 MB = 8\ \text{Mbit}$).
+casillas:
+- nombre:
+    es: por bit
+    en: per bit
+  respuesta: 4 nJ
+- nombre:
+    es: foto
+    en: photo
+  respuesta: 160 mJ
+pistas:
+- es: Potencia entre bits por segundo.
+  en: Power over bits per second.
+- es: La foto son $40\ \text{Mbit}$.
+  en: The photo is $40\ \text{Mbit}$.
+explicacion:
+  es: '$\dfrac{200\ \text{mW}}{50\ \text{Mbit}/\text{s}} = 4\ \text{nJ}$ por bit, y la foto tarda $\dfrac{40\
+    \text{Mbit}}{50\ \text{Mbit}/\text{s}} = 0{,}8\ \text{s}$: $200\ \text{mW} \cdot 0{,}8\ \text{s} =
+    160\ \text{mJ}$. Con peor cobertura hay menos bits por segundo y cada uno sale más caro ([[modulacion|modulación]]).'
+  en: '$\dfrac{200\ \text{mW}}{50\ \text{Mbit}/\text{s}} = 4\ \text{nJ}$ per bit, and the photo takes
+    $\dfrac{40\ \text{Mbit}}{50\ \text{Mbit}/\text{s}} = 0{,}8\ \text{s}$: $200\ \text{mW} \cdot 0{,}8\
+    \text{s} = 160\ \text{mJ}$. With worse coverage there are fewer bits per second and each one costs
+    more ([[modulacion|modulation]]).'

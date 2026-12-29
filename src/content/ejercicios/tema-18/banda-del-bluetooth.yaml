@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- espectro-electromagnetico
+enunciado:
+  es: El Bluetooth usa ondas de $12{,}5\ \text{cm}$. ¿A qué banda pertenecen?
+  en: Bluetooth uses waves of $12{,}5\ \text{cm}$. Which band do they belong to?
+opciones:
+- texto:
+    es: Radio
+    en: Radio
+  porque:
+    es: Empieza en $1\ \text{m}$.
+    en: It starts at $1\ \text{m}$.
+- texto:
+    es: Infrarrojo
+    en: Infrared
+  porque:
+    es: Mide menos de $1\ \text{mm}$.
+    en: It measures less than $1\ \text{mm}$.
+- texto:
+    es: Ultravioleta
+    en: Ultraviolet
+  porque:
+    es: Mide menos de $400\ \text{nm}$.
+    en: It measures less than $400\ \text{nm}$.
+- texto:
+    es: Microondas
+    en: Microwaves
+  correcta: true
+  porque:
+    es: Entre $1\ \text{mm}$ y $1\ \text{m}$.
+    en: Between $1\ \text{mm}$ and $1\ \text{m}$.
+pistas:
+- es: Mira los límites de la tabla.
+  en: Look at the limits in the table.
+explicacion:
+  es: $12{,}5\ \text{cm}$ está entre $1\ \text{mm}$ y $1\ \text{m}$ ([[espectro-electromagnetico|espectro]]).
+  en: $12{,}5\ \text{cm}$ is between $1\ \text{mm}$ and $1\ \text{m}$ ([[espectro-electromagnetico|spectrum]]).

@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+- decibelio
+enunciado:
+  es: Un emisor de $20\ \text{W}$ emite por igual hacia todos los lados. A $1500\ \text{m}$, una antena
+    recoge lo que pasa por $100\ \text{cm}^2$. ¿Qué potencia recibe, y cuántos **decibelios** se pierden
+    por el camino (en positivo, solo el número)?
+  en: A transmitter of $20\ \text{W}$ emits equally in all directions. At $1500\ \text{m}$, an antenna
+    collects what goes through $100\ \text{cm}^2$. What power does it receive, and how many **decibels**
+    are lost on the way (as a positive number, only the number)?
+casillas:
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 7,07 nW
+  tolerancia: 0.02
+- nombre:
+    es: decibelios
+    en: decibels
+  respuesta: 94,5
+  tolerancia: 0.02
+pistas:
+- es: Intensidad a esa distancia, por la superficie que recoge.
+  en: Intensity at that distance, times the area it collects.
+- es: Con potencias, $10 \log_{10}$ de la potencia que sale entre la que llega.
+  en: With powers, $10 \log_{10}$ of the power sent over the power received.
+explicacion:
+  es: '$I = \dfrac{20\ \text{W}}{4\pi \cdot (1500\ \text{m})^2} = 707{,}4\ \text{nW}/\text{m}^2$, y $707{,}4\
+    \text{nW}/\text{m}^2 \cdot 100\ \text{cm}^2 = 7{,}07\ \text{nW}$. El cociente es $2{,}83 \cdot 10^{9}$:
+    $10 \log_{10}$ da $94{,}5$ ([[intensidad-de-una-onda|intensidad]]).'
+  en: '$I = \dfrac{20\ \text{W}}{4\pi \cdot (1500\ \text{m})^2} = 707{,}4\ \text{nW}/\text{m}^2$, and
+    $707{,}4\ \text{nW}/\text{m}^2 \cdot 100\ \text{cm}^2 = 7{,}07\ \text{nW}$. The quotient is $2{,}83
+    \cdot 10^{9}$: $10 \log_{10}$ gives $94{,}5$ ([[intensidad-de-una-onda|intensity]]).'

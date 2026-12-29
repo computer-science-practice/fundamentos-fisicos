@@ -1,0 +1,58 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- funcion-de-onda
+- longitud-de-onda
+enunciado:
+  es: La gráfica da la altura de **un punto** de una cuerda según el tiempo. La onda va a $6\ \text{m}/\text{s}$.
+    ¿Cuál es la longitud de onda?
+  en: The graph gives the height of **one point** of a rope against time. The wave goes at $6\ \text{m}/\text{s}$.
+    What is the wavelength?
+figura:
+  grafica:
+    descripcion: Altura de un punto según el tiempo. Hay máximos a los 0, 0,5 y 1 segundos.|Height of
+      a point against time. There are maxima at 0, 0.5 and 1 seconds.
+    x:
+    - 0
+    - 1.5
+    y:
+    - -3.0
+    - 3.0
+    paso:
+    - 0.25
+    - 2
+    ejes:
+    - t (s)
+    - y (cm)
+    curvas:
+    - f: 2*cos(12.566371*x)
+      desde: 0
+      hasta: 1.5
+      color: 0
+    puntos:
+    - en:
+      - 0.5
+      - 2
+      etiqueta: 0,5
+      lado: n
+      color: 0
+    - en:
+      - 1.0
+      - 2
+      etiqueta: '1'
+      lado: n
+      color: 0
+respuesta: 3 m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+pistas:
+- es: 'El eje horizontal es el tiempo: entre dos máximos hay un periodo.'
+  en: 'The horizontal axis is time: between two maxima there is one period.'
+- es: $λ = v\,T$.
+  en: $λ = v\,T$.
+explicacion:
+  es: $T = 0{,}5\ \text{s}$ y $λ = 6\ \text{m}/\text{s} \cdot 0{,}5\ \text{s} = 3\ \text{m}$ ([[funcion-de-onda|función
+    de onda]]).
+  en: $T = 0{,}5\ \text{s}$ and $λ = 6\ \text{m}/\text{s} \cdot 0{,}5\ \text{s} = 3\ \text{m}$ ([[funcion-de-onda|wave
+    function]]).

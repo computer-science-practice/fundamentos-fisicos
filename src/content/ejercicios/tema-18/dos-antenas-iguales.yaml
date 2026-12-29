@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Dos routers iguales están separados $30\ \text{m}$. En la recta que los une, ¿a qué distancia del
+    primero llega de él una intensidad **cuatro** veces mayor que la del segundo?
+  en: Two equal routers are $30\ \text{m}$ apart. On the line joining them, at what distance from the
+    first is its intensity **four** times that of the second?
+respuesta: 10 m
+pistas:
+- es: $\dfrac{I_1}{I_2} = \dfrac{(30 - r)^2}{r^2}$.
+  en: $\dfrac{I_1}{I_2} = \dfrac{(30 - r)^2}{r^2}$.
+- es: 'Haz la raíz: el segundo tiene que estar el doble de lejos.'
+  en: 'Take the square root: the second must be twice as far.'
+explicacion:
+  es: '$30 - r = 2\,r$: $r = 10$ metros, con el otro a $20$ ([[intensidad-de-una-onda|intensidad]]).'
+  en: '$30 - r = 2\,r$: $r = 10$ metres, with the other one at $20$ ([[intensidad-de-una-onda|intensity]]).'

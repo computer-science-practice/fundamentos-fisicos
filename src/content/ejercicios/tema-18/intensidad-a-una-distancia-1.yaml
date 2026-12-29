@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Un emisor de $200\ \text{mW}$ emite por igual hacia todos los lados. ¿Qué intensidad llega a $5\
+    \text{m}$?
+  en: A transmitter of $200\ \text{mW}$ emits equally in all directions. What intensity arrives at $5\
+    \text{m}$?
+respuesta: 637 µW/m²
+tolerancia: 0.02
+pistas:
+- es: La potencia se reparte por una esfera de $4\pi\,r^2$.
+  en: The power spreads over a sphere of $4\pi\,r^2$.
+explicacion:
+  es: $I = \dfrac{200\ \text{mW}}{4\pi \cdot (5\ \text{m})^2} = 637\ \mu \text{W}/\text{m}^2$ ([[intensidad-de-una-onda|intensidad]]).
+  en: $I = \dfrac{200\ \text{mW}}{4\pi \cdot (5\ \text{m})^2} = 637\ \mu \text{W}/\text{m}^2$ ([[intensidad-de-una-onda|intensity]]).

@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- polarizacion
+enunciado:
+  es: Una pantalla da luz polarizada. Con unas gafas polarizadas se ve al $75$ % de su brillo. ¿Qué ángulo
+    forman los dos ejes?
+  en: A screen gives polarized light. With polarized glasses it is seen at $75$% of its brightness. What
+    angle do the two axes form?
+respuesta: 30°
+pistas:
+- es: $\cos^2 θ = 0{,}75$.
+  en: $\cos^2 θ = 0{,}75$.
+- es: 'Primero la raíz: $\cos θ = 0{,}866$.'
+  en: 'First the square root: $\cos θ = 0{,}866$.'
+explicacion:
+  es: $\cos θ = \sqrt{0{,}75} = 0{,}866$, y $θ = 30^\circ $ ([[polarizacion|polarización]]).
+  en: $\cos θ = \sqrt{0{,}75} = 0{,}866$, and $θ = 30^\circ $ ([[polarizacion|polarization]]).

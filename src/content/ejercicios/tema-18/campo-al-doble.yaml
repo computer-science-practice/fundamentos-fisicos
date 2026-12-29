@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: A $5\ \text{m}$ de una antena el campo eléctrico tiene $1{,}2\ \text{V}/\text{m}$ de amplitud. ¿Cuánto
+    tiene a $20\ \text{m}$?
+  en: $5\ \text{m}$ from an antenna the electric field has $1{,}2\ \text{V}/\text{m}$ of amplitude. How
+    much does it have at $20\ \text{m}$?
+respuesta: 0,3 V/m
+pistas:
+- es: La intensidad baja con $r^2$, pero va con $E^2$.
+  en: The intensity falls with $r^2$, but goes with $E^2$.
+- es: El campo baja con $r$.
+  en: The field falls with $r$.
+explicacion:
+  es: Cuatro veces más lejos, $\dfrac{1{,}2\ \text{V}/\text{m}}{4} = 0{,}3\ \text{V}/\text{m}$; la intensidad
+    baja a la dieciseisava parte ([[intensidad-de-una-onda|intensidad]]).
+  en: Four times further, $\dfrac{1{,}2\ \text{V}/\text{m}}{4} = 0{,}3\ \text{V}/\text{m}$; the intensity
+    falls to a sixteenth ([[intensidad-de-una-onda|intensity]]).

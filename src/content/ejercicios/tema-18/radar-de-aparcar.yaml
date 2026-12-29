@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- longitud-de-onda
+- onda
+enunciado:
+  es: El sensor de aparcar de un coche emite un sonido de $40\ \text{kHz}$ y oye el eco $6\ \text{ms}$
+    después. El sonido va a $340\ \text{m}/\text{s}$. ¿A qué distancia está la pared, y cuál es la longitud
+    de onda?
+  en: The parking sensor of a car emits a $40\ \text{kHz}$ sound and hears the echo $6\ \text{ms}$ later.
+    Sound travels at $340\ \text{m}/\text{s}$. How far is the wall, and what is the wavelength?
+casillas:
+- nombre:
+    es: distancia
+    en: distance
+  respuesta: 1,02 m
+- nombre:
+    es: $λ$
+    en: $λ$
+  respuesta: 8,5 mm
+pistas:
+- es: El eco va y vuelve.
+  en: The echo goes there and back.
+- es: $λ = \dfrac{v}{f}$.
+  en: $λ = \dfrac{v}{f}$.
+explicacion:
+  es: $\dfrac{340\ \text{m}/\text{s} \cdot 6\ \text{ms}}{2} = 1{,}02\ \text{m}$ y $\dfrac{340\ \text{m}/\text{s}}{40\
+    \text{kHz}} = 8{,}5\ \text{mm}$ ([[longitud-de-onda|longitud de onda]]).
+  en: $\dfrac{340\ \text{m}/\text{s} \cdot 6\ \text{ms}}{2} = 1{,}02\ \text{m}$ and $\dfrac{340\ \text{m}/\text{s}}{40\
+    \text{kHz}} = 8{,}5\ \text{mm}$ ([[longitud-de-onda|wavelength]]).

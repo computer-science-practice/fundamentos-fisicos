@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- antena
+- longitud-de-onda
+enunciado:
+  es: En el aire una antena de un cuarto de onda para $1{,}5\ \text{GHz}$ mide $5\ \text{cm}$. Dentro
+    de una placa de circuito las ondas van a la **mitad** de velocidad. ¿Cuánto mide allí la misma antena?
+  en: In air a quarter-wave antenna for $1{,}5\ \text{GHz}$ is $5\ \text{cm}$ long. Inside a circuit board
+    waves go at **half** the speed. How long is the same antenna there?
+respuesta: 2,5 cm
+pistas:
+- es: La frecuencia es la misma.
+  en: The frequency is the same.
+- es: $λ = \dfrac{v}{f}$ baja con la velocidad.
+  en: $λ = \dfrac{v}{f}$ falls with the speed.
+explicacion:
+  es: '$\dfrac{1{,}5 \cdot 10^8\ \text{m}/\text{s}}{1{,}5\ \text{GHz}} = 10\ \text{cm}$, y un cuarto son
+    $2{,}5\ \text{cm}$: así se encogen las antenas de un móvil ([[antena|antena]]).'
+  en: '$\dfrac{1{,}5 \cdot 10^8\ \text{m}/\text{s}}{1{,}5\ \text{GHz}} = 10\ \text{cm}$, and a quarter
+    is $2{,}5\ \text{cm}$: this is how the antennas of a phone are shrunk ([[antena|antenna]]).'

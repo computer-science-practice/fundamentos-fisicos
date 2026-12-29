@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- polarizacion
+enunciado:
+  es: Una luz **polarizada** de $12\ \text{W}/\text{m}^2$ llega a un polarizador cuyo eje forma $45^\circ
+    $ con ella. ¿Qué intensidad pasa?
+  en: '**Polarized** light of $12\ \text{W}/\text{m}^2$ reaches a polarizer whose axis is at $45^\circ
+    $ to it. What intensity gets through?'
+respuesta: 6 W/m²
+pistas:
+- es: $I = I_0 \cos^2 θ$.
+  en: $I = I_0 \cos^2 θ$.
+explicacion:
+  es: $12\ \text{W}/\text{m}^2 \cdot (\cos 45^\circ )^2 = 6\ \text{W}/\text{m}^2$ ([[polarizacion|polarización]]).
+  en: $12\ \text{W}/\text{m}^2 \cdot (\cos 45^\circ )^2 = 6\ \text{W}/\text{m}^2$ ([[polarizacion|polarization]]).

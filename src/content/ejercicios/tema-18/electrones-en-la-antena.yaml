@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- antena
+- funcion-de-onda
+- corriente-electrica
+enunciado:
+  es: Los electrones de una antena de $2{,}4\ \text{GHz}$ se mueven según $x = A \cos ω t$, y su velocidad
+    máxima es de $0{,}5\ \text{mm}/\text{s}$. ¿Cuánto vale $A$?
+  en: The electrons of a $2{,}4\ \text{GHz}$ antenna move as $x = A \cos ω t$, and their largest speed
+    is $0{,}5\ \text{mm}/\text{s}$. What is $A$?
+respuesta: 3,32·10^-14 m
+tolerancia: 0.02
+pistas:
+- es: La velocidad máxima es $ω\,A$.
+  en: The largest speed is $ω\,A$.
+- es: $ω = 2\pi\,f$.
+  en: $ω = 2\pi\,f$.
+explicacion:
+  es: '$\dfrac{0{,}5 \cdot 10^{-3}\ \text{m}/\text{s}}{2\pi \cdot 2{,}4\ \text{GHz}} = 3{,}32 \cdot 10^{-14}\
+    \text{m}$, mucho menos que un átomo. No hace falta que se muevan mucho: basta con que se aceleren
+    y sean muchísimos ([[antena|antena]]).'
+  en: '$\dfrac{0{,}5 \cdot 10^{-3}\ \text{m}/\text{s}}{2\pi \cdot 2{,}4\ \text{GHz}} = 3{,}32 \cdot 10^{-14}\
+    \text{m}$, much less than an atom. They need not move much: it is enough that they accelerate and
+    are very many ([[antena|antenna]]).'

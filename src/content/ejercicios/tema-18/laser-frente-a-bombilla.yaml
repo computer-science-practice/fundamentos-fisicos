@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Una bombilla da $10\ \text{W}$ de luz hacia todos los lados. Un puntero láser da $1\ \text{mW}$
+    en un haz de $2\ \text{mm}^2$ que casi no se abre. A $5\ \text{m}$, ¿cuántas veces más intenso es
+    el láser?
+  en: A bulb gives $10\ \text{W}$ of light in all directions. A laser pointer gives $1\ \text{mW}$ in
+    a $2\ \text{mm}^2$ beam that hardly spreads. At $5\ \text{m}$, how many times more intense is the
+    laser?
+respuesta: 15 700
+tolerancia: 0.02
+pistas:
+- es: 'Intensidad del láser: potencia entre la superficie del haz.'
+  en: 'Intensity of the laser: power over the area of the beam.'
+- es: La de la bombilla, entre una esfera de $5\ \text{m}$.
+  en: That of the bulb, over a sphere of $5\ \text{m}$.
+explicacion:
+  es: 'Láser: $\dfrac{1\ \text{mW}}{2\ \text{mm}^2} = 500\ \text{W}/\text{m}^2$. Bombilla: $\dfrac{10\
+    \text{W}}{4\pi \cdot (5\ \text{m})^2} = 31{,}8\ \text{mW}/\text{m}^2$. El cociente es $1{,}57 \cdot
+    10^4$, y por eso no se mira un láser ([[intensidad-de-una-onda|intensidad]]).'
+  en: 'Laser: $\dfrac{1\ \text{mW}}{2\ \text{mm}^2} = 500\ \text{W}/\text{m}^2$. Bulb: $\dfrac{10\ \text{W}}{4\pi
+    \cdot (5\ \text{m})^2} = 31{,}8\ \text{mW}/\text{m}^2$. The quotient is $1{,}57 \cdot 10^4$, and that
+    is why one must not look into a laser ([[intensidad-de-una-onda|intensity]]).'

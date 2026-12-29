@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- antena
+enunciado:
+  es: ¿Cuánto mide una antena de un cuarto de onda para $λ = 60\ \text{cm}$?
+  en: How long is a quarter-wave antenna for $λ = 60\ \text{cm}$?
+respuesta: 15 cm
+pistas:
+- es: $\dfrac{λ}{4}$.
+  en: $\dfrac{λ}{4}$.
+explicacion:
+  es: $\dfrac{60\ \text{cm}}{4} = 15\ \text{cm}$ ([[antena|antena]]).
+  en: $\dfrac{60\ \text{cm}}{4} = 15\ \text{cm}$ ([[antena|antenna]]).

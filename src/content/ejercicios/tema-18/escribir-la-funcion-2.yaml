@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: Una onda de $300\ \text{mm}$ de amplitud y $0{,}5\ \text{m}$ de longitud de onda avanza a $340\
+    \text{m}/\text{s}$. ¿Cuánto valen $k$ y $ω$ en $y = A \cos(k\,x - ω t)$?
+  en: A wave of $300\ \text{mm}$ of amplitude and $0{,}5\ \text{m}$ of wavelength moves at $340\ \text{m}/\text{s}$.
+    What are $k$ and $ω$ in $y = A \cos(k\,x - ω t)$?
+casillas:
+- nombre:
+    es: $k$
+    en: $k$
+  respuesta: 12,6 rad/m
+  tolerancia: 0.02
+- nombre:
+    es: $ω$
+    en: $ω$
+  respuesta: 4270 rad/s
+  tolerancia: 0.02
+pistas:
+- es: $k = \dfrac{2\pi}{λ}$.
+  en: $k = \dfrac{2\pi}{λ}$.
+- es: $ω = v\,k$.
+  en: $ω = v\,k$.
+explicacion:
+  es: $k = \dfrac{2\pi}{0{,}5\ \text{m}} = 12{,}57\ \text{rad}/\text{m}$ y $ω = 340\ \text{m}/\text{s}
+    \cdot 12{,}57\ \text{rad}/\text{m} = 4270\ \text{rad}/\text{s}$ ([[funcion-de-onda|función de onda]]).
+  en: $k = \dfrac{2\pi}{0{,}5\ \text{m}} = 12{,}57\ \text{rad}/\text{m}$ and $ω = 340\ \text{m}/\text{s}
+    \cdot 12{,}57\ \text{rad}/\text{m} = 4270\ \text{rad}/\text{s}$ ([[funcion-de-onda|wave function]]).

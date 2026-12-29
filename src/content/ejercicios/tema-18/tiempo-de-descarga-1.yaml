@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- modulacion
+enunciado:
+  es: Un canal ocupa $40\ \text{MHz}$ y usa $256$ símbolos distintos. ¿Cuántos bits por segundo da, más
+    o menos, y cuánto tarda un archivo de $80 MB$? ($1 MB = 8\ \text{Mbit}$).
+  en: A channel takes up $40\ \text{MHz}$ and uses $256$ different symbols. Roughly how many bits per
+    second does it give, and how long does a $80 MB$ file take? ($1 MB = 8\ \text{Mbit}$).
+casillas:
+- nombre:
+    es: velocidad
+    en: rate
+  respuesta: 320 Mbit/s
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 2 s
+  tolerancia: 0.02
+pistas:
+- es: $Δf \cdot \log_2 M$.
+  en: $Δf \cdot \log_2 M$.
+- es: 'Pasa el archivo a bits: por $8$.'
+  en: 'Turn the file into bits: times $8$.'
+explicacion:
+  es: '$\log_2 256 = 8$, así que $40\ \text{MHz} \cdot 8\ \text{bits} = 320\ \text{Mbit}/\text{s}$. El
+    archivo son $640\ \text{Mbit}$: $\dfrac{640\ \text{Mbit}}{320\ \text{Mbit}/\text{s}} = 2\ \text{s}$
+    ([[modulacion|modulación]]).'
+  en: '$\log_2 256 = 8$, so $40\ \text{MHz} \cdot 8\ \text{bits} = 320\ \text{Mbit}/\text{s}$. The file
+    is $640\ \text{Mbit}$: $\dfrac{640\ \text{Mbit}}{320\ \text{Mbit}/\text{s}} = 2\ \text{s}$ ([[modulacion|modulation]]).'

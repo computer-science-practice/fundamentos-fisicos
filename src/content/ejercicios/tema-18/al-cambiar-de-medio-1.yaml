@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: Una onda de $500\ \text{Hz}$ pasa de el aire, donde va a $340\ \text{m}/\text{s}$, a el agua, donde
+    va a $1480\ \text{m}/\text{s}$. ¿Cuánto vale su longitud de onda en cada sitio?
+  en: A wave of $500\ \text{Hz}$ goes from air, where it travels at $340\ \text{m}/\text{s}$, into water,
+    where it travels at $1480\ \text{m}/\text{s}$. What is its wavelength in each place?
+casillas:
+- nombre:
+    es: antes
+    en: before
+  respuesta: 0,68 m
+  tolerancia: 0.02
+- nombre:
+    es: después
+    en: after
+  respuesta: 2,96 m
+  tolerancia: 0.02
+pistas:
+- es: La frecuencia no cambia.
+  en: The frequency does not change.
+- es: $λ = \dfrac{v}{f}$ en cada medio.
+  en: $λ = \dfrac{v}{f}$ in each medium.
+explicacion:
+  es: $\dfrac{340\ \text{m}/\text{s}}{500\ \text{Hz}} = 0{,}68\ \text{m}$ y $\dfrac{1480\ \text{m}/\text{s}}{500\
+    \text{Hz}} = 2{,}96\ \text{m}$ ([[longitud-de-onda|longitud de onda]]).
+  en: $\dfrac{340\ \text{m}/\text{s}}{500\ \text{Hz}} = 0{,}68\ \text{m}$ and $\dfrac{1480\ \text{m}/\text{s}}{500\
+    \text{Hz}} = 2{,}96\ \text{m}$ ([[longitud-de-onda|wavelength]]).

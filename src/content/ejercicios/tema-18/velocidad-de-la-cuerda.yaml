@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- funcion-de-onda
+enunciado:
+  es: En $y = 0{,}04 \cos(3 x - 60 t)$, en metros y segundos, ¿a qué velocidad va la onda, y cuál es la
+    velocidad **máxima** de un punto de la cuerda?
+  en: In $y = 0{,}04 \cos(3 x - 60 t)$, in metres and seconds, at what speed does the wave go, and what
+    is the **largest** speed of a point of the rope?
+casillas:
+- nombre:
+    es: onda
+    en: wave
+  respuesta: 20 m/s
+- nombre:
+    es: punto
+    en: point
+  respuesta: 2,4 m/s
+pistas:
+- es: La de la onda es $\dfrac{ω}{k}$.
+  en: That of the wave is $\dfrac{ω}{k}$.
+- es: 'La del punto es la derivada respecto a $t$: su máximo es $ω\,A$.'
+  en: 'That of the point is the derivative with respect to $t$: its maximum is $ω\,A$.'
+explicacion:
+  es: $\dfrac{60}{3} = 20$ y $60 \cdot 0{,}04 = 2{,}4$, en metros por segundo. La onda corre, y la cuerda
+    solo sube y baja ([[funcion-de-onda|función de onda]]).
+  en: $\dfrac{60}{3} = 20$ and $60 \cdot 0{,}04 = 2{,}4$, in metres per second. The wave runs, and the
+    rope just goes up and down ([[funcion-de-onda|wave function]]).

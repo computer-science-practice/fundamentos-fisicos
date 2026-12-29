@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Si te alejas del router el **doble**, la intensidad que recibes…
+  en: If you move **twice** as far from the router, the intensity you receive…
+opciones:
+- texto:
+    es: baja a la mitad
+    en: falls to half
+  porque:
+    es: Va con el cuadrado.
+    en: It goes with the square.
+- texto:
+    es: baja a la octava parte
+    en: falls to an eighth
+  porque:
+    es: Se reparte por una superficie, no por un volumen.
+    en: It spreads over a surface, not a volume.
+- texto:
+    es: no cambia
+    en: does not change
+  porque:
+    es: La esfera es mayor.
+    en: The sphere is larger.
+- texto:
+    es: baja a la cuarta parte
+    en: falls to a quarter
+  correcta: true
+  porque:
+    es: $2^2 = 4$.
+    en: $2^2 = 4$.
+pistas:
+- es: $I = \dfrac{P}{4\pi\,r^2}$.
+  en: $I = \dfrac{P}{4\pi\,r^2}$.
+explicacion:
+  es: La esfera tiene cuatro veces más superficie ([[intensidad-de-una-onda|intensidad]]).
+  en: The sphere has four times more surface ([[intensidad-de-una-onda|intensity]]).

@@ -1,0 +1,53 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: La gráfica es una foto de una onda. ¿Cuál es su longitud de onda?
+  en: The graph is a photo of a wave. What is its wavelength?
+figura:
+  grafica:
+    descripcion: Foto de una onda. Hay crestas en 0, en 0,8 y en 1,6 metros.|Photo of a wave. There are
+      crests at 0, 0.8 and 1.6 metres.
+    x:
+    - 0
+    - 2.4
+    y:
+    - -4.5
+    - 4.5
+    paso:
+    - 0.4
+    - 3
+    ejes:
+    - x (m)
+    - y (cm)
+    curvas:
+    - f: 3*cos(7.853982*x)
+      desde: 0
+      hasta: 2.4
+      color: 0
+    puntos:
+    - en:
+      - 0.8
+      - 3
+      etiqueta: 0,8
+      lado: n
+      color: 0
+    - en:
+      - 1.6
+      - 3
+      etiqueta: 1,6
+      lado: n
+      color: 0
+respuesta: 0,8 m
+etiqueta:
+  es: $λ =$
+  en: $λ =$
+pistas:
+- es: Es la distancia entre dos crestas seguidas.
+  en: It is the distance between two crests in a row.
+explicacion:
+  es: 'Hay crestas en $0{,}8\ \text{m}$ y en $1{,}6\ \text{m}$: $1{,}6\ \text{m} - 0{,}8\ \text{m} = 0{,}8\
+    \text{m}$ ([[longitud-de-onda|longitud de onda]]).'
+  en: 'There are crests at $0{,}8\ \text{m}$ and at $1{,}6\ \text{m}$: $1{,}6\ \text{m} - 0{,}8\ \text{m}
+    = 0{,}8\ \text{m}$ ([[longitud-de-onda|wavelength]]).'

@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- intensidad-de-una-onda
+- potencia-electrica
+enunciado:
+  es: Una placa solar de $1{,}7\ \text{m}^2$ recibe $900\ \text{W}/\text{m}^2$ y convierte en electricidad
+    el $21$ %. ¿Qué potencia da?
+  en: A solar panel of $1{,}7\ \text{m}^2$ receives $900\ \text{W}/\text{m}^2$ and turns $21$% into electricity.
+    What power does it give?
+respuesta: 321 W
+tolerancia: 0.02
+pistas:
+- es: Intensidad por superficie es potencia.
+  en: Intensity times area is power.
+- es: Después, el $21$ %.
+  en: Then, the $21$%.
+explicacion:
+  es: $900\ \text{W}/\text{m}^2 \cdot 1{,}7\ \text{m}^2 = 1530\ \text{W}$, y $1530\ \text{W} \cdot 0{,}21
+    = 321\ \text{W}$ ([[intensidad-de-una-onda|intensidad]]).
+  en: $900\ \text{W}/\text{m}^2 \cdot 1{,}7\ \text{m}^2 = 1530\ \text{W}$, and $1530\ \text{W} \cdot 0{,}21
+    = 321\ \text{W}$ ([[intensidad-de-una-onda|intensity]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- antena
+- polarizacion
+enunciado:
+  es: Una antena emite ondas con $\vec{E}$ vertical. ¿Cómo hay que poner la antena que recibe, que es
+    una varilla?
+  en: An antenna emits waves with a vertical $\vec{E}$. How must the receiving antenna, which is a rod,
+    be placed?
+opciones:
+- texto:
+    es: Horizontal, de lado
+    en: Horizontal, sideways
+  porque:
+    es: El campo no los empuja a lo largo.
+    en: The field does not push them along it.
+- texto:
+    es: Vertical
+    en: Vertical
+  correcta: true
+  porque:
+    es: El campo empuja los electrones a lo largo.
+    en: The field pushes the electrons along it.
+- texto:
+    es: Apuntando al emisor
+    en: Pointing at the transmitter
+  porque:
+    es: $\vec{E}$ es perpendicular a esa dirección.
+    en: $\vec{E}$ is perpendicular to that direction.
+- texto:
+    es: Da igual
+    en: It does not matter
+  porque:
+    es: La orientación cuenta.
+    en: The orientation counts.
+pistas:
+- es: ¿Qué mueve los electrones de la varilla?
+  en: What moves the electrons in the rod?
+- es: Tienen que poder ir y venir a lo largo.
+  en: They must be able to go back and forth along it.
+explicacion:
+  es: Tiene que estar alineada con $\vec{E}$ ([[antena|antena]]).
+  en: It must be lined up with $\vec{E}$ ([[antena|antenna]]).

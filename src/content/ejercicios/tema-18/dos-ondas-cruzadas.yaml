@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- funcion-de-onda
+- fasor
+enunciado:
+  es: Por una cuerda van a la vez $3 \cos(k\,x - ω t)$ y $4 \cos(k\,x - ω t + 90^\circ )$, en centímetros.
+    En cada punto se suman. ¿Qué amplitud tiene la onda resultante?
+  en: 'Two waves go along a rope at once: $3 \cos(k\,x - ω t)$ and $4 \cos(k\,x - ω t + 90^\circ )$, in
+    centimetres. At each point they add up. What is the amplitude of the resulting wave?'
+respuesta: 5 cm
+pistas:
+- es: 'Misma frecuencia: vale la suma de fasores del tema 16.'
+  en: 'Same frequency: the sum of phasors of topic 16 holds.'
+- es: $3 + 4j$.
+  en: $3 + 4j$.
+explicacion:
+  es: $\sqrt{3^2 + 4^2} = 5$. Sumar ondas es la idea del tema 20 ([[funcion-de-onda|función de onda]]).
+  en: $\sqrt{3^2 + 4^2} = 5$. Adding waves is the idea of topic 20 ([[funcion-de-onda|wave function]]).

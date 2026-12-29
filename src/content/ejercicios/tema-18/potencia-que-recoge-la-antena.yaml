@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- intensidad-de-una-onda
+- antena
+enunciado:
+  es: A un móvil llegan $2\ \mu \text{W}/\text{m}^2$ y su antena recoge lo que pasa por $12\ \text{cm}^2$.
+    ¿Qué potencia recibe?
+  en: $2\ \mu \text{W}/\text{m}^2$ reach a phone and its antenna collects what goes through $12\ \text{cm}^2$.
+    What power does it receive?
+respuesta: 2,4 nW
+pistas:
+- es: $12\ \text{cm}^2 = 1{,}2 \cdot 10^{-3}\ \text{m}^2$.
+  en: $12\ \text{cm}^2 = 1{,}2 \cdot 10^{-3}\ \text{m}^2$.
+- es: Intensidad por superficie.
+  en: Intensity times area.
+explicacion:
+  es: $2\ \mu \text{W}/\text{m}^2 \cdot 1{,}2 \cdot 10^{-3}\ \text{m}^2 = 2{,}4\ \text{nW}$. Los receptores
+    se conforman con mucho menos ([[intensidad-de-una-onda|intensidad]]).
+  en: $2\ \mu \text{W}/\text{m}^2 \cdot 1{,}2 \cdot 10^{-3}\ \text{m}^2 = 2{,}4\ \text{nW}$. Receivers
+    make do with much less ([[intensidad-de-una-onda|intensity]]).

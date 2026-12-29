@@ -1,0 +1,30 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- longitud-de-onda
+enunciado:
+  es: Por un cable de red las señales van a $2 \cdot 10^8\ \text{m}/\text{s}$. En $100\ \text{m}$ de cable,
+    ¿cuánto tarda un bit, y cuántos bits hay **dentro** del cable a la vez si se mandan $10^9$ por segundo?
+  en: Signals go through a network cable at $2 \cdot 10^8\ \text{m}/\text{s}$. In $100\ \text{m}$ of cable,
+    how long does a bit take, and how many bits are **inside** the cable at once if $10^9$ are sent each
+    second?
+casillas:
+- nombre:
+    es: tiempo
+    en: time
+  respuesta: 500 ns
+- nombre:
+    es: bits
+    en: bits
+  respuesta: 500 bits
+pistas:
+- es: $t = \dfrac{d}{v}$.
+  en: $t = \dfrac{d}{v}$.
+- es: Los que se han mandado mientras el primero llega.
+  en: Those sent while the first one arrives.
+explicacion:
+  es: '$\dfrac{100\ \text{m}}{2 \cdot 10^8\ \text{m}/\text{s}} = 500\ \text{ns}$, y en ese tiempo salen
+    $10^9 \cdot 5 \cdot 10^{-7} = 500$ bits: cada uno ocupa $20\ \text{cm}$ de cable ([[longitud-de-onda|longitud
+    de onda]]).'
+  en: '$\dfrac{100\ \text{m}}{2 \cdot 10^8\ \text{m}/\text{s}} = 500\ \text{ns}$, and in that time $10^9
+    \cdot 5 \cdot 10^{-7} = 500$ bits leave: each one takes up $20\ \text{cm}$ of cable ([[longitud-de-onda|wavelength]]).'

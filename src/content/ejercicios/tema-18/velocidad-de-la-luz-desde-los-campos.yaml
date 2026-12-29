@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- onda-electromagnetica
+enunciado:
+  es: Calcula $\dfrac{1}{\sqrt{ε_0\,μ_0}}$ con $ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$ y $μ_0
+    = 4\pi \cdot 10^{-7}\ \text{H}/\text{m}$.
+  en: Work out $\dfrac{1}{\sqrt{ε_0\,μ_0}}$ with $ε_0 = 8{,}85 \cdot 10^{-12}\ \text{F}/\text{m}$ and
+    $μ_0 = 4\pi \cdot 10^{-7}\ \text{H}/\text{m}$.
+respuesta: 3,00·10^8 m/s
+pistas:
+- es: 'Multiplica primero: sale cerca de $1{,}11 \cdot 10^{-17}$.'
+  en: 'Multiply first: it comes to about $1{,}11 \cdot 10^{-17}$.'
+- es: Después, la raíz y el inverso.
+  en: Then the square root and the inverse.
+explicacion:
+  es: 'El producto es $1{,}112 \cdot 10^{-17}$, su raíz, $3{,}335 \cdot 10^{-9}$, y el inverso, $3{,}00
+    \cdot 10^8$: la velocidad de la luz sale de dos constantes de la electricidad ([[onda-electromagnetica|onda
+    electromagnética]]).'
+  en: 'The product is $1{,}112 \cdot 10^{-17}$, its square root, $3{,}335 \cdot 10^{-9}$, and the inverse,
+    $3{,}00 \cdot 10^8$: the speed of light comes from two constants of electricity ([[onda-electromagnetica|electromagnetic
+    wave]]).'

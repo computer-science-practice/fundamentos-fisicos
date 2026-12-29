@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- intensidad-de-una-onda
+enunciado:
+  es: Un emisor de $100\ \text{W}$ emite por igual hacia todos los lados. ¿A qué distancia el campo eléctrico
+    baja a $1\ \text{V}/\text{m}$ de amplitud? ($μ_0\,c = 377\ \Omega $).
+  en: A transmitter of $100\ \text{W}$ emits equally in all directions. At what distance does the electric
+    field fall to $1\ \text{V}/\text{m}$ of amplitude? ($μ_0\,c = 377\ \Omega $).
+respuesta: 77,5 m
+etiqueta:
+  es: $r =$
+  en: $r =$
+tolerancia: 0.02
+pistas:
+- es: 'Pasa el campo a intensidad: $I = \dfrac{E^2}{2\,μ_0\,c}$.'
+  en: 'Turn the field into intensity: $I = \dfrac{E^2}{2\,μ_0\,c}$.'
+- es: Despeja $r$ en $I = \dfrac{P}{4\pi\,r^2}$.
+  en: Solve $I = \dfrac{P}{4\pi\,r^2}$ for $r$.
+explicacion:
+  es: $I = \dfrac{(1\ \text{V}/\text{m})^2}{2 \cdot 377\ \Omega } = 1{,}326\ \text{mW}/\text{m}^2$ y $r
+    = \sqrt{\dfrac{100\ \text{W}}{4\pi \cdot 1{,}326\ \text{mW}/\text{m}^2}} = 77{,}5\ \text{m}$ ([[intensidad-de-una-onda|intensidad]]).
+  en: $I = \dfrac{(1\ \text{V}/\text{m})^2}{2 \cdot 377\ \Omega } = 1{,}326\ \text{mW}/\text{m}^2$ and
+    $r = \sqrt{\dfrac{100\ \text{W}}{4\pi \cdot 1{,}326\ \text{mW}/\text{m}^2}} = 77{,}5\ \text{m}$ ([[intensidad-de-una-onda|intensity]]).

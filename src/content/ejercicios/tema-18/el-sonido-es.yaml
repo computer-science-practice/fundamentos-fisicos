@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- onda
+enunciado:
+  es: El sonido en el aire es una onda…
+  en: Sound in air is a wave that is…
+opciones:
+- texto:
+    es: electromagnética
+    en: electromagnetic
+  porque:
+    es: Necesita un medio.
+    en: It needs a medium.
+- texto:
+    es: longitudinal
+    en: longitudinal
+  correcta: true
+  porque:
+    es: El aire se mueve adelante y atrás.
+    en: Air moves back and forth.
+- texto:
+    es: polarizada
+    en: polarized
+  porque:
+    es: Solo se polarizan las transversales.
+    en: Only transverse ones are polarized.
+- texto:
+    es: transversal
+    en: transverse
+  porque:
+    es: Esa es la luz.
+    en: That is light.
+pistas:
+- es: ¿Hacia dónde se mueve el aire respecto al avance?
+  en: Which way does the air move relative to the motion?
+explicacion:
+  es: El aire oscila en la dirección en que avanza el sonido ([[onda|onda]]).
+  en: Air oscillates in the direction in which sound moves ([[onda|wave]]).
