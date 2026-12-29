@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- corriente-electrica
+enunciado:
+  es: Una bobina de $25$ vueltas, $60\ \text{cm}^2$ y $5\ \Omega $ está de frente a un campo de $0{,}2\
+    \text{T}$, cerrada sobre sí misma. Se saca del campo. ¿Cuánta carga pasa por ella en total?
+  en: A coil of $25$ turns, $60\ \text{cm}^2$ and $5\ \Omega $ faces a field of $0{,}2\ \text{T}$, closed
+    on itself. It is taken out of the field. How much charge goes through it in total?
+respuesta: 6 mC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: $Q = I\,Δt$, y la corriente media es $\dfrac{|ε|}{R}$.
+  en: $Q = I\,Δt$, and the average current is $\dfrac{|ε|}{R}$.
+- es: El tiempo se va de la cuenta.
+  en: The time cancels out.
+explicacion:
+  es: $Q = \dfrac{|ε|}{R}\,Δt = \dfrac{N\,|ΔΦ|}{R} = \dfrac{25 \cdot 0{,}2\ \text{T} \cdot 60\ \text{cm}^2}{5\
+    \Omega } = 6\ \text{mC}$. Deprisa o despacio, pasa la misma carga ([[ley-de-faraday|ley de Faraday]]).
+  en: $Q = \dfrac{|ε|}{R}\,Δt = \dfrac{N\,|ΔΦ|}{R} = \dfrac{25 \cdot 0{,}2\ \text{T} \cdot 60\ \text{cm}^2}{5\
+    \Omega } = 6\ \text{mC}$. Quickly or slowly, the same charge flows ([[ley-de-faraday|Faraday's law]]).

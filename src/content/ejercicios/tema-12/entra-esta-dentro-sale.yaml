@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Una espira cruza a velocidad constante una zona ancha con campo uniforme. ¿Cuándo hay corriente
+    en ella?
+  en: A loop crosses a wide region of uniform field at constant velocity. When is there a current in it?
+opciones:
+- texto:
+    es: Nunca, porque va a velocidad constante
+    en: Never, because its velocity is constant
+  porque:
+    es: Cuenta cómo cambia el flujo, no la velocidad.
+    en: What matters is how the flux changes, not the velocity.
+- texto:
+    es: Solo al entrar y al salir
+    en: Only when entering and leaving
+  correcta: true
+  porque:
+    es: Dentro del todo, el flujo no cambia.
+    en: Once fully inside, the flux does not change.
+- texto:
+    es: Todo el tiempo que está dentro
+    en: All the time it is inside
+  porque:
+    es: Con el flujo constante no hay tensión.
+    en: With a constant flux there is no voltage.
+- texto:
+    es: Solo cuando está dentro del todo
+    en: Only when it is fully inside
+  porque:
+    es: Es justo cuando no hay.
+    en: That is just when there is none.
+pistas:
+- es: ¿Cuándo cambia el área que está en el campo?
+  en: When does the area inside the field change?
+- es: Dentro del todo, $Φ = B\,A$, siempre igual.
+  en: Fully inside, $Φ = B\,A$, always the same.
+explicacion:
+  es: Al entrar el flujo sube y al salir baja, y las dos corrientes van en sentidos contrarios ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: On entering the flux rises and on leaving it falls, and the two currents go opposite ways ([[ley-de-faraday|Faraday's
+    law]]).

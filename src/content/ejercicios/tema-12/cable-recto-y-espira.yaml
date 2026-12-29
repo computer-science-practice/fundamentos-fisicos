@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-lenz
+- campo-de-un-cable-recto
+enunciado:
+  es: Una espira está a la **derecha** de un cable vertical con la corriente hacia **arriba**, en el mismo
+    plano. La corriente del cable **baja**. ¿Hacia dónde va la inducida?
+  en: A loop is to the **right** of a vertical wire with the current going **up**, in the same plane.
+    The current in the wire **falls**. Which way does the induced one go?
+opciones:
+- texto:
+    es: Hacia arriba, como en el cable
+    en: Up, as in the wire
+  porque:
+    es: En una espira da la vuelta.
+    en: In a loop it goes round.
+- texto:
+    es: Al revés que las agujas
+    en: Anticlockwise
+  porque:
+    es: Eso si la corriente subiera.
+    en: That would be if the current rose.
+- texto:
+    es: Como las agujas del reloj
+    en: Clockwise
+  correcta: true
+  porque:
+    es: Su campo entra, como el que se está yendo.
+    en: Its field goes in, like the one that is fading.
+- texto:
+    es: No hay, porque el cable no toca la espira
+    en: None, because the wire does not touch the loop
+  porque:
+    es: El campo sí la atraviesa.
+    en: The field does go through it.
+pistas:
+- es: ¿Entra o sale el campo del cable a su derecha?
+  en: Does the field of the wire go in or come out on its right?
+- es: 'El flujo baja: la espira lo intenta mantener.'
+  en: 'The flux falls: the loop tries to keep it up.'
+explicacion:
+  es: 'A la derecha del cable el campo entra. Baja, y la espira crea otro que entra: como las agujas del
+    reloj ([[ley-de-lenz|ley de Lenz]]).'
+  en: 'To the right of the wire the field goes in. It falls, and the loop creates another one going in:
+    clockwise ([[ley-de-lenz|Lenz''s law]]).'

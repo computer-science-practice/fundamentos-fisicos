@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-faraday
+- resistividad
+enunciado:
+  es: Un anillo de cobre ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$) de $5\ \text{cm}$ de radio,
+    hecho con hilo de $2\ \text{mm}^2$, está de frente a un campo que cambia $3\ \text{T}$ cada segundo.
+    ¿Qué corriente circula por él?
+  en: A copper ring ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$) of $5\ \text{cm}$ radius, made
+    of $2\ \text{mm}^2$ wire, faces a field that changes by $3\ \text{T}$ each second. What current goes
+    round it?
+respuesta: 8,82 A
+tolerancia: 0.02
+pistas:
+- es: $|ε| = \pi\,r^2 \cdot \dfrac{ΔB}{Δt}$.
+  en: $|ε| = \pi\,r^2 \cdot \dfrac{ΔB}{Δt}$.
+- es: 'El hilo mide $2\pi\,r$: con eso, su resistencia.'
+  en: 'The wire is $2\pi\,r$ long: that gives its resistance.'
+explicacion:
+  es: '$|ε| = \pi \cdot (5\ \text{cm})^2 \cdot 3\ \text{T}/\text{s} = 23{,}6\ \text{mV}$. $R = \dfrac{1{,}7
+    \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2\pi \cdot 5\ \text{cm}}{2\ \text{mm}^2} = 2{,}67\ \text{m}\Omega
+    $. $I = \dfrac{23{,}6\ \text{mV}}{2{,}67\ \text{m}\Omega } = 8{,}82\ \text{A}$: mucha corriente con
+    muy poca tensión ([[ley-de-faraday|ley de Faraday]]).'
+  en: '$|ε| = \pi \cdot (5\ \text{cm})^2 \cdot 3\ \text{T}/\text{s} = 23{,}6\ \text{mV}$. $R = \dfrac{1{,}7
+    \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2\pi \cdot 5\ \text{cm}}{2\ \text{mm}^2} = 2{,}67\ \text{m}\Omega
+    $. $I = \dfrac{23{,}6\ \text{mV}}{2{,}67\ \text{m}\Omega } = 8{,}82\ \text{A}$: a lot of current with
+    very little voltage ([[ley-de-faraday|Faraday''s law]]).'

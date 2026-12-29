@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fem-en-una-barra
+enunciado:
+  es: Una barra de $0{,}5\ \text{m}$ se mueve a $4\ \text{m}/\text{s}$, perpendicular a sí misma y a un
+    campo de $200\ \text{mT}$. ¿Qué tensión hay entre sus extremos?
+  en: A bar of $0{,}5\ \text{m}$ moves at $4\ \text{m}/\text{s}$, perpendicular to itself and to a field
+    of $200\ \text{mT}$. What is the voltage between its ends?
+respuesta: 400 mV
+etiqueta:
+  es: $ε =$
+  en: $ε =$
+pistas:
+- es: $ε = B\,L\,v$.
+  en: $ε = B\,L\,v$.
+explicacion:
+  es: $ε = B\,L\,v = 200\ \text{mT} \cdot 0{,}5\ \text{m} \cdot 4\ \text{m}/\text{s} = 400\ \text{mV}$
+    ([[fem-en-una-barra|tensión en una barra]]).
+  en: $ε = B\,L\,v = 200\ \text{mT} \cdot 0{,}5\ \text{m} \cdot 4\ \text{m}/\text{s} = 400\ \text{mV}$
+    ([[fem-en-una-barra|voltage in a bar]]).

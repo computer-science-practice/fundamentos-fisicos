@@ -1,0 +1,102 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fem-en-una-barra
+- fuerza-sobre-un-cable
+enunciado:
+  es: La barra mide $40\ \text{cm}$, va a $0{,}5\ \text{m}/\text{s}$ en un campo de $1{,}5\ \text{T}$,
+    y $R = 6\ \Omega $. ¿Qué tensión, qué corriente y qué fuerza que la frena hay?
+  en: The bar is $40\ \text{cm}$ long, moves at $0{,}5\ \text{m}/\text{s}$ in a field of $1{,}5\ \text{T}$,
+    and $R = 6\ \Omega $. What are the voltage, the current and the force slowing it down?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una barra resbala hacia la derecha por dos raíles unidos por una resistencia, en un campo
+      que entra en el papel|A bar slides to the right along two rails joined by a resistor, in a field
+      into the page
+    x:
+    - -3.4
+    - 3.4
+    y:
+    - -1.5
+    - 1.5
+    uniforme:
+      sentido: entra
+      region:
+      - -2.6
+      - -1.1
+      - 3
+      - 1.1
+      separacion: 0.8
+      nombre: B
+      rotulo:
+      - 3.4
+      - 1.2
+    segmentos:
+    - de:
+      - -2.6
+      - 1.1
+      a:
+      - 3
+      - 1.1
+      clase: cable
+    - de:
+      - -2.6
+      - -1.1
+      a:
+      - 3
+      - -1.1
+      clase: cable
+    - de:
+      - -2.6
+      - -1.1
+      a:
+      - -2.6
+      - 1.1
+      clase: cable
+      nombre: R
+      lado: o
+    - de:
+      - 0.8
+      - -1.1
+      a:
+      - 0.8
+      - 1.1
+      clase: barra
+      nombre: L
+      lado: o
+    vectores:
+    - en:
+      - 0.95
+      - 0.4
+      v:
+      - 1.2
+      - 0
+      nombre: v
+      color: c
+      lado: n
+casillas:
+- nombre:
+    es: $ε$
+    en: $ε$
+  respuesta: 300 mV
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 50 mA
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 30 mN
+pistas:
+- es: $ε = B\,L\,v$, y después la ley de Ohm.
+  en: $ε = B\,L\,v$, and then Ohm's law.
+- es: La fuerza sobre la barra es $I\,L\,B$.
+  en: The force on the bar is $I\,L\,B$.
+explicacion:
+  es: $ε = 1{,}5\ \text{T} \cdot 0{,}4\ \text{m} \cdot 0{,}5\ \text{m}/\text{s} = 300\ \text{mV}$; $I
+    = \dfrac{300\ \text{mV}}{6\ \Omega } = 50\ \text{mA}$; $F = 50\ \text{mA} \cdot 0{,}4\ \text{m} \cdot
+    1{,}5\ \text{T} = 30\ \text{mN}$, en contra del movimiento ([[fem-en-una-barra|tensión en una barra]]).
+  en: $ε = 1{,}5\ \text{T} \cdot 0{,}4\ \text{m} \cdot 0{,}5\ \text{m}/\text{s} = 300\ \text{mV}$; $I
+    = \dfrac{300\ \text{mV}}{6\ \Omega } = 50\ \text{mA}$; $F = 50\ \text{mA} \cdot 0{,}4\ \text{m} \cdot
+    1{,}5\ \text{T} = 30\ \text{mN}$, against the motion ([[fem-en-una-barra|voltage in a bar]]).

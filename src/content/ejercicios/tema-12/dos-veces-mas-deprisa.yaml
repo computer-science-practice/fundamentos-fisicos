@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Metes el mismo imán en la misma bobina, pero en la mitad de tiempo. ¿Qué pasa con la tensión media?
+  en: You put the same magnet into the same coil, but in half the time. What happens to the average voltage?
+opciones:
+- texto:
+    es: Es el doble
+    en: It doubles
+  correcta: true
+  porque:
+    es: El mismo cambio en la mitad de tiempo.
+    en: The same change in half the time.
+- texto:
+    es: Es cuatro veces mayor
+    en: It is four times larger
+  porque:
+    es: No va con el cuadrado.
+    en: It does not go with the square.
+- texto:
+    es: Es la mitad
+    en: It halves
+  porque:
+    es: Dividir por menos tiempo da más.
+    en: Dividing by less time gives more.
+- texto:
+    es: Es la misma
+    en: It is the same
+  porque:
+    es: El cambio es el mismo, pero no lo deprisa que ocurre.
+    en: The change is the same, but not how fast it happens.
+pistas:
+- es: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+  en: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+explicacion:
+  es: Con $Δt$ a la mitad, el doble ([[ley-de-faraday|ley de Faraday]]).
+  en: With half the $Δt$, twice as much ([[ley-de-faraday|Faraday's law]]).

@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- flujo-magnetico
+- ley-de-faraday
+enunciado:
+  es: 'Una espira circular de goma metálica se estira: su radio pasa de $5\ \text{cm}$ a $8\ \text{cm}$
+    en $0{,}2\ \text{s}$, de frente a un campo de $0{,}6\ \text{T}$. ¿Qué tensión media aparece, sin contar
+    el signo?'
+  en: 'A circular loop of metallic rubber stretches: its radius goes from $5\ \text{cm}$ to $8\ \text{cm}$
+    in $0{,}2\ \text{s}$, facing a field of $0{,}6\ \text{T}$. What average voltage appears, leaving out
+    the sign?'
+respuesta: 36,8 mV
+tolerancia: 0.02
+pistas:
+- es: Cambia el área, no el campo.
+  en: The area changes, not the field.
+- es: $ΔA = \pi\,(R_2^2 - R_1^2)$.
+  en: $ΔA = \pi\,(R_2^2 - R_1^2)$.
+explicacion:
+  es: $ΔA = \pi \cdot ((8\ \text{cm})^2 - (5\ \text{cm})^2) = 122{,}5\ \text{cm}^2$, y $|ε| = \dfrac{0{,}6\
+    \text{T} \cdot 122{,}5\ \text{cm}^2}{0{,}2\ \text{s}} = 36{,}8\ \text{mV}$ ([[flujo-magnetico|flujo
+    magnético]]).
+  en: $ΔA = \pi \cdot ((8\ \text{cm})^2 - (5\ \text{cm})^2) = 122{,}5\ \text{cm}^2$, and $|ε| = \dfrac{0{,}6\
+    \text{T} \cdot 122{,}5\ \text{cm}^2}{0{,}2\ \text{s}} = 36{,}8\ \text{mV}$ ([[flujo-magnetico|magnetic
+    flux]]).

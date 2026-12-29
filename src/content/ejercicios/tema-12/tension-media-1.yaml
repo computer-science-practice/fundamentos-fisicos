@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: El flujo que atraviesa cada vuelta de una bobina de $50$ vueltas cambia $4\ \text{mWb}$ en $100\
+    \text{ms}$. ¿Qué tensión media aparece, sin contar el signo?
+  en: The flux through each turn of a coil of $50$ turns changes by $4\ \text{mWb}$ in $100\ \text{ms}$.
+    What average voltage appears, leaving out the sign?
+respuesta: 2 V
+pistas:
+- es: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+  en: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+explicacion:
+  es: $|ε| = 50 \cdot \dfrac{4\ \text{mWb}}{100\ \text{ms}} = 2\ \text{V}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $|ε| = 50 \cdot \dfrac{4\ \text{mWb}}{100\ \text{ms}} = 2\ \text{V}$ ([[ley-de-faraday|Faraday's
+    law]]).

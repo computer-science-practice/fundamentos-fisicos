@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- corrientes-de-foucault
+enunciado:
+  es: El hierro de un transformador se hace con láminas finas separadas por barniz. ¿Para qué?
+  en: The iron of a transformer is made of thin sheets separated by varnish. What for?
+opciones:
+- texto:
+    es: Para que pese menos y sea más barato
+    en: To make it lighter and cheaper
+  porque:
+    es: Hacerlo con láminas es más caro.
+    en: Making it in sheets is more expensive.
+- texto:
+    es: Para que el campo no lo atraviese
+    en: So that the field does not go through it
+  porque:
+    es: El campo tiene que pasar por el hierro.
+    en: The field must go through the iron.
+- texto:
+    es: Para que no se imante nunca
+    en: So that it never becomes magnetised
+  porque:
+    es: Interesa que se imante.
+    en: It is meant to be magnetised.
+- texto:
+    es: Para cortar las corrientes de Foucault
+    en: To cut the eddy currents
+  correcta: true
+  porque:
+    es: Los remolinos no pueden pasar de una lámina a otra.
+    en: The swirls cannot go from one sheet to another.
+pistas:
+- es: Dentro de un bloque macizo circulan remolinos de corriente.
+  en: Swirls of current flow inside a solid block.
+explicacion:
+  es: Sin remolinos grandes se pierde mucha menos energía en calor ([[corrientes-de-foucault|corrientes
+    de Foucault]]).
+  en: Without large swirls much less energy is lost as heat ([[corrientes-de-foucault|eddy currents]]).

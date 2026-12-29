@@ -1,0 +1,68 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Este es el flujo que atraviesa una espira. ¿Qué tensión hay en cada tramo, **con su signo**?
+  en: This is the flux through a loop. What is the voltage on each stretch, **with its sign**?
+figura:
+  grafica:
+    descripcion: 'Flujo según el tiempo: de 4 a 4 miliwebers entre 0 y 3 segundos, de 4 a 10 entre 3 y
+      5, y de 10 a 10 entre 5 y 7.|Flux against time: from 4 to 4 milliwebers between 0 and 3 seconds,
+      from 4 to 10 between 3 and 5, and from 10 to 10 between 5 and 7.'
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 12
+    paso:
+    - 1
+    - 2
+    ejes:
+    - t (s)
+    - Φ (mWb)
+    segmentos:
+    - desde:
+      - 0
+      - 4
+      hasta:
+      - 3
+      - 4
+    - desde:
+      - 3
+      - 4
+      hasta:
+      - 5
+      - 10
+    - desde:
+      - 5
+      - 10
+      hasta:
+      - 7
+      - 10
+casillas:
+- nombre:
+    es: de $0\ \text{s}$ a $3\ \text{s}$
+    en: from $0\ \text{s}$ to $3\ \text{s}$
+  respuesta: 0 mV
+- nombre:
+    es: de $3\ \text{s}$ a $5\ \text{s}$
+    en: from $3\ \text{s}$ to $5\ \text{s}$
+  respuesta: -3 mV
+- nombre:
+    es: de $5\ \text{s}$ a $7\ \text{s}$
+    en: from $5\ \text{s}$ to $7\ \text{s}$
+  respuesta: 0 mV
+pistas:
+- es: La tensión es la pendiente del flujo, cambiada de signo.
+  en: The voltage is the slope of the flux, with the sign changed.
+- es: Donde el flujo es horizontal, la pendiente es cero.
+  en: Where the flux is flat, the slope is zero.
+explicacion:
+  es: '$ε = -\dfrac{ΔΦ}{Δt}$: $-\dfrac{0\ \text{mWb}}{3\ \text{s}} = 0\ \text{mV}$, $-\dfrac{6\ \text{mWb}}{2\
+    \text{s}} = -3\ \text{mV}$ y $-\dfrac{0\ \text{mWb}}{2\ \text{s}} = 0\ \text{mV}$ ([[ley-de-faraday|ley
+    de Faraday]]).'
+  en: '$ε = -\dfrac{ΔΦ}{Δt}$: $-\dfrac{0\ \text{mWb}}{3\ \text{s}} = 0\ \text{mV}$, $-\dfrac{6\ \text{mWb}}{2\
+    \text{s}} = -3\ \text{mV}$ and $-\dfrac{0\ \text{mWb}}{2\ \text{s}} = 0\ \text{mV}$ ([[ley-de-faraday|Faraday''s
+    law]]).'

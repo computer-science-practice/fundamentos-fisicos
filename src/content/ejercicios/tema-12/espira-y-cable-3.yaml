@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-faraday
+- campo-de-un-cable-recto
+enunciado:
+  es: Una espira rectangular de $4\ \text{cm}$ (paralela a un cable largo) por $2\ \text{cm}$ tiene su
+    lado más cercano a $0{,}5\ \text{cm}$ del cable, en el mismo plano. La corriente del cable baja de
+    $5\ \text{A}$ a cero en $100\ \mu \text{s}$. ¿Qué flujo la atravesaba, y qué tensión media aparece,
+    sin contar el signo? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A rectangular loop, $4\ \text{cm}$ (parallel to a long wire) by $2\ \text{cm}$, has its nearest
+    side $0{,}5\ \text{cm}$ from the wire, in the same plane. The current in the wire falls from $5\ \text{A}$
+    to zero in $100\ \mu \text{s}$. What flux went through it, and what average voltage appears, leaving
+    out the sign? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+casillas:
+- nombre:
+    es: $Φ$
+    en: $Φ$
+  respuesta: 64,4 nWb
+  tolerancia: 0.02
+- nombre:
+    es: $|ε|$
+    en: $|ε|$
+  respuesta: 644 µV
+  tolerancia: 0.02
+pistas:
+- es: 'El campo no es uniforme: suma tiras paralelas al cable.'
+  en: 'The field is not uniform: add strips parallel to the wire.'
+- es: '$Φ = \displaystyle\int \dfrac{μ_0\,I}{2\pi\,r}\,c\,dr$, con $c$ el lado paralelo al cable: sale
+    un logaritmo.'
+  en: '$Φ = \displaystyle\int \dfrac{μ_0\,I}{2\pi\,r}\,c\,dr$, with $c$ the side parallel to the wire:
+    a logarithm comes out.'
+explicacion:
+  es: $Φ = \dfrac{μ_0\,I\,c}{2\pi} \ln \dfrac{2{,}5}{0{,}5} = 2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 5\ \text{A} \cdot 4\ \text{cm} \cdot 1{,}61 = 64{,}4\ \text{nWb}$, y $|ε| = \dfrac{64{,}4\ \text{nWb}}{100\
+    \mu \text{s}} = 644\ \mu \text{V}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $Φ = \dfrac{μ_0\,I\,c}{2\pi} \ln \dfrac{2{,}5}{0{,}5} = 2 \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}
+    \cdot 5\ \text{A} \cdot 4\ \text{cm} \cdot 1{,}61 = 64{,}4\ \text{nWb}$, and $|ε| = \dfrac{64{,}4\
+    \text{nWb}}{100\ \mu \text{s}} = 644\ \mu \text{V}$ ([[ley-de-faraday|Faraday's law]]).

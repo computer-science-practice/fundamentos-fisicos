@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: El flujo por cada vuelta de una bobina de $1$ vuelta es $Φ(t) = 3 t^{2} - 2 t$, en webers, con $t$
+    en segundos. Escribe $ε(t)$, en voltios, con su signo.
+  en: The flux through each turn of a coil of $1$ turn is $Φ(t) = 3 t^{2} - 2 t$, in webers, with $t$
+    in seconds. Write $ε(t)$, in volts, with its sign.
+respuesta:
+  valor: 2 - 6 t
+variables:
+- t
+pistas:
+- es: Deriva el flujo.
+  en: Differentiate the flux.
+- es: No olvides el signo menos ni las vueltas.
+  en: Do not forget the minus sign or the turns.
+explicacion:
+  es: $\dfrac{dΦ}{dt} = 6 t - 2$, y $ε = -N\,\dfrac{dΦ}{dt} = 2 - 6 t$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $\dfrac{dΦ}{dt} = 6 t - 2$, and $ε = -N\,\dfrac{dΦ}{dt} = 2 - 6 t$ ([[ley-de-faraday|Faraday's law]]).

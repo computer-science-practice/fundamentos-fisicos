@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: La bobina de un móvil tiene $10$ vueltas de $15\ \text{cm}^2$. El campo de la base es $B(t) = B_0
+    \operatorname{sen} ω t$, con $f = 120\ \text{kHz}$. ¿Qué $B_0$ hace falta para un máximo de $9\ \text{V}$?
+  en: A phone's coil has $10$ turns of $15\ \text{cm}^2$. The field of the base is $B(t) = B_0 \operatorname{sen}
+    ω t$, with $f = 120\ \text{kHz}$. What $B_0$ is needed for a maximum of $9\ \text{V}$?
+respuesta: 0,796 mT
+tolerancia: 0.02
+pistas:
+- es: 'Deriva: el máximo de $\dfrac{dB}{dt}$ es $B_0\,ω$.'
+  en: 'Differentiate: the maximum of $\dfrac{dB}{dt}$ is $B_0\,ω$.'
+- es: $N\,A\,B_0\,ω = 9\ \text{V}$, con $ω = 2\pi\,f$.
+  en: $N\,A\,B_0\,ω = 9\ \text{V}$, with $ω = 2\pi\,f$.
+explicacion:
+  es: $ω = 2\pi \cdot 120\ \text{kHz} = 7{,}54 \cdot 10^5\ \text{rad}/\text{s}$, y $B_0 = \dfrac{9\ \text{V}}{10
+    \cdot 15\ \text{cm}^2 \cdot 7{,}54 \cdot 10^5\ \text{rad}/\text{s}} = 0{,}796\ \text{mT}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $ω = 2\pi \cdot 120\ \text{kHz} = 7{,}54 \cdot 10^5\ \text{rad}/\text{s}$, and $B_0 = \dfrac{9\
+    \text{V}}{10 \cdot 15\ \text{cm}^2 \cdot 7{,}54 \cdot 10^5\ \text{rad}/\text{s}} = 0{,}796\ \text{mT}$
+    ([[ley-de-faraday|Faraday's law]]).

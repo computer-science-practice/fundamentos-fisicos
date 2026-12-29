@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: Un generador gira el **doble** de deprisa. ¿Qué cambia en su tensión?
+  en: A generator turns **twice** as fast. What changes in its voltage?
+opciones:
+- texto:
+    es: Solo se duplican las repeticiones por segundo
+    en: Only the repetitions per second double
+  porque:
+    es: El flujo también cambia más deprisa.
+    en: The flux also changes faster.
+- texto:
+    es: Se duplican el máximo y las repeticiones
+    en: The maximum and the repetitions both double
+  correcta: true
+  porque:
+    es: El máximo es $N\,B\,A\,ω$.
+    en: The maximum is $N\,B\,A\,ω$.
+- texto:
+    es: Solo se duplica el máximo
+    en: Only the maximum doubles
+  porque:
+    es: También da más vueltas por segundo.
+    en: It also makes more turns per second.
+- texto:
+    es: Nada, porque el flujo máximo es el mismo
+    en: Nothing, because the largest flux is the same
+  porque:
+    es: Cuenta lo deprisa que cambia.
+    en: How fast it changes is what counts.
+pistas:
+- es: $ε = N\,B\,A\,ω \operatorname{sen} ω t$.
+  en: $ε = N\,B\,A\,ω \operatorname{sen} ω t$.
+- es: $ω$ sale en dos sitios.
+  en: $ω$ appears in two places.
+explicacion:
+  es: $ω$ multiplica al seno y también está dentro ([[generador-de-alterna|generador]]).
+  en: $ω$ multiplies the sine and is also inside it ([[generador-de-alterna|generator]]).

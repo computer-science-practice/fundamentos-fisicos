@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-faraday
+- ley-de-ohm
+enunciado:
+  es: Un flujo que cambia crea $24\ \text{mV}$ en una espira de $800\ \text{m}\Omega $. ¿Qué corriente
+    pasa por ella?
+  en: A changing flux creates $24\ \text{mV}$ in a loop of $800\ \text{m}\Omega $. What current goes through
+    it?
+respuesta: 30 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La espira se comporta como una pila con esa resistencia.
+  en: The loop behaves like a battery with that resistance.
+explicacion:
+  es: $I = \dfrac{ε}{R} = \dfrac{24\ \text{mV}}{800\ \text{m}\Omega } = 30\ \text{mA}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $I = \dfrac{ε}{R} = \dfrac{24\ \text{mV}}{800\ \text{m}\Omega } = 30\ \text{mA}$ ([[ley-de-faraday|Faraday's
+    law]]).

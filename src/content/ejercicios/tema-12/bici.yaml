@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: La dinamo de una bicicleta da $6\ \text{V}$ de máximo a $15\ \text{km}/\text{h}$. ¿Cuánto da a $25\
+    \text{km}/\text{h}$?
+  en: A bicycle dynamo gives a maximum of $6\ \text{V}$ at $15\ \text{km}/\text{h}$. How much does it
+    give at $25\ \text{km}/\text{h}$?
+respuesta: 10 V
+pistas:
+- es: La bobina gira en proporción a la velocidad.
+  en: The coil turns in proportion to the speed.
+- es: El máximo es proporcional a $ω$.
+  en: The maximum is proportional to $ω$.
+explicacion:
+  es: '$N\,B\,A\,ω$ sube como la velocidad: $6\ \text{V} \cdot \dfrac{25}{15} = 10\ \text{V}$ ([[generador-de-alterna|generador]]).'
+  en: '$N\,B\,A\,ω$ rises with the speed: $6\ \text{V} \cdot \dfrac{25}{15} = 10\ \text{V}$ ([[generador-de-alterna|generator]]).'

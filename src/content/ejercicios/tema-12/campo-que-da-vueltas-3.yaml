@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- campo-electrico-inducido
+enunciado:
+  es: En un cilindro de $2\ \text{cm}$ de radio hay un campo magnético uniforme, paralelo al eje, que
+    cambia $1000\ \text{T}$ cada segundo; fuera no hay campo magnético. ¿Qué campo eléctrico hay a $1\
+    \text{cm}$ y a $4\ \text{cm}$ del eje?
+  en: In a cylinder of $2\ \text{cm}$ radius there is a uniform magnetic field, parallel to the axis,
+    that changes by $1000\ \text{T}$ each second; outside there is no magnetic field. What is the electric
+    field at $1\ \text{cm}$ and at $4\ \text{cm}$ from the axis?
+casillas:
+- nombre:
+    es: a $1\ \text{cm}$
+    en: at $1\ \text{cm}$
+  respuesta: 5 V/m
+- nombre:
+    es: a $4\ \text{cm}$
+    en: at $4\ \text{cm}$
+  respuesta: 5 V/m
+pistas:
+- es: Por simetría, $E \cdot 2\pi\,r$ es lo deprisa que cambia el flujo dentro del círculo.
+  en: By symmetry, $E \cdot 2\pi\,r$ is how fast the flux inside the circle changes.
+- es: Fuera del cilindro, el flujo es el de todo el cilindro.
+  en: Outside the cylinder, the flux is that of the whole cylinder.
+explicacion:
+  es: 'Dentro: $E = \dfrac{\pi\,r^2}{2\pi\,r}\,\dfrac{ΔB}{Δt} = \dfrac{1\ \text{cm}}{2} \cdot 1000\ \text{T}/\text{s}
+    = 5\ \text{V}/\text{m}$. Fuera: $E = \dfrac{\pi\,R^2}{2\pi\,r}\,\dfrac{ΔB}{Δt} = \dfrac{(2\ \text{cm})^2}{2
+    \cdot 4\ \text{cm}} \cdot 1000\ \text{T}/\text{s} = 5\ \text{V}/\text{m}$. Hay campo eléctrico aunque
+    ahí no haya magnético ([[campo-electrico-inducido|campo eléctrico inducido]]).'
+  en: 'Inside: $E = \dfrac{\pi\,r^2}{2\pi\,r}\,\dfrac{ΔB}{Δt} = \dfrac{1\ \text{cm}}{2} \cdot 1000\ \text{T}/\text{s}
+    = 5\ \text{V}/\text{m}$. Outside: $E = \dfrac{\pi\,R^2}{2\pi\,r}\,\dfrac{ΔB}{Δt} = \dfrac{(2\ \text{cm})^2}{2
+    \cdot 4\ \text{cm}} \cdot 1000\ \text{T}/\text{s} = 5\ \text{V}/\text{m}$. There is an electric field
+    even though there is no magnetic one there ([[campo-electrico-inducido|induced electric field]]).'

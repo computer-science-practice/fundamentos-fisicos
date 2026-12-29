@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: 'Una bobina de $50$ vueltas y $100\ \text{cm}^2$ está de frente a un campo que se apaga así: $B(t)
+    = B_0\,e^{-t/τ}$, con $B_0 = 100\ \text{mT}$ y $τ = 500\ \text{ms}$. ¿Qué tensión hay en $t = 0$ y
+    en $t = 500\ \text{ms}$?'
+  en: 'A coil of $50$ turns and $100\ \text{cm}^2$ faces a field that fades like this: $B(t) = B_0\,e^{-t/τ}$,
+    with $B_0 = 100\ \text{mT}$ and $τ = 500\ \text{ms}$. What is the voltage at $t = 0$ and at $t = 500\
+    \text{ms}$?'
+casillas:
+- nombre:
+    es: en $t = 0$
+    en: at $t = 0$
+  respuesta: 100 mV
+  tolerancia: 0.02
+- nombre:
+    es: en $t = 500\ \text{ms}$
+    en: at $t = 500\ \text{ms}$
+  respuesta: 36,8 mV
+  tolerancia: 0.02
+pistas:
+- es: 'Deriva: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+  en: 'Differentiate: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+- es: '$ε = -N\,A\,\dfrac{dB}{dt}$: los dos menos se van.'
+  en: '$ε = -N\,A\,\dfrac{dB}{dt}$: the two minuses cancel.'
+explicacion:
+  es: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. En $t = 0$, $\dfrac{50 \cdot 100\ \text{cm}^2 \cdot 100\ \text{mT}}{500\
+    \text{ms}} = 100\ \text{mV}$. Después, $100\ \text{mV} \cdot e^{-1} = 36{,}8\ \text{mV}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. At $t = 0$, $\dfrac{50 \cdot 100\ \text{cm}^2 \cdot 100\ \text{mT}}{500\
+    \text{ms}} = 100\ \text{mV}$. Later, $100\ \text{mV} \cdot e^{-1} = 36{,}8\ \text{mV}$ ([[ley-de-faraday|Faraday's
+    law]]).

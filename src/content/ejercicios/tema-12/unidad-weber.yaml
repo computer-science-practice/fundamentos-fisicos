@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-magnetico
+- ley-de-faraday
+enunciado:
+  es: Un weber por segundo es…
+  en: A weber per second is…
+opciones:
+- texto:
+    es: un tesla
+    en: a tesla
+  porque:
+    es: Un tesla es un weber por metro cuadrado.
+    en: A tesla is a weber per square metre.
+- texto:
+    es: un vatio
+    en: a watt
+  porque:
+    es: Es una potencia.
+    en: That is a power.
+- texto:
+    es: un voltio
+    en: a volt
+  correcta: true
+  porque:
+    es: Lo dice la ley de Faraday.
+    en: Faraday's law says so.
+- texto:
+    es: un amperio
+    en: an ampere
+  porque:
+    es: Es una corriente.
+    en: That is a current.
+pistas:
+- es: Mira qué hay a cada lado de $ε = -N\,\dfrac{dΦ}{dt}$.
+  en: See what is on each side of $ε = -N\,\dfrac{dΦ}{dt}$.
+explicacion:
+  es: $1\ \text{Wb}/\text{s} = 1\ \text{V}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $1\ \text{Wb}/\text{s} = 1\ \text{V}$ ([[ley-de-faraday|Faraday's law]]).

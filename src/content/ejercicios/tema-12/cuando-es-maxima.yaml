@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: En un generador, ¿en qué momento es **máxima** la tensión?
+  en: In a generator, at what moment is the voltage **largest**?
+opciones:
+- texto:
+    es: Cuando la bobina cambia de sentido
+    en: When the coil reverses
+  porque:
+    es: Gira siempre igual.
+    en: It always turns the same way.
+- texto:
+    es: Cuando el campo va por el plano de la bobina
+    en: When the field lies in the plane of the coil
+  correcta: true
+  porque:
+    es: Ahí el flujo cambia más deprisa.
+    en: The flux changes fastest there.
+- texto:
+    es: Siempre es la misma
+    en: It is always the same
+  porque:
+    es: Es una tensión alterna.
+    en: It is an alternating voltage.
+- texto:
+    es: Cuando el campo la atraviesa de frente
+    en: When the field goes straight through it
+  porque:
+    es: El flujo es máximo, pero casi no cambia.
+    en: The flux is largest, but it hardly changes.
+pistas:
+- es: El flujo es un coseno y la tensión, un seno.
+  en: The flux is a cosine and the voltage, a sine.
+explicacion:
+  es: Con el flujo en cero, la pendiente del coseno es máxima ([[generador-de-alterna|generador]]).
+  en: With the flux at zero, the slope of the cosine is largest ([[generador-de-alterna|generator]]).

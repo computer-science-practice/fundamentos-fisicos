@@ -1,0 +1,49 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-lenz
+enunciado:
+  es: 'Un imán se **aleja** de una espira por la izquierda, con el norte mirando a la espira. Alguien
+    escribe: "(1) Las líneas atraviesan la espira hacia la derecha. (2) Al alejarse, el flujo baja. (3)
+    La espira se opone, así que crea un campo hacia la izquierda. (4) Con la mano derecha sale el sentido
+    de la corriente". ¿Dónde está el fallo?'
+  en: 'A magnet moves **away** from a loop, to its left, with its north facing the loop. Someone writes:
+    "(1) The lines go through the loop to the right. (2) As it moves away, the flux falls. (3) The loop
+    opposes it, so it creates a field to the left. (4) The right hand gives the direction of the current".
+    Where is the mistake?'
+opciones:
+- texto:
+    es: 'En (1): las líneas entran por el norte'
+    en: 'In (1): the lines go in at the north'
+  porque:
+    es: Del norte salen, y van hacia la espira.
+    en: They come out of the north, towards the loop.
+- texto:
+    es: 'En (2): al alejarse, el flujo sube'
+    en: 'In (2): as it moves away, the flux rises'
+  porque:
+    es: Lejos, el campo es más débil.
+    en: Far away, the field is weaker.
+- texto:
+    es: 'En (4): se usa la mano izquierda'
+    en: 'In (4): the left hand is used'
+  porque:
+    es: El campo de una espira va con la derecha.
+    en: The field of a loop follows the right hand.
+- texto:
+    es: 'En (3): el campo inducido va hacia la derecha'
+    en: 'In (3): the induced field points to the right'
+  correcta: true
+  porque:
+    es: 'Se opone a que baje: ayuda al campo que se va.'
+    en: 'It opposes the fall: it helps the fading field.'
+pistas:
+- es: '¿A qué se opone: al campo o a su cambio?'
+  en: 'What does it oppose: the field or its change?'
+- es: El flujo hacia la derecha está bajando.
+  en: The flux to the right is falling.
+explicacion:
+  es: Para que el flujo no baje, la espira crea un campo hacia la **derecha**. Así atrae al imán que se
+    va ([[ley-de-lenz|ley de Lenz]]).
+  en: To keep the flux from falling, the loop creates a field to the **right**. So it attracts the departing
+    magnet ([[ley-de-lenz|Lenz's law]]).

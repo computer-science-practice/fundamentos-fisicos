@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fem-en-una-barra
+enunciado:
+  es: Una barra de $8\ \text{cm}$ se mueve a $0{,}5\ \text{m}/\text{s}$, perpendicular a sí misma y a
+    un campo de $1{,}1\ \text{T}$. ¿Qué tensión hay entre sus extremos?
+  en: A bar of $8\ \text{cm}$ moves at $0{,}5\ \text{m}/\text{s}$, perpendicular to itself and to a field
+    of $1{,}1\ \text{T}$. What is the voltage between its ends?
+respuesta: 44 mV
+etiqueta:
+  es: $ε =$
+  en: $ε =$
+pistas:
+- es: $ε = B\,L\,v$.
+  en: $ε = B\,L\,v$.
+explicacion:
+  es: $ε = B\,L\,v = 1{,}1\ \text{T} \cdot 0{,}08\ \text{m} \cdot 0{,}5\ \text{m}/\text{s} = 44\ \text{mV}$
+    ([[fem-en-una-barra|tensión en una barra]]).
+  en: $ε = B\,L\,v = 1{,}1\ \text{T} \cdot 0{,}08\ \text{m} \cdot 0{,}5\ \text{m}/\text{s} = 44\ \text{mV}$
+    ([[fem-en-una-barra|voltage in a bar]]).

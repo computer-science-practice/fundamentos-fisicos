@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fem-en-una-barra
+enunciado:
+  es: Una barra de $2\ \text{m}$ gira alrededor de uno de sus extremos a $5$ vueltas por segundo, perpendicular
+    a un campo de $50\ \mu \text{T}$. ¿Qué tensión hay entre sus extremos?
+  en: A bar of $2\ \text{m}$ turns about one of its ends at $5$ turns per second, perpendicular to a field
+    of $50\ \mu \text{T}$. What is the voltage between its ends?
+respuesta: 3,14 mV
+tolerancia: 0.02
+pistas:
+- es: Cada trozo va a una velocidad distinta. Piensa en el área que barre.
+  en: Each bit moves at a different speed. Think of the area it sweeps.
+- es: 'En una vuelta barre un círculo: $\pi\,L^2$.'
+  en: 'In one turn it sweeps a circle: $\pi\,L^2$.'
+explicacion:
+  es: 'En cada vuelta corta el flujo $B\,\pi\,L^2$, y da $5$ por segundo: $ε = 50\ \mu \text{T} \cdot
+    \pi \cdot (2\ \text{m})^2 \cdot 5\ \text{Hz} = 3{,}14\ \text{mV}$. Es $B\,L$ por la velocidad **media**,
+    la del centro de la barra ([[fem-en-una-barra|tensión en una barra]]).'
+  en: 'In each turn it cuts the flux $B\,\pi\,L^2$, and it makes $5$ per second: $ε = 50\ \mu \text{T}
+    \cdot \pi \cdot (2\ \text{m})^2 \cdot 5\ \text{Hz} = 3{,}14\ \text{mV}$. It is $B\,L$ times the **average**
+    speed, that of the middle of the bar ([[fem-en-una-barra|voltage in a bar]]).'

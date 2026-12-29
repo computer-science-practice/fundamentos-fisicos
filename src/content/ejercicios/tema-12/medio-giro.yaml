@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- flujo-magnetico
+- ley-de-faraday
+enunciado:
+  es: Para medir un campo se gira media vuelta, de golpe, una bobina de $500$ vueltas, $2\ \text{cm}^2$
+    y $40\ \Omega $ que estaba de frente a él. Pasa una carga de $1{,}2\ \text{mC}$. ¿Cuánto vale el campo?
+  en: To measure a field, a coil of $500$ turns, $2\ \text{cm}^2$ and $40\ \Omega $ that was facing it
+    is suddenly turned half a turn. A charge of $1{,}2\ \text{mC}$ flows. What is the field?
+respuesta: 0,24 T
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: Media vuelta cambia el flujo de $+B\,A$ a $-B\,A$.
+  en: Half a turn changes the flux from $+B\,A$ to $-B\,A$.
+- es: $Q = \dfrac{N\,|ΔΦ|}{R}$, con $|ΔΦ| = 2\,B\,A$.
+  en: $Q = \dfrac{N\,|ΔΦ|}{R}$, with $|ΔΦ| = 2\,B\,A$.
+explicacion:
+  es: $B = \dfrac{Q\,R}{2\,N\,A} = \dfrac{1{,}2\ \text{mC} \cdot 40\ \Omega }{2 \cdot 500 \cdot 2\ \text{cm}^2}
+    = 0{,}24\ \text{T}$, sin saber cuánto ha tardado el giro ([[flujo-magnetico|flujo magnético]]).
+  en: $B = \dfrac{Q\,R}{2\,N\,A} = \dfrac{1{,}2\ \text{mC} \cdot 40\ \Omega }{2 \cdot 500 \cdot 2\ \text{cm}^2}
+    = 0{,}24\ \text{T}$, without knowing how long the turn took ([[flujo-magnetico|magnetic flux]]).

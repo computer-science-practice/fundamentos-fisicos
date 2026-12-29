@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- flujo-magnetico
+enunciado:
+  es: Una espira de $3\ \text{cm}^2$ está en un campo de $1{,}2\ \text{T}$ que forma $45^\circ $ con su
+    vector superficie. ¿Qué flujo la atraviesa?
+  en: A loop of $3\ \text{cm}^2$ is in a field of $1{,}2\ \text{T}$ at $45^\circ $ to its area vector.
+    What flux goes through it?
+respuesta: 0,255 mWb
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: $Φ = B\,A \cos θ$, con el área en metros cuadrados.
+  en: $Φ = B\,A \cos θ$, with the area in square metres.
+explicacion:
+  es: $Φ = 1{,}2\ \text{T} \cdot 3\ \text{cm}^2 \cdot \cos 45^\circ  = 0{,}255\ \text{mWb}$ ([[flujo-magnetico|flujo
+    magnético]]).
+  en: $Φ = 1{,}2\ \text{T} \cdot 3\ \text{cm}^2 \cdot \cos 45^\circ  = 0{,}255\ \text{mWb}$ ([[flujo-magnetico|magnetic
+    flux]]).

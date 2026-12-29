@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fem-en-una-barra
+enunciado:
+  es: 'Por los mismos raíles, separados $0{,}5\ \text{m}$, en un campo de $0{,}4\ \text{T}$, van dos barras
+    hacia la **derecha**: la de delante a $6\ \text{m}/\text{s}$ y la de detrás a $2\ \text{m}/\text{s}$.
+    Cada una tiene $0{,}2\ \Omega $, y los raíles, nada. ¿Qué corriente circula?'
+  en: 'Along the same rails, $0{,}5\ \text{m}$ apart, in a field of $0{,}4\ \text{T}$, two bars move to
+    the **right**: the front one at $6\ \text{m}/\text{s}$ and the back one at $2\ \text{m}/\text{s}$.
+    Each has $0{,}2\ \Omega $, and the rails, none. What current flows?'
+respuesta: 2 A
+pistas:
+- es: Cada barra es una pila. ¿Se ayudan o se enfrentan?
+  en: Each bar is a battery. Do they help or oppose each other?
+- es: El área entre las dos crece a $6\ \text{m}/\text{s} - 2\ \text{m}/\text{s}$.
+  en: The area between them grows at $6\ \text{m}/\text{s} - 2\ \text{m}/\text{s}$.
+explicacion:
+  es: 'Las dos pilas están enfrentadas: $0{,}4\ \text{T} \cdot 0{,}5\ \text{m} \cdot (6\ \text{m}/\text{s}
+    - 2\ \text{m}/\text{s}) = 0{,}8\ \text{V}$. Con $0{,}4\ \Omega $ en total, $\dfrac{0{,}8\ \text{V}}{0{,}4\
+    \Omega } = 2\ \text{A}$: frena a la de delante y empuja a la de detrás ([[fem-en-una-barra|tensión
+    en una barra]]).'
+  en: 'The two batteries oppose each other: $0{,}4\ \text{T} \cdot 0{,}5\ \text{m} \cdot (6\ \text{m}/\text{s}
+    - 2\ \text{m}/\text{s}) = 0{,}8\ \text{V}$. With $0{,}4\ \Omega $ in total, $\dfrac{0{,}8\ \text{V}}{0{,}4\
+    \Omega } = 2\ \text{A}$: it slows the front one and pushes the back one ([[fem-en-una-barra|voltage
+    in a bar]]).'

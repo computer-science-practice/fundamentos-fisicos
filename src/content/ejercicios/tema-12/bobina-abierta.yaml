@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-faraday
+- ley-de-lenz
+enunciado:
+  es: Metes un imán en una bobina con los extremos **sin unir**. ¿Qué aparece?
+  en: You put a magnet into a coil with its ends **not joined**. What appears?
+opciones:
+- texto:
+    es: Ni tensión ni corriente en ningún momento
+    en: Neither voltage nor current at any time
+  porque:
+    es: 'El flujo cambia: hay tensión.'
+    en: 'The flux changes: there is a voltage.'
+- texto:
+    es: La misma corriente que con la bobina cerrada
+    en: The same current as with the coil closed
+  porque:
+    es: Sin camino cerrado no circula.
+    en: With no closed path none flows.
+- texto:
+    es: Tensión entre los extremos, pero ninguna corriente
+    en: A voltage between the ends, but no current
+  correcta: true
+  porque:
+    es: Como una pila sin conectar.
+    en: Like a battery with nothing connected.
+- texto:
+    es: Corriente, pero ninguna tensión en los extremos
+    en: A current, but no voltage at the ends
+  porque:
+    es: No hay camino cerrado.
+    en: There is no closed path.
+pistas:
+- es: La ley de Faraday da la tensión. ¿Y la corriente?
+  en: Faraday's law gives the voltage. What about the current?
+- es: Es un circuito abierto.
+  en: It is an open circuit.
+explicacion:
+  es: Hay tensión porque el flujo cambia. Sin corriente tampoco hay fuerza que frene al imán ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: There is a voltage because the flux changes. With no current there is no force slowing the magnet
+    either ([[ley-de-faraday|Faraday's law]]).

@@ -1,0 +1,39 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-faraday
+- fuerza-sobre-un-cable
+enunciado:
+  es: Una espira cuadrada de $10\ \text{cm}$ de lado, con $1$ vuelta y $0{,}1\ \Omega $, entra a $2\ \text{m}/\text{s}$,
+    sin frenar, en un campo perpendicular de $0{,}5\ \text{T}$. Mientras entra, ¿qué corriente lleva,
+    qué fuerza la frena y cuánta energía gasta hasta estar dentro?
+  en: A square loop of side $10\ \text{cm}$, with $1$ turn and $0{,}1\ \Omega $, enters a perpendicular
+    field of $0{,}5\ \text{T}$ at a steady $2\ \text{m}/\text{s}$. While it enters, what current does
+    it carry, what force slows it, and how much energy does it use until it is inside?
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 1 A
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 50 mN
+- nombre:
+    es: energía
+    en: energy
+  respuesta: 5 mJ
+pistas:
+- es: 'Cada vuelta da $B\,a\,v$: solo cuenta el lado que está dentro.'
+  en: 'Each turn gives $B\,a\,v$: only the side that is inside counts.'
+- es: La fuerza sobre ese lado es $N\,I\,a\,B$. La energía, esa fuerza por el lado.
+  en: The force on that side is $N\,I\,a\,B$. The energy, that force times the side.
+explicacion:
+  es: $ε = 1 \cdot 0{,}5\ \text{T} \cdot 10\ \text{cm} \cdot 2\ \text{m}/\text{s} = 100\ \text{mV}$ e
+    $I = 1\ \text{A}$. $F = 1 \cdot 1\ \text{A} \cdot 10\ \text{cm} \cdot 0{,}5\ \text{T} = 50\ \text{mN}$.
+    Para meterla entera, $50\ \text{mN} \cdot 10\ \text{cm} = 5\ \text{mJ}$, lo mismo que $I^2\,R$ por
+    el tiempo ([[ley-de-faraday|ley de Faraday]]).
+  en: $ε = 1 \cdot 0{,}5\ \text{T} \cdot 10\ \text{cm} \cdot 2\ \text{m}/\text{s} = 100\ \text{mV}$ and
+    $I = 1\ \text{A}$. $F = 1 \cdot 1\ \text{A} \cdot 10\ \text{cm} \cdot 0{,}5\ \text{T} = 50\ \text{mN}$.
+    To get it all in, $50\ \text{mN} \cdot 10\ \text{cm} = 5\ \text{mJ}$, the same as $I^2\,R$ times the
+    time ([[ley-de-faraday|Faraday's law]]).

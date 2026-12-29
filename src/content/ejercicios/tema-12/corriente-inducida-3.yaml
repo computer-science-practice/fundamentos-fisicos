@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-faraday
+- ley-de-ohm
+enunciado:
+  es: Un flujo que cambia crea $3\ \text{V}$ en una espira de $1{,}5\ \text{k}\Omega $. ¿Qué corriente
+    pasa por ella?
+  en: A changing flux creates $3\ \text{V}$ in a loop of $1{,}5\ \text{k}\Omega $. What current goes through
+    it?
+respuesta: 2 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La espira se comporta como una pila con esa resistencia.
+  en: The loop behaves like a battery with that resistance.
+explicacion:
+  es: $I = \dfrac{ε}{R} = \dfrac{3\ \text{V}}{1{,}5\ \text{k}\Omega } = 2\ \text{mA}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $I = \dfrac{ε}{R} = \dfrac{3\ \text{V}}{1{,}5\ \text{k}\Omega } = 2\ \text{mA}$ ([[ley-de-faraday|Faraday's
+    law]]).

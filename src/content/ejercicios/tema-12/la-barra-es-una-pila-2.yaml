@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fem-en-una-barra
+enunciado:
+  es: Una barra de $30\ \text{m}$ se mueve a $250\ \text{m}/\text{s}$, perpendicular a sí misma y a un
+    campo de $50\ \mu \text{T}$. ¿Qué tensión hay entre sus extremos?
+  en: A bar of $30\ \text{m}$ moves at $250\ \text{m}/\text{s}$, perpendicular to itself and to a field
+    of $50\ \mu \text{T}$. What is the voltage between its ends?
+respuesta: 375 mV
+etiqueta:
+  es: $ε =$
+  en: $ε =$
+pistas:
+- es: $ε = B\,L\,v$.
+  en: $ε = B\,L\,v$.
+explicacion:
+  es: $ε = B\,L\,v = 50\ \mu \text{T} \cdot 30\ \text{m} \cdot 250\ \text{m}/\text{s} = 375\ \text{mV}$
+    (el campo y el tamaño son los de un avión sobre la Tierra) ([[fem-en-una-barra|tensión en una barra]]).
+  en: $ε = B\,L\,v = 50\ \mu \text{T} \cdot 30\ \text{m} \cdot 250\ \text{m}/\text{s} = 375\ \text{mV}$
+    (the field and the size are those of a plane over the Earth) ([[fem-en-una-barra|voltage in a bar]]).

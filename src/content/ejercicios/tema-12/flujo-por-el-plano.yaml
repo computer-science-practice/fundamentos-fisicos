@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- flujo-magnetico
+enunciado:
+  es: El campo va por el **plano** de una espira. ¿Qué flujo la atraviesa?
+  en: The field lies in the **plane** of a loop. What flux goes through it?
+respuesta: 0 Wb
+pistas:
+- es: ¿Qué ángulo forma el campo con el vector superficie?
+  en: What angle does the field make with the area vector?
+explicacion:
+  es: 'El vector superficie es perpendicular al plano, y $\cos 90^\circ  = 0$: ninguna línea la atraviesa
+    ([[flujo-magnetico|flujo magnético]]).'
+  en: 'The area vector is perpendicular to the plane, and $\cos 90^\circ  = 0$: no line goes through it
+    ([[flujo-magnetico|magnetic flux]]).'

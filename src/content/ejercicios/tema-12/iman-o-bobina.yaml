@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: '¿Verdadero o falso? Da lo mismo acercar el imán a la bobina que acercar la bobina al imán a la
+    misma velocidad: aparece la misma tensión.'
+  en: 'True or false? Moving the magnet towards the coil or the coil towards the magnet at the same speed
+    is the same: the same voltage appears.'
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cambia el flujo de forma distinta en los dos casos?
+  en: Does the flux change differently in the two cases?
+explicacion:
+  es: Lo que cuenta es cómo cambia el flujo, y eso solo depende del movimiento de uno respecto al otro
+    ([[ley-de-faraday|ley de Faraday]]).
+  en: What matters is how the flux changes, and that only depends on the motion of one relative to the
+    other ([[ley-de-faraday|Faraday's law]]).

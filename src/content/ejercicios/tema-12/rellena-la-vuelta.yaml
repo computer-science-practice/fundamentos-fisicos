@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- campo-electrico-inducido
+enunciado:
+  es: Un campo magnético cambia dentro de un solenoide. Alrededor, **sin ningún cable**, ¿qué hay?
+  en: A magnetic field changes inside a solenoid. Around it, **with no wire**, what is there?
+opciones:
+- texto:
+    es: Una corriente en el aire
+    en: A current in the air
+  porque:
+    es: En el aire no hay cargas libres.
+    en: There are no free charges in the air.
+- texto:
+    es: Un campo eléctrico hacia el solenoide
+    en: An electric field towards the solenoid
+  porque:
+    es: No hay cargas que lo creen así.
+    en: There are no charges to create it that way.
+- texto:
+    es: 'Nada: hace falta una espira'
+    en: 'Nothing: a loop is needed'
+  porque:
+    es: La espira nota el campo, no lo crea.
+    en: The loop feels the field, it does not create it.
+- texto:
+    es: Un campo eléctrico que da vueltas
+    en: An electric field going round
+  correcta: true
+  porque:
+    es: El cable solo sirve para notarlo.
+    en: The wire only serves to notice it.
+pistas:
+- es: ¿Qué empuja las cargas de una espira quieta?
+  en: What pushes the charges in a loop at rest?
+- es: El campo eléctrico existe haya o no cargas que empujar.
+  en: The electric field exists whether or not there are charges to push.
+explicacion:
+  es: El flujo que cambia crea el campo eléctrico, esté o no el cable ([[campo-electrico-inducido|campo
+    eléctrico inducido]]).
+  en: The changing flux creates the electric field, with or without the wire ([[campo-electrico-inducido|induced
+    electric field]]).

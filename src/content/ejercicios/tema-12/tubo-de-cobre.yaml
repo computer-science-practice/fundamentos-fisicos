@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-lenz
+- corrientes-de-foucault
+enunciado:
+  es: Un imán que se suelta dentro de un tubo de cobre cae muy despacio, aunque el cobre no se pega a
+    los imanes. ¿Por qué?
+  en: A magnet dropped inside a copper tube falls very slowly, although copper does not stick to magnets.
+    Why?
+opciones:
+- texto:
+    es: El cobre se imanta y lo atrae hacia arriba
+    en: The copper is magnetised and pulls it up
+  porque:
+    es: El cobre casi no se imanta.
+    en: Copper is hardly magnetised.
+- texto:
+    es: Al moverse crea corrientes en el tubo que lo frenan
+    en: As it moves it creates currents in the tube that slow it
+  correcta: true
+  porque:
+    es: Cada anillo de tubo nota cómo cambia el flujo.
+    en: Each ring of the tube notices the flux changing.
+- texto:
+    es: El imán pesa menos dentro de un metal
+    en: The magnet weighs less inside a metal
+  porque:
+    es: Su peso no cambia.
+    en: Its weight does not change.
+- texto:
+    es: El aire de dentro del tubo no puede salir
+    en: The air inside the tube cannot get out
+  porque:
+    es: En un tubo de plástico igual cae normal.
+    en: In an identical plastic tube it falls normally.
+pistas:
+- es: El cobre es un buen conductor.
+  en: Copper is a good conductor.
+- es: ¿A qué se oponen las corrientes inducidas?
+  en: What do the induced currents oppose?
+explicacion:
+  es: 'Las corrientes se oponen al cambio del flujo, que es el movimiento: por debajo lo repelen y por
+    encima lo atraen ([[ley-de-lenz|ley de Lenz]]).'
+  en: 'The currents oppose the change in the flux, which is the motion: from below they repel it and from
+    above they attract it ([[ley-de-lenz|Lenz''s law]]).'

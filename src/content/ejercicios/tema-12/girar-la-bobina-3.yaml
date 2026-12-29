@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- flujo-magnetico
+enunciado:
+  es: Una bobina de $80$ vueltas y $40\ \text{cm}^2$ está de frente a un campo de $250\ \text{mT}$. Se
+    gira $60^\circ $ en $20\ \text{ms}$. ¿Qué tensión media aparece, sin contar el signo?
+  en: A coil of $80$ turns and $40\ \text{cm}^2$ faces a field of $250\ \text{mT}$. It is turned by $60^\circ
+    $ in $20\ \text{ms}$. What average voltage appears, leaving out the sign?
+respuesta: 2 V
+tolerancia: 0.02
+pistas:
+- es: De frente, el ángulo con el vector superficie es $0^\circ $.
+  en: Facing it, the angle to the area vector is $0^\circ $.
+- es: $ΔΦ = B\,A\,(\cos 60^\circ  - \cos 0^\circ )$.
+  en: $ΔΦ = B\,A\,(\cos 60^\circ  - \cos 0^\circ )$.
+explicacion:
+  es: 'El flujo baja de $1\ \text{mWb}$ a $500\ \mu \text{Wb}$: cambia $500\ \mu \text{Wb}$. $|ε| = 80
+    \cdot \dfrac{500\ \mu \text{Wb}}{20\ \text{ms}} = 2\ \text{V}$ ([[ley-de-faraday|ley de Faraday]]).'
+  en: 'The flux falls from $1\ \text{mWb}$ to $500\ \mu \text{Wb}$: it changes by $500\ \mu \text{Wb}$.
+    $|ε| = 80 \cdot \dfrac{500\ \mu \text{Wb}}{20\ \text{ms}} = 2\ \text{V}$ ([[ley-de-faraday|Faraday''s
+    law]]).'

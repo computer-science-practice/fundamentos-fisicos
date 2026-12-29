@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Se quiere sacar $1{,}5\ \text{V}$ de media con una bobina de $60$ vueltas y $50\ \text{cm}^2$, metiéndola
+    en un campo en $0{,}1\ \text{s}$. ¿Cuánto tiene que valer el campo?
+  en: An average of $1{,}5\ \text{V}$ is wanted from a coil of $60$ turns and $50\ \text{cm}^2$, by bringing
+    it into a field in $0{,}1\ \text{s}$. How large must the field be?
+respuesta: 0,5 T
+etiqueta:
+  es: $B =$
+  en: $B =$
+pistas:
+- es: $|ε| = N\,\dfrac{B\,A}{Δt}$.
+  en: $|ε| = N\,\dfrac{B\,A}{Δt}$.
+- es: Despeja $B$.
+  en: Solve for $B$.
+explicacion:
+  es: $B = \dfrac{|ε|\,Δt}{N\,A} = \dfrac{1{,}5\ \text{V} \cdot 0{,}1\ \text{s}}{60 \cdot 50\ \text{cm}^2}
+    = 0{,}5\ \text{T}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $B = \dfrac{|ε|\,Δt}{N\,A} = \dfrac{1{,}5\ \text{V} \cdot 0{,}1\ \text{s}}{60 \cdot 50\ \text{cm}^2}
+    = 0{,}5\ \text{T}$ ([[ley-de-faraday|Faraday's law]]).

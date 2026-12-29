@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-lenz
+enunciado:
+  es: Al girar la manivela de una linterna de dinamo, cuesta más si la luz está encendida. ¿Por qué?
+  en: When you turn the crank of a wind-up torch, it is harder if the light is on. Why?
+opciones:
+- texto:
+    es: La corriente inducida frena el giro
+    en: The induced current slows the turning
+  correcta: true
+  porque:
+    es: Se opone al cambio que la crea.
+    en: It opposes the change that creates it.
+- texto:
+    es: El campo magnético se gasta
+    en: The magnetic field is used up
+  porque:
+    es: Un imán no se gasta al usarlo.
+    en: A magnet is not used up.
+- texto:
+    es: El imán se calienta y pesa más
+    en: The magnet heats up and weighs more
+  porque:
+    es: El calor no cambia su peso.
+    en: Heat does not change its weight.
+- texto:
+    es: La bombilla tira de la manivela
+    en: The bulb pulls on the crank
+  porque:
+    es: Está unida por cables, no por mecánica.
+    en: It is joined by wires, not mechanically.
+pistas:
+- es: ¿De dónde sale la energía de la luz?
+  en: Where does the energy of the light come from?
+explicacion:
+  es: Con la luz apagada no hay corriente y casi no se frena. Encendida, el trabajo que haces es la energía
+    de la luz ([[ley-de-lenz|ley de Lenz]]).
+  en: With the light off there is no current and hardly any braking. With it on, the work you do is the
+    energy of the light ([[ley-de-lenz|Lenz's law]]).

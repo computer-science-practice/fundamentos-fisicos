@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: 'Una bobina de $200$ vueltas y $15\ \text{cm}^2$ está de frente a un campo que se apaga así: $B(t)
+    = B_0\,e^{-t/τ}$, con $B_0 = 400\ \text{mT}$ y $τ = 20\ \text{ms}$. ¿Qué tensión hay en $t = 0$ y
+    en $t = 10\ \text{ms}$?'
+  en: 'A coil of $200$ turns and $15\ \text{cm}^2$ faces a field that fades like this: $B(t) = B_0\,e^{-t/τ}$,
+    with $B_0 = 400\ \text{mT}$ and $τ = 20\ \text{ms}$. What is the voltage at $t = 0$ and at $t = 10\
+    \text{ms}$?'
+casillas:
+- nombre:
+    es: en $t = 0$
+    en: at $t = 0$
+  respuesta: 6 V
+  tolerancia: 0.02
+- nombre:
+    es: en $t = 10\ \text{ms}$
+    en: at $t = 10\ \text{ms}$
+  respuesta: 3,64 V
+  tolerancia: 0.02
+pistas:
+- es: 'Deriva: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+  en: 'Differentiate: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+- es: '$ε = -N\,A\,\dfrac{dB}{dt}$: los dos menos se van.'
+  en: '$ε = -N\,A\,\dfrac{dB}{dt}$: the two minuses cancel.'
+explicacion:
+  es: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. En $t = 0$, $\dfrac{200 \cdot 15\ \text{cm}^2 \cdot 400\ \text{mT}}{20\
+    \text{ms}} = 6\ \text{V}$. Después, $6\ \text{V} \cdot e^{-0{,}5} = 3{,}64\ \text{V}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. At $t = 0$, $\dfrac{200 \cdot 15\ \text{cm}^2 \cdot 400\ \text{mT}}{20\
+    \text{ms}} = 6\ \text{V}$. Later, $6\ \text{V} \cdot e^{-0{,}5} = 3{,}64\ \text{V}$ ([[ley-de-faraday|Faraday's
+    law]]).

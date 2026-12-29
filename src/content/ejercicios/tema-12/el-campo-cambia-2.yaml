@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- flujo-magnetico
+enunciado:
+  es: Una bobina de $40$ vueltas y $80\ \text{cm}^2$ está de frente a un campo que pasa de $0{,}6\ \text{T}$
+    a $0\ \text{T}$ en $50\ \text{ms}$. ¿Qué tensión media aparece, sin contar el signo?
+  en: A coil of $40$ turns and $80\ \text{cm}^2$ faces a field that goes from $0{,}6\ \text{T}$ to $0\
+    \text{T}$ in $50\ \text{ms}$. What average voltage appears, leaving out the sign?
+respuesta: 3,84 V
+pistas:
+- es: Primero, cuánto cambia el flujo de una vuelta.
+  en: First, how much the flux of one turn changes.
+- es: $ΔΦ = A\,ΔB$, con el área en metros cuadrados.
+  en: $ΔΦ = A\,ΔB$, with the area in square metres.
+explicacion:
+  es: El campo cambia $0{,}6\ \text{T}$, y el flujo, $0{,}6\ \text{T} \cdot 80\ \text{cm}^2 = 4{,}8\ \text{mWb}$.
+    $|ε| = 40 \cdot \dfrac{4{,}8\ \text{mWb}}{50\ \text{ms}} = 3{,}84\ \text{V}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: The field changes by $0{,}6\ \text{T}$, and the flux, by $0{,}6\ \text{T} \cdot 80\ \text{cm}^2
+    = 4{,}8\ \text{mWb}$. $|ε| = 40 \cdot \dfrac{4{,}8\ \text{mWb}}{50\ \text{ms}} = 3{,}84\ \text{V}$
+    ([[ley-de-faraday|Faraday's law]]).

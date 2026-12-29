@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- campo-electrico-inducido
+- trabajo-del-campo
+enunciado:
+  es: El flujo por una espira baja $0{,}02\ \text{Wb}$ cada segundo. ¿Qué trabajo hace el campo inducido
+    sobre una carga de $5\ \text{C}$ que da una vuelta entera en el sentido de la corriente?
+  en: The flux through a loop falls by $0{,}02\ \text{Wb}$ each second. What work does the induced field
+    do on a charge of $5\ \text{C}$ going round once along the current?
+respuesta: 0,1 J
+pistas:
+- es: $ε$ es el trabajo por cada culombio que da una vuelta.
+  en: $ε$ is the work per coulomb going round once.
+- es: $W = Q\,ε$.
+  en: $W = Q\,ε$.
+explicacion:
+  es: $ε = 0{,}02\ \text{V}$, y $W = 5\ \text{C} \cdot 0{,}02\ \text{V} = 0{,}1\ \text{J}$. Con el campo
+    de unas cargas quietas saldría cero ([[campo-electrico-inducido|campo eléctrico inducido]]).
+  en: $ε = 0{,}02\ \text{V}$, and $W = 5\ \text{C} \cdot 0{,}02\ \text{V} = 0{,}1\ \text{J}$. With the
+    field of charges at rest it would be zero ([[campo-electrico-inducido|induced electric field]]).

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-lenz
+- fuerza-entre-cables
+enunciado:
+  es: Dos espiras están una frente a otra. En la primera, la corriente **sube**. ¿Qué hacen entre sí?
+  en: Two loops face each other. The current in the first **rises**. What do they do to each other?
+opciones:
+- texto:
+    es: Nada, porque no se tocan
+    en: Nothing, because they do not touch
+  porque:
+    es: Las une el campo.
+    en: The field links them.
+- texto:
+    es: Se repelen
+    en: They repel
+  correcta: true
+  porque:
+    es: La inducida va al revés que la primera.
+    en: The induced one goes opposite to the first.
+- texto:
+    es: Se atraen
+    en: They attract
+  porque:
+    es: Eso cuando la corriente baja.
+    en: That happens when the current falls.
+- texto:
+    es: Giran hasta quedar cruzadas
+    en: They turn until they are crossed
+  porque:
+    es: 'Están alineadas: no hay giro.'
+    en: 'They are aligned: there is no turning.'
+pistas:
+- es: ¿Hacia dónde va la corriente inducida en la segunda?
+  en: Which way does the induced current go in the second?
+- es: Corrientes contrarias se repelen.
+  en: Opposite currents repel.
+explicacion:
+  es: 'El flujo sube, y la segunda crea un campo contrario, con la corriente al revés: se repelen. Así
+    salta el anillo de aluminio en el experimento clásico ([[ley-de-lenz|ley de Lenz]]).'
+  en: 'The flux rises, and the second creates an opposite field, with the current reversed: they repel.
+    That is how the aluminium ring jumps in the classic experiment ([[ley-de-lenz|Lenz''s law]]).'

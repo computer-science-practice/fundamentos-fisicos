@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- campo-electrico-inducido
+enunciado:
+  es: Con un flujo que cambia dentro de un circuito, dos voltímetros conectados a los **mismos** dos puntos
+    pueden marcar distinto. ¿Por qué?
+  en: With a changing flux inside a circuit, two voltmeters connected to the **same** two points can read
+    differently. Why?
+opciones:
+- texto:
+    es: Sus cables encierran flujos distintos
+    en: Their leads enclose different fluxes
+  correcta: true
+  porque:
+    es: El trabajo depende del camino.
+    en: The work depends on the path.
+- texto:
+    es: La ley de Ohm deja de valer
+    en: Ohm's law no longer holds
+  porque:
+    es: En cada resistencia se sigue cumpliendo.
+    en: It still holds in each resistor.
+- texto:
+    es: Uno de los dos está mal calibrado
+    en: One of them is badly calibrated
+  porque:
+    es: Pasa con dos aparatos perfectos.
+    en: It happens with two perfect devices.
+- texto:
+    es: Los dos puntos no tienen carga
+    en: The two points have no charge
+  porque:
+    es: No tiene que ver.
+    en: That is not related.
+pistas:
+- es: ¿Se le puede asignar un potencial al campo inducido?
+  en: Can the induced field be given a potential?
+- es: La suma de tensiones en una vuelta ya no es cero.
+  en: The sum of voltages round a loop is no longer zero.
+explicacion:
+  es: 'Con un flujo que cambia, dar una vuelta cuesta trabajo: la tensión entre dos puntos depende de
+    por dónde se vaya ([[campo-electrico-inducido|campo eléctrico inducido]]).'
+  en: 'With a changing flux, going round takes work: the voltage between two points depends on the way
+    taken ([[campo-electrico-inducido|induced electric field]]).'

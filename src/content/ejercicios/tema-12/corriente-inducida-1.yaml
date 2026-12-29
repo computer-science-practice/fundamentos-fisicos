@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-faraday
+- ley-de-ohm
+enunciado:
+  es: Un flujo que cambia crea $600\ \text{mV}$ en una espira de $12\ \Omega $. ¿Qué corriente pasa por
+    ella?
+  en: A changing flux creates $600\ \text{mV}$ in a loop of $12\ \Omega $. What current goes through it?
+respuesta: 50 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La espira se comporta como una pila con esa resistencia.
+  en: The loop behaves like a battery with that resistance.
+explicacion:
+  es: $I = \dfrac{ε}{R} = \dfrac{600\ \text{mV}}{12\ \Omega } = 50\ \text{mA}$ ([[ley-de-faraday|ley de
+    Faraday]]).
+  en: $I = \dfrac{ε}{R} = \dfrac{600\ \text{mV}}{12\ \Omega } = 50\ \text{mA}$ ([[ley-de-faraday|Faraday's
+    law]]).

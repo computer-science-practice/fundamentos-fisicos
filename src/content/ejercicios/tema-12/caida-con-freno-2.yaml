@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- fem-en-una-barra
+- ley-de-lenz
+enunciado:
+  es: Una barra de $50\ \text{g}$ y $50\ \text{cm}$ cae en horizontal, tocando dos raíles verticales unidos
+    por $2\ \Omega $, en un campo perpendicular de $0{,}8\ \text{T}$. ¿Qué velocidad acaba teniendo, y
+    qué corriente pasa entonces? ($g = 9{,}8\ \text{m}/\text{s}^2$).
+  en: A bar of $50\ \text{g}$ and $50\ \text{cm}$ falls horizontally, touching two vertical rails joined
+    by $2\ \Omega $, in a perpendicular field of $0{,}8\ \text{T}$. What speed does it end up with, and
+    what current flows then? ($g = 9{,}8\ \text{m}/\text{s}^2$.)
+casillas:
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 6,13 m/s
+  tolerancia: 0.02
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 1,23 A
+  tolerancia: 0.02
+pistas:
+- es: Deja de acelerar cuando la fuerza magnética iguala al peso.
+  en: It stops accelerating when the magnetic force equals the weight.
+- es: $I\,L\,B = m\,g$, con $I = \dfrac{B\,L\,v}{R}$.
+  en: $I\,L\,B = m\,g$, with $I = \dfrac{B\,L\,v}{R}$.
+explicacion:
+  es: $I = \dfrac{m\,g}{L\,B} = \dfrac{0{,}05\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{0{,}5\ \text{m}
+    \cdot 0{,}8\ \text{T}} = 1{,}23\ \text{A}$. Esa corriente pide $ε = I\,R = 2{,}45\ \text{V}$, y $v
+    = \dfrac{ε}{B\,L} = 6{,}13\ \text{m}/\text{s}$ ([[fem-en-una-barra|tensión en una barra]]).
+  en: $I = \dfrac{m\,g}{L\,B} = \dfrac{0{,}05\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{0{,}5\ \text{m}
+    \cdot 0{,}8\ \text{T}} = 1{,}23\ \text{A}$. That current needs $ε = I\,R = 2{,}45\ \text{V}$, and
+    $v = \dfrac{ε}{B\,L} = 6{,}13\ \text{m}/\text{s}$ ([[fem-en-una-barra|voltage in a bar]]).

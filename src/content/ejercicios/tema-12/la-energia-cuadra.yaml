@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fem-en-una-barra
+- ley-de-lenz
+enunciado:
+  es: Se empuja una barra por unos raíles con $0{,}4\ \text{N}$, y va a $5\ \text{m}/\text{s}$ sin acelerar.
+    ¿Qué potencia gasta la resistencia?
+  en: A bar is pushed along rails with $0{,}4\ \text{N}$, and it moves at $5\ \text{m}/\text{s}$ without
+    speeding up. What power does the resistor use?
+respuesta: 2 W
+pistas:
+- es: Si no acelera, ¿a dónde va el trabajo que se hace?
+  en: If it does not speed up, where does the work go?
+- es: $P = F\,v$.
+  en: $P = F\,v$.
+explicacion:
+  es: 'Todo el trabajo acaba en la resistencia: $P = F\,v = 0{,}4\ \text{N} \cdot 5\ \text{m}/\text{s}
+    = 2\ \text{W}$ ([[fem-en-una-barra|tensión en una barra]]).'
+  en: 'All the work ends up in the resistor: $P = F\,v = 0{,}4\ \text{N} \cdot 5\ \text{m}/\text{s} =
+    2\ \text{W}$ ([[fem-en-una-barra|voltage in a bar]]).'

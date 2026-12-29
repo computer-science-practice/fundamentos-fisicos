@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Una tarjeta sin contacto no lleva pila. ¿De dónde saca la energía su chip?
+  en: A contactless card has no battery. Where does its chip get its energy?
+opciones:
+- texto:
+    es: De un imán que hay dentro del lector
+    en: From a magnet inside the reader
+  porque:
+    es: Un imán quieto no induce nada.
+    en: A magnet at rest induces nothing.
+- texto:
+    es: Del campo magnético de la Tierra
+    en: From the Earth's magnetic field
+  porque:
+    es: 'No cambia: no da tensión.'
+    en: 'It does not change: it gives no voltage.'
+- texto:
+    es: De una bobina y el campo del lector
+    en: From a coil and the reader's field
+  correcta: true
+  porque:
+    es: Es la misma idea que la carga sin cable.
+    en: It is the same idea as wireless charging.
+- texto:
+    es: Del calor de la mano que la lleva
+    en: From the heat of the hand holding it
+  porque:
+    es: No tiene nada que lo aproveche.
+    en: It has nothing to use it.
+pistas:
+- es: Hace falta un flujo que cambie.
+  en: A changing flux is needed.
+- es: La tarjeta lleva dentro un hilo que da varias vueltas por el borde.
+  en: The card has a wire inside going several times round its edge.
+explicacion:
+  es: El lector crea un campo alterno, y la bobina de la tarjeta lo convierte en tensión ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: The reader creates an alternating field, and the coil in the card turns it into a voltage ([[ley-de-faraday|Faraday's
+    law]]).

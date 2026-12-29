@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: Una bobina de $400$ vueltas y $8\ \text{cm}^2$ gira a $60$ vueltas por segundo en un campo de $50\
+    \text{mT}$. ¿Cuál es su tensión máxima?
+  en: A coil of $400$ turns and $8\ \text{cm}^2$ rotates at $60$ turns per second in a field of $50\ \text{mT}$.
+    What is its largest voltage?
+respuesta: 6,03 V
+pistas:
+- es: El máximo es $N\,B\,A\,ω$, con $ω = 2\pi\,f$.
+  en: The maximum is $N\,B\,A\,ω$, with $ω = 2\pi\,f$.
+explicacion:
+  es: $ω = 2\pi \cdot 60\ \text{Hz} = 377\ \text{rad}/\text{s}$, y $N\,B\,A\,ω = 400 \cdot 50\ \text{mT}
+    \cdot 8\ \text{cm}^2 \cdot 377\ \text{rad}/\text{s} = 6{,}03\ \text{V}$ ([[generador-de-alterna|generador]]).
+  en: $ω = 2\pi \cdot 60\ \text{Hz} = 377\ \text{rad}/\text{s}$, and $N\,B\,A\,ω = 400 \cdot 50\ \text{mT}
+    \cdot 8\ \text{cm}^2 \cdot 377\ \text{rad}/\text{s} = 6{,}03\ \text{V}$ ([[generador-de-alterna|generator]]).

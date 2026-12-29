@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: Una bobina de $20\ \text{cm}^2$ gira a $50$ vueltas por segundo en $0{,}1\ \text{T}$. ¿Cuántas vueltas
+    de hilo hacen falta para llegar a $12\ \text{V}$ de máximo? (Redondea hacia arriba).
+  en: A coil of $20\ \text{cm}^2$ rotates at $50$ turns per second in $0{,}1\ \text{T}$. How many turns
+    of wire are needed to reach a maximum of $12\ \text{V}$? (Round up.)
+respuesta:
+  valor: '191'
+pistas:
+- es: ¿Cuántos voltios da cada vuelta?
+  en: How many volts does each turn give?
+- es: $B\,A\,ω$, con $ω = 2\pi \cdot 50$.
+  en: $B\,A\,ω$, with $ω = 2\pi \cdot 50$.
+explicacion:
+  es: Cada vuelta da $0{,}1\ \text{T} \cdot 20\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 62{,}8\ \text{mV}$.
+    $\dfrac{12\ \text{V}}{62{,}8\ \text{mV}} = 191$ ([[generador-de-alterna|generador]]).
+  en: Each turn gives $0{,}1\ \text{T} \cdot 20\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 62{,}8\
+    \text{mV}$. $\dfrac{12\ \text{V}}{62{,}8\ \text{mV}} = 191$ ([[generador-de-alterna|generator]]).

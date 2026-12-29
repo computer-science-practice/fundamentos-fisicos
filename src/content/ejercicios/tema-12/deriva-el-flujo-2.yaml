@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: El flujo por cada vuelta de una bobina de $10$ vueltas es $Φ(t) = - t^{2} + 4 t + 5$, en webers,
+    con $t$ en segundos. Escribe $ε(t)$, en voltios, con su signo.
+  en: The flux through each turn of a coil of $10$ turns is $Φ(t) = - t^{2} + 4 t + 5$, in webers, with
+    $t$ in seconds. Write $ε(t)$, in volts, with its sign.
+respuesta:
+  valor: 20 t - 40
+variables:
+- t
+pistas:
+- es: Deriva el flujo.
+  en: Differentiate the flux.
+- es: No olvides el signo menos ni las vueltas.
+  en: Do not forget the minus sign or the turns.
+explicacion:
+  es: $\dfrac{dΦ}{dt} = 4 - 2 t$, y $ε = -N\,\dfrac{dΦ}{dt} = 20 t - 40$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $\dfrac{dΦ}{dt} = 4 - 2 t$, and $ε = -N\,\dfrac{dΦ}{dt} = 20 t - 40$ ([[ley-de-faraday|Faraday's
+    law]]).

@@ -30,7 +30,7 @@ A full explanation of each topic in the subject.
 
 10. [Magnetic field and magnetic force](tema-10/)
 11. [The field created by a current: Ampère's law](tema-11/)
-12. Induction: the Faraday-Lenz law
+12. [Induction: the Faraday-Lenz law](tema-12/)
 13. Inductors, transformers and magnetic materials
 
 ## Circuits that change over time

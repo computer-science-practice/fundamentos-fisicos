@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: Un generador que da $100$ vueltas por segundo tiene una tensión máxima de $5\ \text{V}$, y en $t
+    = 0$ da cero y empieza a subir. ¿Qué tensión da a los $1\ \text{ms}$?
+  en: A generator making $100$ turns per second has a largest voltage of $5\ \text{V}$, and at $t = 0$
+    it gives zero and starts to rise. What voltage does it give at $1\ \text{ms}$?
+respuesta: 2,94 V
+tolerancia: 0.02
+pistas:
+- es: $ε = ε_{\text{máx}} \operatorname{sen} ω t$, con $ω = 2\pi\,f$.
+  en: $ε = ε_{\text{max}} \operatorname{sen} ω t$, with $ω = 2\pi\,f$.
+- es: $ω t$ sale en radianes. O cuenta qué parte de vuelta ha dado.
+  en: $ω t$ comes out in radians. Or work out what part of a turn it has made.
+explicacion:
+  es: 'Una vuelta dura $10\ \text{ms}$: en $1\ \text{ms}$ ha girado $360^\circ \cdot \dfrac{1\ \text{ms}}{10\
+    \text{ms}} = 36^\circ $. $5\ \text{V} \cdot \operatorname{sen} 36^\circ  = 2{,}94\ \text{V}$ ([[generador-de-alterna|generador]]).'
+  en: 'One turn takes $10\ \text{ms}$: in $1\ \text{ms}$ it has turned $360^\circ \cdot \dfrac{1\ \text{ms}}{10\
+    \text{ms}} = 36^\circ $. $5\ \text{V} \cdot \operatorname{sen} 36^\circ  = 2{,}94\ \text{V}$ ([[generador-de-alterna|generator]]).'

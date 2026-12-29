@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: 'Una bobina de $1000$ vueltas y $2\ \text{cm}^2$ está de frente a un campo que se apaga así: $B(t)
+    = B_0\,e^{-t/τ}$, con $B_0 = 50\ \text{mT}$ y $τ = 1\ \text{ms}$. ¿Qué tensión hay en $t = 0$ y en
+    $t = 2\ \text{ms}$?'
+  en: 'A coil of $1000$ turns and $2\ \text{cm}^2$ faces a field that fades like this: $B(t) = B_0\,e^{-t/τ}$,
+    with $B_0 = 50\ \text{mT}$ and $τ = 1\ \text{ms}$. What is the voltage at $t = 0$ and at $t = 2\ \text{ms}$?'
+casillas:
+- nombre:
+    es: en $t = 0$
+    en: at $t = 0$
+  respuesta: 10 V
+  tolerancia: 0.02
+- nombre:
+    es: en $t = 2\ \text{ms}$
+    en: at $t = 2\ \text{ms}$
+  respuesta: 1,35 V
+  tolerancia: 0.02
+pistas:
+- es: 'Deriva: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+  en: 'Differentiate: $\dfrac{dB}{dt} = -\dfrac{B_0}{τ}\,e^{-t/τ}$.'
+- es: '$ε = -N\,A\,\dfrac{dB}{dt}$: los dos menos se van.'
+  en: '$ε = -N\,A\,\dfrac{dB}{dt}$: the two minuses cancel.'
+explicacion:
+  es: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. En $t = 0$, $\dfrac{1000 \cdot 2\ \text{cm}^2 \cdot 50\ \text{mT}}{1\
+    \text{ms}} = 10\ \text{V}$. Después, $10\ \text{V} \cdot e^{-2} = 1{,}35\ \text{V}$ ([[ley-de-faraday|ley
+    de Faraday]]).
+  en: $ε = \dfrac{N\,A\,B_0}{τ}\,e^{-t/τ}$. At $t = 0$, $\dfrac{1000 \cdot 2\ \text{cm}^2 \cdot 50\ \text{mT}}{1\
+    \text{ms}} = 10\ \text{V}$. Later, $10\ \text{V} \cdot e^{-2} = 1{,}35\ \text{V}$ ([[ley-de-faraday|Faraday's
+    law]]).

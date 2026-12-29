@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- campo-de-un-solenoide
+enunciado:
+  es: Un solenoide largo de $2000$ vueltas por metro y $5\ \text{cm}^2$ tiene enrollada encima otra bobina
+    de $100$ vueltas. La corriente del solenoide sube de $0$ a $3\ \text{A}$ en $10\ \text{ms}$. ¿Qué
+    tensión aparece en la bobina, sin contar el signo? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A long solenoid of $2000$ turns per metre and $5\ \text{cm}^2$ has another coil of $100$ turns wound
+    on top. The current in the solenoid rises from $0$ to $3\ \text{A}$ in $10\ \text{ms}$. What voltage
+    appears in the coil, leaving out the sign? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 37,7 mV
+tolerancia: 0.02
+pistas:
+- es: 'Halla el campo final dentro del solenoide: $μ_0\,\dfrac{N}{L}\,I$.'
+  en: 'Find the final field inside the solenoid: $μ_0\,\dfrac{N}{L}\,I$.'
+- es: El flujo de cada vuelta de la bobina es ese campo por el área del solenoide.
+  en: The flux of each turn of the coil is that field times the area of the solenoid.
+explicacion:
+  es: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 3\ \text{A}
+    = 7{,}54\ \text{mT}$, y cada vuelta tiene $3{,}77\ \mu \text{Wb}$. $|ε| = 100 \cdot \dfrac{3{,}77\
+    \mu \text{Wb}}{10\ \text{ms}} = 37{,}7\ \text{mV}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 2000\ \text{m}^{-1} \cdot 3\ \text{A}
+    = 7{,}54\ \text{mT}$, and each turn has $3{,}77\ \mu \text{Wb}$. $|ε| = 100 \cdot \dfrac{3{,}77\ \mu
+    \text{Wb}}{10\ \text{ms}} = 37{,}7\ \text{mV}$ ([[ley-de-faraday|Faraday's law]]).

@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- corriente-electrica
+enunciado:
+  es: Una bobina de $400$ vueltas, $3\ \text{cm}^2$ y $48\ \Omega $ está de frente a un campo de $1\ \text{T}$,
+    cerrada sobre sí misma. Se saca del campo. ¿Cuánta carga pasa por ella en total?
+  en: A coil of $400$ turns, $3\ \text{cm}^2$ and $48\ \Omega $ faces a field of $1\ \text{T}$, closed
+    on itself. It is taken out of the field. How much charge goes through it in total?
+respuesta: 2,5 mC
+etiqueta:
+  es: $Q =$
+  en: $Q =$
+pistas:
+- es: $Q = I\,Δt$, y la corriente media es $\dfrac{|ε|}{R}$.
+  en: $Q = I\,Δt$, and the average current is $\dfrac{|ε|}{R}$.
+- es: El tiempo se va de la cuenta.
+  en: The time cancels out.
+explicacion:
+  es: $Q = \dfrac{|ε|}{R}\,Δt = \dfrac{N\,|ΔΦ|}{R} = \dfrac{400 \cdot 1\ \text{T} \cdot 3\ \text{cm}^2}{48\
+    \Omega } = 2{,}5\ \text{mC}$. Deprisa o despacio, pasa la misma carga ([[ley-de-faraday|ley de Faraday]]).
+  en: $Q = \dfrac{|ε|}{R}\,Δt = \dfrac{N\,|ΔΦ|}{R} = \dfrac{400 \cdot 1\ \text{T} \cdot 3\ \text{cm}^2}{48\
+    \Omega } = 2{,}5\ \text{mC}$. Quickly or slowly, the same charge flows ([[ley-de-faraday|Faraday's
+    law]]).

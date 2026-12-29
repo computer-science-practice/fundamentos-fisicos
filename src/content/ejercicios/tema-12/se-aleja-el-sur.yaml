@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-lenz
+enunciado:
+  es: El polo **sur** de un imán se **aleja** de una espira. ¿Qué cara presenta la espira al imán?
+  en: The **south** pole of a magnet moves **away** from a loop. Which face does the loop show the magnet?
+opciones:
+- texto:
+    es: 'Ninguna: el imán no la toca'
+    en: 'None: the magnet does not touch it'
+  porque:
+    es: Basta con que cambie el flujo.
+    en: It is enough for the flux to change.
+- texto:
+    es: Primero norte y después sur
+    en: First north and then south
+  porque:
+    es: Mientras se aleje, no cambia.
+    en: While it is moving away, it does not change.
+- texto:
+    es: Una cara sur, que lo repele
+    en: A south face, which repels it
+  porque:
+    es: Lo ayudaría a irse.
+    en: It would help it leave.
+- texto:
+    es: Una cara norte, que lo atrae
+    en: A north face, which attracts it
+  correcta: true
+  porque:
+    es: Intenta que no se vaya.
+    en: It tries to keep it from leaving.
+pistas:
+- es: La espira se opone a que se aleje.
+  en: The loop opposes it moving away.
+- es: ¿Qué polo atrae a un sur?
+  en: Which pole attracts a south?
+explicacion:
+  es: 'Al alejarse, la espira lo atrae: su cara es un norte ([[ley-de-lenz|ley de Lenz]]).'
+  en: 'As it moves away, the loop attracts it: its face is a north ([[ley-de-lenz|Lenz''s law]]).'

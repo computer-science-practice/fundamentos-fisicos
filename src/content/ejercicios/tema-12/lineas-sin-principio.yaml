@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-electrico-inducido
+enunciado:
+  es: ¿En qué se diferencia el campo eléctrico inducido del que crean las cargas?
+  en: How does the induced electric field differ from the one created by charges?
+opciones:
+- texto:
+    es: No empuja a las cargas
+    en: It does not push charges
+  porque:
+    es: 'Las empuja: por eso hay corriente.'
+    en: 'It does: that is why there is a current.'
+- texto:
+    es: Sus líneas son cerradas
+    en: Its lines are closed
+  correcta: true
+  porque:
+    es: Dan la vuelta alrededor del flujo que cambia.
+    en: They go round the changing flux.
+- texto:
+    es: Solo existe dentro de los cables
+    en: It only exists inside wires
+  porque:
+    es: Aparece también en el vacío.
+    en: It also appears in a vacuum.
+- texto:
+    es: Se mide en otra unidad
+    en: It is measured in another unit
+  porque:
+    es: También en voltios por metro.
+    en: Also in volts per metre.
+pistas:
+- es: ¿Hay cargas de las que puedan salir sus líneas?
+  en: Are there charges for its lines to start from?
+explicacion:
+  es: No hay cargas donde empezar ni acabar ([[campo-electrico-inducido|campo eléctrico inducido]]).
+  en: There are no charges to start or end at ([[campo-electrico-inducido|induced electric field]]).

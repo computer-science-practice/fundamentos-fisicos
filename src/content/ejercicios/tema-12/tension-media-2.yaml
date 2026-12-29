@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: El flujo que atraviesa cada vuelta de una bobina de $1$ vuelta cambia $60\ \text{mWb}$ en $20\ \text{ms}$.
+    ¿Qué tensión media aparece, sin contar el signo?
+  en: The flux through each turn of a coil of $1$ turn changes by $60\ \text{mWb}$ in $20\ \text{ms}$.
+    What average voltage appears, leaving out the sign?
+respuesta: 3 V
+pistas:
+- es: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+  en: $|ε| = N\,\dfrac{|ΔΦ|}{Δt}$.
+explicacion:
+  es: $|ε| = 1 \cdot \dfrac{60\ \text{mWb}}{20\ \text{ms}} = 3\ \text{V}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $|ε| = 1 \cdot \dfrac{60\ \text{mWb}}{20\ \text{ms}} = 3\ \text{V}$ ([[ley-de-faraday|Faraday's
+    law]]).

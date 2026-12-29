@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- corrientes-de-foucault
+enunciado:
+  es: Un freno magnético frena un disco de metal que gira entre dos imanes. ¿Cuándo **no** sirve?
+  en: A magnetic brake slows a metal disc turning between two magnets. When is it **useless**?
+opciones:
+- texto:
+    es: Cuando el disco gira muy deprisa
+    en: When the disc turns very fast
+  porque:
+    es: Ahí es cuando más frena.
+    en: That is when it brakes well.
+- texto:
+    es: Cuando el disco está muy frío
+    en: When the disc is very cold
+  porque:
+    es: Frío conduce mejor.
+    en: Cold, it conducts better.
+- texto:
+    es: Cuando el disco no es de hierro
+    en: When the disc is not made of iron
+  porque:
+    es: 'Basta con que conduzca: sirve el aluminio.'
+    en: 'It only has to conduct: aluminium works.'
+- texto:
+    es: Para sujetar un disco ya parado
+    en: To hold a disc already at rest
+  correcta: true
+  porque:
+    es: Sin movimiento no hay corrientes ni fuerza.
+    en: With no motion there are no currents and no force.
+pistas:
+- es: ¿Qué hace falta para que haya corrientes inducidas?
+  en: What is needed for there to be induced currents?
+- es: La fuerza es proporcional a la velocidad.
+  en: The force is proportional to the speed.
+explicacion:
+  es: 'Las corrientes salen del movimiento: al pararse, desaparecen. Por eso los trenes llevan también
+    otro freno ([[corrientes-de-foucault|corrientes de Foucault]]).'
+  en: 'The currents come from the motion: when it stops, they vanish. That is why trains also have another
+    brake ([[corrientes-de-foucault|eddy currents]]).'

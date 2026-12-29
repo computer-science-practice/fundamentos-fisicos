@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ley-de-faraday
+- ley-de-lenz
+enunciado:
+  es: Un imán cae a través de una bobina y sale por abajo. ¿Cómo es la tensión a lo largo del tiempo?
+  en: A magnet falls through a coil and comes out at the bottom. What is the voltage like over time?
+opciones:
+- texto:
+    es: Un pico y otro de signo contrario, más alto y más corto
+    en: One peak and another of opposite sign, taller and shorter
+  correcta: true
+  porque:
+    es: Al salir va más deprisa.
+    en: It is going faster when it leaves.
+- texto:
+    es: Una tensión constante mientras está dentro
+    en: A constant voltage while it is inside
+  porque:
+    es: El flujo no cambia a ritmo constante.
+    en: The flux does not change at a steady rate.
+- texto:
+    es: Un solo pico, cuando el imán está justo en el centro
+    en: A single peak, when the magnet is right in the middle
+  porque:
+    es: En el centro el flujo es máximo y no cambia.
+    en: In the middle the flux is largest and does not change.
+- texto:
+    es: Dos picos iguales, los dos del mismo signo
+    en: Two equal peaks, both of the same sign
+  porque:
+    es: Al entrar el flujo sube y al salir baja.
+    en: The flux rises on entering and falls on leaving.
+pistas:
+- es: El flujo sube al acercarse y baja al alejarse.
+  en: The flux rises as it approaches and falls as it leaves.
+- es: El imán acelera mientras cae.
+  en: The magnet speeds up as it falls.
+explicacion:
+  es: Los dos picos tienen la misma área (el flujo sube y baja lo mismo), pero el segundo dura menos,
+    y por eso es más alto ([[ley-de-faraday|ley de Faraday]]).
+  en: Both peaks have the same area (the flux rises and falls by the same), but the second is shorter
+    in time, and so taller ([[ley-de-faraday|Faraday's law]]).

@@ -1,0 +1,68 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Este es el flujo que atraviesa una espira. ¿Qué tensión hay en cada tramo, **con su signo**?
+  en: This is the flux through a loop. What is the voltage on each stretch, **with its sign**?
+figura:
+  grafica:
+    descripcion: 'Flujo según el tiempo: de 9 a 0 miliwebers entre 0 y 3 segundos, de 0 a 0 entre 3 y
+      6, y de 0 a 4 entre 6 y 8.|Flux against time: from 9 to 0 milliwebers between 0 and 3 seconds, from
+      0 to 0 between 3 and 6, and from 0 to 4 between 6 and 8.'
+    x:
+    - 0
+    - 9
+    y:
+    - 0
+    - 12
+    paso:
+    - 1
+    - 2
+    ejes:
+    - t (s)
+    - Φ (mWb)
+    segmentos:
+    - desde:
+      - 0
+      - 9
+      hasta:
+      - 3
+      - 0
+    - desde:
+      - 3
+      - 0
+      hasta:
+      - 6
+      - 0
+    - desde:
+      - 6
+      - 0
+      hasta:
+      - 8
+      - 4
+casillas:
+- nombre:
+    es: de $0\ \text{s}$ a $3\ \text{s}$
+    en: from $0\ \text{s}$ to $3\ \text{s}$
+  respuesta: 3 mV
+- nombre:
+    es: de $3\ \text{s}$ a $6\ \text{s}$
+    en: from $3\ \text{s}$ to $6\ \text{s}$
+  respuesta: 0 mV
+- nombre:
+    es: de $6\ \text{s}$ a $8\ \text{s}$
+    en: from $6\ \text{s}$ to $8\ \text{s}$
+  respuesta: -2 mV
+pistas:
+- es: La tensión es la pendiente del flujo, cambiada de signo.
+  en: The voltage is the slope of the flux, with the sign changed.
+- es: Donde el flujo es horizontal, la pendiente es cero.
+  en: Where the flux is flat, the slope is zero.
+explicacion:
+  es: '$ε = -\dfrac{ΔΦ}{Δt}$: $-\dfrac{-9\ \text{mWb}}{3\ \text{s}} = 3\ \text{mV}$, $-\dfrac{0\ \text{mWb}}{3\
+    \text{s}} = 0\ \text{mV}$ y $-\dfrac{4\ \text{mWb}}{2\ \text{s}} = -2\ \text{mV}$ ([[ley-de-faraday|ley
+    de Faraday]]).'
+  en: '$ε = -\dfrac{ΔΦ}{Δt}$: $-\dfrac{-9\ \text{mWb}}{3\ \text{s}} = 3\ \text{mV}$, $-\dfrac{0\ \text{mWb}}{3\
+    \text{s}} = 0\ \text{mV}$ and $-\dfrac{4\ \text{mWb}}{2\ \text{s}} = -2\ \text{mV}$ ([[ley-de-faraday|Faraday''s
+    law]]).'

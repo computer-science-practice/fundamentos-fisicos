@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- flujo-magnetico
+enunciado:
+  es: Una bobina de $30$ vueltas y $100\ \text{cm}^2$ está de frente a un campo de $50\ \mu \text{T}$.
+    Se gira $90^\circ $ en $100\ \text{ms}$. ¿Qué tensión media aparece, sin contar el signo?
+  en: A coil of $30$ turns and $100\ \text{cm}^2$ faces a field of $50\ \mu \text{T}$. It is turned by
+    $90^\circ $ in $100\ \text{ms}$. What average voltage appears, leaving out the sign?
+respuesta: 150 µV
+tolerancia: 0.02
+pistas:
+- es: De frente, el ángulo con el vector superficie es $0^\circ $.
+  en: Facing it, the angle to the area vector is $0^\circ $.
+- es: $ΔΦ = B\,A\,(\cos 90^\circ  - \cos 0^\circ )$.
+  en: $ΔΦ = B\,A\,(\cos 90^\circ  - \cos 0^\circ )$.
+explicacion:
+  es: 'El flujo baja de $500\ \text{nWb}$ a $0\ \text{Wb}$: cambia $500\ \text{nWb}$. $|ε| = 30 \cdot
+    \dfrac{500\ \text{nWb}}{100\ \text{ms}} = 150\ \mu \text{V}$ ([[ley-de-faraday|ley de Faraday]]).'
+  en: 'The flux falls from $500\ \text{nWb}$ to $0\ \text{Wb}$: it changes by $500\ \text{nWb}$. $|ε|
+    = 30 \cdot \dfrac{500\ \text{nWb}}{100\ \text{ms}} = 150\ \mu \text{V}$ ([[ley-de-faraday|Faraday''s
+    law]]).'

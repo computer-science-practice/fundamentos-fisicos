@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- ley-de-faraday
+- corrientes-de-foucault
+enunciado:
+  es: El mismo imán cae por un tubo de cobre con una **ranura** de arriba abajo. ¿Qué pasa?
+  en: The same magnet falls through a copper tube with a **slit** from top to bottom. What happens?
+opciones:
+- texto:
+    es: Cae más despacio que en el tubo entero
+    en: It falls more slowly than in the whole tube
+  porque:
+    es: Hay menos corriente que lo frene.
+    en: There is less current to slow it down.
+- texto:
+    es: Cae más deprisa que en el tubo entero
+    en: It falls faster than in the whole tube
+  correcta: true
+  porque:
+    es: La ranura corta los anillos de corriente.
+    en: The slit cuts the rings of current.
+- texto:
+    es: Se queda parado a mitad de camino
+    en: It stops halfway
+  porque:
+    es: Parado no habría corrientes, y caería.
+    en: At rest there would be no currents, and it would fall.
+- texto:
+    es: Cae igual que en el tubo entero
+    en: It falls as in the whole tube
+  porque:
+    es: La corriente ya no puede dar la vuelta.
+    en: The current can no longer go round.
+pistas:
+- es: ¿Por dónde circulan las corrientes en el tubo entero?
+  en: Where do the currents flow in the whole tube?
+- es: Hace falta un camino cerrado alrededor.
+  en: A closed path around is needed.
+explicacion:
+  es: Sigue habiendo tensión, pero la corriente no puede cerrar el círculo. Quedan solo remolinos pequeños
+    ([[corrientes-de-foucault|corrientes de Foucault]]).
+  en: There is still a voltage, but the current cannot close the circle. Only small swirls are left ([[corrientes-de-foucault|eddy
+    currents]]).

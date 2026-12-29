@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- generador-de-alterna
+enunciado:
+  es: Una bobina de $200$ vueltas y $30\ \text{cm}^2$ gira a $50$ vueltas por segundo en un campo de $100\
+    \text{mT}$. ¿Cuál es su tensión máxima?
+  en: A coil of $200$ turns and $30\ \text{cm}^2$ rotates at $50$ turns per second in a field of $100\
+    \text{mT}$. What is its largest voltage?
+respuesta: 18,8 V
+pistas:
+- es: El máximo es $N\,B\,A\,ω$, con $ω = 2\pi\,f$.
+  en: The maximum is $N\,B\,A\,ω$, with $ω = 2\pi\,f$.
+explicacion:
+  es: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$, y $N\,B\,A\,ω = 200 \cdot 100\ \text{mT}
+    \cdot 30\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 18{,}8\ \text{V}$ ([[generador-de-alterna|generador]]).
+  en: $ω = 2\pi \cdot 50\ \text{Hz} = 314\ \text{rad}/\text{s}$, and $N\,B\,A\,ω = 200 \cdot 100\ \text{mT}
+    \cdot 30\ \text{cm}^2 \cdot 314\ \text{rad}/\text{s} = 18{,}8\ \text{V}$ ([[generador-de-alterna|generator]]).

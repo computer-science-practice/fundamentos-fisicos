@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- flujo-magnetico
+enunciado:
+  es: Una espira de $200\ \text{cm}^2$ está en un campo de $50\ \text{mT}$ que forma $60^\circ $ con su
+    vector superficie. ¿Qué flujo la atraviesa?
+  en: A loop of $200\ \text{cm}^2$ is in a field of $50\ \text{mT}$ at $60^\circ $ to its area vector.
+    What flux goes through it?
+respuesta: 0,5 mWb
+etiqueta:
+  es: $Φ =$
+  en: $Φ =$
+pistas:
+- es: $Φ = B\,A \cos θ$, con el área en metros cuadrados.
+  en: $Φ = B\,A \cos θ$, with the area in square metres.
+explicacion:
+  es: $Φ = 50\ \text{mT} \cdot 200\ \text{cm}^2 \cdot \cos 60^\circ  = 0{,}5\ \text{mWb}$ ([[flujo-magnetico|flujo
+    magnético]]).
+  en: $Φ = 50\ \text{mT} \cdot 200\ \text{cm}^2 \cdot \cos 60^\circ  = 0{,}5\ \text{mWb}$ ([[flujo-magnetico|magnetic
+    flux]]).

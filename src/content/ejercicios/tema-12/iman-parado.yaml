@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ley-de-faraday
+enunciado:
+  es: Metes un imán muy fuerte en una bobina y lo dejas quieto dentro. ¿Qué marca el voltímetro?
+  en: You put a very strong magnet into a coil and leave it there at rest. What does the voltmeter read?
+opciones:
+- texto:
+    es: Una tensión que baja poco a poco
+    en: A voltage that falls little by little
+  porque:
+    es: Se va en cuanto el imán se para.
+    en: It goes away as soon as the magnet stops.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: El flujo es grande, pero no cambia.
+    en: The flux is large, but it does not change.
+- texto:
+    es: Una tensión fija y grande
+    en: A large steady voltage
+  porque:
+    es: La tensión sale del cambio, no del flujo.
+    en: The voltage comes from the change, not from the flux.
+- texto:
+    es: Depende de las vueltas que tenga
+    en: It depends on how many turns it has
+  porque:
+    es: Por muchas vueltas que haya, cero por cualquier número es cero.
+    en: However many turns there are, zero times any number is zero.
+pistas:
+- es: ¿Cuánto cambia el flujo cada segundo?
+  en: How much does the flux change each second?
+explicacion:
+  es: $\dfrac{dΦ}{dt} = 0$, así que $ε = 0$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $\dfrac{dΦ}{dt} = 0$, so $ε = 0$ ([[ley-de-faraday|Faraday's law]]).

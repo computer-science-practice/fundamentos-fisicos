@@ -1,0 +1,26 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- ley-de-faraday
+- campo-de-un-solenoide
+enunciado:
+  es: Un solenoide largo de $1000$ vueltas por metro y $20\ \text{cm}^2$ tiene enrollada encima otra bobina
+    de $50$ vueltas. La corriente del solenoide sube de $0$ a $0{,}5\ \text{A}$ en $1\ \text{ms}$. ¿Qué
+    tensión aparece en la bobina, sin contar el signo? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$).
+  en: A long solenoid of $1000$ turns per metre and $20\ \text{cm}^2$ has another coil of $50$ turns wound
+    on top. The current in the solenoid rises from $0$ to $0{,}5\ \text{A}$ in $1\ \text{ms}$. What voltage
+    appears in the coil, leaving out the sign? ($μ_0 = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A}$.)
+respuesta: 62,8 mV
+tolerancia: 0.02
+pistas:
+- es: 'Halla el campo final dentro del solenoide: $μ_0\,\dfrac{N}{L}\,I$.'
+  en: 'Find the final field inside the solenoid: $μ_0\,\dfrac{N}{L}\,I$.'
+- es: El flujo de cada vuelta de la bobina es ese campo por el área del solenoide.
+  en: The flux of each turn of the coil is that field times the area of the solenoid.
+explicacion:
+  es: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000\ \text{m}^{-1} \cdot 0{,}5\
+    \text{A} = 628\ \mu \text{T}$, y cada vuelta tiene $1{,}26\ \mu \text{Wb}$. $|ε| = 50 \cdot \dfrac{1{,}26\
+    \mu \text{Wb}}{1\ \text{ms}} = 62{,}8\ \text{mV}$ ([[ley-de-faraday|ley de Faraday]]).
+  en: $B = 4\pi \cdot 10^{-7}\ \text{T}\cdot \text{m}/\text{A} \cdot 1000\ \text{m}^{-1} \cdot 0{,}5\
+    \text{A} = 628\ \mu \text{T}$, and each turn has $1{,}26\ \mu \text{Wb}$. $|ε| = 50 \cdot \dfrac{1{,}26\
+    \mu \text{Wb}}{1\ \text{ms}} = 62{,}8\ \text{mV}$ ([[ley-de-faraday|Faraday's law]]).

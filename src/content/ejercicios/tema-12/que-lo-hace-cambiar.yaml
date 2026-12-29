@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- flujo-magnetico
+- ley-de-faraday
+enunciado:
+  es: ¿Cuál de estas cosas **no** cambia el flujo que atraviesa una espira en un campo uniforme?
+  en: Which of these does **not** change the flux through a loop in a uniform field?
+opciones:
+- texto:
+    es: Sacarla poco a poco de la zona con campo
+    en: Taking it slowly out of the region with a field
+  porque:
+    es: Cada vez tiene menos área dentro del campo.
+    en: It has less and less area inside the field.
+- texto:
+    es: Girarla un cuarto de vuelta en el mismo sitio
+    en: Turning it a quarter turn in the same place
+  porque:
+    es: Cambia el ángulo.
+    en: The angle changes.
+- texto:
+    es: Moverla de lado sin girarla, sin salir del campo
+    en: Moving it sideways without turning, inside the field
+  correcta: true
+  porque:
+    es: La atraviesan las mismas líneas.
+    en: The same number of lines go through it.
+- texto:
+    es: Aplastarla hasta que casi no tenga área
+    en: Flattening it until it has almost no area
+  porque:
+    es: Cambia el área.
+    en: The area changes.
+pistas:
+- es: $Φ = B\,A \cos θ$.
+  en: $Φ = B\,A \cos θ$.
+explicacion:
+  es: En un campo uniforme, trasladarla deja iguales $B$, $A$ y $θ$ ([[flujo-magnetico|flujo magnético]]).
+  en: In a uniform field, shifting it leaves $B$, $A$ and $θ$ the same ([[flujo-magnetico|magnetic flux]]).

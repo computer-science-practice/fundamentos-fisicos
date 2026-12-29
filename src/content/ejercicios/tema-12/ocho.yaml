@@ -1,0 +1,24 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- flujo-magnetico
+- ley-de-faraday
+enunciado:
+  es: Un cable forma un **ocho** plano, con dos lóbulos de $30\ \text{cm}^2$ y $50\ \text{cm}^2$, de frente
+    a un campo que cambia $0{,}2\ \text{T}$ cada segundo. ¿Qué tensión total hay, sin contar el signo?
+  en: A wire forms a flat **figure of eight**, with two loops of $30\ \text{cm}^2$ and $50\ \text{cm}^2$,
+    facing a field that changes by $0{,}2\ \text{T}$ each second. What is the total voltage, leaving out
+    the sign?
+respuesta: 0,4 mV
+pistas:
+- es: 'Sigue el cable con el dedo: ¿en qué sentido se recorre cada lóbulo?'
+  en: 'Follow the wire with your finger: which way is each loop travelled?'
+- es: 'En el cruce cambia el sentido: las áreas cuentan con signos contrarios.'
+  en: 'At the crossing the direction changes: the areas count with opposite signs.'
+explicacion:
+  es: 'Los lóbulos se recorren en sentidos contrarios, y sus tensiones se restan: $0{,}2\ \text{T}/\text{s}
+    \cdot (50\ \text{cm}^2 - 30\ \text{cm}^2) = 0{,}4\ \text{mV}$. Por eso se trenzan los cables de red:
+    el ruido de cada vuelta anula el de la siguiente ([[flujo-magnetico|flujo magnético]]).'
+  en: 'The loops are travelled in opposite directions, and their voltages subtract: $0{,}2\ \text{T}/\text{s}
+    \cdot (50\ \text{cm}^2 - 30\ \text{cm}^2) = 0{,}4\ \text{mV}$. That is why network cables are twisted:
+    the noise of each twist cancels that of the next ([[flujo-magnetico|magnetic flux]]).'
