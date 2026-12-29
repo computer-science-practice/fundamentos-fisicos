@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-logicos
+enunciado:
+  es: ¿Por qué una señal digital puede pasar por mil puertas sin estropearse?
+  en: Why can a digital signal go through a thousand gates without getting worse?
+opciones:
+- texto:
+    es: Las puertas no tienen ruido
+    en: Gates have no noise
+  porque:
+    es: Siempre hay algo de ruido.
+    en: There is always some noise.
+- texto:
+    es: La señal va muy deprisa
+    en: The signal goes very fast
+  porque:
+    es: No depende de la velocidad.
+    en: It does not depend on speed.
+- texto:
+    es: La señal es muy fuerte
+    en: The signal is very strong
+  porque:
+    es: Son menos de un voltio.
+    en: It is less than one volt.
+- texto:
+    es: Cada puerta la limpia
+    en: Each gate cleans it up
+  correcta: true
+  porque:
+    es: Entrega casi $0\ \text{V}$ o casi $V_{DD}$.
+    en: It delivers almost $0\ \text{V}$ or almost $V_{DD}$.
+pistas:
+- es: ¿Qué sale de un inversor si entran $0{,}1\ \text{V}$ en vez de $0\ \text{V}$?
+  en: What comes out of an inverter if $0{,}1\ \text{V}$ goes in instead of $0\ \text{V}$?
+explicacion:
+  es: El ruido pequeño no cambia el nivel, y no pasa a la salida ([[niveles-logicos|niveles lógicos]]).
+  en: Small noise does not change the level, and does not reach the output ([[niveles-logicos|logic levels]]).

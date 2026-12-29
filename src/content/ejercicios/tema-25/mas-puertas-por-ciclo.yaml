@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- retardo-de-una-puerta
+- potencia-de-conmutacion
+enunciado:
+  es: Entre dos golpes de reloj, una señal cruza $20$ puertas de $10\ \text{ps}$. Al bajar la tensión
+    para ahorrar, cada puerta tarda $16\ \text{ps}$. ¿A qué frecuencia hay que bajar el reloj?
+  en: Between two clock ticks, a signal crosses $20$ gates of $10\ \text{ps}$. When the voltage is lowered
+    to save power, each gate takes $16\ \text{ps}$. To what frequency must the clock be lowered?
+respuesta: 3,13 GHz
+tolerancia: 0.02
+pistas:
+- es: Calcula lo que tarda ahora todo el camino.
+  en: Work out how long the whole path takes now.
+- es: Tiene que caber en un ciclo.
+  en: It must fit in one cycle.
+explicacion:
+  es: '$20 \cdot 16\ \text{ps} = 320\ \text{ps}$ y $\dfrac{1}{320\ \text{ps}} = 3{,}13\ \text{GHz}$, frente
+    a los $5\ \text{GHz}$ de antes: por eso la tensión y la frecuencia bajan juntas ([[retardo-de-una-puerta|retardo]]).'
+  en: '$20 \cdot 16\ \text{ps} = 320\ \text{ps}$ and $\dfrac{1}{320\ \text{ps}} = 3{,}13\ \text{GHz}$,
+    against $5\ \text{GHz}$ before: that is why voltage and frequency go down together ([[retardo-de-una-puerta|delay]]).'

@@ -1,0 +1,28 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- puertas-cmos
+enunciado:
+  es: En la red de abajo de una puerta CMOS, $A$ y $B$ están en serie, y ese grupo, en paralelo con $C$.
+    ¿Cuánto vale la salida con $A = 1$, $B = 0$ y $C = 0$? ¿Y con $A = 1$, $B = 1$ y $C = 0$?
+  en: In the bottom network of a CMOS gate, $A$ and $B$ are in series, and that group is in parallel with
+    $C$. What is the output with $A = 1$, $B = 0$ and $C = 0$? And with $A = 1$, $B = 1$ and $C = 0$?
+casillas:
+- nombre:
+    es: primera
+    en: first
+  respuesta: '1'
+- nombre:
+    es: segunda
+    en: second
+  respuesta: '0'
+pistas:
+- es: ¿Hay camino a tierra en cada caso?
+  en: Is there a path to ground in each case?
+- es: Sin camino abajo, la red de arriba da un 1.
+  en: With no path at the bottom, the top network gives a 1.
+explicacion:
+  es: 'Con $B = 0$ la serie está abierta y $C$ también: sale 1. Con $A = B = 1$ conduce la serie: sale
+    0 ([[puertas-cmos|puertas CMOS]]).'
+  en: 'With $B = 0$ the series is open and so is $C$: 1 comes out. With $A = B = 1$ the series conducts:
+    0 comes out ([[puertas-cmos|CMOS gates]]).'

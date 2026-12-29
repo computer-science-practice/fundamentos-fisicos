@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-cmos
+- inversor-cmos
+enunciado:
+  es: Se unen las dos entradas de una NAND. ¿Qué puerta queda?
+  en: The two inputs of a NAND are joined. Which gate results?
+opciones:
+- texto:
+    es: Siempre da 1
+    en: It always gives 1
+  porque:
+    es: Con $11$ da 0.
+    en: With $11$ it gives 0.
+- texto:
+    es: Un inversor
+    en: An inverter
+  correcta: true
+  porque:
+    es: $00$ da 1 y $11$ da 0.
+    en: $00$ gives 1 and $11$ gives 0.
+- texto:
+    es: Una AND
+    en: An AND
+  porque:
+    es: $11$ da 0.
+    en: $11$ gives 0.
+- texto:
+    es: Una NOR
+    en: A NOR
+  porque:
+    es: Solo queda una entrada.
+    en: Only one input is left.
+pistas:
+- es: Solo se pueden dar $00$ y $11$.
+  en: Only $00$ and $11$ can occur.
+- es: Mira esas dos filas de la tabla.
+  en: Look at those two rows of the table.
+explicacion:
+  es: Da la vuelta a la entrada ([[inversor-cmos|inversor]]).
+  en: It turns the input round ([[inversor-cmos|inverter]]).

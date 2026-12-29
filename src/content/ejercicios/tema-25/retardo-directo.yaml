@@ -1,0 +1,15 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- retardo-de-una-puerta
+enunciado:
+  es: Una puerta tiene $R_{on} = 4\ \text{k}\Omega $ y carga $0{,}5\ \text{fF}$. ¿Cuánto tarda?
+  en: A gate has $R_{on} = 4\ \text{k}\Omega $ and charges $0{,}5\ \text{fF}$. How long does it take?
+respuesta: 1,38 ps
+tolerancia: 0.02
+pistas:
+- es: $t \approx 0{,}69\,R_{on}\,C$.
+  en: $t \approx 0{,}69\,R_{on}\,C$.
+explicacion:
+  es: $0{,}69 \cdot 4\ \text{k}\Omega \cdot 0{,}5\ \text{fF} = 1{,}38\ \text{ps}$ ([[retardo-de-una-puerta|retardo]]).
+  en: $0{,}69 \cdot 4\ \text{k}\Omega \cdot 0{,}5\ \text{fF} = 1{,}38\ \text{ps}$ ([[retardo-de-una-puerta|delay]]).

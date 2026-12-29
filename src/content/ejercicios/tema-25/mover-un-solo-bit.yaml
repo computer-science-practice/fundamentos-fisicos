@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- inversor-cmos
+enunciado:
+  es: ¿Qué entrada hay que poner en un inversor alimentado a $0{,}9\ \text{V}$ para que la salida esté
+    a $0{,}9\ \text{V}$?
+  en: What input must be applied to an inverter powered at $0{,}9\ \text{V}$ for its output to be at $0{,}9\
+    \text{V}$?
+respuesta: 0 V
+pistas:
+- es: La salida es lo contrario de la entrada.
+  en: The output is the opposite of the input.
+explicacion:
+  es: Con la entrada a $0\ \text{V}$ conduce el de canal p, que une la salida a la alimentación ([[inversor-cmos|inversor]]).
+  en: With the input at $0\ \text{V}$ the p-channel one conducts, connecting the output to the supply
+    ([[inversor-cmos|inverter]]).

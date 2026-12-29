@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- celula-sram
+- celula-dram
+enunciado:
+  es: Una RAM de $8 GB$ tiene $6{,}4 \cdot 10^{10}$ bits. ¿Cuántos transistores **más** harían falta para
+    sus celdas si fuera SRAM en vez de DRAM?
+  en: An $8 GB$ RAM has $6{,}4 \cdot 10^{10}$ bits. How many **more** transistors would its cells need
+    if it were SRAM instead of DRAM?
+respuesta: 3,2·10^11
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántos por bit en cada caso?
+  en: How many per bit in each case?
+- es: Réstalos.
+  en: Subtract them.
+explicacion:
+  es: '$6{,}4 \cdot 10^{10} \cdot (6 - 1) = 3{,}2 \cdot 10^{11}$: unas veinte o treinta veces los de un
+    procesador ([[celula-sram|SRAM]]).'
+  en: '$6{,}4 \cdot 10^{10} \cdot (6 - 1) = 3{,}2 \cdot 10^{11}$: some twenty or thirty times those in
+    a processor ([[celula-sram|SRAM]]).'

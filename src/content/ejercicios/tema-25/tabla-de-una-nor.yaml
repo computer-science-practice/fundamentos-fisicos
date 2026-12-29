@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-cmos
+enunciado:
+  es: Con las entradas $AB$ en el orden $00$, $01$, $10$, $11$, ¿qué salidas da una **NOR**?
+  en: With inputs $AB$ in the order $00$, $01$, $10$, $11$, what outputs does a **NOR** give?
+opciones:
+- texto:
+    es: La lista $1, 1, 1, 0$
+    en: The list $1, 1, 1, 0$
+  porque:
+    es: Eso es una NAND.
+    en: That is a NAND.
+- texto:
+    es: La lista $0, 1, 1, 1$
+    en: The list $0, 1, 1, 1$
+  porque:
+    es: Eso es una OR.
+    en: That is an OR.
+- texto:
+    es: La lista $0, 0, 0, 1$
+    en: The list $0, 0, 0, 1$
+  porque:
+    es: Eso es una AND.
+    en: That is an AND.
+- texto:
+    es: La lista $1, 0, 0, 0$
+    en: The list $1, 0, 0, 0$
+  correcta: true
+  porque:
+    es: Un 1 cualquiera da 0.
+    en: Any 1 gives 0.
+pistas:
+- es: Abajo, dos en paralelo.
+  en: At the bottom, two in parallel.
+- es: ¿Con qué entradas no conduce ninguno?
+  en: With which inputs does neither conduct?
+explicacion:
+  es: Solo $00$ deja la salida unida a $V_{DD}$ ([[puertas-cmos|NOR]]).
+  en: Only $00$ leaves the output connected to $V_{DD}$ ([[puertas-cmos|NOR]]).

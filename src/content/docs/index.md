@@ -75,5 +75,5 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 22. [Semiconductores: bandas y dopaje](temario/tema-22/) · [resumen](resumen/tema-22/) · [ejercicios](ejercicios/tema-22/) · [examen](ejercicios/tema-22/examen/)
 23. [La unión p-n: diodos, LED y fotodiodos](temario/tema-23/) · [resumen](resumen/tema-23/) · [ejercicios](ejercicios/tema-23/) · [examen](ejercicios/tema-23/examen/)
 24. [El transistor MOSFET](temario/tema-24/) · [resumen](resumen/tema-24/) · [ejercicios](ejercicios/tema-24/) · [examen](ejercicios/tema-24/examen/)
-25. De los transistores a las puertas lógicas y las memorias
+25. [De los transistores a las puertas lógicas y las memorias](temario/tema-25/) · [resumen](resumen/tema-25/) · [ejercicios](ejercicios/tema-25/) · [examen](ejercicios/tema-25/examen/)
 

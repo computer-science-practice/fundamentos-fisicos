@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puertas-cmos
+- mosfet-de-canal-p
+enunciado:
+  es: ¿Por qué se prefiere la NAND a la NOR en los chips?
+  en: Why is NAND preferred to NOR in chips?
+opciones:
+- texto:
+    es: La NOR necesita dos transistores más que la NAND para lo mismo
+    en: The NOR needs two more transistors than the NAND for the same job
+  porque:
+    es: Las dos tienen cuatro.
+    en: Both have four.
+- texto:
+    es: La NOR gasta corriente también cuando está quieta y la NAND no
+    en: The NOR uses current even when still and the NAND does not
+  porque:
+    es: Ninguna gasta quieta.
+    en: Neither does when still.
+- texto:
+    es: Con la NOR no se pueden hacer todas las funciones lógicas
+    en: Not all logic functions can be made with NOR
+  porque:
+    es: También se puede.
+    en: They can too.
+- texto:
+    es: En la NOR están en serie los de canal p, que ya conducen peor
+    en: In the NOR the p-channel ones are in series, and they already conduct worse
+  correcta: true
+  porque:
+    es: La salida sube más despacio.
+    en: The output rises more slowly.
+pistas:
+- es: ¿Qué transistores van en serie en cada una?
+  en: Which transistors are in series in each?
+- es: ¿Qué portadores se mueven peor?
+  en: Which carriers move worse?
+explicacion:
+  es: 'Dos resistencias grandes en serie: más $R\,C$ ([[puertas-cmos|puertas CMOS]]).'
+  en: 'Two large resistances in series: more $R\,C$ ([[puertas-cmos|CMOS gates]]).'

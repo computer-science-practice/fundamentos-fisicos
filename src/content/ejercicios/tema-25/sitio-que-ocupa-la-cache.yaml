@@ -1,0 +1,31 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- celula-sram
+enunciado:
+  es: Una celda SRAM ocupa $0{,}02\ \mu \text{m}^2$. ¿Qué superficie ocupan las de una caché de $16 MB$
+    ($1{,}28 \cdot 10^8$ bits), en $mm^2$? Escribe solo el número. ¿Y cuántos transistores tienen?
+  en: An SRAM cell takes up $0{,}02\ \mu \text{m}^2$. What area do those of a $16 MB$ cache ($1{,}28 \cdot
+    10^8$ bits) take up, in $mm^2$? Write only the number. And how many transistors do they have?
+casillas:
+- nombre:
+    es: superficie
+    en: area
+  respuesta: 2,56
+  tolerancia: 0.02
+- nombre:
+    es: transistores
+    en: transistors
+  respuesta: 7,68·10^8
+  tolerancia: 0.02
+pistas:
+- es: $1\ \text{mm}^2 = 10^6\ \mu \text{m}^2$.
+  en: $1\ \text{mm}^2 = 10^6\ \mu \text{m}^2$.
+- es: Cada celda tiene seis transistores.
+  en: Each cell has six transistors.
+explicacion:
+  es: $1{,}28 \cdot 10^8 \cdot 0{,}02 = 2{,}56 \cdot 10^6$ micrómetros cuadrados, que son $2{,}56\ \text{mm}^2$,
+    y $1{,}28 \cdot 10^8 \cdot 6 = 7{,}68 \cdot 10^8$ transistores, y todo para recordar solo $16 MB$
+    ([[celula-sram|SRAM]]).
+  en: $1{,}28 \cdot 10^8 \cdot 0{,}02 = 2{,}56 \cdot 10^6$ square micrometres, which is $2{,}56\ \text{mm}^2$,
+    and $1{,}28 \cdot 10^8 \cdot 6 = 7{,}68 \cdot 10^8$ transistors, all to remember just $16 MB$ ([[celula-sram|SRAM]]).

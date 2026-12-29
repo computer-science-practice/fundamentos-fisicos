@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- memoria-flash
+enunciado:
+  es: Una celda flash usa $6\ \text{V}$ de margen de umbral. Con $1$ bit, los dos niveles están separados
+    $6\ \text{V}$. ¿Qué separación hay entre dos niveles seguidos con $4$ bits?
+  en: A flash cell uses a $6\ \text{V}$ range of threshold. With $1$ bit, the two levels are $6\ \text{V}$
+    apart. What is the separation between neighbouring levels with $4$ bits?
+respuesta: 400 mV
+tolerancia: 0.02
+pistas:
+- es: ¿Cuántos niveles hacen falta?
+  en: How many levels are needed?
+- es: Entre $16$ niveles hay $15$ huecos.
+  en: Between $16$ levels there are $15$ gaps.
+explicacion:
+  es: '$\dfrac{6\ \text{V}}{15} = 400\ \text{mV}$. Más bits en el mismo sitio, pero más lenta y con menos
+    aguante: unos pocos electrones perdidos ya cambian el dato ([[memoria-flash|flash]]).'
+  en: '$\dfrac{6\ \text{V}}{15} = 400\ \text{mV}$. More bits in the same room, but slower and less durable:
+    a few lost electrons already change the data ([[memoria-flash|flash]]).'

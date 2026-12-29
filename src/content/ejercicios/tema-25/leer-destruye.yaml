@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- celula-dram
+enunciado:
+  es: ¿Por qué hay que reescribir una celda DRAM después de leerla?
+  en: Why must a DRAM cell be rewritten after it is read?
+opciones:
+- texto:
+    es: La lectura calienta el condensador y lo daña
+    en: Reading heats the capacitor and damages it
+  porque:
+    es: No se daña.
+    en: It is not damaged.
+- texto:
+    es: El transistor se queda abierto al terminar
+    en: The transistor stays open afterwards
+  porque:
+    es: Eso es lo normal.
+    en: That is what it should do.
+- texto:
+    es: El sensor de lectura le mete un 1 a la fuerza
+    en: The reading sensor forces a 1 into it
+  porque:
+    es: Solo mide.
+    en: It only measures.
+- texto:
+    es: Su carga se ha repartido con la línea de bit
+    en: Its charge has been shared with the bit line
+  correcta: true
+  porque:
+    es: La línea tiene mucha más capacidad.
+    en: The line has far more capacitance.
+pistas:
+- es: Al cerrar la llave, el condensador se une a la línea.
+  en: On closing the key, the capacitor is connected to the line.
+- es: ¿Qué hacen dos condensadores al unirse?
+  en: What do two capacitors do when joined?
+explicacion:
+  es: Quedan a la misma tensión, y la celda pierde casi toda su carga ([[celula-dram|DRAM]]).
+  en: They end up at the same voltage, and the cell loses almost all its charge ([[celula-dram|DRAM]]).

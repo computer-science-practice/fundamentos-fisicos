@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- celula-sram
+enunciado:
+  es: ¿Cuántos transistores tienen las celdas de una memoria SRAM de $1000$ bits?
+  en: How many transistors do the cells of a $1000$-bit SRAM have?
+respuesta: '6000'
+pistas:
+- es: Dos inversores y dos llaves por bit.
+  en: Two inverters and two keys per bit.
+explicacion:
+  es: $1000 \cdot 6 = 6000$ ([[celula-sram|SRAM]]).
+  en: $1000 \cdot 6 = 6000$ ([[celula-sram|SRAM]]).

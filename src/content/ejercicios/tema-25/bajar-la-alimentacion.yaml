@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- niveles-logicos
+- potencia-de-conmutacion
+enunciado:
+  es: Un chip toma por 0 lo que está por debajo del $30$ % de la alimentación. El ruido es de $150\ \text{mV}$.
+    Se quiere bajar la alimentación de $1\ \text{V}$ para ahorrar. ¿Hasta qué tensión, como mínimo, y
+    qué porcentaje de la potencia de conmutación se gasta entonces?
+  en: A chip takes anything below $30$% of the supply as a 0. Noise is $150\ \text{mV}$. The supply is
+    to be lowered from $1\ \text{V}$ to save power. Down to what voltage, at the least, and what percentage
+    of the switching power is then used?
+casillas:
+- nombre:
+    es: tensión
+    en: voltage
+  respuesta: 0,5 V
+  tolerancia: 0.02
+- nombre:
+    es: potencia
+    en: power
+  respuesta: 25 %
+  tolerancia: 0.02
+pistas:
+- es: El $30$ % de la alimentación tiene que ser al menos el ruido.
+  en: $30$% of the supply must be at least the noise.
+- es: La potencia va con $V^2$.
+  en: Power goes with $V^2$.
+explicacion:
+  es: $\dfrac{150\ \text{mV}}{0{,}3} = 0{,}5\ \text{V}$, y $\left(\dfrac{0{,}5}{1}\right)^2 = 0{,}25$.
+    El ruido pone un límite al ahorro ([[niveles-logicos|niveles lógicos]]).
+  en: $\dfrac{150\ \text{mV}}{0{,}3} = 0{,}5\ \text{V}$, and $\left(\dfrac{0{,}5}{1}\right)^2 = 0{,}25$.
+    Noise sets a limit to savings ([[niveles-logicos|logic levels]]).

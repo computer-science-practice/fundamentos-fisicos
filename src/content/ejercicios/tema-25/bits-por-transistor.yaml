@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- memoria-flash
+enunciado:
+  es: Una celda flash distingue $16$ cantidades de carga. ¿Cuántos bits guarda?
+  en: A flash cell can tell apart $16$ amounts of charge. How many bits does it keep?
+respuesta: '4'
+pistas:
+- es: Con $n$ bits hay $2^n$ combinaciones.
+  en: With $n$ bits there are $2^n$ combinations.
+explicacion:
+  es: $2^4 = 16$ ([[memoria-flash|flash]]).
+  en: $2^4 = 16$ ([[memoria-flash|flash]]).

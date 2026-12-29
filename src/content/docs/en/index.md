@@ -75,5 +75,5 @@ Each topic builds on the previous ones, so it is best to follow the order.
 22. [Semiconductors: bands and doping](temario/tema-22/) · [summary](resumen/tema-22/) · [exercises](ejercicios/tema-22/) · [exam](ejercicios/tema-22/examen/)
 23. [The p-n junction: diodes, LEDs and photodiodes](temario/tema-23/) · [summary](resumen/tema-23/) · [exercises](ejercicios/tema-23/) · [exam](ejercicios/tema-23/examen/)
 24. [The MOSFET transistor](temario/tema-24/) · [summary](resumen/tema-24/) · [exercises](ejercicios/tema-24/) · [exam](ejercicios/tema-24/examen/)
-25. From transistors to logic gates and memories
+25. [From transistors to logic gates and memories](temario/tema-25/) · [summary](resumen/tema-25/) · [exercises](ejercicios/tema-25/) · [exam](ejercicios/tema-25/examen/)
 

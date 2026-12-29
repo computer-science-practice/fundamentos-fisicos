@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Verdadero o falso? En una puerta CMOS, la red de canal n es la que lleva la salida a 0.
+  en: True or false? In a CMOS gate, the n-channel network is the one that takes the output to 0.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿A qué está unida la red de abajo?
+  en: What is the bottom network connected to?
+explicacion:
+  es: Une la salida a tierra ([[puertas-cmos|puertas CMOS]]).
+  en: It connects the output to ground ([[puertas-cmos|CMOS gates]]).

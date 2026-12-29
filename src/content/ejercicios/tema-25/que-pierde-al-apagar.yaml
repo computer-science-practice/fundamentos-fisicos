@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-flash
+- celula-sram
+- celula-dram
+enunciado:
+  es: ¿Qué memoria conserva los datos sin alimentación?
+  en: Which memory keeps its data with no power?
+opciones:
+- texto:
+    es: La flash
+    en: Flash
+  correcta: true
+  porque:
+    es: Sus electrones están encerrados en óxido.
+    en: Its electrons are locked in oxide.
+- texto:
+    es: La caché
+    en: Cache
+  porque:
+    es: Es SRAM.
+    en: It is SRAM.
+- texto:
+    es: La SRAM
+    en: SRAM
+  porque:
+    es: Los inversores dejan de sostenerse.
+    en: The inverters stop holding each other up.
+- texto:
+    es: La DRAM
+    en: DRAM
+  porque:
+    es: El condensador se descarga.
+    en: The capacitor discharges.
+pistas:
+- es: ¿Dónde se guardan las fotos?
+  en: Where are photos stored?
+explicacion:
+  es: La carga de la puerta flotante no tiene por dónde salir ([[memoria-flash|flash]]).
+  en: The charge on the floating gate has no way out ([[memoria-flash|flash]]).

@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- retardo-de-una-puerta
+enunciado:
+  es: Una puerta tarda $2\ \text{ps}$ en cambiar la entrada de otra igual. ¿Cuánto tarda, más o menos,
+    si su salida va a **cuatro** puertas iguales?
+  en: A gate takes $2\ \text{ps}$ to change the input of another equal one. How long does it take, roughly,
+    if its output goes to **four** equal gates?
+respuesta: 8 ps
+tolerancia: 0.02
+pistas:
+- es: Las cuatro capacidades están en paralelo.
+  en: The four capacitances are in parallel.
+- es: $t \approx 0{,}69\,R_{on}\,C$.
+  en: $t \approx 0{,}69\,R_{on}\,C$.
+explicacion:
+  es: Con cuatro veces más capacidad, $4 \cdot 2\ \text{ps} = 8\ \text{ps}$ ([[retardo-de-una-puerta|retardo]]).
+  en: With four times the capacitance, $4 \cdot 2\ \text{ps} = 8\ \text{ps}$ ([[retardo-de-una-puerta|delay]]).

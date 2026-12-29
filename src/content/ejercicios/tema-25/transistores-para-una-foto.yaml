@@ -1,0 +1,17 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- memoria-flash
+enunciado:
+  es: Una foto ocupa $4{,}5 MB$ ($8$ bits por byte). ¿Cuántos millones de celdas flash de $3$ bits hacen
+    falta?
+  en: A photo takes up $4{,}5 MB$ ($8$ bits per byte). How many million $3$-bit flash cells are needed?
+respuesta: '12'
+pistas:
+- es: Pasa los megabytes a bits.
+  en: Turn megabytes into bits.
+- es: Cada celda guarda tres.
+  en: Each cell keeps three.
+explicacion:
+  es: $4{,}5 \cdot 8 = 36$ millones de bits, y $\dfrac{36}{3} = 12$ millones de celdas ([[memoria-flash|flash]]).
+  en: $4{,}5 \cdot 8 = 36$ million bits, and $\dfrac{36}{3} = 12$ million cells ([[memoria-flash|flash]]).

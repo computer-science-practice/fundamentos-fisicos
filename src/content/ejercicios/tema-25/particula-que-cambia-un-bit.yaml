@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- celula-dram
+- celula-sram
+enunciado:
+  es: Una partícula del espacio suelta $5\ \text{fC}$ en un chip. ¿Qué celda cambia de valor?
+  en: A particle from space releases $5\ \text{fC}$ in a chip. Which cell changes value?
+opciones:
+- texto:
+    es: Ninguna, porque los chips están dentro de una caja de plástico
+    en: Neither, because chips are inside a plastic case
+  porque:
+    es: El plástico no las para.
+    en: Plastic does not stop them.
+- texto:
+    es: Las dos, porque cualquier carga extra estropea un bit en una memoria
+    en: Both, because any extra charge ruins a bit in a memory
+  porque:
+    es: Hace falta bastante.
+    en: It takes enough of it.
+- texto:
+    es: Una DRAM que guarda $1\ \text{V}$ en $20\ \text{fF}$, y no una SRAM de $1\ \text{V}$ en $1\ \text{fF}$
+    en: A DRAM keeping $1\ \text{V}$ in $20\ \text{fF}$, and not an SRAM of $1\ \text{V}$ in $1\ \text{fF}$
+  porque:
+    es: La DRAM guarda más carga.
+    en: The DRAM keeps more charge.
+- texto:
+    es: Una SRAM que guarda $1\ \text{V}$ en $1\ \text{fF}$, y no una DRAM de $1\ \text{V}$ en $20\ \text{fF}$
+    en: An SRAM keeping $1\ \text{V}$ in $1\ \text{fF}$, and not a DRAM of $1\ \text{V}$ in $20\ \text{fF}$
+  correcta: true
+  porque:
+    es: $1\ \text{fC}$ frente a $20\ \text{fC}$.
+    en: $1\ \text{fC}$ against $20\ \text{fC}$.
+pistas:
+- es: Calcula la carga que guarda cada una.
+  en: Work out the charge kept by each.
+- es: Compárala con $5\ \text{fC}$.
+  en: Compare it with $5\ \text{fC}$.
+explicacion:
+  es: $1\ \text{fF} \cdot 1\ \text{V} = 1\ \text{fC}$ se da la vuelta; $20\ \text{fF} \cdot 1\ \text{V}
+    = 20\ \text{fC}$ aguanta. Por eso las memorias importantes llevan bits de más para corregir errores
+    ([[celula-sram|SRAM]]).
+  en: $1\ \text{fF} \cdot 1\ \text{V} = 1\ \text{fC}$ flips; $20\ \text{fF} \cdot 1\ \text{V} = 20\ \text{fC}$
+    holds. That is why important memories have extra bits to correct errors ([[celula-sram|SRAM]]).

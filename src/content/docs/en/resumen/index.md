@@ -52,4 +52,4 @@ A condensed version of each topic, for revision.
 22. [Semiconductors: bands and doping](tema-22/)
 23. [The p-n junction: diodes, LEDs and photodiodes](tema-23/)
 24. [The MOSFET transistor](tema-24/)
-25. From transistors to logic gates and memories
+25. [From transistors to logic gates and memories](tema-25/)

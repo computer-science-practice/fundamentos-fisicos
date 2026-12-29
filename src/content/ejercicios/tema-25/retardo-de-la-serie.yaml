@@ -1,0 +1,22 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- retardo-de-una-puerta
+- puertas-cmos
+enunciado:
+  es: En una NAND, cada transistor de canal n tiene $3\ \text{k}\Omega $. Con las dos entradas a 1, la
+    salida descarga $0{,}5\ \text{fF}$. ¿Cuánto tarda en bajar a la mitad?
+  en: In a NAND, each n-channel transistor has $3\ \text{k}\Omega $. With both inputs at 1, the output
+    discharges $0{,}5\ \text{fF}$. How long does it take to fall to half?
+respuesta: 2,07 ps
+tolerancia: 0.02
+pistas:
+- es: Los dos de abajo están en serie.
+  en: The two bottom ones are in series.
+- es: $t \approx 0{,}69\,R\,C$.
+  en: $t \approx 0{,}69\,R\,C$.
+explicacion:
+  es: $0{,}69 \cdot (3\ \text{k}\Omega  + 3\ \text{k}\Omega ) \cdot 0{,}5\ \text{fF} = 2{,}07\ \text{ps}$
+    ([[retardo-de-una-puerta|retardo]]).
+  en: $0{,}69 \cdot (3\ \text{k}\Omega  + 3\ \text{k}\Omega ) \cdot 0{,}5\ \text{fF} = 2{,}07\ \text{ps}$
+    ([[retardo-de-una-puerta|delay]]).

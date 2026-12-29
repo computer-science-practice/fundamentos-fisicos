@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- puertas-cmos
+enunciado:
+  es: En la red de abajo de una puerta de tres entradas, $A$ está en serie con el paralelo de $B$ y $C$.
+    ¿Con cuántas de las $8$ combinaciones de entrada da **1**?
+  en: In the bottom network of a three-input gate, $A$ is in series with the parallel of $B$ and $C$.
+    For how many of the $8$ input combinations does it give **1**?
+respuesta: '5'
+pistas:
+- es: Cuenta primero las que dan 0.
+  en: First count those that give 0.
+- es: Hace falta $A = 1$ y además $B = 1$ o $C = 1$.
+  en: $A = 1$ is needed, and also $B = 1$ or $C = 1$.
+explicacion:
+  es: 'Dan 0 las entradas $101$, $110$ y $111$: quedan $8 - 3 = 5$ ([[puertas-cmos|puertas CMOS]]).'
+  en: 'Inputs $101$, $110$ and $111$ give 0: $8 - 3 = 5$ are left ([[puertas-cmos|CMOS gates]]).'

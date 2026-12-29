@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- celula-dram
+enunciado:
+  es: Una celda DRAM de $20\ \text{fF}$ guarda $1\ \text{V}$. La línea de bit, de $180\ \text{fF}$, está
+    cargada a la mitad, $0{,}5\ \text{V}$. Al unirlas, ¿a qué tensión quedan y cuánto ha subido la línea?
+  en: A $20\ \text{fF}$ DRAM cell keeps $1\ \text{V}$. The bit line, of $180\ \text{fF}$, is charged to
+    half, $0{,}5\ \text{V}$. When they are joined, what voltage do they reach, and how much has the line
+    risen?
+casillas:
+- nombre:
+    es: final
+    en: final
+  respuesta: 0,55 V
+  tolerancia: 0.02
+- nombre:
+    es: subida
+    en: rise
+  respuesta: 50 mV
+  tolerancia: 0.02
+pistas:
+- es: 'La carga total no cambia: $Q = C\,V + C_L\,V_L$.'
+  en: 'The total charge does not change: $Q = C\,V + C_L\,V_L$.'
+- es: Quedan en paralelo, a la misma tensión.
+  en: They are left in parallel, at the same voltage.
+explicacion:
+  es: '$Q = 20\ \text{fF} \cdot 1\ \text{V} + 180\ \text{fF} \cdot 0{,}5\ \text{V} = 110\ \text{fC}$,
+    y $\dfrac{110\ \text{fC}}{200\ \text{fF}} = 0{,}55\ \text{V}$. La línea sube solo $0{,}55\ \text{V}
+    - 0{,}5\ \text{V} = 50\ \text{mV}$: hace falta un amplificador muy fino ([[celula-dram|DRAM]]).'
+  en: '$Q = 20\ \text{fF} \cdot 1\ \text{V} + 180\ \text{fF} \cdot 0{,}5\ \text{V} = 110\ \text{fC}$,
+    and $\dfrac{110\ \text{fC}}{200\ \text{fF}} = 0{,}55\ \text{V}$. The line rises by just $0{,}55\ \text{V}
+    - 0{,}5\ \text{V} = 50\ \text{mV}$: a very fine amplifier is needed ([[celula-dram|DRAM]]).'

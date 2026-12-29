@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- niveles-logicos
+- memoria-flash
+enunciado:
+  es: Una foto se capta con el sensor, se guarda en la flash, sale por la antena y sigue por la fibra.
+    ¿Qué fenómeno actúa en cada paso, por orden?
+  en: A photo is captured with the sensor, stored in flash, sent out through the antenna and carried along
+    the fibre. What phenomenon acts at each step, in order?
+opciones:
+- texto:
+    es: Fotones que sueltan electrones, reflexión total, efecto túnel y ondas de radio
+    en: Photons releasing electrons, total reflection, tunnel effect and radio waves
+  porque:
+    es: La fibra está después de la antena.
+    en: The fibre comes after the antenna.
+- texto:
+    es: Fotones que sueltan electrones, efecto túnel, ondas de radio y reflexión total
+    en: Photons releasing electrons, tunnel effect, radio waves and total reflection
+  correcta: true
+  porque:
+    es: Sensor, flash, antena y fibra.
+    en: Sensor, flash, antenna and fibre.
+- texto:
+    es: Efecto túnel, fotones que sueltan electrones, reflexión total y ondas de radio
+    en: Tunnel effect, photons releasing electrons, total reflection and radio waves
+  porque:
+    es: Antes de guardarla hay que captarla.
+    en: It must be captured before it is stored.
+- texto:
+    es: Ondas de radio, fotones que sueltan electrones, efecto túnel y reflexión total
+    en: Radio waves, photons releasing electrons, tunnel effect and total reflection
+  porque:
+    es: La antena no es lo primero.
+    en: The antenna does not come first.
+pistas:
+- es: ¿Qué pasa primero cuando haces una foto?
+  en: What happens first when you take a photo?
+- es: Del móvil sale por el aire, y del router sigue por un hilo de vidrio.
+  en: It leaves the phone through the air, and from the router it goes on along a glass thread.
+explicacion:
+  es: Sensor (tema 23), flash (tema 25), antena (tema 18) y fibra (tema 19) ([[memoria-flash|flash]]).
+  en: Sensor (topic 23), flash (topic 25), antenna (topic 18) and fibre (topic 19) ([[memoria-flash|flash]]).

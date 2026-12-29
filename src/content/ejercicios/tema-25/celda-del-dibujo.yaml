@@ -1,0 +1,73 @@
+tipo: test
+dificultad: baja
+conceptos:
+- celula-dram
+enunciado:
+  es: ¿Qué memoria es la del dibujo?
+  en: Which memory is the one in the drawing?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: nmos
+      en:
+      - 2
+      - 1
+    - tipo: condensador
+      de:
+      - 2
+      - 2
+      a:
+      - 2
+      - 3
+      nombre: C
+      lado: e
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: línea de bit|bit line
+      lado: n
+      terminal: true
+    - en:
+      - 1
+      - 1
+      nombre: selección|select
+      lado: o
+      terminal: true
+    - en:
+      - 2
+      - 3
+      tierra: true
+opciones:
+- texto:
+    es: Una celda flash
+    en: A flash cell
+  porque:
+    es: No lleva condensador aparte.
+    en: It has no separate capacitor.
+- texto:
+    es: Una celda DRAM
+    en: A DRAM cell
+  correcta: true
+  porque:
+    es: Un transistor y un condensador.
+    en: One transistor and one capacitor.
+- texto:
+    es: Un inversor
+    en: An inverter
+  porque:
+    es: Tiene dos transistores.
+    en: It has two transistors.
+- texto:
+    es: Una celda SRAM
+    en: An SRAM cell
+  porque:
+    es: Tiene seis transistores.
+    en: It has six transistors.
+pistas:
+- es: ¿Dónde se guarda el bit?
+  en: Where is the bit kept?
+explicacion:
+  es: El bit es la carga del condensador ([[celula-dram|DRAM]]).
+  en: The bit is the charge on the capacitor ([[celula-dram|DRAM]]).

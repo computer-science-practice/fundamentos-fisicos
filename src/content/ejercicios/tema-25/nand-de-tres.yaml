@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Cómo se hace una NAND de **tres** entradas en CMOS?
+  en: How is a **three**-input NAND made in CMOS?
+opciones:
+- texto:
+    es: Tres de canal n en serie y uno de canal p
+    en: Three n-channel in series and one p-channel
+  porque:
+    es: Cada entrada va a los dos tipos.
+    en: Each input goes to both types.
+- texto:
+    es: Tres de canal n en serie y tres de canal p en serie
+    en: Three n-channel in series and three p-channel in series
+  porque:
+    es: A veces no conduciría ninguna red.
+    en: Sometimes neither network would conduct.
+- texto:
+    es: Tres de canal n en paralelo y tres de canal p en serie
+    en: Three n-channel in parallel and three p-channel in series
+  porque:
+    es: Eso es una NOR.
+    en: That is a NOR.
+- texto:
+    es: Tres de canal n en serie y tres de canal p en paralelo
+    en: Three n-channel in series and three p-channel in parallel
+  correcta: true
+  porque:
+    es: Da 0 solo si conducen los tres de abajo.
+    en: It gives 0 only if all three bottom ones conduct.
+pistas:
+- es: ¿Cuándo tiene que haber camino a tierra?
+  en: When must there be a path to ground?
+- es: Lo que abajo está en serie, arriba va en paralelo.
+  en: Whatever is in series at the bottom is in parallel at the top.
+explicacion:
+  es: Seis transistores, dos por entrada ([[puertas-cmos|NAND]]).
+  en: Six transistors, two per input ([[puertas-cmos|NAND]]).

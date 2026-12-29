@@ -1,0 +1,111 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Qué puerta es la del dibujo?
+  en: Which gate is the one in the drawing?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: pmos
+      en:
+      - 2
+      - 1
+    - tipo: pmos
+      en:
+      - 2
+      - 3
+    - tipo: nmos
+      en:
+      - 2
+      - 5
+    - tipo: nmos
+      en:
+      - 5
+      - 5
+    cables:
+    - - - 2
+        - 4
+      - - 6
+        - 4
+    - - - 2
+        - 6
+      - - 5
+        - 6
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: V_{DD}
+      lado: n
+      terminal: true
+    - en:
+      - 2
+      - 6
+      tierra: true
+    - en:
+      - 1
+      - 1
+      nombre: A
+      lado: o
+      terminal: true
+    - en:
+      - 1
+      - 3
+      nombre: B
+      lado: o
+      terminal: true
+    - en:
+      - 1
+      - 5
+      nombre: A
+      lado: o
+      terminal: true
+    - en:
+      - 4
+      - 5
+      nombre: B
+      lado: o
+      terminal: true
+    - en:
+      - 6
+      - 4
+      nombre: Y
+      lado: e
+      terminal: true
+opciones:
+- texto:
+    es: Una AND
+    en: An AND
+  porque:
+    es: Tendría seis transistores.
+    en: It would have six transistors.
+- texto:
+    es: Una OR
+    en: An OR
+  porque:
+    es: Le falta un inversor detrás.
+    en: It lacks an inverter behind.
+- texto:
+    es: Una NAND
+    en: A NAND
+  porque:
+    es: Tendría los de abajo en serie.
+    en: Its bottom ones would be in series.
+- texto:
+    es: Una NOR
+    en: A NOR
+  correcta: true
+  porque:
+    es: 'Abajo, en paralelo: basta un 1 para dar 0.'
+    en: 'Parallel at the bottom: a single 1 is enough to give 0.'
+pistas:
+- es: ¿Cómo están los de abajo?
+  en: How are the bottom ones connected?
+- es: Prueba con $A = 1$ y $B = 0$.
+  en: Try $A = 1$ and $B = 0$.
+explicacion:
+  es: Con cualquier 1, la salida va a tierra; solo $00$ da 1 ([[puertas-cmos|NOR]]).
+  en: With any 1, the output goes to ground; only $00$ gives 1 ([[puertas-cmos|NOR]]).

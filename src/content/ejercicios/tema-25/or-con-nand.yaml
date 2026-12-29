@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puertas-cmos
+enunciado:
+  es: Se invierten $A$ y $B$ con dos inversores y las salidas entran en una NAND. ¿Qué función sale, y
+    con cuántos transistores?
+  en: $A$ and $B$ are inverted with two inverters and the outputs go into a NAND. What function comes
+    out, and with how many transistors?
+opciones:
+- texto:
+    es: Una NOR, con $6$ transistores
+    en: A NOR, with $6$ transistors
+  porque:
+    es: Con $00$ da 0.
+    en: With $00$ it gives 0.
+- texto:
+    es: Una OR, con $8$ transistores
+    en: An OR, with $8$ transistors
+  correcta: true
+  porque:
+    es: Da 0 solo si las dos entradas son 0.
+    en: It gives 0 only if both inputs are 0.
+- texto:
+    es: Una AND, con $8$ transistores
+    en: An AND, with $8$ transistors
+  porque:
+    es: Prueba con $A = 1$ y $B = 0$.
+    en: Try $A = 1$ and $B = 0$.
+- texto:
+    es: Una OR, con $6$ transistores
+    en: An OR, with $6$ transistors
+  porque:
+    es: Son dos inversores y una NAND.
+    en: It is two inverters and a NAND.
+pistas:
+- es: Haz la tabla con las entradas ya invertidas.
+  en: Make the table with the inputs already inverted.
+- es: $2 + 2 + 4$.
+  en: $2 + 2 + 4$.
+explicacion:
+  es: 'La NAND da 0 solo con $11$, es decir, con $A = B = 0$: es una OR. Una NOR y un inversor lo hacen
+    con seis ([[puertas-cmos|puertas CMOS]]).'
+  en: 'The NAND gives 0 only for $11$, that is, for $A = B = 0$: it is an OR. A NOR and an inverter do
+    it with six ([[puertas-cmos|CMOS gates]]).'

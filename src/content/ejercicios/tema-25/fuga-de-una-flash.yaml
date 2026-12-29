@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- memoria-flash
+enunciado:
+  es: Una celda flash tiene $200$ electrones atrapados y tiene que conservar al menos $160$ durante $10$
+    años. ¿Cuánto tiempo pasa, de media, entre cada electrón que se puede escapar?
+  en: A flash cell has $200$ trapped electrons and must keep at least $160$ for $10$ years. How long is
+    there, on average, between electrons that may escape?
+opciones:
+- texto:
+    es: Unos $3$ años
+    en: About $3$ years
+  porque:
+    es: Son $40$ en diez años.
+    en: It is $40$ in ten years.
+- texto:
+    es: Un segundo
+    en: One second
+  porque:
+    es: El óxido aísla muchísimo mejor.
+    en: Oxide insulates far better.
+- texto:
+    es: Unos $18$ días
+    en: About $18$ days
+  porque:
+    es: No puede perder los $200$.
+    en: It cannot lose all $200$.
+- texto:
+    es: Unos $3$ meses
+    en: About $3$ months
+  correcta: true
+  porque:
+    es: $40$ electrones en $120$ meses.
+    en: $40$ electrons in $120$ months.
+pistas:
+- es: ¿Cuántos puede perder?
+  en: How many can it lose?
+- es: Reparte los diez años entre ellos.
+  en: Share the ten years among them.
+explicacion:
+  es: '$200 - 160 = 40$ y $\dfrac{120}{40} = 3$ meses: el óxido tiene que ser casi perfecto. Con cada
+    borrado empeora ([[memoria-flash|flash]]).'
+  en: '$200 - 160 = 40$ and $\dfrac{120}{40} = 3$ months: the oxide must be almost perfect. Each erasure
+    makes it worse ([[memoria-flash|flash]]).'

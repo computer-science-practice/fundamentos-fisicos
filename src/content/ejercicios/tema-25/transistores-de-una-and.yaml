@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Cuántos transistores tiene una puerta AND de dos entradas en CMOS?
+  en: How many transistors does a two-input AND gate have in CMOS?
+respuesta: '6'
+pistas:
+- es: Es una NAND seguida de un inversor.
+  en: It is a NAND followed by an inverter.
+explicacion:
+  es: $4 + 2 = 6$ ([[puertas-cmos|puertas CMOS]]).
+  en: $4 + 2 = 6$ ([[puertas-cmos|CMOS gates]]).

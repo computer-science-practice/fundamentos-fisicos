@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- celula-dram
+enunciado:
+  es: Una RAM de $6{,}4 \cdot 10^{10}$ celdas, de $20\ \text{fF}$ a $1\ \text{V}$, se refresca entera
+    cada $64\ \text{ms}$. Contando $C\,V^2$ por celda, ¿qué potencia gasta solo en eso?
+  en: A RAM of $6{,}4 \cdot 10^{10}$ cells, of $20\ \text{fF}$ at $1\ \text{V}$, is fully refreshed every
+    $64\ \text{ms}$. Counting $C\,V^2$ per cell, what power does it use just for that?
+respuesta: 20 mW
+tolerancia: 0.02
+pistas:
+- es: 'Energía de un refresco completo: celdas por $C\,V^2$.'
+  en: 'Energy of a full refresh: cells times $C\,V^2$.'
+- es: Divide entre el tiempo.
+  en: Divide by the time.
+explicacion:
+  es: $6{,}4 \cdot 10^{10} \cdot 20\ \text{fF} \cdot (1\ \text{V})^2 = 1{,}28\ \text{mJ}$ y $\dfrac{1{,}28\
+    \text{mJ}}{64\ \text{ms}} = 20\ \text{mW}$, aunque el móvil no haga nada. Las líneas de bit gastan
+    todavía más ([[celula-dram|DRAM]]).
+  en: $6{,}4 \cdot 10^{10} \cdot 20\ \text{fF} \cdot (1\ \text{V})^2 = 1{,}28\ \text{mJ}$ and $\dfrac{1{,}28\
+    \text{mJ}}{64\ \text{ms}} = 20\ \text{mW}$, even if the phone does nothing. The bit lines use even
+    more ([[celula-dram|DRAM]]).

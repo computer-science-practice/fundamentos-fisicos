@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- memoria-flash
+enunciado:
+  es: ¿Cómo llegan los electrones a la puerta flotante, si está rodeada de aislante?
+  en: How do electrons reach the floating gate, if it is surrounded by insulator?
+opciones:
+- texto:
+    es: Por un cable finísimo que después se corta
+    en: Through an extremely thin wire that is then cut
+  porque:
+    es: No está conectada a nada.
+    en: It is connected to nothing.
+- texto:
+    es: Por un agujero del óxido que se abre y se cierra
+    en: Through a hole in the oxide that opens and closes
+  porque:
+    es: El óxido no tiene agujeros.
+    en: The oxide has no holes.
+- texto:
+    es: Se fabrican ya dentro y no se mueven de ahí
+    en: They are made inside and never move
+  porque:
+    es: Entonces no se podría escribir.
+    en: Then it could not be written.
+- texto:
+    es: Por efecto túnel, con una tensión alta
+    en: By the tunnel effect, with a high voltage
+  correcta: true
+  porque:
+    es: Su onda llega al otro lado del óxido.
+    en: Their wave reaches the other side of the oxide.
+pistas:
+- es: Es un fenómeno cuántico del tema 21.
+  en: It is a quantum phenomenon from topic 21.
+explicacion:
+  es: Con poca tensión, el óxido vuelve a ser una barrera ([[memoria-flash|flash]]).
+  en: With little voltage, the oxide is a barrier again ([[memoria-flash|flash]]).

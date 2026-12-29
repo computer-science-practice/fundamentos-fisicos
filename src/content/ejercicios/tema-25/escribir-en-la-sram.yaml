@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- celula-sram
+enunciado:
+  es: Para escribir un 0 en una celda SRAM que guarda un 1, se fuerza un lado a $0\ \text{V}$ a través
+    de la llave. ¿Qué tiene que cumplir la llave?
+  en: To write a 0 in an SRAM cell holding a 1, one side is forced to $0\ \text{V}$ through the key. What
+    must the key satisfy?
+opciones:
+- texto:
+    es: Conducir menos que el de canal p, para no gastar corriente
+    en: Conduct less than the p-channel one, so as not to use current
+  porque:
+    es: Entonces ganaría el 1.
+    en: Then the 1 would win.
+- texto:
+    es: Ser también de canal p, para que las tensiones se sumen
+    en: Be p-channel too, so that voltages add up
+  porque:
+    es: Tiene que tirar hacia $0\ \text{V}$.
+    en: It must pull towards $0\ \text{V}$.
+- texto:
+    es: Conducir más que el transistor de canal p que sostiene el 1
+    en: Conduct more than the p-channel transistor holding up the 1
+  correcta: true
+  porque:
+    es: Si no, el lado no baja lo bastante.
+    en: Otherwise that side does not drop far enough.
+- texto:
+    es: Abrirse justo antes de que cambie el otro inversor
+    en: Open just before the other inverter changes
+  porque:
+    es: Hay que esperar a que cambie.
+    en: One must wait for it to change.
+pistas:
+- es: 'Es un pulso: la llave tira hacia abajo y el transistor, hacia arriba.'
+  en: 'It is a tug of war: the key pulls down and the transistor pulls up.'
+- es: Piensa en un divisor de tensión.
+  en: Think of a voltage divider.
+explicacion:
+  es: Con la resistencia menor abajo, la tensión baja de la mitad, el otro inversor cambia y lo remata
+    ([[celula-sram|SRAM]]).
+  en: With the smaller resistance at the bottom, the voltage falls below half, the other inverter changes
+    and finishes the job ([[celula-sram|SRAM]]).

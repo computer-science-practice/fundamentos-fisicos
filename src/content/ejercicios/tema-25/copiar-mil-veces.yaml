@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- niveles-logicos
+enunciado:
+  es: Una canción se copia mil veces, cada copia hecha de la anterior. ¿Por qué la copia mil suena igual
+    en digital y no en una cinta analógica?
+  en: A song is copied a thousand times, each copy made from the previous one. Why does copy one thousand
+    sound the same in digital and not on an analogue tape?
+opciones:
+- texto:
+    es: El original digital no tiene ningún error de medida
+    en: The digital original has no measurement error
+  porque:
+    es: Lo tiene, pero las copias no lo empeoran.
+    en: It does, but the copies do not make it worse.
+- texto:
+    es: La copia digital es más lenta y por eso más fiel
+    en: Digital copying is slower and therefore more faithful
+  porque:
+    es: No depende de la velocidad.
+    en: It does not depend on speed.
+- texto:
+    es: Los bits no tienen ruido al pasar por los cables
+    en: Bits have no noise when going along wires
+  porque:
+    es: Lo tienen, pero no llega a cambiar el nivel.
+    en: They do, but not enough to change the level.
+- texto:
+    es: Al copiar bits, el ruido pequeño se elimina cada vez
+    en: When copying bits, small noise is removed each time
+  correcta: true
+  porque:
+    es: En la cinta, cada copia suma el suyo.
+    en: On the tape, each copy adds its own.
+pistas:
+- es: ¿Qué entrega una puerta cuando le llega un 1 algo sucio?
+  en: What does a gate deliver when it receives a slightly dirty 1?
+- es: ¿Y un amplificador analógico?
+  en: And an analogue amplifier?
+explicacion:
+  es: Mientras el ruido no cruce la franja de en medio, cada copia es exacta ([[niveles-logicos|niveles
+    lógicos]]).
+  en: As long as noise does not cross the strip in the middle, each copy is exact ([[niveles-logicos|logic
+    levels]]).

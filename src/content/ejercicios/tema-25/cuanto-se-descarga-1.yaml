@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- celula-dram
+enunciado:
+  es: Una celda DRAM guarda $1{,}1\ \text{V}$ en $25\ \text{fF}$ y se le fugan $50\ \text{fA}$. ¿Qué tensión
+    le queda después de $64\ \text{ms}$?
+  en: A DRAM cell keeps $1{,}1\ \text{V}$ in $25\ \text{fF}$ and leaks $50\ \text{fA}$. What voltage is
+    left after $64\ \text{ms}$?
+respuesta: 0,972 V
+tolerancia: 0.02
+pistas:
+- es: La carga perdida es $Q = I\,t$.
+  en: The charge lost is $Q = I\,t$.
+- es: $ΔV = \dfrac{Q}{C}$.
+  en: $ΔV = \dfrac{Q}{C}$.
+explicacion:
+  es: 'Se van $50\ \text{fA} \cdot 64\ \text{ms} = 3{,}2\ \text{fC}$: la tensión baja $\dfrac{3{,}2\ \text{fC}}{25\
+    \text{fF}} = 0{,}128\ \text{V}$ y quedan $1{,}1\ \text{V} - 0{,}128\ \text{V} = 0{,}972\ \text{V}$
+    ([[celula-dram|DRAM]]).'
+  en: '$50\ \text{fA} \cdot 64\ \text{ms} = 3{,}2\ \text{fC}$ leaves: the voltage drops by $\dfrac{3{,}2\
+    \text{fC}}{25\ \text{fF}} = 0{,}128\ \text{V}$ and $1{,}1\ \text{V} - 0{,}128\ \text{V} = 0{,}972\
+    \text{V}$ is left ([[celula-dram|DRAM]]).'

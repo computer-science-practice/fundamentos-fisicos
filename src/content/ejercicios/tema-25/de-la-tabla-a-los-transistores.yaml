@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puertas-cmos
+enunciado:
+  es: Una puerta de tres entradas da **0** solo cuando $A = 1$ y además al menos una de $B$ y $C$ es 1.
+    ¿Cómo es su red de abajo?
+  en: A three-input gate gives **0** only when $A = 1$ and at least one of $B$ and $C$ is 1. What is its
+    bottom network like?
+opciones:
+- texto:
+    es: $A$ en paralelo con la serie de $B$ y $C$
+    en: $A$ in parallel with the series of $B$ and $C$
+  porque:
+    es: Con $A = 1$ solo ya daría 0.
+    en: $A = 1$ alone would already give 0.
+- texto:
+    es: $A$ en serie con el paralelo de $B$ y $C$
+    en: $A$ in series with the parallel of $B$ and $C$
+  correcta: true
+  porque:
+    es: '"Y además" es serie; "al menos una", paralelo.'
+    en: '"And" is series; "at least one" is parallel.'
+- texto:
+    es: $A$, $B$ y $C$ en serie, los tres seguidos
+    en: $A$, $B$ and $C$ in series, all three in a row
+  porque:
+    es: Harían falta los tres a 1.
+    en: All three would have to be 1.
+- texto:
+    es: $A$, $B$ y $C$ en paralelo, los tres por separado
+    en: $A$, $B$ and $C$ in parallel, all three separately
+  porque:
+    es: Bastaría uno cualquiera.
+    en: Any one would be enough.
+pistas:
+- es: La red de abajo tiene que conducir justo en los casos de 0.
+  en: The bottom network must conduct exactly in the 0 cases.
+- es: ¿Qué conexión pide que conduzcan los dos? ¿Y cuál, uno cualquiera?
+  en: Which connection needs both to conduct? And which, just one?
+explicacion:
+  es: La corriente pasa por $A$ y después por $B$ o por $C$ ([[puertas-cmos|puertas CMOS]]).
+  en: The current goes through $A$ and then through $B$ or $C$ ([[puertas-cmos|CMOS gates]]).

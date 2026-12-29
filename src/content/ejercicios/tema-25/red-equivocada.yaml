@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- puertas-cmos
+enunciado:
+  es: Alguien monta una puerta con los de canal n en serie y los de canal p **también** en serie. ¿Qué
+    falla con $A = 1$ y $B = 0$?
+  en: Someone builds a gate with the n-channel ones in series and the p-channel ones **also** in series.
+    What goes wrong with $A = 1$ and $B = 0$?
+opciones:
+- texto:
+    es: 'Conducen las dos: hay un cortocircuito'
+    en: 'Both conduct: there is a short circuit'
+  porque:
+    es: En cada serie falta uno.
+    en: In each series one is missing.
+- texto:
+    es: 'No conduce ninguna red: la salida queda al aire'
+    en: 'Neither network conducts: the output is left floating'
+  correcta: true
+  porque:
+    es: No está unida ni a $V_{DD}$ ni a tierra.
+    en: It is connected neither to $V_{DD}$ nor to ground.
+- texto:
+    es: 'Conduce la de abajo: da siempre 0'
+    en: 'The bottom one conducts: it always gives 0'
+  porque:
+    es: El de $B$ está cortado.
+    en: The one for $B$ is off.
+- texto:
+    es: 'Nada: funciona como una NAND'
+    en: 'Nothing: it works as a NAND'
+  porque:
+    es: En esa entrada, no.
+    en: Not with that input.
+pistas:
+- es: Mira los de abajo con $B = 0$ y los de arriba con $A = 1$.
+  en: Look at the bottom ones with $B = 0$ and the top ones with $A = 1$.
+- es: ¿Hay algún camino?
+  en: Is there any path?
+explicacion:
+  es: 'Por eso las dos redes son contrarias: serie abajo, paralelo arriba ([[puertas-cmos|puertas CMOS]]).'
+  en: 'That is why the two networks are opposite: series at the bottom, parallel at the top ([[puertas-cmos|CMOS
+    gates]]).'

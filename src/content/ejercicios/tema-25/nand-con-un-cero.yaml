@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Verdadero o falso? Una de las entradas de una NAND está siempre a 0. La salida es siempre 1, valga
+    lo que valga la otra.
+  en: True or false? One of the inputs of a NAND is always at 0. The output is always 1, whatever the
+    other one is.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Puede haber camino a tierra?
+  en: Can there be a path to ground?
+explicacion:
+  es: La serie de abajo está abierta y arriba conduce uno ([[puertas-cmos|NAND]]).
+  en: The series at the bottom is open and one conducts at the top ([[puertas-cmos|NAND]]).

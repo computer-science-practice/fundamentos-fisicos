@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- celula-dram
+enunciado:
+  es: ¿Para qué se refresca una DRAM?
+  en: What is a DRAM refreshed for?
+opciones:
+- texto:
+    es: Para reponer la carga que se fuga
+    en: To top up the charge that leaks away
+  correcta: true
+  porque:
+    es: Si no, el 1 acaba siendo un 0.
+    en: Otherwise, a 1 ends up as a 0.
+- texto:
+    es: Para que funcione más deprisa
+    en: To make it work faster
+  porque:
+    es: Quita algo de tiempo.
+    en: It takes up some time.
+- texto:
+    es: Para borrar los datos viejos
+    en: To erase old data
+  porque:
+    es: Los conserva.
+    en: It keeps them.
+- texto:
+    es: Para que no se caliente el chip
+    en: To keep the chip from heating up
+  porque:
+    es: 'Al contrario: gasta energía.'
+    en: 'On the contrary: it uses energy.'
+pistas:
+- es: Un condensador real no guarda la carga para siempre.
+  en: A real capacitor does not keep its charge forever.
+explicacion:
+  es: Se lee y se reescribe cada celda decenas de veces por segundo ([[celula-dram|DRAM]]).
+  en: Each cell is read and rewritten dozens of times per second ([[celula-dram|DRAM]]).

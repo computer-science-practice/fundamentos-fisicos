@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversor-cmos
+enunciado:
+  es: Un inversor CMOS con la entrada quieta casi no gasta. ¿Por qué?
+  en: A CMOS inverter with its input still uses hardly anything. Why?
+opciones:
+- texto:
+    es: Los dos transistores están siempre cortados
+    en: Both transistors are always off
+  porque:
+    es: Uno conduce, y sostiene la salida.
+    en: One conducts, and holds the output.
+- texto:
+    es: Uno de los dos transistores está siempre cortado
+    en: One of the two transistors is always off
+  correcta: true
+  porque:
+    es: No hay camino de $V_{DD}$ a tierra.
+    en: There is no path from $V_{DD}$ to ground.
+- texto:
+    es: La entrada recupera lo que gasta la salida
+    en: The input recovers what the output uses
+  porque:
+    es: No se recupera.
+    en: It is not recovered.
+- texto:
+    es: La salida está siempre a cero voltios
+    en: The output is always at zero volts
+  porque:
+    es: Puede estar a 1.
+    en: It may be at 1.
+pistas:
+- es: Busca un camino completo para la corriente.
+  en: Look for a complete path for the current.
+explicacion:
+  es: Solo gasta al cambiar ([[inversor-cmos|inversor]]).
+  en: It only uses energy when changing ([[inversor-cmos|inverter]]).

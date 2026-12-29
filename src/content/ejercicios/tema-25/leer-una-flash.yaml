@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- memoria-flash
+- tension-umbral
+enunciado:
+  es: Una celda flash tiene la umbral en $1\ \text{V}$ sin carga y en $4\ \text{V}$ con carga. Para leerla
+    se ponen $2{,}5\ \text{V}$ en la puerta y **conduce**. ¿Qué se sabe?
+  en: A flash cell has its threshold at $1\ \text{V}$ with no charge and at $4\ \text{V}$ with charge.
+    To read it, $2{,}5\ \text{V}$ is applied to the gate and it **conducts**. What do we know?
+opciones:
+- texto:
+    es: 'Nada: falta la corriente exacta'
+    en: 'Nothing: the exact current is missing'
+  porque:
+    es: Basta con saber si conduce.
+    en: Knowing whether it conducts is enough.
+- texto:
+    es: Que no hay electrones atrapados
+    en: That there are no trapped electrons
+  correcta: true
+  porque:
+    es: La umbral está en $1\ \text{V}$.
+    en: The threshold is at $1\ \text{V}$.
+- texto:
+    es: Que hay electrones atrapados
+    en: That there are trapped electrons
+  porque:
+    es: Con $4\ \text{V}$ de umbral no conduciría.
+    en: With a threshold of $4\ \text{V}$ it would not conduct.
+- texto:
+    es: Que la lectura ha borrado la celda
+    en: That reading has erased the cell
+  porque:
+    es: Para borrar hace falta mucha más tensión.
+    en: Erasing takes much more voltage.
+pistas:
+- es: Compara $2{,}5\ \text{V}$ con cada umbral.
+  en: Compare $2{,}5\ \text{V}$ with each threshold.
+- es: ¿Con cuál conduce?
+  en: With which does it conduct?
+explicacion:
+  es: Solo pasa de la umbral de la celda vacía ([[memoria-flash|flash]]).
+  en: It only exceeds the threshold of the empty cell ([[memoria-flash|flash]]).

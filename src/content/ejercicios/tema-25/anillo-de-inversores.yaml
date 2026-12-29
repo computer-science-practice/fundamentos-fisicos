@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- inversor-cmos
+- retardo-de-una-puerta
+enunciado:
+  es: Se unen **tres** inversores en círculo, cada uno con $5\ \text{ps}$ de retardo. ¿Qué ocurre?
+  en: '**Three** inverters are joined in a loop, each with a delay of $5\ \text{ps}$. What happens?'
+opciones:
+- texto:
+    es: Guarda un bit, como una celda SRAM
+    en: It keeps a bit, like an SRAM cell
+  porque:
+    es: Eso, con un número par.
+    en: That is with an even number.
+- texto:
+    es: Oscila, con un periodo de $30\ \text{ps}$
+    en: It oscillates, with a period of $30\ \text{ps}$
+  correcta: true
+  porque:
+    es: Cada valor vuelve invertido tras $15\ \text{ps}$.
+    en: Each value returns inverted after $15\ \text{ps}$.
+- texto:
+    es: Oscila, con un periodo de $15\ \text{ps}$
+    en: It oscillates, with a period of $15\ \text{ps}$
+  porque:
+    es: En una vuelta solo ha cambiado una vez.
+    en: In one turn it has only changed once.
+- texto:
+    es: Se queda parado a media tensión
+    en: It stays still at half the voltage
+  porque:
+    es: Cualquier ruido lo pone en marcha.
+    en: Any noise sets it going.
+pistas:
+- es: Da un 1 y síguelo por los tres.
+  en: Put in a 1 and follow it through all three.
+- es: ¿Cuántas vueltas hacen falta para volver al mismo valor?
+  en: How many turns does it take to return to the same value?
+explicacion:
+  es: '$1 \to 0 \to 1 \to 0$: vuelve cambiado, así que nunca descansa. Dos vueltas, $2 \cdot 3 \cdot 5\
+    \text{ps} = 30\ \text{ps}$ ([[inversor-cmos|inversor]]).'
+  en: '$1 \to 0 \to 1 \to 0$: it comes back changed, so it never rests. Two turns, $2 \cdot 3 \cdot 5\
+    \text{ps} = 30\ \text{ps}$ ([[inversor-cmos|inverter]]).'

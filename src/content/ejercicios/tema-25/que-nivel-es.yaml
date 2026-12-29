@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- niveles-logicos
+enunciado:
+  es: Un chip se alimenta a $0{,}8\ \text{V}$. ¿Qué bit es una tensión de $0{,}75\ \text{V}$?
+  en: A chip is powered at $0{,}8\ \text{V}$. Which bit is a voltage of $0{,}75\ \text{V}$?
+opciones:
+- texto:
+    es: No es ninguno
+    en: It is neither
+  porque:
+    es: Eso, hacia la mitad.
+    en: That is around the middle.
+- texto:
+    es: Es un cero
+    en: It is a zero
+  porque:
+    es: El 0 está cerca de $0\ \text{V}$.
+    en: 0 is close to $0\ \text{V}$.
+- texto:
+    es: Es un uno
+    en: It is a one
+  correcta: true
+  porque:
+    es: Está cerca de la alimentación.
+    en: It is close to the supply.
+- texto:
+    es: Es tres cuartos
+    en: It is three quarters
+  porque:
+    es: Solo hay dos valores.
+    en: There are only two values.
+pistas:
+- es: Compárala con $0\ \text{V}$ y con $0{,}8\ \text{V}$.
+  en: Compare it with $0\ \text{V}$ and with $0{,}8\ \text{V}$.
+explicacion:
+  es: Cerca de $V_{DD}$ es un 1 ([[niveles-logicos|niveles lógicos]]).
+  en: Close to $V_{DD}$ means a 1 ([[niveles-logicos|logic levels]]).

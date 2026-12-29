@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- puertas-cmos
+enunciado:
+  es: ¿Con qué entradas da **1** una NOR?
+  en: With which inputs does a NOR give **1**?
+opciones:
+- texto:
+    es: Con una cualquiera a 1
+    en: With either one at 1
+  porque:
+    es: Basta una para dar 0.
+    en: One is enough to give 0.
+- texto:
+    es: Solo con las dos a 1
+    en: Only with both at 1
+  porque:
+    es: 'Conducen los de abajo: 0.'
+    en: 'The bottom ones conduct: 0.'
+- texto:
+    es: Solo con las dos a 0
+    en: Only with both at 0
+  correcta: true
+  porque:
+    es: Así no conduce ninguno de abajo.
+    en: Then none of the bottom ones conducts.
+- texto:
+    es: Siempre
+    en: Always
+  porque:
+    es: Depende de las entradas.
+    en: It depends on the inputs.
+pistas:
+- es: Los de abajo están en paralelo.
+  en: The bottom ones are in parallel.
+explicacion:
+  es: Un solo 1 ya une la salida a tierra ([[puertas-cmos|NOR]]).
+  en: A single 1 already connects the output to ground ([[puertas-cmos|NOR]]).

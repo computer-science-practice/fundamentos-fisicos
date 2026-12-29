@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- puertas-cmos
+enunciado:
+  es: En la red de abajo de una puerta, $A$ y $B$ están en serie, y ese grupo, en paralelo con $C$. ¿Cómo
+    es la red de **arriba**?
+  en: In the bottom network of a gate, $A$ and $B$ are in series, and that group is in parallel with $C$.
+    What is the **top** network like?
+opciones:
+- texto:
+    es: $A$ y $B$ en serie, y ese grupo en paralelo con $C$
+    en: $A$ and $B$ in series, and that group in parallel with $C$
+  porque:
+    es: Es la misma que abajo.
+    en: It is the same as at the bottom.
+- texto:
+    es: $A$, $B$ y $C$ en paralelo, los tres por separado
+    en: $A$, $B$ and $C$ in parallel, all three separately
+  porque:
+    es: Con $C = 1$ y $A = 0$ conducirían las dos.
+    en: With $C = 1$ and $A = 0$ both would conduct.
+- texto:
+    es: $A$ y $B$ en paralelo, y ese grupo en serie con $C$
+    en: $A$ and $B$ in parallel, and that group in series with $C$
+  correcta: true
+  porque:
+    es: Se cambian serie y paralelo.
+    en: Series and parallel are swapped.
+- texto:
+    es: $A$, $B$ y $C$ en serie, uno detrás de otro
+    en: $A$, $B$ and $C$ in series, one after another
+  porque:
+    es: Con $A = 1$ y los otros a 0 no conduciría ninguna.
+    en: With $A = 1$ and the others at 0, neither would conduct.
+pistas:
+- es: Tiene que conducir justo cuando la de abajo no.
+  en: It must conduct exactly when the bottom one does not.
+- es: Empieza por el grupo de $A$ y $B$.
+  en: Start with the group of $A$ and $B$.
+explicacion:
+  es: 'Serie por paralelo, en todos los niveles: seis transistores para tres entradas ([[puertas-cmos|puertas
+    CMOS]]).'
+  en: 'Series for parallel, at every level: six transistors for three inputs ([[puertas-cmos|CMOS gates]]).'

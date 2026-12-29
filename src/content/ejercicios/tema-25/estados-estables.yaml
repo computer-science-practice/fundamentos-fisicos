@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- celula-sram
+enunciado:
+  es: Dos inversores forman un círculo. ¿Por qué no se queda nunca la salida de uno en $0{,}5\ \text{V}$,
+    a medio camino?
+  en: Two inverters form a loop. Why does the output of one never stay at $0{,}5\ \text{V}$, halfway?
+opciones:
+- texto:
+    es: A $0{,}5\ \text{V}$ los dos transistores están cortados
+    en: At $0{,}5\ \text{V}$ both transistors are off
+  porque:
+    es: Suelen conducir los dos un poco.
+    en: Both usually conduct a little.
+- texto:
+    es: Cualquier desvío se hace mayor en cada vuelta
+    en: Any deviation grows at each turn
+  correcta: true
+  porque:
+    es: El ruido basta para que caiga a un lado.
+    en: Noise is enough to tip it to one side.
+- texto:
+    es: El reloj del chip obliga a elegir en cada ciclo
+    en: The chip's clock forces a choice in each cycle
+  porque:
+    es: Ocurre sin reloj.
+    en: It happens without a clock.
+- texto:
+    es: La alimentación solo puede dar $0\ \text{V}$ o $1\ \text{V}$
+    en: The supply can only give $0\ \text{V}$ or $1\ \text{V}$
+  porque:
+    es: Un circuito puede tener tensiones intermedias.
+    en: A circuit can have intermediate voltages.
+pistas:
+- es: Un inversor amplifica cerca de la mitad.
+  en: An inverter amplifies near the middle.
+- es: Es como un lápiz de pie sobre la punta.
+  en: It is like a pencil standing on its tip.
+explicacion:
+  es: 'Es un equilibrio inestable: acaba en 0 o en 1 ([[celula-sram|SRAM]]).'
+  en: 'It is an unstable balance: it ends up at 0 or 1 ([[celula-sram|SRAM]]).'

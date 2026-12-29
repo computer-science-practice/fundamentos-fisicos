@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- memoria-flash
+enunciado:
+  es: La puerta flotante de una celda flash tiene una capacidad de $0{,}025\ \text{fF}$. ¿Cuántos electrones
+    hacen falta para subir la umbral $0{,}8\ \text{V}$?
+  en: The floating gate of a flash cell has a capacitance of $0{,}025\ \text{fF}$. How many electrons
+    are needed to raise the threshold by $0{,}8\ \text{V}$?
+respuesta: '125'
+tolerancia: 0.02
+pistas:
+- es: $Q = C\,ΔV_T$.
+  en: $Q = C\,ΔV_T$.
+- es: Divide entre la carga de un electrón.
+  en: Divide by the charge of one electron.
+explicacion:
+  es: $Q = 0{,}025\ \text{fF} \cdot 0{,}8\ \text{V} = 2 \cdot 10^{-17}\ \text{C}$ y $\dfrac{2 \cdot 10^{-17}\
+    \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 125$ ([[memoria-flash|flash]]).
+  en: $Q = 0{,}025\ \text{fF} \cdot 0{,}8\ \text{V} = 2 \cdot 10^{-17}\ \text{C}$ and $\dfrac{2 \cdot
+    10^{-17}\ \text{C}}{1{,}6 \cdot 10^{-19}\ \text{C}} = 125$ ([[memoria-flash|flash]]).

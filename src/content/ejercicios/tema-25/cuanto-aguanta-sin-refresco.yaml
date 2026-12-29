@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- celula-dram
+enunciado:
+  es: Una celda DRAM de $20\ \text{fF}$ guarda $1\ \text{V}$ y su lectura falla por debajo de $0{,}7\
+    \text{V}$. Se le fugan $50\ \text{fA}$. ¿Cada cuánto hay que refrescarla, como mucho?
+  en: A $20\ \text{fF}$ DRAM cell keeps $1\ \text{V}$ and reading fails below $0{,}7\ \text{V}$. It leaks
+    $50\ \text{fA}$. How often must it be refreshed, at the latest?
+respuesta: 120 ms
+tolerancia: 0.02
+pistas:
+- es: Puede perder $0{,}3\ \text{V}$.
+  en: It can lose $0{,}3\ \text{V}$.
+- es: $t = \dfrac{C\,ΔV}{I}$.
+  en: $t = \dfrac{C\,ΔV}{I}$.
+explicacion:
+  es: $\dfrac{20\ \text{fF} \cdot 0{,}3\ \text{V}}{50\ \text{fA}} = 120\ \text{ms}$. En caliente las fugas
+    crecen, y por eso se refresca más a menudo ([[celula-dram|DRAM]]).
+  en: $\dfrac{20\ \text{fF} \cdot 0{,}3\ \text{V}}{50\ \text{fA}} = 120\ \text{ms}$. When hot, leakage
+    grows, and that is why it is refreshed more often ([[celula-dram|DRAM]]).

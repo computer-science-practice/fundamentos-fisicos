@@ -1,0 +1,14 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- inversor-cmos
+enunciado:
+  es: Dos inversores van uno detrás de otro. Entra un 1. ¿Qué sale del segundo?
+  en: Two inverters are one after the other. A 1 goes in. What comes out of the second?
+respuesta: '1'
+pistas:
+- es: El primero da 0.
+  en: The first gives 0.
+explicacion:
+  es: '$1 \to 0 \to 1$: el mismo valor, pero limpio ([[inversor-cmos|inversor]]).'
+  en: '$1 \to 0 \to 1$: the same value, but clean ([[inversor-cmos|inverter]]).'

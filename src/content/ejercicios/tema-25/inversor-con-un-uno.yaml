@@ -1,0 +1,88 @@
+tipo: test
+dificultad: baja
+conceptos:
+- inversor-cmos
+enunciado:
+  es: En el inversor del dibujo, la entrada está a $V_{DD}$. ¿Qué transistor conduce y qué sale?
+  en: In the inverter in the drawing, the input is at $V_{DD}$. Which transistor conducts, and what comes
+    out?
+figura:
+  diagrama:
+    tipo: electrico
+    piezas:
+    - tipo: pmos
+      en:
+      - 2
+      - 1
+    - tipo: nmos
+      en:
+      - 2
+      - 3
+    cables:
+    - - - 1
+        - 1
+      - - 1
+        - 3
+    - - - 0
+        - 2
+      - - 1
+        - 2
+    - - - 2
+        - 2
+      - - 3
+        - 2
+    nudos:
+    - en:
+      - 2
+      - 0
+      nombre: V_{DD}
+      lado: n
+      terminal: true
+    - en:
+      - 2
+      - 4
+      tierra: true
+    - en:
+      - 0
+      - 2
+      nombre: A
+      lado: o
+      terminal: true
+    - en:
+      - 3
+      - 2
+      nombre: Y
+      lado: e
+      terminal: true
+opciones:
+- texto:
+    es: El de abajo, y sale 0
+    en: The bottom one, and 0 comes out
+  correcta: true
+  porque:
+    es: Une la salida a tierra.
+    en: It connects the output to ground.
+- texto:
+    es: Ninguno, y sale 1
+    en: Neither, and 1 comes out
+  porque:
+    es: Siempre conduce uno.
+    en: One always conducts.
+- texto:
+    es: El de arriba, y sale 1
+    en: The top one, and 1 comes out
+  porque:
+    es: Eso es con la entrada a 0.
+    en: That is with the input at 0.
+- texto:
+    es: Los dos, y sale 0
+    en: Both, and 0 comes out
+  porque:
+    es: El de arriba está cortado.
+    en: The top one is off.
+pistas:
+- es: ¿Cuál es el de canal n?
+  en: Which one is n-channel?
+explicacion:
+  es: El de canal n conduce con la puerta alta ([[inversor-cmos|inversor]]).
+  en: The n-channel one conducts with its gate high ([[inversor-cmos|inverter]]).

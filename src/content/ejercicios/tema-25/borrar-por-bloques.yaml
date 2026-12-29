@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- memoria-flash
+enunciado:
+  es: Un pendrive aguanta $3000$ borrados por bloque. Si se repartiera el desgaste y cada día se reescribiera
+    el $20$ % de su capacidad, ¿cuántos años duraría, más o menos?
+  en: A USB stick withstands $3000$ erasures per block. If wear were spread evenly and $20$% of its capacity
+    were rewritten each day, roughly how many years would it last?
+opciones:
+- texto:
+    es: Unos $8$
+    en: About $8$
+  porque:
+    es: Eso, reescribiéndolo entero cada día.
+    en: That is rewriting all of it each day.
+- texto:
+    es: Unos $3000$
+    en: About $3000$
+  porque:
+    es: Son borrados, no años.
+    en: Those are erasures, not years.
+- texto:
+    es: Unos $1{,}6$
+    en: About $1{,}6$
+  porque:
+    es: Hay que dividir entre $0{,}2$, no multiplicar.
+    en: Divide by $0{,}2$, do not multiply.
+- texto:
+    es: Unos $41$
+    en: About $41$
+  correcta: true
+  porque:
+    es: $\dfrac{3000}{0{,}2} = 15000$ días.
+    en: $\dfrac{3000}{0{,}2} = 15000$ days.
+pistas:
+- es: ¿Cuántos días tarda en gastarse un borrado completo?
+  en: How many days does it take to use up one full erasure?
+- es: Pasa los días a años.
+  en: Turn days into years.
+explicacion:
+  es: $\dfrac{3000}{0{,}2} = 15000$ días, y $\dfrac{15000}{365} = 41{,}1$ años ([[memoria-flash|flash]]).
+  en: $\dfrac{3000}{0{,}2} = 15000$ days, and $\dfrac{15000}{365} = 41{,}1$ years ([[memoria-flash|flash]]).

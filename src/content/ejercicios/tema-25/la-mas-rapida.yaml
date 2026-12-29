@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- celula-sram
+enunciado:
+  es: ¿Por qué la memoria que está dentro del procesador es SRAM, si ocupa mucho más?
+  en: Why is the memory inside the processor SRAM, if it takes up much more room?
+opciones:
+- texto:
+    es: Porque no gasta nada
+    en: Because it uses nothing
+  porque:
+    es: Tiene fugas.
+    en: It has leakage.
+- texto:
+    es: Porque es la más barata por bit
+    en: Because it is the cheapest per bit
+  porque:
+    es: Es la más cara.
+    en: It is the most expensive.
+- texto:
+    es: Porque es la más rápida
+    en: Because it is the fastest
+  correcta: true
+  porque:
+    es: La propia celda empuja la salida.
+    en: The cell itself pushes the output.
+- texto:
+    es: Porque no se borra al apagar
+    en: Because it is not erased on switching off
+  porque:
+    es: También se borra.
+    en: It is erased too.
+pistas:
+- es: El procesador no puede esperar.
+  en: The processor cannot wait.
+explicacion:
+  es: 'Poca, cara y rápida: la caché ([[celula-sram|SRAM]]).'
+  en: 'Little, expensive and fast: the cache ([[celula-sram|SRAM]]).'

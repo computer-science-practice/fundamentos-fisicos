@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- niveles-logicos
+enunciado:
+  es: Un inversor a $1\ \text{V}$ toma por 0 todo lo que esté por debajo de $0{,}4\ \text{V}$. Le llega
+    un 0 de $0{,}05\ \text{V}$ con ruido. ¿Cuánto ruido soporta?
+  en: An inverter at $1\ \text{V}$ takes anything below $0{,}4\ \text{V}$ as a 0. A 0 of $0{,}05\ \text{V}$
+    arrives with noise. How much noise can it take?
+respuesta: 350 mV
+tolerancia: 0.01
+pistas:
+- es: El ruido se suma a la señal.
+  en: Noise adds to the signal.
+- es: El total no puede llegar a $0{,}4\ \text{V}$.
+  en: The total must not reach $0{,}4\ \text{V}$.
+explicacion:
+  es: $0{,}4\ \text{V} - 0{,}05\ \text{V} = 350\ \text{mV}$ ([[niveles-logicos|niveles lógicos]]).
+  en: $0{,}4\ \text{V} - 0{,}05\ \text{V} = 350\ \text{mV}$ ([[niveles-logicos|logic levels]]).

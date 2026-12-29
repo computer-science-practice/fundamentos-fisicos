@@ -1,0 +1,19 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- retardo-de-una-puerta
+enunciado:
+  es: Una señal pasa por $30$ puertas seguidas, de $8\ \text{ps}$ cada una con sus cables. ¿Cuál es la
+    mayor frecuencia de reloj, si tiene que llegar en un ciclo?
+  en: A signal goes through $30$ gates in a row, of $8\ \text{ps}$ each with their wires. What is the
+    highest clock frequency, if it must arrive within one cycle?
+respuesta: 4,17 GHz
+tolerancia: 0.02
+pistas:
+- es: Suma los retardos.
+  en: Add up the delays.
+- es: $f = \dfrac{1}{T}$.
+  en: $f = \dfrac{1}{T}$.
+explicacion:
+  es: $30 \cdot 8\ \text{ps} = 240\ \text{ps}$ y $\dfrac{1}{240\ \text{ps}} = 4{,}17\ \text{GHz}$ ([[retardo-de-una-puerta|retardo]]).
+  en: $30 \cdot 8\ \text{ps} = 240\ \text{ps}$ and $\dfrac{1}{240\ \text{ps}} = 4{,}17\ \text{GHz}$ ([[retardo-de-una-puerta|delay]]).

@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- celula-dram
+enunciado:
+  es: Una celda DRAM guarda $0{,}9\ \text{V}$ en $15\ \text{fF}$ y se le fugan $100\ \text{fA}$. ¿Qué
+    tensión le queda después de $32\ \text{ms}$?
+  en: A DRAM cell keeps $0{,}9\ \text{V}$ in $15\ \text{fF}$ and leaks $100\ \text{fA}$. What voltage
+    is left after $32\ \text{ms}$?
+respuesta: 0,687 V
+tolerancia: 0.02
+pistas:
+- es: La carga perdida es $Q = I\,t$.
+  en: The charge lost is $Q = I\,t$.
+- es: $ΔV = \dfrac{Q}{C}$.
+  en: $ΔV = \dfrac{Q}{C}$.
+explicacion:
+  es: 'Se van $100\ \text{fA} \cdot 32\ \text{ms} = 3{,}2\ \text{fC}$: la tensión baja $\dfrac{3{,}2\
+    \text{fC}}{15\ \text{fF}} = 0{,}213\ \text{V}$ y quedan $0{,}9\ \text{V} - 0{,}213\ \text{V} = 0{,}687\
+    \text{V}$ ([[celula-dram|DRAM]]).'
+  en: '$100\ \text{fA} \cdot 32\ \text{ms} = 3{,}2\ \text{fC}$ leaves: the voltage drops by $\dfrac{3{,}2\
+    \text{fC}}{15\ \text{fF}} = 0{,}213\ \text{V}$ and $0{,}9\ \text{V} - 0{,}213\ \text{V} = 0{,}687\
+    \text{V}$ is left ([[celula-dram|DRAM]]).'
