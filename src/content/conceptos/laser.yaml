@@ -1,0 +1,7 @@
+nombre: { es: "Láser", en: "Laser" }
+tipo: definicion
+definicion:
+  es: "Una fuente de luz coherente, de casi un solo color, basada en la emisión estimulada entre dos espejos."
+  en: "A source of coherent light, of almost a single colour, based on stimulated emission between two mirrors."
+alias: { es: ["inversión de población", "bombeo", "cavidad"], en: ["population inversion", "pump", "cavity"] }
+relacionados: [emision-estimulada, luz-coherente, onda-estacionaria]

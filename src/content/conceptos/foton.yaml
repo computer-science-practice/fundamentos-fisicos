@@ -1,0 +1,11 @@
+nombre: { es: "Fotón", en: "Photon" }
+tipo: definicion
+definicion:
+  es: "Cada uno de los paquetes en los que se emite y se absorbe la luz. Su energía solo depende de la frecuencia."
+  en: "Each of the packets in which light is emitted and absorbed. Its energy depends only on the frequency."
+formula: "$E = h\\,f = \\dfrac{h\\,c}{λ}$"
+alias: { es: ["constante de Planck"], en: ["Planck's constant"] }
+relacionados: [electronvoltio, espectro-electromagnetico, flujo-de-fotones]
+errores:
+  - es: "Creer que una luz más intensa tiene fotones con más energía."
+    en: "Believing that a more intense light has photons with more energy."

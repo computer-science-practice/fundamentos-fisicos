@@ -1,0 +1,7 @@
+nombre: { es: "Ruido de fotones", en: "Photon noise" }
+tipo: regla
+definicion:
+  es: "Los fotones llegan al azar: si de media llegan N, lo normal es una variación de raíz de N."
+  en: "Photons arrive at random: if N arrive on average, a variation of the square root of N is normal."
+formula: "$\\dfrac{\\sqrt{N}}{N} = \\dfrac{1}{\\sqrt{N}}$"
+relacionados: [flujo-de-fotones, foton]

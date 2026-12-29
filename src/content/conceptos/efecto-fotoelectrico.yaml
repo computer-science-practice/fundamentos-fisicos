@@ -1,0 +1,11 @@
+nombre: { es: "Efecto fotoeléctrico", en: "Photoelectric effect" }
+tipo: ley
+definicion:
+  es: "La luz arranca electrones de un metal si cada fotón lleva bastante energía."
+  en: "Light knocks electrons out of a metal if each photon carries enough energy."
+formula: "$E_c = h\\,f - W$"
+alias: { es: ["función de trabajo", "frecuencia umbral"], en: ["work function", "threshold frequency"] }
+relacionados: [foton, electronvoltio]
+errores:
+  - es: "Creer que con más intensidad los electrones salen más rápidos."
+    en: "Believing that with more intensity electrons come out faster."

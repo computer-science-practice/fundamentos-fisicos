@@ -1,0 +1,22 @@
+tipo: niveles
+niveles:
+- id: a
+  energia: -13.6
+  nombre: n = 1
+  valor: −13,6 eV
+- id: b
+  energia: -3.4
+  nombre: n = 2
+  valor: −3,4 eV
+- id: c
+  energia: -1.51
+  nombre: n = 3
+  valor: −1,51 eV
+transiciones:
+- de: a
+  a: b
+  nombre: absorción|absorption
+- de: c
+  a: b
+  nombre: emisión|emission
+iguales: true

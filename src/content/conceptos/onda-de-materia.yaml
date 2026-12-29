@@ -1,0 +1,8 @@
+nombre: { es: "Onda de materia", en: "Matter wave" }
+tipo: definicion
+definicion:
+  es: "La onda que corresponde a una partícula. Se nota en los electrones y no en las cosas grandes."
+  en: "The wave of a particle. It shows in electrons and not in large things."
+formula: "$λ = \\dfrac{h}{m\\,v}$"
+alias: { es: ["longitud de onda de De Broglie", "efecto túnel"], en: ["de Broglie wavelength", "tunnel effect"] }
+relacionados: [longitud-de-onda, niveles-de-energia]

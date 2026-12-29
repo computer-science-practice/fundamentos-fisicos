@@ -1,0 +1,8 @@
+nombre: { es: "Niveles de energía", en: "Energy levels" }
+tipo: definicion
+definicion:
+  es: "Las únicas energías que puede tener un electrón en un átomo."
+  en: "The only energies an electron can have in an atom."
+formula: "$E_n = -\\dfrac{13{,}6}{n^2}$"
+alias: { es: ["estado fundamental", "estado excitado"], en: ["ground state", "excited state"] }
+relacionados: [absorcion-y-emision, onda-estacionaria, electronvoltio]

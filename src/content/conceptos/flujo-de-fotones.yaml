@@ -1,0 +1,7 @@
+nombre: { es: "Fotones por segundo", en: "Photons per second" }
+tipo: regla
+definicion:
+  es: "La potencia de la luz entre la energía de un fotón."
+  en: "The power of the light over the energy of one photon."
+formula: "$\\dfrac{N}{t} = \\dfrac{P\\,λ}{h\\,c}$"
+relacionados: [foton, intensidad-de-una-onda, ruido-de-fotones]

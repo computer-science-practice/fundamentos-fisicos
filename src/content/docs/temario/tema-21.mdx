@@ -1,0 +1,192 @@
+---
+title: 'Tema 21. Fotones, emisión de luz y láser'
+description: 'Fotones, efecto fotoeléctrico, ondas de materia, niveles de energía, absorción y emisión, láser y ruido de fotones.'
+sidebar:
+  label: '21. Fotones, emisión de luz y láser'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+De día, las fotos del móvil salen limpias. De noche salen con un granulado de puntitos, aunque nada se mueva y la lente sea la misma. ¿De dónde sale ese ruido?
+
+La respuesta es que la luz, vista muy de cerca, viene a trozos.
+
+## La luz a trozos
+
+<Explica concepto="foton">
+
+La luz se emite y se absorbe en paquetes enteros, los **fotones**. La energía de cada uno solo depende de la frecuencia:
+
+$$
+E = h\,f = \frac{h\,c}{λ}
+$$
+
+$h = 6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}$ es la **constante de Planck**. Las energías son tan pequeñas que se dan en electronvoltios. Con $λ$ en nanómetros hay un atajo:
+
+$$
+E \approx \frac{1240}{λ}
+$$
+
+con el resultado en electronvoltios.
+
+**Ejemplo.** Un fotón verde, de $530\ \text{nm}$, tiene $\dfrac{1240}{530} = 2{,}34$ electronvoltios. Uno del wifi, de $12{,}5\ \text{cm}$, unas $240\,000$ veces menos. Por eso la luz ultravioleta y los rayos X pueden romper moléculas y las ondas del wifi no: no es cuestión de cuántos llegan, sino de cuánto lleva **cada uno**.
+
+</Explica>
+
+<Explica concepto="flujo-de-fotones">
+
+Una luz más **intensa** no tiene fotones más fuertes: tiene **más** fotones. Los que llegan por segundo son
+
+$$
+\frac{N}{t} = \frac{P}{E_{fotón}}
+$$
+
+**Ejemplo.** Un puntero rojo de $1\ \text{mW}$ y $650\ \text{nm}$. Cada fotón lleva $\dfrac{1240}{650} = 1{,}91$ electronvoltios, que son $3{,}05 \cdot 10^{-19}\ \text{J}$. En un segundo, el puntero da $10^{-3}\ \text{J}$: salen $\dfrac{10^{-3}\ \text{J}}{3{,}05 \cdot 10^{-19}\ \text{J}} = 3{,}28 \cdot 10^{15}$ fotones. Son tantos que la luz parece continua.
+
+</Explica>
+
+<Explica concepto="efecto-fotoelectrico">
+
+Si la luz da en un metal, puede arrancarle electrones. Cada fotón le da **toda** su energía a **un** electrón. Una parte se gasta en salir del metal, la **función de trabajo** $W$, y el resto queda en movimiento:
+
+$$
+E_c = h\,f - W
+$$
+
+- Si $h\,f < W$, no sale ninguno, por mucha luz que haya. La **frecuencia umbral** es $\dfrac{W}{h}$.
+- Con más intensidad salen **más** electrones, pero no más rápidos.
+
+**Ejemplo.** Un metal con $W = 2{,}3\ \text{eV}$. Con luz de $400\ \text{nm}$, los fotones llevan $3{,}1\ \text{eV}$ y los electrones salen con $3{,}1\ \text{eV} - 2{,}3\ \text{eV} = 0{,}8\ \text{eV}$. Con luz roja de $650\ \text{nm}$, de $1{,}91\ \text{eV}$, no sale ninguno.
+
+</Explica>
+
+Eso no se entiende con ondas: una onda intensa acabaría arrancando electrones de cualquier color. Einstein lo explicó en 1905 con los paquetes de luz, y fue lo que le dio el Nobel. Dentro de un chip ocurre algo muy parecido, sin que el electrón salga al exterior: así funcionan los sensores de luz del tema 23.
+
+## Onda y partícula
+
+¿En qué quedamos, onda o paquetes? Se puede hacer el experimento de las dos rendijas mandando los fotones **de uno en uno**. Cada uno da en la pantalla un solo punto, en un sitio que no se puede predecir. Pero al juntar miles de puntos aparecen las franjas del tema 20. La onda dice con qué **probabilidad** llega el fotón a cada sitio.
+
+<Explica concepto="onda-de-materia">
+
+Con las partículas pasa lo mismo. A un electrón, o a cualquier cosa de masa $m$ y velocidad $v$, le corresponde una onda de longitud
+
+$$
+λ = \frac{h}{m\,v}
+$$
+
+**Ejemplo.** Un electrón a $10^6\ \text{m}/\text{s}$ tiene $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^6\ \text{m}/\text{s}} = 0{,}728\ \text{nm}$, el tamaño de unos pocos átomos: a esa escala es una onda. Una pelota de $0{,}1\ \text{kg}$ a $10\ \text{m}/\text{s}$ tiene $6{,}63 \cdot 10^{-34}\ \text{m}$, y no se nota nunca.
+
+</Explica>
+
+Los microscopios electrónicos usan electrones en lugar de luz: como su onda es mucho más corta, distinguen detalles miles de veces más pequeños. Y en los chips actuales hay capas aislantes tan finas que la onda del electrón asoma por el otro lado: algunos las atraviesan, como si hubiera un túnel. Es el **efecto túnel**, un problema para los transistores y la forma de escribir en una memoria flash (temas 24 y 25).
+
+Que una partícula pueda estar en una mezcla de varios estados a la vez es también la idea de los **ordenadores cuánticos**, que quedan fuera de esta asignatura.
+
+## Niveles de energía
+
+En un átomo, el electrón es una onda atrapada alrededor del núcleo. Como en una cuerda de guitarra, solo valen las ondas que encajan.
+
+<Explica concepto="niveles-de-energia">
+
+Los electrones de un átomo solo pueden tener ciertas energías, los **niveles**. Para el hidrógeno son
+
+$$
+E_n = -\frac{13{,}6}{n^2} \qquad n = 1, 2, 3…
+$$
+
+en electronvoltios. Son negativas porque el electrón está atrapado: con energía cero ya estaría libre. El nivel más bajo es el **estado fundamental**; los demás son **excitados**.
+
+**Ejemplo.** $E_1 = -13{,}6$, $E_2 = -3{,}4$ y $E_3 = -1{,}51$. Para arrancar el electrón de un hidrógeno en su estado fundamental hacen falta $13{,}6\ \text{eV}$.
+
+</Explica>
+
+<Explica concepto="absorcion-y-emision">
+
+Un átomo cambia de nivel tomando o soltando un fotón con **justo** la diferencia de energía:
+
+$$
+h\,f = E_{alto} - E_{bajo}
+$$
+
+- **Absorción:** llega un fotón, desaparece y el electrón sube.
+- **Emisión espontánea:** el electrón baja solo, al cabo de un rato, y sale un fotón en una dirección cualquiera.
+
+<Diagrama nombre="tema-21/niveles" />
+
+(Los niveles del dibujo están repartidos por igual para que se lean).
+
+**Ejemplo.** Al bajar de $n = 3$ a $n = 2$, el hidrógeno suelta $-1{,}51 - (-3{,}4) = 1{,}89$ electronvoltios: $\dfrac{1240}{1{,}89} = 656$ nanómetros, una luz roja.
+
+</Explica>
+
+Cada elemento tiene sus niveles y, por eso, sus propios colores: son su huella. Con ellos se sabe de qué están hechas las estrellas. Una bombilla de filamento es distinta: ahí hay tantísimos átomos juntos, moviéndose por el calor, que salen todos los colores.
+
+## El láser
+
+<Explica concepto="emision-estimulada">
+
+Hay una tercera forma. Si a un átomo **excitado** le llega un fotón con justo la diferencia de energía, lo hace bajar, y sale un segundo fotón **idéntico** al primero: misma frecuencia, misma fase y misma dirección. Es la **emisión estimulada**.
+
+Entra uno y salen dos: la luz se **amplifica**.
+
+**Ejemplo.** Si no se perdiera ninguno, tras $10$ duplicaciones de un fotón habría $2^{10} = 1024$ iguales.
+
+</Explica>
+
+El inconveniente es que un átomo sin excitar hace lo contrario: se queda con el fotón. Para que se amplifique tiene que haber más átomos arriba que abajo.
+
+<Explica concepto="laser">
+
+Un **láser** necesita tres cosas:
+
+1. Un **medio** con los niveles adecuados.
+2. Energía de fuera, el **bombeo**, que mantenga más átomos en el nivel alto que en el bajo. Eso se llama **inversión de población**.
+3. Una **cavidad**: dos espejos enfrentados. La luz va y viene, y se amplifica en cada pasada. Uno de los espejos deja salir una pequeña parte: el rayo.
+
+La luz que sale es **coherente**, casi de **un solo color** y casi no se **abre**.
+
+<Diagrama nombre="tema-21/laser" />
+
+**Ejemplo.** En el del dibujo, el bombeo sube los átomos a $E_3$, caen enseguida a $E_2$ y allí se quedan un buen rato. Así se acumulan más en $E_2$ que en $E_1$. Con solo dos niveles no se puede: la propia luz del bombeo los haría bajar tanto como subir.
+
+</Explica>
+
+En la cavidad solo valen las ondas que encajan entre los espejos, como en el tema 20. Y los amplificadores de la fibra son un trozo de fibra bombeado y sin espejos: el destello que llega débil estimula a los átomos y sale igual, pero más fuerte.
+
+## El móvil: el ruido de una foto
+
+<Explica concepto="ruido-de-fotones">
+
+Los fotones llegan al azar, como las gotas de lluvia a una baldosa. Si de media llegan $N$, lo normal es que cada vez salga $N$ más o menos $\sqrt{N}$. La variación **relativa** es
+
+$$
+\frac{\sqrt{N}}{N} = \frac{1}{\sqrt{N}}
+$$
+
+Con el cuádruple de luz, la mitad de ruido.
+
+**Ejemplo.** Con $100$ fotones de media, unas veces llegan $90$ y otras $110$: un $10$ %. Con $10\,000$, la variación es de $100$, un $1$ %.
+
+</Explica>
+
+Cada punto del sensor mide $1\ \mu \text{m}$ de lado: una superficie de $10^{-12}\ \text{m}^2$. Los fotones verdes llevan $3{,}62 \cdot 10^{-19}\ \text{J}$.
+
+| | De día | De noche |
+|---|---|---|
+| Intensidad en el sensor | $4\ \text{W}/\text{m}^2$ | $6 \cdot 10^{-4}\ \text{W}/\text{m}^2$ |
+| Tiempo de exposición | $0{,}5\ \text{ms}$ | $50\ \text{ms}$ |
+| Fotones por punto | unos $5500$ | unos $83$ |
+| Ruido | un $1{,}3$ % | un $11$ % |
+
+De noche, dos puntos vecinos que miran la misma pared gris reciben, por azar, $75$ y $92$ fotones. Uno sale más claro que el otro: ese es el granulado. No es un fallo del sensor, sino la luz misma, y solo se arregla recogiendo más: una lente mayor, más tiempo o varias fotos sumadas, que es lo que hace el modo noche.
+
+(Los números son inventados, pero de ese tamaño. Los sensores reales añaden además un poco de ruido propio).
+
+## Para practicar
+
+- ¿Qué fotón lleva más energía, uno rojo o uno azul?
+- Si se dobla la intensidad de una luz, ¿qué cambia en los electrones que arranca de un metal?
+- ¿Por qué un átomo no absorbe un fotón de cualquier color?
+- ¿Qué tres propiedades distinguen la luz de un láser?

@@ -1,0 +1,8 @@
+nombre: { es: "Absorción y emisión", en: "Absorption and emission" }
+tipo: definicion
+definicion:
+  es: "Un átomo sube de nivel al absorber un fotón y suelta otro al bajar, siempre con la diferencia justa."
+  en: "An atom goes up a level on absorbing a photon and gives off another on coming down, always with the exact difference."
+formula: "$h\\,f = E_2 - E_1$"
+alias: { es: ["emisión espontánea"], en: ["spontaneous emission"] }
+relacionados: [niveles-de-energia, foton, emision-estimulada]

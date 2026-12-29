@@ -1,0 +1,192 @@
+---
+title: 'Topic 21. Photons, light emission and lasers'
+description: 'Photons, the photoelectric effect, matter waves, energy levels, absorption and emission, the laser and photon noise.'
+sidebar:
+  label: '21. Photons, light emission and lasers'
+  order: 21
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+
+By day, the phone's photos come out clean. At night they come out grainy, full of tiny dots, even though nothing moves and the lens is the same. Where does that noise come from?
+
+The answer is that light, seen very closely, comes in pieces.
+
+## Light in pieces
+
+<Explica concepto="foton">
+
+Light is emitted and absorbed in whole packets, **photons**. The energy of each one depends only on the frequency:
+
+$$
+E = h\,f = \frac{h\,c}{λ}
+$$
+
+$h = 6,63·10⁻³⁴ J·s$ is **Planck's constant**. The energies are so small that they are given in electronvolts. With $λ$ in nanometres there is a shortcut:
+
+$$
+E \approx \frac{1240}{λ}
+$$
+
+with the result in electronvolts.
+
+**Example.** A green photon, of $530\ \text{nm}$, has $\dfrac{1240}{530} = 2{,}34$ electronvolts. One of wifi, of $12{,}5\ \text{cm}$, about $240\,000$ times less. That is why ultraviolet light and X-rays can break molecules and wifi waves cannot: it is not a matter of how many arrive, but of how much **each one** carries.
+
+</Explica>
+
+<Explica concepto="flujo-de-fotones">
+
+A more **intense** light does not have stronger photons: it has **more** photons. Those arriving per second are
+
+$$
+\frac{N}{t} = \frac{P}{E_{photon}}
+$$
+
+**Example.** A red pointer of $1\ \text{mW}$ and $650\ \text{nm}$. Each photon carries $\dfrac{1240}{650} = 1{,}91$ electronvolts, which is $3{,}05 \cdot 10^{-19}\ \text{J}$. In one second the pointer gives $10^{-3}\ \text{J}$: that is $\dfrac{10^{-3}\ \text{J}}{3{,}05 \cdot 10^{-19}\ \text{J}} = 3{,}28 \cdot 10^{15}$ photons. They are so many that light seems continuous.
+
+</Explica>
+
+<Explica concepto="efecto-fotoelectrico">
+
+If light hits a metal, it can knock electrons out of it. Each photon gives **all** its energy to **one** electron. Part is spent on leaving the metal, the **work function** $W$, and the rest remains as motion:
+
+$$
+E_c = h\,f - W
+$$
+
+- If $h\,f < W$, none comes out, however much light there is. The **threshold frequency** is $\dfrac{W}{h}$.
+- With more intensity **more** electrons come out, but no faster.
+
+**Example.** A metal with $W = 2,3 eV$. With $400 nm$ light, photons carry $3,1 eV$ and electrons come out with $3,1 eV - 2,3 eV = 0,8 eV$. With red light of $650 nm$, of $1,91 eV$, none comes out.
+
+</Explica>
+
+That cannot be understood with waves: an intense wave would end up knocking electrons out whatever its colour. Einstein explained it in 1905 with packets of light, and it was what earned him the Nobel prize. Something very similar happens inside a chip, without the electron getting outside: that is how the light sensors of topic 23 work.
+
+## Wave and particle
+
+So which is it, a wave or packets? The two-slit experiment can be done sending photons **one at a time**. Each one makes a single dot on the screen, at a spot that cannot be predicted. But when thousands of dots are put together the fringes of topic 20 appear. The wave says with what **probability** the photon arrives at each spot.
+
+<Explica concepto="onda-de-materia">
+
+The same happens with particles. An electron, or anything of mass $m$ and speed $v$, has a wave of length
+
+$$
+λ = \frac{h}{m\,v}
+$$
+
+**Example.** An electron at $10^6\ \text{m}/\text{s}$ has $λ = \dfrac{6{,}63 \cdot 10^{-34}\ \text{J}\cdot \text{s}}{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 10^6\ \text{m}/\text{s}} = 0{,}728\ \text{nm}$, the size of a few atoms: at that scale it is a wave. A $0{,}1\ \text{kg}$ ball at $10\ \text{m}/\text{s}$ has $6{,}63 \cdot 10^{-34}\ \text{m}$, and it is never noticed.
+
+</Explica>
+
+Electron microscopes use electrons instead of light: as their wave is much shorter, they show details thousands of times smaller. And in today's chips there are insulating layers so thin that the electron's wave shows on the other side: some go through them, as if there were a tunnel. This is the **tunnel effect**, a problem for transistors and the way flash memory is written (topics 24 and 25).
+
+That a particle can be in a mixture of several states at once is also the idea behind **quantum computers**, which are outside this subject.
+
+## Energy levels
+
+In an atom, the electron is a wave trapped around the nucleus. As in a guitar string, only waves that fit are allowed.
+
+<Explica concepto="niveles-de-energia">
+
+The electrons of an atom can only have certain energies, the **levels**. For hydrogen they are
+
+$$
+E_n = -\frac{13{,}6}{n^2} \qquad n = 1, 2, 3…
+$$
+
+in electronvolts. They are negative because the electron is trapped: with zero energy it would already be free. The lowest level is the **ground state**; the others are **excited**.
+
+**Example.** $E_1 = -13,6$, $E_2 = -3,4$ and $E_3 = -1,51$. Pulling the electron out of a hydrogen atom in its ground state takes $13,6 eV$.
+
+</Explica>
+
+<Explica concepto="absorcion-y-emision">
+
+An atom changes level by taking in or giving off a photon with **exactly** the difference in energy:
+
+$$
+h\,f = E_{high} - E_{low}
+$$
+
+- **Absorption:** a photon arrives, vanishes and the electron goes up.
+- **Spontaneous emission:** the electron comes down on its own, after a while, and a photon leaves in any direction.
+
+<Diagrama nombre="tema-21/niveles" />
+
+(The levels in the drawing are evenly spaced so that they can be read.)
+
+**Example.** On coming down from $n = 3$ to $n = 2$, hydrogen gives off $-1,51 - (-3,4) = 1,89$ electronvolts: $\dfrac{1240}{1,89} = 656$ nanometres, a red light.
+
+</Explica>
+
+Each element has its levels and, therefore, its own colours: they are its fingerprint. They tell us what the stars are made of. A filament bulb is different: there are so many atoms together, moving with the heat, that all colours come out.
+
+## The laser
+
+<Explica concepto="emision-estimulada">
+
+There is a third way. If a photon with exactly the difference in energy reaches an **excited** atom, it makes it come down, and a second photon leaves, **identical** to the first: same frequency, same phase and same direction. This is **stimulated emission**.
+
+One goes in and two come out: light is **amplified**.
+
+**Example.** If none were lost, after $10$ doublings of one photon there would be $2^{10} = 1024$ equal ones.
+
+</Explica>
+
+The drawback is that an atom that is not excited does the opposite: it keeps the photon. For light to be amplified there must be more atoms up than down.
+
+<Explica concepto="laser">
+
+A **laser** needs three things:
+
+1. A **medium** with suitable levels.
+2. Energy from outside, the **pump**, to keep more atoms in the high level than in the low one. This is called **population inversion**.
+3. A **cavity**: two mirrors facing each other. Light goes back and forth, and is amplified at each pass. One of the mirrors lets out a small part: the beam.
+
+The light coming out is **coherent**, of almost **a single colour**, and hardly **spreads**.
+
+<Diagrama nombre="tema-21/laser" />
+
+**Example.** In the one in the drawing, the pump takes the atoms up to $E_3$, they soon fall to $E_2$ and stay there for quite a while. So more gather in $E_2$ than in $E_1$. With just two levels it cannot be done: the light of the pump itself would bring them down as much as up.
+
+</Explica>
+
+In the cavity only waves that fit between the mirrors are allowed, as in topic 20. And fibre amplifiers are a stretch of pumped fibre with no mirrors: the flash that arrives weak stimulates the atoms and leaves the same, but stronger.
+
+## The phone: the noise in a photo
+
+<Explica concepto="ruido-de-fotones">
+
+Photons arrive at random, like raindrops on a tile. If $N$ arrive on average, each time there will normally be $N$ give or take $\sqrt{N}$. The **relative** variation is
+
+$$
+\frac{\sqrt{N}}{N} = \frac{1}{\sqrt{N}}
+$$
+
+With four times the light, half the noise.
+
+**Example.** With $100$ photons on average, sometimes $90$ arrive and sometimes $110$: $10$%. With $10\,000$, the variation is $100$, just $1$%.
+
+</Explica>
+
+Each dot of the sensor measures $1\ \mu \text{m}$ on a side: an area of $10^{-12}\ \text{m}^2$. Green photons carry $3{,}62 \cdot 10^{-19}\ \text{J}$.
+
+| | By day | At night |
+|---|---|---|
+| Intensity on the sensor | $4\ \text{W}/\text{m}^2$ | $6 \cdot 10^{-4}\ \text{W}/\text{m}^2$ |
+| Exposure time | $0{,}5\ \text{ms}$ | $50\ \text{ms}$ |
+| Photons per dot | about $5500$ | about $83$ |
+| Noise | $1{,}3$% | $11$% |
+
+At night, two neighbouring dots looking at the same grey wall receive, by chance, $75$ and $92$ photons. One comes out brighter than the other: that is the graininess. It is not a fault of the sensor but light itself, and the only cure is to collect more: a larger lens, more time or several photos added together, which is what night mode does.
+
+(The numbers are made up, but of that size. Real sensors also add a little noise of their own.)
+
+## Practice
+
+- Which photon carries more energy, a red one or a blue one?
+- If the intensity of a light is doubled, what changes in the electrons it knocks out of a metal?
+- Why does an atom not absorb a photon of just any colour?
+- What three properties set laser light apart?

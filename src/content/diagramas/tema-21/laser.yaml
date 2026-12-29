@@ -1,0 +1,22 @@
+tipo: niveles
+niveles:
+- id: a
+  energia: 0
+  nombre: E_1
+- id: b
+  energia: 1
+  nombre: E_2
+- id: c
+  energia: 2
+  nombre: E_3
+transiciones:
+- de: a
+  a: c
+  nombre: bombeo|pump
+- de: c
+  a: b
+  nombre: rápida|fast
+- de: b
+  a: a
+  nombre: láser|laser
+iguales: true

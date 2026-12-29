@@ -1,0 +1,6 @@
+nombre: { es: "Emisión estimulada", en: "Stimulated emission" }
+tipo: definicion
+definicion:
+  es: "Un fotón hace bajar a un átomo excitado, y sale otro idéntico: misma frecuencia, fase y dirección."
+  en: "A photon makes an excited atom come down, and another identical one leaves: same frequency, phase and direction."
+relacionados: [absorcion-y-emision, laser, luz-coherente]
