@@ -1,0 +1,7 @@
+nombre: { es: "Antena", en: "Antenna" }
+tipo: definicion
+definicion:
+  es: "Una pieza que convierte una corriente alterna en una onda electromagnética, y al revés."
+  en: "A component that turns an alternating current into an electromagnetic wave, and the other way round."
+formula: "$\\dfrac{λ}{4}$"
+relacionados: [onda-electromagnetica, longitud-de-onda, modulacion]

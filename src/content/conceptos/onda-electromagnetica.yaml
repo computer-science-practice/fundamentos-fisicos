@@ -1,0 +1,8 @@
+nombre: { es: "Onda electromagnética", en: "Electromagnetic wave" }
+tipo: definicion
+definicion:
+  es: "Un campo eléctrico y uno magnético que oscilan juntos, perpendiculares, y se propagan sin necesitar un medio."
+  en: "An electric and a magnetic field that oscillate together, perpendicular, and spread without needing a medium."
+formula: "$E = c\\,B \\qquad c = \\dfrac{1}{\\sqrt{ε_0\\,μ_0}} = 3 \\cdot 10^8\\ \\text{m}/\\text{s}$"
+alias: { es: ["velocidad de la luz", "luz"], en: ["speed of light", "light"] }
+relacionados: [espectro-electromagnetico, campo-electrico, campo-magnetico, campo-electrico-inducido]

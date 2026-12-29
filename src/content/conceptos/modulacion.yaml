@@ -1,0 +1,8 @@
+nombre: { es: "Modulación", en: "Modulation" }
+tipo: definicion
+definicion:
+  es: "Cambiar la amplitud, la frecuencia o la fase de una onda para que lleve datos."
+  en: "Changing the amplitude, the frequency or the phase of a wave so that it carries data."
+formula: "$\\text{bit/s} \\approx Δf \\cdot \\log_2 M$"
+alias: { es: ["portadora", "símbolo"], en: ["carrier", "symbol"] }
+relacionados: [factor-de-calidad, fasor, antena]

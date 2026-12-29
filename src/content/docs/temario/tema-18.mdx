@@ -1,0 +1,200 @@
+---
+title: 'Tema 18. Ondas y espectro electromagnético'
+description: 'Ondas, longitud de onda y frecuencia, ondas electromagnéticas, espectro, intensidad, polarización, antenas y modulación.'
+sidebar:
+  label: '18. Ondas y espectro electromagnético'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La foto sale del móvil y llega al router sin que nada los una. Entre los dos no hay cable, y tampoco hace falta el aire: igual funcionaría en el vacío. ¿Qué es lo que viaja? ¿Y por qué se pierde la cobertura al alejarse?
+
+## Qué es una onda
+
+<Explica concepto="onda">
+
+Una **onda** es una perturbación que se propaga: lleva **energía** de un sitio a otro sin llevar materia.
+
+- En una onda **transversal**, lo que oscila lo hace de lado respecto al avance, como en una cuerda que se agita.
+- En una onda **longitudinal**, oscila en la misma dirección en que avanza, como el sonido.
+
+**Ejemplo.** En un estadio la gente hace la ola: cada persona sube y baja en su sitio y, aun así, la ola da la vuelta al campo. Es transversal: la gente se mueve arriba y abajo y la ola, de lado.
+
+</Explica>
+
+<Explica concepto="longitud-de-onda">
+
+La **longitud de onda** $λ$ es la distancia entre dos crestas seguidas. En un periodo $T$ la onda avanza justo una longitud de onda, así que su velocidad es
+
+$$
+v = \frac{λ}{T} = λ\,f
+$$
+
+La **frecuencia** la decide quien emite la onda, y no cambia por el camino. La **velocidad** la decide el medio. La longitud de onda sale de las dos.
+
+**Ejemplo.** El sonido va a $340\ \text{m}/\text{s}$. Un la de $440\ \text{Hz}$ tiene $λ = \dfrac{340\ \text{m}/\text{s}}{440\ \text{Hz}} = 0{,}773\ \text{m}$. Debajo del agua, a $1480\ \text{m}/\text{s}$, la frecuencia es la misma y $λ = \dfrac{1480\ \text{m}/\text{s}}{440\ \text{Hz}} = 3{,}36\ \text{m}$.
+
+</Explica>
+
+<Explica concepto="funcion-de-onda">
+
+Una onda que avanza hacia la derecha se escribe con una función de la posición y del tiempo:
+
+$$
+y(x, t) = A \cos(k\,x - ω t) \qquad k = \frac{2\pi}{λ} \qquad ω = 2\pi\,f
+$$
+
+$A$ es la **amplitud** y $k$, el **número de onda**, en $rad/m$. Con un signo más, $k\,x + ω t$, avanza hacia la izquierda. La velocidad es $v = \dfrac{ω}{k}$.
+
+Hay dos formas de mirarla. Con el tiempo parado es una foto, y entre crestas hay $λ$. En un punto fijo es una oscilación, y entre máximos pasa $T$.
+
+**Ejemplo.** $y = 0{,}02 \cos(5 x - 20 t)$, en metros y segundos: $λ = \dfrac{2\pi}{5} = 1{,}26$ metros, $f = \dfrac{20}{2\pi} = 3{,}18$ hercios y $v = \dfrac{20}{5} = 4$ metros por segundo, hacia la derecha.
+
+</Explica>
+
+En la gráfica, dos fotos de esa onda: A en $t = 0$ y B una décima de segundo después. Se ha movido entera $0{,}4\ \text{m}$ hacia la derecha.
+
+<Grafica
+	descripcion="Dos fotos de una onda de 2 centímetros de amplitud y 1,26 metros de longitud de onda. La segunda es igual que la primera, desplazada 0,4 metros a la derecha"
+	x={[0, 3]} y={[-3, 3]} paso={[1, 2]} alto={200}
+	ejes={['x (m)', 'y (cm)']}
+	curvas={[
+		{ f: '2*cos(5*x)', desde: 0, hasta: 3 },
+		{ f: '2*cos(5*x-2)', desde: 0, hasta: 3, discontinua: true },
+	]}
+	puntos={[{ x: 1.2566, y: 2, etiqueta: 'A', lado: 'n' }, { x: 1.6566, y: 2, etiqueta: 'B', lado: 'n', color: 1 }]}
+/>
+
+## Ondas de campos
+
+En el tema 12, un campo magnético que cambia creaba un campo eléctrico. También pasa al revés: un campo **eléctrico** que cambia crea uno magnético. Así que cada uno puede sostener al otro, sin cargas ni corrientes cerca. Maxwell calculó a qué velocidad avanzaría esa pareja y le salió la de la luz.
+
+<Explica concepto="onda-electromagnetica">
+
+Una **onda electromagnética** son un campo eléctrico y uno magnético que oscilan juntos y se propagan. No necesita ningún medio. En el vacío:
+
+- va a $c = \dfrac{1}{\sqrt{ε_0\,μ_0}} = 3 \cdot 10^8\ \text{m}/\text{s}$, sea cual sea su frecuencia;
+- $\vec{E}$, $\vec{B}$ y el avance son **perpendiculares** entre sí: es transversal, y avanza hacia $\vec{E} \times \vec{B}$;
+- los dos campos llegan al máximo a la vez, y $E = c\,B$.
+
+La producen las cargas cuando se **aceleran**; por ejemplo, los electrones que van y vienen por una antena.
+
+**Ejemplo.** Una onda con $E = 30\ \text{V}/\text{m}$ de amplitud tiene $B = \dfrac{30\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 10^{-7}\ \text{T} = 0{,}1\ \mu \text{T}$. Si va hacia el este y $\vec{E}$ apunta hacia arriba, $\vec{B}$ apunta hacia el sur.
+
+</Explica>
+
+<Explica concepto="espectro-electromagnetico">
+
+El **espectro electromagnético** ordena estas ondas por su frecuencia. Todas son lo mismo y, en el vacío, para todas vale $c = λ\,f$. Solo cambia el tamaño.
+
+<Diagrama nombre="tema-18/espectro" />
+
+| Banda | Longitud de onda | Dónde aparece |
+|---|---|---|
+| radio | más de $1\ \text{m}$ | radio FM, tarjetas sin contacto |
+| microondas | de $1\ \text{m}$ a $1\ \text{mm}$ | wifi, Bluetooth, telefonía, radar |
+| infrarrojo | de $1\ \text{mm}$ a $750\ \text{nm}$ | mandos a distancia, fibra óptica, calor |
+| visible | de $750\ \text{nm}$ (rojo) a $400\ \text{nm}$ (violeta) | pantallas, cámaras |
+| ultravioleta | de $400\ \text{nm}$ a $10\ \text{nm}$ | grabado de chips, sol |
+| rayos X | de $10\ \text{nm}$ a $10\ \text{pm}$ | radiografías |
+| rayos gamma | menos de $10\ \text{pm}$ | núcleos radiactivos |
+
+Los límites son aproximados. Los fotones del dibujo llegan en el tema 21.
+
+**Ejemplo.** El wifi de $2{,}4\ \text{GHz}$ tiene $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}4\ \text{GHz}} = 0{,}125\ \text{m}$. Una luz verde de $530\ \text{nm}$ tiene $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{530\ \text{nm}} = 5{,}66 \cdot 10^{14}\ \text{Hz}$.
+
+</Explica>
+
+## Cuánta energía llega
+
+<Explica concepto="intensidad-de-una-onda">
+
+La **intensidad** $I$ es la potencia que atraviesa cada metro cuadrado, en $W/m^2$. En una onda electromagnética depende del cuadrado del campo:
+
+$$
+I = \frac{E^2}{2\,μ_0\,c}
+$$
+
+con $E$ la amplitud y $μ_0\,c = 377\ \Omega $. Si un emisor de potencia $P$ emite por igual hacia todos los lados, a la distancia $r$ la potencia se ha repartido por una esfera:
+
+$$
+I = \frac{P}{4\pi\,r^2}
+$$
+
+Al **doble** de distancia, la **cuarta parte** de intensidad y la mitad de campo.
+
+**Ejemplo.** Un router emite $100\ \text{mW}$. A $10\ \text{m}$, $I = \dfrac{0{,}1\ \text{W}}{4\pi \cdot (10\ \text{m})^2} = 79{,}6\ \mu \text{W}/\text{m}^2$, y el campo, $E = \sqrt{2 \cdot 377\ \Omega \cdot 79{,}6\ \mu \text{W}/\text{m}^2} = 0{,}245\ \text{V}/\text{m}$.
+
+</Explica>
+
+<Explica concepto="polarizacion">
+
+La **polarización** es la dirección en la que oscila $\vec{E}$. La luz de una bombilla no está polarizada: lleva todas las direcciones mezcladas.
+
+Un **polarizador** solo deja pasar la parte de $\vec{E}$ paralela a su eje.
+
+- De la luz sin polarizar deja pasar la **mitad** de la intensidad, ya polarizada.
+- De una luz polarizada que forma un ángulo $θ$ con su eje deja pasar
+
+$$
+I = I_0 \cos^2 θ
+$$
+
+**Ejemplo.** Dos polarizadores cruzados, a $90^\circ $, no dejan pasar nada. A $60^\circ $, el segundo deja pasar $\cos^2 60^\circ  = 0{,}25$: la cuarta parte de lo que le llega.
+
+</Explica>
+
+El cuadrado sale de que la intensidad va con $E^2$ y el campo que pasa es $E \cos θ$. Las pantallas de cristal líquido son eso: dos polarizadores con un cristal en medio que gira la luz más o menos según la tensión de cada punto. Por eso con unas gafas de sol polarizadas algunas pantallas se ven negras si se ladea la cabeza.
+
+## Mandar datos con una onda
+
+<Explica concepto="antena">
+
+Una **antena** convierte una corriente alterna en una onda y al revés. Funciona bien cuando su tamaño se parece a la longitud de onda; lo habitual es que mida un **cuarto** de ella: $\dfrac{λ}{4}$.
+
+Para recibir bien tiene que estar orientada como el campo eléctrico de la onda, que es el que empuja sus electrones.
+
+**Ejemplo.** Para el wifi, $\dfrac{0{,}125\ \text{m}}{4} = 3{,}13\ \text{cm}$: cabe en un móvil. Para la radio FM, de unos $3\ \text{m}$, harían falta $75\ \text{cm}$. Por eso los móviles con radio usan el cable de los auriculares como antena.
+
+</Explica>
+
+Una onda que siempre es igual no dice nada. Para mandar datos hay que cambiarla.
+
+<Explica concepto="modulacion">
+
+**Modular** es cambiar una onda, la **portadora**, según los datos: su **amplitud**, su **frecuencia** o su **fase**. Cada estado distinto es un **símbolo**; con $M$ símbolos distintos, cada uno lleva $\log_2 M$ bits.
+
+Cuanto más deprisa cambia la onda, más ancha es la franja de frecuencias que ocupa. De forma aproximada, una señal que ocupa un ancho $Δf$ cambia como mucho $Δf$ veces por segundo:
+
+$$
+\text{bits por segundo} \approx Δf \cdot \log_2 M
+$$
+
+**Ejemplo.** Un canal de wifi de $20\ \text{MHz}$ con $64$ símbolos: $\log_2 64 = 6$ bits en cada uno, y unos $20\ \text{MHz} \cdot 6\ \text{bits} = 120\ \text{Mbit}/\text{s}$.
+
+</Explica>
+
+Los símbolos no pueden ser tantos como se quiera. Cuanto más se parecen, más fácil es que el ruido los confunda. Por eso, con poca señal, el wifi usa menos símbolos y va más lento. Cómo se reparten los bits y cómo se corrigen los errores se ve en [Redes de Computadores](https://computer-science-practice.github.io/redes-computadores/).
+
+## El móvil: una foto por el aire
+
+La foto ocupa $3 MB$, que son $24\ \text{Mbit}$. A $120\ \text{Mbit}/\text{s}$ tarda $\dfrac{24\ \text{Mbit}}{120\ \text{Mbit}/\text{s}} = 0{,}2\ \text{s}$.
+
+1. Los electrones de una antena de $3\ \text{cm}$ van y vienen $2400$ millones de veces por segundo.
+2. Alrededor se forma una onda de $12{,}5\ \text{cm}$ que sale en todas las direcciones a $3 \cdot 10^8\ \text{m}/\text{s}$. Los $10\ \text{m}$ hasta el router los recorre en $\dfrac{10\ \text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 33{,}3\ \text{ns}$.
+3. Su amplitud y su fase cambian $20$ millones de veces por segundo, y ahí van los bits.
+4. En la antena del router, un campo de unas décimas de voltio por metro empuja otros electrones, y se deshace el camino.
+
+La cobertura se pierde porque la misma potencia se reparte por una esfera cada vez mayor. A $20\ \text{m}$ llega la cuarta parte que a $10\ \text{m}$, y eso sin contar las paredes, que se quedan con un trozo.
+
+(Los números están redondeados. Un wifi real gasta parte de esos bits en avisos y en corregir errores, así que la foto tarda algo más).
+
+## Para practicar
+
+- Si se dobla la frecuencia de una onda en el vacío, ¿qué le pasa a su velocidad? ¿Y a su longitud de onda?
+- ¿Por qué el wifi de $5\ \text{GHz}$ necesita antenas más pequeñas que el de $2{,}4\ \text{GHz}$?
+- ¿Cuánto baja la intensidad al alejarse tres veces más?
+- ¿Se puede ver algo a través de dos polarizadores cruzados?

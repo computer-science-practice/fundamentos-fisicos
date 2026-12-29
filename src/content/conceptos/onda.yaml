@@ -1,0 +1,7 @@
+nombre: { es: "Onda", en: "Wave" }
+tipo: definicion
+definicion:
+  es: "Una perturbación que se propaga y lleva energía sin llevar materia."
+  en: "A disturbance that spreads and carries energy without carrying matter."
+alias: { es: ["onda transversal", "onda longitudinal"], en: ["transverse wave", "longitudinal wave"] }
+relacionados: [longitud-de-onda, onda-electromagnetica, oscilacion]

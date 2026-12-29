@@ -1,0 +1,200 @@
+---
+title: 'Topic 18. Waves and the electromagnetic spectrum'
+description: 'Waves, wavelength and frequency, electromagnetic waves, the spectrum, intensity, polarization, antennas and modulation.'
+sidebar:
+  label: '18. Waves and the electromagnetic spectrum'
+  order: 18
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Diagrama from '@computer-science-practice/toolkit/components/Diagrama.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The photo leaves the phone and reaches the router with nothing joining them. There is no wire between the two, and the air is not needed either: it would work just as well in a vacuum. What is it that travels? And why is coverage lost with distance?
+
+## What a wave is
+
+<Explica concepto="onda">
+
+A **wave** is a disturbance that spreads: it carries **energy** from one place to another without carrying matter.
+
+- In a **transverse** wave, what oscillates does so sideways to the motion, as in a shaken rope.
+- In a **longitudinal** wave, it oscillates in the same direction as it moves, as in sound.
+
+**Example.** In a stadium people do the wave: each person stands up and sits down in place and, even so, the wave goes round the pitch. It is transverse: people move up and down and the wave, sideways.
+
+</Explica>
+
+<Explica concepto="longitud-de-onda">
+
+The **wavelength** $λ$ is the distance between two crests in a row. In one period $T$ the wave moves exactly one wavelength, so its speed is
+
+$$
+v = \frac{λ}{T} = λ\,f
+$$
+
+The **frequency** is set by whoever emits the wave, and does not change on the way. The **speed** is set by the medium. The wavelength comes from both.
+
+**Example.** Sound travels at $340 m/s$. An A of $440 Hz$ has $λ = \dfrac{340 m/s}{440 Hz} = 0,773 m$. Under water, at $1480 m/s$, the frequency is the same and $λ = \dfrac{1480 m/s}{440 Hz} = 3,36 m$.
+
+</Explica>
+
+<Explica concepto="funcion-de-onda">
+
+A wave moving to the right is written with a function of position and time:
+
+$$
+y(x, t) = A \cos(k\,x - ω t) \qquad k = \frac{2\pi}{λ} \qquad ω = 2\pi\,f
+$$
+
+$A$ is the **amplitude** and $k$, the **wave number**, in $rad/m$. With a plus sign, $k\,x + ω t$, it moves to the left. The speed is $v = \dfrac{ω}{k}$.
+
+There are two ways to look at it. With time stopped it is a photo, and between crests there is $λ$. At a fixed point it is an oscillation, and between maxima $T$ goes by.
+
+**Example.** $y = 0{,}02 \cos(5 x - 20 t)$, in metres and seconds: $λ = \dfrac{2\pi}{5} = 1{,}26$ metres, $f = \dfrac{20}{2\pi} = 3{,}18$ hertz and $v = \dfrac{20}{5} = 4$ metres per second, to the right.
+
+</Explica>
+
+In the graph, two photos of that wave: A at $t = 0$ and B a tenth of a second later. It has moved as a whole $0{,}4\ \text{m}$ to the right.
+
+<Grafica
+	descripcion="Two snapshots of a wave with 2 centimetres of amplitude and a wavelength of 1.26 metres. The second is the same as the first, shifted 0.4 metres to the right"
+	x={[0, 3]} y={[-3, 3]} paso={[1, 2]} alto={200}
+	ejes={['x (m)', 'y (cm)']}
+	curvas={[
+		{ f: '2*cos(5*x)', desde: 0, hasta: 3 },
+		{ f: '2*cos(5*x-2)', desde: 0, hasta: 3, discontinua: true },
+	]}
+	puntos={[{ x: 1.2566, y: 2, etiqueta: 'A', lado: 'n' }, { x: 1.6566, y: 2, etiqueta: 'B', lado: 'n', color: 1 }]}
+/>
+
+## Waves of fields
+
+In topic 12, a changing magnetic field created an electric field. It also works the other way round: a changing **electric** field creates a magnetic one. So each can keep the other going, with no charges or currents nearby. Maxwell worked out how fast that pair would move and got the speed of light.
+
+<Explica concepto="onda-electromagnetica">
+
+An **electromagnetic wave** is an electric and a magnetic field that oscillate together and spread. It needs no medium. In a vacuum:
+
+- it goes at $c = \dfrac{1}{\sqrt{ε_0\,μ_0}} = 3 \cdot 10^8\ \text{m}/\text{s}$, whatever its frequency;
+- $\vec{E}$, $\vec{B}$ and the direction of motion are **perpendicular** to one another: it is transverse, and it moves towards $\vec{E} \times \vec{B}$;
+- both fields reach their maximum at the same time, and $E = c\,B$.
+
+It is produced by charges when they **accelerate**; for example, electrons going back and forth along an antenna.
+
+**Example.** A wave with $E = 30\ \text{V}/\text{m}$ of amplitude has $B = \dfrac{30\ \text{V}/\text{m}}{3 \cdot 10^8\ \text{m}/\text{s}} = 10^{-7}\ \text{T} = 0{,}1\ \mu \text{T}$. If it goes east and $\vec{E}$ points up, $\vec{B}$ points south.
+
+</Explica>
+
+<Explica concepto="espectro-electromagnetico">
+
+The **electromagnetic spectrum** puts these waves in order by frequency. They are all the same thing and, in a vacuum, $c = λ\,f$ holds for them all. Only the size changes.
+
+<Diagrama nombre="tema-18/espectro" />
+
+| Band | Wavelength | Where it appears |
+|---|---|---|
+| radio | over $1\ \text{m}$ | FM radio, contactless cards |
+| microwaves | from $1\ \text{m}$ to $1\ \text{mm}$ | wifi, Bluetooth, mobile networks, radar |
+| infrared | from $1\ \text{mm}$ to $750\ \text{nm}$ | remote controls, optical fibre, heat |
+| visible | from $750\ \text{nm}$ (red) to $400\ \text{nm}$ (violet) | screens, cameras |
+| ultraviolet | from $400\ \text{nm}$ to $10\ \text{nm}$ | chip making, the sun |
+| X-rays | from $10\ \text{nm}$ to $10\ \text{pm}$ | medical images |
+| gamma rays | under $10\ \text{pm}$ | radioactive nuclei |
+
+The limits are approximate. The photons in the drawing come in topic 21.
+
+**Example.** Wifi at $2{,}4\ \text{GHz}$ has $λ = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{2{,}4\ \text{GHz}} = 0{,}125\ \text{m}$. A green light of $530\ \text{nm}$ has $f = \dfrac{3 \cdot 10^8\ \text{m}/\text{s}}{530\ \text{nm}} = 5{,}66 \cdot 10^{14}\ \text{Hz}$.
+
+</Explica>
+
+## How much energy arrives
+
+<Explica concepto="intensidad-de-una-onda">
+
+The **intensity** $I$ is the power going through each square metre, in $W/m^2$. In an electromagnetic wave it depends on the square of the field:
+
+$$
+I = \frac{E^2}{2\,μ_0\,c}
+$$
+
+with $E$ the amplitude and $μ_0\,c = 377 Ω$. If a transmitter of power $P$ emits equally in all directions, at distance $r$ the power has spread over a sphere:
+
+$$
+I = \frac{P}{4\pi\,r^2}
+$$
+
+At **twice** the distance, a **quarter** of the intensity and half the field.
+
+**Example.** A router emits $100\ \text{mW}$. At $10\ \text{m}$, $I = \dfrac{0{,}1\ \text{W}}{4\pi \cdot (10\ \text{m})^2} = 79{,}6\ \mu \text{W}/\text{m}^2$, and the field, $E = \sqrt{2 \cdot 377\ \Omega \cdot 79{,}6\ \mu \text{W}/\text{m}^2} = 0{,}245\ \text{V}/\text{m}$.
+
+</Explica>
+
+<Explica concepto="polarizacion">
+
+**Polarization** is the direction in which $\vec{E}$ oscillates. The light of a bulb is unpolarized: it has all directions mixed together.
+
+A **polarizer** only lets through the part of $\vec{E}$ parallel to its axis.
+
+- Of unpolarized light it lets through **half** the intensity, now polarized.
+- Of polarized light at an angle $θ$ to its axis it lets through
+
+$$
+I = I_0 \cos^2 θ
+$$
+
+**Example.** Two crossed polarizers, at $90°$, let nothing through. At $60°$, the second lets through $\cos^2 60° = 0,25$: a quarter of what reaches it.
+
+</Explica>
+
+The square comes from the fact that intensity goes with $E^2$ and the field that gets through is $E \cos θ$. Liquid crystal screens are just that: two polarizers with a crystal in between that turns the light more or less according to the voltage at each point. That is why, with polarized sunglasses, some screens look black if you tilt your head.
+
+## Sending data with a wave
+
+<Explica concepto="antena">
+
+An **antenna** turns an alternating current into a wave and the other way round. It works well when its size is similar to the wavelength; it usually measures a **quarter** of it: $\dfrac{λ}{4}$.
+
+To receive well it must be lined up with the electric field of the wave, which is what pushes its electrons.
+
+**Example.** For wifi, $\dfrac{0,125 m}{4} = 3,13 cm$: it fits in a phone. For FM radio, about $3 m$, $75 cm$ would be needed. That is why phones with a radio use the headphone cable as an antenna.
+
+</Explica>
+
+A wave that is always the same says nothing. To send data it must be changed.
+
+<Explica concepto="modulacion">
+
+To **modulate** is to change a wave, the **carrier**, according to the data: its **amplitude**, its **frequency** or its **phase**. Each different state is a **symbol**; with $M$ different symbols, each one carries $\log_2 M$ bits.
+
+The faster the wave changes, the wider the band of frequencies it takes up. Roughly, a signal that takes up a width $Δf$ changes at most $Δf$ times a second:
+
+$$
+\text{bits per second} \approx Δf \cdot \log_2 M
+$$
+
+**Example.** A $20 MHz$ wifi channel with $64$ symbols: $\log_2 64 = 6$ bits in each one, and about $20 MHz · 6 bits = 120 Mbit/s$.
+
+</Explica>
+
+There cannot be as many symbols as one likes. The more alike they are, the more easily noise mixes them up. That is why, with a weak signal, wifi uses fewer symbols and is slower. How the bits are shared out and how errors are corrected is covered in [Computer Networks](https://computer-science-practice.github.io/redes-computadores/en/).
+
+## The phone: a photo through the air
+
+The photo takes up $3 MB$, which is $24 Mbit$. At $120 Mbit/s$ it takes $\dfrac{24 Mbit}{120 Mbit/s} = 0,2 s$.
+
+1. The electrons of a $3 cm$ antenna go back and forth $2400$ million times a second.
+2. Around it a $12,5 cm$ wave forms and leaves in all directions at $3·10^8 m/s$. It covers the $10 m$ to the router in $\dfrac{10 m}{3·10^8 m/s} = 33,3 ns$.
+3. Its amplitude and phase change $20$ million times a second, and that is where the bits go.
+4. In the antenna of the router, a field of a few tenths of a volt per metre pushes other electrons, and the way is undone.
+
+Coverage is lost because the same power spreads over an ever larger sphere. At $20 m$ a quarter arrives of what arrives at $10 m$, and that is without counting the walls, which keep a part.
+
+(The numbers are rounded. Real wifi spends some of those bits on notices and on correcting errors, so the photo takes somewhat longer.)
+
+## Practice
+
+- If the frequency of a wave in a vacuum is doubled, what happens to its speed? And to its wavelength?
+- Why does $5 GHz$ wifi need smaller antennas than $2,4 GHz$ wifi?
+- How much does the intensity fall when going three times further away?
+- Can anything be seen through two crossed polarizers?

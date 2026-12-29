@@ -1,0 +1,8 @@
+nombre: { es: "Polarización", en: "Polarization" }
+tipo: definicion
+definicion:
+  es: "La dirección en la que oscila el campo eléctrico de una onda. Un polarizador solo deja pasar una."
+  en: "The direction in which the electric field of a wave oscillates. A polarizer lets only one through."
+formula: "$I = I_0 \\cos^2 θ$"
+alias: { es: ["polarizador", "ley de Malus"], en: ["polarizer", "Malus's law"] }
+relacionados: [onda-electromagnetica, intensidad-de-una-onda]

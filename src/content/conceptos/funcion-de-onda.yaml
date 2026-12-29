@@ -1,0 +1,11 @@
+nombre: { es: "Función de una onda", en: "Wave function" }
+tipo: definicion
+definicion:
+  es: "La fórmula que da cuánto vale la onda en cada punto y en cada instante."
+  en: "The formula that gives the value of the wave at each point and each instant."
+formula: "$y(x, t) = A \\cos(k\\,x - ω t) \\qquad k = \\dfrac{2\\pi}{λ} \\qquad v = \\dfrac{ω}{k}$"
+alias: { es: ["número de onda"], en: ["wave number"] }
+relacionados: [longitud-de-onda, oscilacion]
+errores:
+  - es: "Leer el signo al revés: con menos avanza hacia la derecha."
+    en: "Reading the sign the wrong way: with a minus it moves to the right."

@@ -1,0 +1,8 @@
+nombre: { es: "Espectro electromagnético", en: "Electromagnetic spectrum" }
+tipo: definicion
+definicion:
+  es: "Todas las ondas electromagnéticas ordenadas por su frecuencia, de la radio a los rayos gamma."
+  en: "All electromagnetic waves in order of frequency, from radio to gamma rays."
+formula: "$c = λ\\,f$"
+alias: { es: ["radio", "microondas", "infrarrojo", "luz visible", "ultravioleta", "rayos X", "rayos gamma"], en: ["radio", "microwaves", "infrared", "visible light", "ultraviolet", "X-rays", "gamma rays"] }
+relacionados: [onda-electromagnetica, longitud-de-onda]

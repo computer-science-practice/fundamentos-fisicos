@@ -1,0 +1,10 @@
+nombre: { es: "Intensidad de una onda", en: "Intensity of a wave" }
+tipo: definicion
+definicion:
+  es: "La potencia que atraviesa cada metro cuadrado. Va con el cuadrado del campo y baja con el cuadrado de la distancia."
+  en: "The power going through each square metre. It goes with the square of the field and falls with the square of the distance."
+formula: "$I = \\dfrac{E^2}{2\\,μ_0\\,c} \\qquad I = \\dfrac{P}{4\\pi\\,r^2}$"
+relacionados: [onda-electromagnetica, potencia-electrica, polarizacion]
+errores:
+  - es: "Creer que al doble de distancia llega la mitad: llega la cuarta parte."
+    en: "Believing that half arrives at twice the distance: a quarter does."

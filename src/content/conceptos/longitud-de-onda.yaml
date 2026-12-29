@@ -1,0 +1,11 @@
+nombre: { es: "Longitud de onda", en: "Wavelength" }
+tipo: definicion
+definicion:
+  es: "La distancia entre dos crestas seguidas: lo que avanza la onda en un periodo."
+  en: "The distance between two crests in a row: how far the wave moves in a period."
+formula: "$v = \\dfrac{λ}{T} = λ\\,f$"
+alias: { es: ["velocidad de una onda"], en: ["speed of a wave"] }
+relacionados: [onda, funcion-de-onda, espectro-electromagnetico]
+errores:
+  - es: "Creer que al cambiar de medio cambia la frecuencia: cambian la velocidad y la longitud de onda."
+    en: "Believing that the frequency changes with the medium: the speed and the wavelength do."
