@@ -1,0 +1,34 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: La bobina de un altavoz tiene $120$ vueltas de $25\ \text{mm}$ de radio, en un campo de $1\ \text{T}$
+    perpendicular al hilo en toda la vuelta. Con $600\ \text{mA}$, ¿qué fuerza nota, y qué aceleración
+    da a los $8\ \text{g}$ que se mueven?
+  en: The coil of a loudspeaker has $120$ turns of $25\ \text{mm}$ radius, in a field of $1\ \text{T}$
+    perpendicular to the wire all the way round. With $600\ \text{mA}$, what force does it feel, and what
+    acceleration does it give the $8\ \text{g}$ that move?
+casillas:
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 11,3 N
+- nombre:
+    es: $a$
+    en: $a$
+  respuesta: 1410 m/s^2
+  tolerancia: 0.02
+pistas:
+- es: El hilo mide $N$ veces la longitud de la circunferencia.
+  en: The wire is $N$ times the length of the circumference.
+- es: $F = I\,L\,B$ y $a = \dfrac{F}{m}$.
+  en: $F = I\,L\,B$ and $a = \dfrac{F}{m}$.
+explicacion:
+  es: 'Hay $120 \cdot 2\pi \cdot 25\ \text{mm} = 18{,}8\ \text{m}$ de hilo: $F = 600\ \text{mA} \cdot
+    18{,}8\ \text{m} \cdot 1\ \text{T} = 11{,}3\ \text{N}$. La aceleración es $\dfrac{F}{m} = \dfrac{11{,}3\
+    \text{N}}{8\ \text{g}} = 1410\ \text{m}/\text{s}^2$ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).'
+  en: 'There are $120 \cdot 2\pi \cdot 25\ \text{mm} = 18{,}8\ \text{m}$ of wire: $F = 600\ \text{mA}
+    \cdot 18{,}8\ \text{m} \cdot 1\ \text{T} = 11{,}3\ \text{N}$. The acceleration is $\dfrac{F}{m} =
+    \dfrac{11{,}3\ \text{N}}{8\ \text{g}} = 1410\ \text{m}/\text{s}^2$ ([[fuerza-sobre-un-cable|force
+    on a wire]]).'

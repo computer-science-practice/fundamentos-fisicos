@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Por un cable de $8\ \text{cm}$ pasan $250\ \text{mA}$, en un campo perpendicular de $1{,}2\ \text{T}$.
+    ¿Qué fuerza nota el cable?
+  en: $250\ \text{mA}$ go through a wire of $8\ \text{cm}$, in a perpendicular field of $1{,}2\ \text{T}$.
+    What force does the wire feel?
+respuesta: 24 mN
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $F = I\,L\,B$.
+  en: $F = I\,L\,B$.
+explicacion:
+  es: $F = I\,L\,B = 250\ \text{mA} \cdot 0{,}08\ \text{m} \cdot 1{,}2\ \text{T} = 24\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).
+  en: $F = I\,L\,B = 250\ \text{mA} \cdot 0{,}08\ \text{m} \cdot 1{,}2\ \text{T} = 24\ \text{mN}$ ([[fuerza-sobre-un-cable|force
+    on a wire]]).

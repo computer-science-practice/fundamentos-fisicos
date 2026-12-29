@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Un cable de $60\ \text{cm}$ con $2\ \text{A}$ forma un ángulo de $30^\circ $ con un campo de $500\
+    \text{mT}$. ¿Qué fuerza nota?
+  en: A wire of $60\ \text{cm}$ carrying $2\ \text{A}$ is at an angle of $30^\circ $ to a field of $500\
+    \text{mT}$. What force does it feel?
+respuesta: 300 mN
+pistas:
+- es: Solo cuenta la parte del campo perpendicular al cable.
+  en: Only the part of the field perpendicular to the wire counts.
+explicacion:
+  es: $F = I\,L\,B \operatorname{sen} θ = 2\ \text{A} \cdot 0{,}6\ \text{m} \cdot 500\ \text{mT} \cdot
+    \operatorname{sen} 30^\circ  = 300\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).
+  en: $F = I\,L\,B \operatorname{sen} θ = 2\ \text{A} \cdot 0{,}6\ \text{m} \cdot 500\ \text{mT} \cdot
+    \operatorname{sen} 30^\circ  = 300\ \text{mN}$ ([[fuerza-sobre-un-cable|force on a wire]]).

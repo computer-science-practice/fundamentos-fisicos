@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: Una carga de $-3\ \text{nC}$ se mueve con $\vec v = (0; 2; 1) m/s$ donde hay $\vec B = (1; 0; 0)
+    T$ y $\vec E = (2; 0; 1) N/C$. Calcula la fuerza total, en **nanonewtons**, y escríbela como un punto.
+  en: A charge of $-3\ \text{nC}$ moves with $\vec v = (0; 2; 1) m/s$ where there are $\vec B = (1; 0;
+    0) T$ and $\vec E = (2; 0; 1) N/C$. Find the total force, in **nanonewtons**, and write it as a point.
+respuesta:
+  punto:
+  - '-6'
+  - '-3'
+  - '3'
+pistas:
+- es: $\vec F = q\,(\vec E + \vec v \times \vec B)$.
+  en: $\vec F = q\,(\vec E + \vec v \times \vec B)$.
+- es: Calcula $\vec v \times \vec B$, súmale $\vec E$ y multiplica por la carga.
+  en: Find $\vec v \times \vec B$, add $\vec E$ and multiply by the charge.
+explicacion:
+  es: $\vec v \times \vec B = (0; 1; -2)$. Con $\vec E$ son $(2; 1; -1)$, y por $-3$, $\vec F = (-6; -3;
+    3)$ en nanonewtons ([[fuerza-de-lorentz|fuerza de Lorentz]]).
+  en: $\vec v \times \vec B = (0; 1; -2)$. With $\vec E$ that is $(2; 1; -1)$, and times $-3$, $\vec F
+    = (-6; -3; 3)$ in nanonewtons ([[fuerza-de-lorentz|Lorentz force]]).

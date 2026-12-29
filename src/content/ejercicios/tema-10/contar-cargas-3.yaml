@@ -1,0 +1,37 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- efecto-hall
+- velocidad-de-deriva
+enunciado:
+  es: Una lámina de $500\ \text{nm}$ de grosor y $1\ \text{mm}$ de ancho lleva $200\ \mu \text{A}$ en
+    un campo perpendicular de $0{,}1\ \text{T}$, y da una tensión Hall de $10\ \text{mV}$. ¿Cuántas cargas
+    libres hay por metro cúbico, y a qué velocidad van? ($|q| = 1{,}6 \cdot 10^{-19}\ \text{C}$).
+  en: A strip $500\ \text{nm}$ thick and $1\ \text{mm}$ wide carries $200\ \mu \text{A}$ in a perpendicular
+    field of $0{,}1\ \text{T}$, and gives a Hall voltage of $10\ \text{mV}$. How many free charges are
+    there per cubic metre, and how fast do they move? ($|q| = 1{,}6 \cdot 10^{-19}\ \text{C}$.)
+casillas:
+- nombre:
+    es: $n$
+    en: $n$
+  respuesta: 2,5·10^22 m^-3
+  tolerancia: 0.02
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 100 m/s
+  tolerancia: 0.02
+pistas:
+- es: Despeja $n$ en $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+  en: Solve $V_H = \dfrac{I\,B}{n\,|q|\,d}$ for $n$.
+- es: En equilibrio, el campo Hall $\dfrac{V_H}{w}$ compensa a $v\,B$.
+  en: In equilibrium, the Hall field $\dfrac{V_H}{w}$ balances $v\,B$.
+explicacion:
+  es: '$n = \dfrac{I\,B}{V_H\,|q|\,d} = \dfrac{200\ \mu \text{A} \cdot 0{,}1\ \text{T}}{10\ \text{mV}
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 500\ \text{nm}} = 2{,}5 \cdot 10^{22}\ \text{m}^{-3}$.
+    Las fuerzas se compensan como en un selector: $v = \dfrac{V_H}{w\,B} = \dfrac{10\ \text{mV}}{1\ \text{mm}
+    \cdot 0{,}1\ \text{T}} = 100\ \text{m}/\text{s}$ ([[efecto-hall|efecto Hall]]).'
+  en: '$n = \dfrac{I\,B}{V_H\,|q|\,d} = \dfrac{200\ \mu \text{A} \cdot 0{,}1\ \text{T}}{10\ \text{mV}
+    \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 500\ \text{nm}} = 2{,}5 \cdot 10^{22}\ \text{m}^{-3}$.
+    The forces balance as in a selector: $v = \dfrac{V_H}{w\,B} = \dfrac{10\ \text{mV}}{1\ \text{mm} \cdot
+    0{,}1\ \text{T}} = 100\ \text{m}/\text{s}$ ([[efecto-hall|Hall effect]]).'

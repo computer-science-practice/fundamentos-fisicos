@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-hall
+enunciado:
+  es: ¿Cómo se consigue un sensor Hall **más sensible**, que dé más tensión con el mismo campo?
+  en: How do you get a **more sensitive** Hall sensor, one giving more voltage with the same field?
+opciones:
+- texto:
+    es: Con menos corriente en la misma lámina
+    en: With less current in the same strip
+  porque:
+    es: La tensión es proporcional a la corriente.
+    en: The voltage is proportional to the current.
+- texto:
+    es: Con una lámina más gruesa y del mismo material
+    en: With a thicker strip of the same material
+  porque:
+    es: Al ser más gruesa, da menos.
+    en: Being thicker, it gives less.
+- texto:
+    es: Con un metal, que tiene muchas cargas libres
+    en: With a metal, which has many free charges
+  porque:
+    es: Con muchas cargas van muy despacio y se desvían poco.
+    en: With many charges they move very slowly and are pushed little.
+- texto:
+    es: Con una lámina más fina y con menos cargas libres
+    en: With a thinner strip with fewer free charges
+  correcta: true
+  porque:
+    es: $d$ y $n$ dividen.
+    en: $d$ and $n$ divide.
+pistas:
+- es: Mira qué divide en $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+  en: See what divides in $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+- es: Cuantas menos cargas haya, más deprisa van con la misma corriente.
+  en: The fewer the charges, the faster they go with the same current.
+explicacion:
+  es: Con $n$ y $d$ pequeños, $V_H$ crece ([[efecto-hall|efecto Hall]]).
+  en: With small $n$ and $d$, $V_H$ grows ([[efecto-hall|Hall effect]]).

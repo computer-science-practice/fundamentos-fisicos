@@ -27,3 +27,7 @@ falla se te dice qué: el número, la unidad, el prefijo o el signo.
 7. [Leyes de Kirchhoff y asociación de resistencias](tema-7/) · [examen](tema-7/examen/)
 8. [Mallas y nudos](tema-8/) · [examen](tema-8/examen/)
 9. [Superposición, Thévenin y Norton](tema-9/) · [examen](tema-9/examen/)
+
+## Magnetismo
+
+10. [Campo magnético y fuerza magnética](tema-10/) · [examen](tema-10/examen/)

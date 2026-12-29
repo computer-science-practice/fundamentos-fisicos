@@ -1,0 +1,35 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+- electronvoltio
+enunciado:
+  es: Un electrón ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) gira con un radio
+    de $0{,}8\ \text{cm}$ en $5\ \text{mT}$. ¿A qué velocidad va, y qué energía cinética tiene, en electronvoltios?
+  en: An electron ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) goes round with
+    a radius of $0{,}8\ \text{cm}$ in $5\ \text{mT}$. How fast does it move, and what kinetic energy does
+    it have, in electronvolts?
+casillas:
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 7,03·10^6 m/s
+- nombre:
+    es: $E_c$
+    en: $E_c$
+  respuesta: 141 eV
+  tolerancia: 0.02
+pistas:
+- es: Despeja $v$ en $r = \dfrac{m\,v}{|q|\,B}$.
+  en: Solve $r = \dfrac{m\,v}{|q|\,B}$ for $v$.
+- es: $E_c = \frac{1}{2}\,m\,v^2$, y divide por $1{,}6 \cdot 10^{-19}\ \text{J}$ para pasar a eV.
+  en: $E_c = \frac{1}{2}\,m\,v^2$, and divide by $1{,}6 \cdot 10^{-19}\ \text{J}$ to get eV.
+explicacion:
+  es: $v = \dfrac{|q|\,B\,r}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{mT} \cdot 0{,}8\
+    \text{cm}}{9{,}11 \cdot 10^{-31}\ \text{kg}} = 7{,}03 \cdot 10^{6}\ \text{m}/\text{s}$. La energía
+    es $\frac{1}{2}\,m\,v^2 = 2{,}25 \cdot 10^{-17}\ \text{J}$, es decir, $\approx 141\ \text{eV}$ ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).
+  en: $v = \dfrac{|q|\,B\,r}{m} = \dfrac{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 5\ \text{mT} \cdot 0{,}8\
+    \text{cm}}{9{,}11 \cdot 10^{-31}\ \text{kg}} = 7{,}03 \cdot 10^{6}\ \text{m}/\text{s}$. The energy
+    is $\frac{1}{2}\,m\,v^2 = 2{,}25 \cdot 10^{-17}\ \text{J}$, that is, $\approx 141\ \text{eV}$ ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).

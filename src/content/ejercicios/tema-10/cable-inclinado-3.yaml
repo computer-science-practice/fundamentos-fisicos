@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Un cable de $40\ \text{cm}$ con $0{,}5\ \text{A}$ forma un ángulo de $60^\circ $ con un campo de
+    $800\ \text{mT}$. ¿Qué fuerza nota?
+  en: A wire of $40\ \text{cm}$ carrying $0{,}5\ \text{A}$ is at an angle of $60^\circ $ to a field of
+    $800\ \text{mT}$. What force does it feel?
+respuesta: 139 mN
+pistas:
+- es: Solo cuenta la parte del campo perpendicular al cable.
+  en: Only the part of the field perpendicular to the wire counts.
+explicacion:
+  es: $F = I\,L\,B \operatorname{sen} θ = 0{,}5\ \text{A} \cdot 0{,}4\ \text{m} \cdot 800\ \text{mT} \cdot
+    \operatorname{sen} 60^\circ  = 139\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).
+  en: $F = I\,L\,B \operatorname{sen} θ = 0{,}5\ \text{A} \cdot 0{,}4\ \text{m} \cdot 800\ \text{mT} \cdot
+    \operatorname{sen} 60^\circ  = 139\ \text{mN}$ ([[fuerza-sobre-un-cable|force on a wire]]).

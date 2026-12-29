@@ -1,0 +1,27 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Una bobina de $200$ vueltas y $9\ \text{cm}^2$ está en un campo de $0{,}25\ \text{T}$ metido en
+    su plano. Al eje se le ata, a $1\ \text{cm}$, un hilo con un objeto de $20\ \text{g}$ que quiere girarla
+    al revés. ¿Qué corriente lo sujeta? ($g = 9{,}8\ \text{m}/\text{s}^2$; el momento de una fuerza perpendicular
+    es la fuerza por la distancia al eje).
+  en: A coil of $200$ turns and $9\ \text{cm}^2$ is in a field of $0{,}25\ \text{T}$ lying in its plane.
+    A thread with a $20\ \text{g}$ object is tied $1\ \text{cm}$ from the axis, trying to turn it the
+    other way. What current holds it? ($g = 9{,}8\ \text{m}/\text{s}^2$; the torque of a perpendicular
+    force is the force times the distance to the axis.)
+respuesta: 43,6 mA
+tolerancia: 0.02
+pistas:
+- es: Iguala los dos momentos.
+  en: Set the two torques equal.
+- es: $N\,I\,A\,B = m\,g\,d$, con $\operatorname{sen} θ = 1$.
+  en: $N\,I\,A\,B = m\,g\,d$, with $\operatorname{sen} θ = 1$.
+explicacion:
+  es: El peso da $20\ \text{g} \cdot 9{,}8\ \text{m}/\text{s}^2 \cdot 1\ \text{cm} = 1{,}96\ \text{mN}\cdot
+    \text{m}$. $I = \dfrac{1{,}96\ \text{mN}\cdot \text{m}}{200 \cdot 9\ \text{cm}^2 \cdot 0{,}25\ \text{T}}
+    = 43{,}6\ \text{mA}$ ([[momento-sobre-una-espira|giro de una espira]]).
+  en: The weight gives $20\ \text{g} \cdot 9{,}8\ \text{m}/\text{s}^2 \cdot 1\ \text{cm} = 1{,}96\ \text{mN}\cdot
+    \text{m}$. $I = \dfrac{1{,}96\ \text{mN}\cdot \text{m}}{200 \cdot 9\ \text{cm}^2 \cdot 0{,}25\ \text{T}}
+    = 43{,}6\ \text{mA}$ ([[momento-sobre-una-espira|torque on a loop]]).

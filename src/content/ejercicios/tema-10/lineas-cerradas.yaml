@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lineas-de-campo-magnetico
+enunciado:
+  es: ¿Verdadero o falso? Las líneas de campo magnético empiezan en el polo norte y acaban en el polo
+    sur.
+  en: True or false? Magnetic field lines start at the north pole and end at the south pole.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué pasa dentro del imán?
+  en: What happens inside the magnet?
+explicacion:
+  es: 'Por fuera van del norte al sur, pero siguen por dentro, del sur al norte: son cerradas ([[lineas-de-campo-magnetico|líneas
+    de campo magnético]]).'
+  en: 'Outside they go from north to south, but they go on inside, from south to north: they are closed
+    ([[lineas-de-campo-magnetico|magnetic field lines]]).'

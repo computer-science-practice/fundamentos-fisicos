@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- selector-de-velocidades
+enunciado:
+  es: En un selector de velocidades entra un protón a **más** velocidad que $E/B$. ¿Qué hace?
+  en: A proton enters a velocity selector **faster** than $E/B$. What does it do?
+opciones:
+- texto:
+    es: Se frena hasta la velocidad que pasa
+    en: It slows down to the speed that gets through
+  porque:
+    es: El selector escoge, no iguala.
+    en: The selector picks, it does not equalise.
+- texto:
+    es: Se desvía hacia donde empuja el campo eléctrico
+    en: It is deflected the way the electric field pushes
+  porque:
+    es: Eso les pasa a los lentos.
+    en: That happens to slow ones.
+- texto:
+    es: Sigue recto igualmente
+    en: It goes straight on anyway
+  porque:
+    es: Solo si las dos fuerzas son iguales.
+    en: Only if the two forces are equal.
+- texto:
+    es: Se desvía hacia donde empuja el campo magnético
+    en: It is deflected the way the magnetic field pushes
+  correcta: true
+  porque:
+    es: Con más velocidad gana $q\,v\,B$.
+    en: At a higher speed $q\,v\,B$ wins.
+pistas:
+- es: ¿Cuál de las dos fuerzas depende de la velocidad?
+  en: Which of the two forces depends on the speed?
+- es: $q\,E$ es siempre igual; $q\,v\,B$ crece con $v$.
+  en: $q\,E$ is always the same; $q\,v\,B$ grows with $v$.
+explicacion:
+  es: Con $v > \dfrac{E}{B}$, $q\,v\,B > q\,E$ ([[selector-de-velocidades|selector de velocidades]]).
+  en: With $v > \dfrac{E}{B}$, $q\,v\,B > q\,E$ ([[selector-de-velocidades|velocity selector]]).

@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Un cable horizontal de $70\ \text{cm}$ y $50\ \text{g}$ está en un campo horizontal de $1\ \text{T}$,
+    perpendicular a él. ¿Qué corriente hace falta para que flote? ($g = 9{,}8\ \text{m}/\text{s}^2$).
+  en: A horizontal wire of $70\ \text{cm}$ and $50\ \text{g}$ is in a horizontal field of $1\ \text{T}$,
+    perpendicular to it. What current is needed to make it float? ($g = 9{,}8\ \text{m}/\text{s}^2$.)
+respuesta: 700 mA
+etiqueta:
+  es: $I =$
+  en: $I =$
+pistas:
+- es: La fuerza magnética tiene que ser igual al peso, y hacia arriba.
+  en: The magnetic force must equal the weight, and point up.
+- es: $I\,L\,B = m\,g$.
+  en: $I\,L\,B = m\,g$.
+explicacion:
+  es: $I = \dfrac{m\,g}{L\,B} = \dfrac{0{,}05\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{0{,}7\ \text{m}
+    \cdot 1\ \text{T}} = 700\ \text{mA}$, en el sentido que haga que la fuerza vaya hacia arriba ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).
+  en: $I = \dfrac{m\,g}{L\,B} = \dfrac{0{,}05\ \text{kg} \cdot 9{,}8\ \text{m}/\text{s}^2}{0{,}7\ \text{m}
+    \cdot 1\ \text{T}} = 700\ \text{mA}$, in the direction that makes the force point up ([[fuerza-sobre-un-cable|force
+    on a wire]]).

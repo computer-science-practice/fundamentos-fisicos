@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Un cable nota una fuerza hacia arriba. Se cambian a la vez el sentido de la corriente **y** el del
+    campo. ¿Qué pasa con la fuerza?
+  en: A wire feels an upward force. The current **and** the field are both reversed. What happens to the
+    force?
+opciones:
+- texto:
+    es: Se anula
+    en: It vanishes
+  porque:
+    es: $I$, $L$ y $B$ valen lo mismo que antes.
+    en: $I$, $L$ and $B$ have the same size as before.
+- texto:
+    es: Sigue hacia arriba
+    en: It still points up
+  correcta: true
+  porque:
+    es: Dos cambios de signo se anulan.
+    en: Two sign changes cancel out.
+- texto:
+    es: Va hacia abajo
+    en: It points down
+  porque:
+    es: Eso con un solo cambio.
+    en: That is with a single change.
+- texto:
+    es: Pasa a ir en la dirección del cable
+    en: It turns along the wire
+  porque:
+    es: Siempre es perpendicular a él.
+    en: It is always perpendicular to it.
+pistas:
+- es: $\vec F = I\,\vec L \times \vec B$.
+  en: $\vec F = I\,\vec L \times \vec B$.
+- es: $(-\vec L) \times (-\vec B)$.
+  en: $(-\vec L) \times (-\vec B)$.
+explicacion:
+  es: '$(-\vec L) \times (-\vec B) = \vec L \times \vec B$: no cambia ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).'
+  en: '$(-\vec L) \times (-\vec B) = \vec L \times \vec B$: it does not change ([[fuerza-sobre-un-cable|force
+    on a wire]]).'

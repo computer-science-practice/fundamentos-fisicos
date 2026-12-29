@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: Un electrón ($|q| = 1{,}6 \cdot 10^{-19}\ \text{C}$) va a $1{,}5 \cdot 10^{7}\ \text{m}/\text{s}$,
+    perpendicular a un campo de $1{,}5\ \text{T}$. ¿Qué fuerza nota?
+  en: An electron ($|q| = 1{,}6 \cdot 10^{-19}\ \text{C}$) moves at $1{,}5 \cdot 10^{7}\ \text{m}/\text{s}$,
+    perpendicular to a field of $1{,}5\ \text{T}$. What force does it feel?
+respuesta: 3,6·10^-12 N
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: Perpendicular quiere decir $\operatorname{sen} θ = 1$.
+  en: Perpendicular means $\operatorname{sen} θ = 1$.
+explicacion:
+  es: $F = |q|\,v\,B = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1{,}5 \cdot 10^{7}\ \text{m}/\text{s} \cdot
+    1{,}5\ \text{T} = 3{,}6 \cdot 10^{-12}\ \text{N}$ ([[fuerza-de-lorentz|fuerza magnética]]).
+  en: $F = |q|\,v\,B = 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 1{,}5 \cdot 10^{7}\ \text{m}/\text{s} \cdot
+    1{,}5\ \text{T} = 3{,}6 \cdot 10^{-12}\ \text{N}$ ([[fuerza-de-lorentz|magnetic force]]).

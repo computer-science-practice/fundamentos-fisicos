@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-magnetico
+enunciado:
+  es: Partes un imán de barra por la mitad, entre los dos polos. ¿Qué tienes?
+  en: You break a bar magnet in half, between the two poles. What do you have?
+opciones:
+- texto:
+    es: Dos imanes, cada uno con norte y sur
+    en: Two magnets, each with a north and a south
+  correcta: true
+  porque:
+    es: Los polos no se pueden separar.
+    en: Poles cannot be separated.
+- texto:
+    es: Dos trozos sin campo magnético
+    en: Two pieces with no magnetic field
+  porque:
+    es: Cada trozo sigue siendo un imán.
+    en: Each piece is still a magnet.
+- texto:
+    es: Un imán y un trozo de hierro normal
+    en: A magnet and an ordinary piece of iron
+  porque:
+    es: Las dos mitades son iguales.
+    en: The two halves are the same.
+- texto:
+    es: Un polo norte y un polo sur sueltos
+    en: One north pole and one south pole, isolated
+  porque:
+    es: Nadie ha encontrado nunca un polo suelto.
+    en: Nobody has ever found an isolated pole.
+pistas:
+- es: Las cargas se pueden separar; los polos, no.
+  en: Charges can be separated; poles cannot.
+explicacion:
+  es: En el corte aparecen un norte y un sur nuevos ([[campo-magnetico|campo magnético]]).
+  en: A new north and a new south appear at the cut ([[campo-magnetico|magnetic field]]).

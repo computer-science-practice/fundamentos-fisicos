@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Una carga entra en un campo uniforme con una velocidad que forma $40^\circ $ con él. ¿Qué camino
+    sigue?
+  en: A charge enters a uniform field with a velocity at $40^\circ $ to it. What path does it follow?
+opciones:
+- texto:
+    es: Una circunferencia inclinada $40^\circ $
+    en: A circle tilted by $40^\circ $
+  porque:
+    es: La parte paralela al campo la hace avanzar.
+    en: The part parallel to the field makes it move forward.
+- texto:
+    es: Una espiral que se va cerrando
+    en: A spiral closing in
+  porque:
+    es: La rapidez no cambia, y el radio tampoco.
+    en: The speed does not change, and neither does the radius.
+- texto:
+    es: Una recta en la dirección del campo
+    en: A straight line along the field
+  porque:
+    es: La parte perpendicular la hace girar.
+    en: The perpendicular part makes it turn.
+- texto:
+    es: Una hélice alrededor de las líneas de campo
+    en: A helix around the field lines
+  correcta: true
+  porque:
+    es: Gira con una parte de $\vec v$ y avanza con la otra.
+    en: It turns with one part of $\vec v$ and moves forward with the other.
+pistas:
+- es: Separa la velocidad en dos partes.
+  en: Split the velocity into two parts.
+- es: La parte paralela al campo no nota fuerza.
+  en: The part parallel to the field feels no force.
+explicacion:
+  es: 'Perpendicular al campo da vueltas; en su dirección avanza siempre igual: una hélice ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).'
+  en: 'Perpendicular to the field it goes round; along it, it moves steadily forward: a helix ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).'

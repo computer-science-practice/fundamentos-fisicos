@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: ¿Qué hace un motor para que la espira no se quede quieta al alinearse con el campo?
+  en: What does a motor do so that the loop does not stop when it lines up with the field?
+opciones:
+- texto:
+    es: Cambia el sentido de la corriente
+    en: It reverses the current
+  correcta: true
+  porque:
+    es: Así el giro sigue en el mismo sentido.
+    en: So it keeps turning the same way.
+- texto:
+    es: Usa cargas quietas
+    en: It uses charges at rest
+  porque:
+    es: Sin corriente no hay fuerza.
+    en: With no current there is no force.
+- texto:
+    es: Cambia el tamaño de la espira
+    en: It changes the size of the loop
+  porque:
+    es: El área no cambia.
+    en: The area does not change.
+- texto:
+    es: Quita el campo magnético
+    en: It removes the magnetic field
+  porque:
+    es: Entonces no habría giro.
+    en: Then there would be no turning.
+pistas:
+- es: ¿Qué se puede cambiar de sentido fácilmente?
+  en: What can easily be reversed?
+explicacion:
+  es: Al cambiar el sentido de la corriente cambian las dos fuerzas, y la espira vuelve a girar ([[momento-sobre-una-espira|giro
+    de una espira]]).
+  en: Reversing the current reverses both forces, and the loop turns again ([[momento-sobre-una-espira|torque
+    on a loop]]).

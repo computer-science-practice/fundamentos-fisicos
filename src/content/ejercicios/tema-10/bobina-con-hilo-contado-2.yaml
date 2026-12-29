@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Con $12\ \text{m}$ de hilo se hace una bobina cuadrada de $3\ \text{cm}$ de lado. Lleva $0{,}1\
+    \text{A}$ en un campo de $0{,}5\ \text{T}$. ¿Cuántas vueltas tiene, y cuál es el momento máximo?
+  en: A square coil of side $3\ \text{cm}$ is made with $12\ \text{m}$ of wire. It carries $0{,}1\ \text{A}$
+    in a field of $0{,}5\ \text{T}$. How many turns does it have, and what is the largest torque?
+casillas:
+- nombre:
+    es: vueltas
+    en: turns
+  respuesta: '100'
+- nombre:
+    es: $M$
+    en: $M$
+  respuesta: 4,5 mN·m
+pistas:
+- es: Cada vuelta gasta cuatro lados.
+  en: Each turn uses four sides.
+- es: El momento es máximo con $\operatorname{sen} θ = 1$.
+  en: The torque is largest with $\operatorname{sen} θ = 1$.
+explicacion:
+  es: 'Cada vuelta gasta $4 \cdot 3\ \text{cm} = 12\ \text{cm}$: hay $100$ vueltas. $M = 100 \cdot 0{,}1\
+    \text{A} \cdot (3\ \text{cm})^2 \cdot 0{,}5\ \text{T} = 4{,}5\ \text{mN}\cdot \text{m}$. Con el mismo
+    hilo, una bobina de lado doble tiene la mitad de vueltas y cuatro veces más área: gira con el doble
+    ([[momento-sobre-una-espira|giro de una espira]]).'
+  en: 'Each turn uses $4 \cdot 3\ \text{cm} = 12\ \text{cm}$: there are $100$ turns. $M = 100 \cdot 0{,}1\
+    \text{A} \cdot (3\ \text{cm})^2 \cdot 0{,}5\ \text{T} = 4{,}5\ \text{mN}\cdot \text{m}$. With the
+    same wire, a coil twice as wide has half the turns and four times the area: it turns with twice the
+    torque ([[momento-sobre-una-espira|torque on a loop]]).'

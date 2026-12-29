@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Una bobina de $30$ vueltas y $25\ \text{cm}^2$ lleva $2\ \text{A}$ en un campo de $0{,}1\ \text{T}$.
+    El campo y el vector superficie forman $30^\circ $. ¿Cuánto vale el momento?
+  en: A coil of $30$ turns and $25\ \text{cm}^2$ carries $2\ \text{A}$ in a field of $0{,}1\ \text{T}$.
+    The field and the area vector are at $30^\circ $. What is the torque?
+respuesta: 7,5 mN·m
+etiqueta:
+  es: $M =$
+  en: $M =$
+pistas:
+- es: $M = N\,I\,A\,B \operatorname{sen} θ$, con el área en metros cuadrados.
+  en: $M = N\,I\,A\,B \operatorname{sen} θ$, with the area in square metres.
+- es: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+  en: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+explicacion:
+  es: $M = 30 \cdot 2\ \text{A} \cdot 0{,}0025\ \text{m}^2 \cdot 0{,}1\ \text{T} \cdot \operatorname{sen}
+    30^\circ  = 7{,}5\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|giro de una espira]]).
+  en: $M = 30 \cdot 2\ \text{A} \cdot 0{,}0025\ \text{m}^2 \cdot 0{,}1\ \text{T} \cdot \operatorname{sen}
+    30^\circ  = 7{,}5\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|torque on a loop]]).

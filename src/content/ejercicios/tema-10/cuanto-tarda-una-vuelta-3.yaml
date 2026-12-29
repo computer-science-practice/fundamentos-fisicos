@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: ¿Cuánto tarda en dar una vuelta un núcleo de helio (con carga $3{,}2 \cdot 10^{-19}\ \text{C}$)
+    en un campo perpendicular de $2\ \text{T}$? Su masa es $6{,}64 \cdot 10^{-27}\ \text{kg}$.
+  en: How long does a helium nucleus (with charge $3{,}2 \cdot 10^{-19}\ \text{C}$) take to go round once
+    in a perpendicular field of $2\ \text{T}$? Its mass is $6{,}64 \cdot 10^{-27}\ \text{kg}$.
+respuesta: 65,2 ns
+etiqueta:
+  es: $T =$
+  en: $T =$
+pistas:
+- es: No hace falta la velocidad.
+  en: The velocity is not needed.
+explicacion:
+  es: $T = \dfrac{2\pi\,m}{|q|\,B} = \dfrac{2\pi \cdot 6{,}64 \cdot 10^{-27}\ \text{kg}}{3{,}2 \cdot 10^{-19}\
+    \text{C} \cdot 2\ \text{T}} = 65{,}2\ \text{ns}$ ([[carga-en-un-campo-magnetico|carga en un campo
+    magnético]]).
+  en: $T = \dfrac{2\pi\,m}{|q|\,B} = \dfrac{2\pi \cdot 6{,}64 \cdot 10^{-27}\ \text{kg}}{3{,}2 \cdot 10^{-19}\
+    \text{C} \cdot 2\ \text{T}} = 65{,}2\ \text{ns}$ ([[carga-en-un-campo-magnetico|charge in a magnetic
+    field]]).

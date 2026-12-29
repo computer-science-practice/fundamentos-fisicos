@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- momento-sobre-una-espira
+- fuerza-sobre-un-cable
+enunciado:
+  es: Una espira rectangular con corriente está en un campo **uniforme**. ¿Qué fuerza total nota?
+  en: A rectangular loop with a current is in a **uniform** field. What total force does it feel?
+opciones:
+- texto:
+    es: Cero solo si el campo la atraviesa de frente
+    en: Zero only if the field goes straight through it
+  porque:
+    es: 'También es cero en las demás: solo gira.'
+    en: 'It is also zero otherwise: it only turns.'
+- texto:
+    es: La de los dos lados largos sumada
+    en: That of the two long sides added
+  porque:
+    es: Llevan la corriente en sentidos contrarios.
+    en: They carry the current in opposite directions.
+- texto:
+    es: Cero, sea cual sea su posición
+    en: Zero, whatever its position
+  correcta: true
+  porque:
+    es: Los lados opuestos notan fuerzas contrarias.
+    en: Opposite sides feel opposite forces.
+- texto:
+    es: La de un lado multiplicada por cuatro
+    en: That of one side times four
+  porque:
+    es: Las de lados opuestos se restan.
+    en: Those of opposite sides subtract.
+pistas:
+- es: Compara la corriente en dos lados opuestos.
+  en: Compare the current in two opposite sides.
+- es: $I\,\vec L \times \vec B$ con $\vec L$ y con $-\vec L$.
+  en: $I\,\vec L \times \vec B$ with $\vec L$ and with $-\vec L$.
+explicacion:
+  es: 'Los lados opuestos dan $I\,\vec L \times \vec B$ y $-I\,\vec L \times \vec B$: la suma es cero,
+    aunque pueden hacerla girar ([[momento-sobre-una-espira|giro de una espira]]).'
+  en: 'Opposite sides give $I\,\vec L \times \vec B$ and $-I\,\vec L \times \vec B$: the sum is zero,
+    although they can make it turn ([[momento-sobre-una-espira|torque on a loop]]).'

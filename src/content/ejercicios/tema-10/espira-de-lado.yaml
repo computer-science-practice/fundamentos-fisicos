@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: El plano de una espira forma $20^\circ $ con un campo uniforme. ¿Qué ángulo hay que poner en $M
+    = N\,I\,A\,B \operatorname{sen} θ$?
+  en: The plane of a loop is at $20^\circ $ to a uniform field. What angle goes in $M = N\,I\,A\,B \operatorname{sen}
+    θ$?
+respuesta: 70°
+pistas:
+- es: $θ$ no se mide desde el plano.
+  en: $θ$ is not measured from the plane.
+- es: El vector superficie es perpendicular al plano.
+  en: The area vector is perpendicular to the plane.
+explicacion:
+  es: $θ$ va desde el vector superficie, que forma $90^\circ  - 20^\circ  = 70^\circ $ con el campo ([[momento-sobre-una-espira|giro
+    de una espira]]).
+  en: $θ$ is measured from the area vector, which is at $90^\circ  - 20^\circ  = 70^\circ $ to the field
+    ([[momento-sobre-una-espira|torque on a loop]]).

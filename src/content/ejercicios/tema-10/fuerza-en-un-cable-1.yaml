@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Por un cable de $50\ \text{cm}$ pasan $4\ \text{A}$, en un campo perpendicular de $300\ \text{mT}$.
+    ¿Qué fuerza nota el cable?
+  en: $4\ \text{A}$ go through a wire of $50\ \text{cm}$, in a perpendicular field of $300\ \text{mT}$.
+    What force does the wire feel?
+respuesta: 600 mN
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $F = I\,L\,B$.
+  en: $F = I\,L\,B$.
+explicacion:
+  es: $F = I\,L\,B = 4\ \text{A} \cdot 0{,}5\ \text{m} \cdot 300\ \text{mT} = 600\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).
+  en: $F = I\,L\,B = 4\ \text{A} \cdot 0{,}5\ \text{m} \cdot 300\ \text{mT} = 600\ \text{mN}$ ([[fuerza-sobre-un-cable|force
+    on a wire]]).

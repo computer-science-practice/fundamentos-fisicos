@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- efecto-hall
+enunciado:
+  es: En un material se mueven a la vez cargas positivas y negativas, en la misma cantidad y con la misma
+    facilidad. ¿Qué tensión Hall se mide?
+  en: In a material, positive and negative charges move at once, in equal numbers and just as easily.
+    What Hall voltage is measured?
+opciones:
+- texto:
+    es: El doble que con un solo tipo de cargas
+    en: Twice that with a single type of charge
+  porque:
+    es: Se restan, no se suman.
+    en: They subtract, they do not add.
+- texto:
+    es: 'Cero: llegan al mismo borde y se compensan'
+    en: 'Zero: they reach the same edge and cancel'
+  correcta: true
+  porque:
+    es: En el borde se juntan tantas de un signo como de otro.
+    en: As many of one sign as of the other gather at the edge.
+- texto:
+    es: La misma que con las negativas solas
+    en: The same as with the negative ones alone
+  porque:
+    es: Las positivas también se desvían.
+    en: The positive ones are deflected too.
+- texto:
+    es: Ninguna, porque no hay corriente
+    en: None, because there is no current
+  porque:
+    es: Las dos dan corriente en el mismo sentido.
+    en: Both give current in the same direction.
+pistas:
+- es: ¿Hacia qué borde va cada tipo, con la misma corriente?
+  en: Which edge does each type go to, with the same current?
+- es: Los dos tipos van al mismo borde.
+  en: Both types go to the same edge.
+explicacion:
+  es: 'Van al mismo borde, y su carga total allí es cero: no queda tensión, aunque haya corriente y campo
+    ([[efecto-hall|efecto Hall]]).'
+  en: 'They go to the same edge, and their total charge there is zero: no voltage is left, even though
+    there is current and a field ([[efecto-hall|Hall effect]]).'

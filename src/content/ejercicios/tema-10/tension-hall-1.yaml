@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-hall
+enunciado:
+  es: Una lámina de $2\ \mu \text{m}$ de grosor, con $n = 5 \cdot 10^{21}\ \text{m}^{-3}$, lleva $2\ \text{mA}$
+    en un campo perpendicular de $100\ \text{mT}$. ¿Qué tensión Hall aparece? ($|q| = 1{,}6 \cdot 10^{-19}\
+    \text{C}$).
+  en: A strip $2\ \mu \text{m}$ thick, with $n = 5 \cdot 10^{21}\ \text{m}^{-3}$, carries $2\ \text{mA}$
+    in a perpendicular field of $100\ \text{mT}$. What Hall voltage appears? ($|q| = 1{,}6 \cdot 10^{-19}\
+    \text{C}$.)
+respuesta: 125 mV
+etiqueta:
+  es: $V_H =$
+  en: $V_H =$
+pistas:
+- es: $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+  en: $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+- es: $d$ es el **grosor**, en metros.
+  en: $d$ is the **thickness**, in metres.
+explicacion:
+  es: $V_H = \dfrac{2\ \text{mA} \cdot 100\ \text{mT}}{5 \cdot 10^{21}\ \text{m}^{-3} \cdot 1{,}6 \cdot
+    10^{-19}\ \text{C} \cdot 2\ \mu \text{m}} = 125\ \text{mV}$ ([[efecto-hall|efecto Hall]]).
+  en: $V_H = \dfrac{2\ \text{mA} \cdot 100\ \text{mT}}{5 \cdot 10^{21}\ \text{m}^{-3} \cdot 1{,}6 \cdot
+    10^{-19}\ \text{C} \cdot 2\ \mu \text{m}} = 125\ \text{mV}$ ([[efecto-hall|Hall effect]]).

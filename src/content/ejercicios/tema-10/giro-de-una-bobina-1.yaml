@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Una bobina de $100$ vueltas y $6\ \text{cm}^2$ lleva $500\ \text{mA}$ en un campo de $0{,}2\ \text{T}$.
+    El campo y el vector superficie forman $90^\circ $. ¿Cuánto vale el momento?
+  en: A coil of $100$ turns and $6\ \text{cm}^2$ carries $500\ \text{mA}$ in a field of $0{,}2\ \text{T}$.
+    The field and the area vector are at $90^\circ $. What is the torque?
+respuesta: 6 mN·m
+etiqueta:
+  es: $M =$
+  en: $M =$
+pistas:
+- es: $M = N\,I\,A\,B \operatorname{sen} θ$, con el área en metros cuadrados.
+  en: $M = N\,I\,A\,B \operatorname{sen} θ$, with the area in square metres.
+- es: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+  en: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+explicacion:
+  es: $M = 100 \cdot 500\ \text{mA} \cdot 6 \cdot 10^{-4}\ \text{m}^2 \cdot 0{,}2\ \text{T} \cdot \operatorname{sen}
+    90^\circ  = 6\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|giro de una espira]]).
+  en: $M = 100 \cdot 500\ \text{mA} \cdot 6 \cdot 10^{-4}\ \text{m}^2 \cdot 0{,}2\ \text{T} \cdot \operatorname{sen}
+    90^\circ  = 6\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|torque on a loop]]).

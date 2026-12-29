@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-magnetico
+enunciado:
+  es: ¿Cuál de estos campos es el **más parecido** a $1\ \text{T}$?
+  en: Which of these fields is **closest** to $1\ \text{T}$?
+opciones:
+- texto:
+    es: El de un cable de casa a un metro
+    en: That of a household wire a metre away
+  porque:
+    es: Es menor todavía que el de la Tierra.
+    en: It is even smaller than the Earth's.
+- texto:
+    es: El de la Tierra
+    en: The Earth's
+  porque:
+    es: Es unas veinte mil veces menor.
+    en: It is about twenty thousand times smaller.
+- texto:
+    es: El de un imán de nevera
+    en: That of a fridge magnet
+  porque:
+    es: Es de unos pocos militeslas.
+    en: It is a few milliteslas.
+- texto:
+    es: El de junto a un imán de neodimio
+    en: That next to a neodymium magnet
+  correcta: true
+  porque:
+    es: Es del orden de medio tesla.
+    en: It is of the order of half a tesla.
+pistas:
+- es: Un tesla es un campo muy fuerte.
+  en: A tesla is a very strong field.
+explicacion:
+  es: Solo los imanes potentes se acercan a un tesla ([[campo-magnetico|campo magnético]]).
+  en: Only powerful magnets come close to a tesla ([[campo-magnetico|magnetic field]]).

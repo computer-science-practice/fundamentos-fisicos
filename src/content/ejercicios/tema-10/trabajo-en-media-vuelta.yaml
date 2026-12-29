@@ -1,0 +1,20 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- sin-trabajo
+enunciado:
+  es: Un protón da media vuelta, de $30\ \text{cm}$ de radio, en un campo que lo empuja con $5 \cdot 10^{-14}\
+    \text{N}$. ¿Qué trabajo hace esa fuerza?
+  en: A proton goes half a turn, with a $30\ \text{cm}$ radius, in a field pushing it with $5 \cdot 10^{-14}\
+    \text{N}$. What work does that force do?
+respuesta: 0 J
+pistas:
+- es: La fuerza apunta al centro; el movimiento va por la circunferencia.
+  en: The force points to the centre; the motion goes along the circle.
+- es: En cada tramo, el trabajo es $F\,d \cos 90^\circ $.
+  en: On each stretch, the work is $F\,d \cos 90^\circ $.
+explicacion:
+  es: 'En todo el camino la fuerza es perpendicular al movimiento, y $\cos 90^\circ  = 0$: el trabajo
+    es cero ([[sin-trabajo|sin trabajo]]).'
+  en: 'All along the path the force is perpendicular to the motion, and $\cos 90^\circ  = 0$: the work
+    is zero ([[sin-trabajo|no work]]).'

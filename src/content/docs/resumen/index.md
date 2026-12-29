@@ -28,7 +28,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Magnetismo
 
-10. Campo magnético y fuerza magnética
+10. [Campo magnético y fuerza magnética](tema-10/)
 11. El campo que crea una corriente: ley de Ampère
 12. Inducción: ley de Faraday-Lenz
 13. Bobinas, transformadores y materiales magnéticos

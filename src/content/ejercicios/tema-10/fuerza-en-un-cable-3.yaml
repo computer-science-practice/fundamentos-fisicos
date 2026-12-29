@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Por un cable de $2\ \text{m}$ pasan $15\ \text{A}$, en un campo perpendicular de $50\ \mu \text{T}$.
+    ¿Qué fuerza nota el cable?
+  en: $15\ \text{A}$ go through a wire of $2\ \text{m}$, in a perpendicular field of $50\ \mu \text{T}$.
+    What force does the wire feel?
+respuesta: 1,5 mN
+etiqueta:
+  es: $F =$
+  en: $F =$
+pistas:
+- es: $F = I\,L\,B$.
+  en: $F = I\,L\,B$.
+explicacion:
+  es: $F = I\,L\,B = 15\ \text{A} \cdot 2\ \text{m} \cdot 50\ \mu \text{T} = 1{,}5\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).
+  en: $F = I\,L\,B = 15\ \text{A} \cdot 2\ \text{m} \cdot 50\ \mu \text{T} = 1{,}5\ \text{mN}$ ([[fuerza-sobre-un-cable|force
+    on a wire]]).

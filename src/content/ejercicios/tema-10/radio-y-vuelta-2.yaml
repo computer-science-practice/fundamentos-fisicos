@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un protón ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) entra a $3 \cdot
+    10^{5}\ \text{m}/\text{s}$ perpendicular a un campo de $100\ \text{mT}$. ¿Qué radio tiene su círculo,
+    y cuánto tarda en cada vuelta?
+  en: A proton ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) enters at $3 \cdot
+    10^{5}\ \text{m}/\text{s}$ perpendicular to a field of $100\ \text{mT}$. What is the radius of its
+    circle, and how long does each turn take?
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 31,3 mm
+- nombre:
+    es: $T$
+    en: $T$
+  respuesta: 656 ns
+pistas:
+- es: La fuerza magnética pone $\dfrac{m\,v^2}{r}$.
+  en: The magnetic force supplies $\dfrac{m\,v^2}{r}$.
+- es: $T$ es el perímetro entre la velocidad.
+  en: $T$ is the perimeter over the velocity.
+explicacion:
+  es: $r = \dfrac{m\,v}{|q|\,B} = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 3 \cdot 10^{5}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 100\ \text{mT}} = 31{,}3\ \text{mm}$, y $T = \dfrac{2\pi\,r}{v} = 656\
+    \text{ns}$ ([[carga-en-un-campo-magnetico|carga en un campo magnético]]).
+  en: $r = \dfrac{m\,v}{|q|\,B} = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 3 \cdot 10^{5}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 100\ \text{mT}} = 31{,}3\ \text{mm}$, and $T = \dfrac{2\pi\,r}{v} =
+    656\ \text{ns}$ ([[carga-en-un-campo-magnetico|charge in a magnetic field]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: media
+conceptos:
+- efecto-hall
+enunciado:
+  es: Dos láminas iguales llevan la misma corriente en el mismo campo, y sus tensiones Hall salen con
+    signos **contrarios**. ¿Qué dice eso?
+  en: Two identical strips carry the same current in the same field, and their Hall voltages have **opposite**
+    signs. What does that mean?
+opciones:
+- texto:
+    es: Que una de las dos medidas está mal
+    en: That one of the two measurements is wrong
+  porque:
+    es: Puede pasar de verdad, y pasa en los semiconductores.
+    en: It can really happen, and it does in semiconductors.
+- texto:
+    es: Que en una se mueven cargas negativas y en otra positivas
+    en: That negative charges move in one and positive in the other
+  correcta: true
+  porque:
+    es: Las dos se desvían al mismo borde, con distinto signo.
+    en: Both are pushed to the same edge, with different signs.
+- texto:
+    es: Que una tiene más resistencia que la otra
+    en: That one has more resistance than the other
+  porque:
+    es: La resistencia no cambia el signo.
+    en: The resistance does not change the sign.
+- texto:
+    es: Que en una las cargas van más deprisa que en la otra
+    en: That charges move faster in one than in the other
+  porque:
+    es: Eso cambia el valor, no el signo.
+    en: That changes the size, not the sign.
+pistas:
+- es: La corriente es la misma, pero ¿hacia dónde van las cargas negativas?
+  en: The current is the same, but which way do negative charges go?
+- es: '$q$ y $\vec v$ cambian de signo a la vez: la fuerza es igual.'
+  en: '$q$ and $\vec v$ change sign together: the force is the same.'
+explicacion:
+  es: Con la misma corriente, la fuerza empuja siempre al mismo borde. Si allí se juntan cargas negativas,
+    queda negativo; si son positivas, positivo ([[efecto-hall|efecto Hall]]).
+  en: With the same current, the force always pushes to the same edge. If negative charges gather there,
+    it becomes negative; if they are positive, positive ([[efecto-hall|Hall effect]]).

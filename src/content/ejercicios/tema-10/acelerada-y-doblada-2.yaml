@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+- diferencia-de-potencial
+enunciado:
+  es: Un protón ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) parte del reposo,
+    se acelera con $2000\ \text{V}$ y entra perpendicular a un campo de $100\ \text{mT}$. ¿A qué velocidad
+    entra, y con qué radio gira?
+  en: A proton ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) starts from rest,
+    is accelerated through $2000\ \text{V}$ and enters perpendicular to a field of $100\ \text{mT}$. How
+    fast does it enter, and what is the radius of its path?
+casillas:
+- nombre:
+    es: $v$
+    en: $v$
+  respuesta: 6,19·10^5 m/s
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 64,6 mm
+  tolerancia: 0.02
+pistas:
+- es: 'La energía eléctrica se vuelve cinética: $|q|\,V = \frac{1}{2}\,m\,v^2$.'
+  en: 'The electric energy becomes kinetic: $|q|\,V = \frac{1}{2}\,m\,v^2$.'
+- es: Después, $r = \dfrac{m\,v}{|q|\,B}$.
+  en: Then, $r = \dfrac{m\,v}{|q|\,B}$.
+explicacion:
+  es: '$v = \sqrt{\dfrac{2\,|q|\,V}{m}} = \sqrt{\dfrac{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 2000\
+    \text{V}}{1{,}67 \cdot 10^{-27}\ \text{kg}}} = 6{,}19 \cdot 10^{5}\ \text{m}/\text{s}$. El radio:
+    $r = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 6{,}19 \cdot 10^{5}\ \text{m}/\text{s}}{1{,}6 \cdot
+    10^{-19}\ \text{C} \cdot 100\ \text{mT}} = 64{,}6\ \text{mm}$ ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).'
+  en: '$v = \sqrt{\dfrac{2\,|q|\,V}{m}} = \sqrt{\dfrac{2 \cdot 1{,}6 \cdot 10^{-19}\ \text{C} \cdot 2000\
+    \text{V}}{1{,}67 \cdot 10^{-27}\ \text{kg}}} = 6{,}19 \cdot 10^{5}\ \text{m}/\text{s}$. The radius:
+    $r = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 6{,}19 \cdot 10^{5}\ \text{m}/\text{s}}{1{,}6 \cdot
+    10^{-19}\ \text{C} \cdot 100\ \text{mT}} = 64{,}6\ \text{mm}$ ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: ¿Verdadero o falso? Un campo magnético muy fuerte empuja a un electrón que está quieto.
+  en: True or false? A very strong magnetic field pushes an electron that is at rest.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cuánto vale $v$?
+  en: What is $v$?
+explicacion:
+  es: Con $v = 0$ la fuerza $|q|\,v\,B$ es cero, por fuerte que sea el campo ([[fuerza-de-lorentz|fuerza
+    magnética]]).
+  en: With $v = 0$ the force $|q|\,v\,B$ is zero, however strong the field ([[fuerza-de-lorentz|magnetic
+    force]]).

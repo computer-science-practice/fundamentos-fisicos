@@ -1,0 +1,28 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Dos iones con la misma carga, $1{,}6 \cdot 10^{-19}\ \text{C}$, y masas de $12$ y $13$ veces $1{,}67
+    \cdot 10^{-27}\ \text{kg}$ salen de un selector a $10^{5}\ \text{m}/\text{s}$ y entran perpendiculares
+    a un campo de $0{,}2\ \text{T}$. Tras **media vuelta** chocan con una placa. ¿A qué distancia uno
+    de otro?
+  en: Two ions with the same charge, $1{,}6 \cdot 10^{-19}\ \text{C}$, and masses of $12$ and $13$ times
+    $1{,}67 \cdot 10^{-27}\ \text{kg}$ leave a selector at $10^{5}\ \text{m}/\text{s}$ and enter perpendicular
+    to a field of $0{,}2\ \text{T}$. After **half a turn** they hit a plate. How far apart?
+respuesta: 10,4 mm
+tolerancia: 0.02
+pistas:
+- es: Tras media vuelta, cada uno está a un diámetro del punto de entrada.
+  en: After half a turn, each is one diameter away from the entry point.
+- es: La distancia es $2\,(r_2 - r_1)$.
+  en: The distance is $2\,(r_2 - r_1)$.
+explicacion:
+  es: Los radios son $r_1 = 62{,}63\ \text{mm}$ y $r_2 = 67{,}84\ \text{mm}$. Caen a un diámetro de la
+    entrada, así que se separan $2 \cdot (67{,}84\ \text{mm} - 62{,}63\ \text{mm}) \approx 10{,}4\ \text{mm}$.
+    Así se separan los isótopos en un espectrómetro de masas ([[carga-en-un-campo-magnetico|carga en un
+    campo magnético]]).
+  en: The radii are $r_1 = 62{,}63\ \text{mm}$ and $r_2 = 67{,}84\ \text{mm}$. They land one diameter
+    from the entrance, so they are $2 \cdot (67{,}84\ \text{mm} - 62{,}63\ \text{mm}) \approx 10{,}4\
+    \text{mm}$ apart. This is how a mass spectrometer separates isotopes ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).

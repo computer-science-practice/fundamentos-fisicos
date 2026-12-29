@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- sin-trabajo
+enunciado:
+  es: Un acelerador de partículas hace girar protones con campos magnéticos. ¿Qué es lo que los hace ir
+    **más deprisa**?
+  en: A particle accelerator makes protons go round with magnetic fields. What makes them go **faster**?
+opciones:
+- texto:
+    es: Que el círculo es cada vez menor
+    en: The circle getting smaller and smaller
+  porque:
+    es: El tamaño del círculo no da energía.
+    en: The size of the circle gives no energy.
+- texto:
+    es: Subir poco a poco el campo magnético
+    en: Raising the magnetic field little by little
+  porque:
+    es: Solo por el giro no ganan velocidad.
+    en: Turning alone gives them no speed.
+- texto:
+    es: Los mismos campos magnéticos, al hacerlos girar
+    en: The same magnetic fields, as they bend them
+  porque:
+    es: La fuerza magnética no cambia la rapidez.
+    en: The magnetic force does not change the speed.
+- texto:
+    es: Unos campos eléctricos en algunos tramos
+    en: Electric fields in some sections
+  correcta: true
+  porque:
+    es: El campo eléctrico sí hace trabajo.
+    en: The electric field does do work.
+pistas:
+- es: ¿Qué fuerza puede hacer trabajo?
+  en: Which force can do work?
+- es: La magnética es perpendicular al movimiento.
+  en: The magnetic one is perpendicular to the motion.
+explicacion:
+  es: 'La fuerza magnética [[sin-trabajo|no hace trabajo]]: dobla el camino. La energía la da un campo
+    eléctrico.'
+  en: 'The magnetic force [[sin-trabajo|does no work]]: it bends the path. The energy comes from an electric
+    field.'

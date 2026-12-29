@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- efecto-hall
+enunciado:
+  es: Una lámina de $10\ \mu \text{m}$ de grosor, con $n = 8{,}5 \cdot 10^{28}\ \text{m}^{-3}$, lleva
+    $1\ \text{A}$ en un campo perpendicular de $1{,}5\ \text{T}$. ¿Qué tensión Hall aparece? ($|q| = 1{,}6
+    \cdot 10^{-19}\ \text{C}$).
+  en: A strip $10\ \mu \text{m}$ thick, with $n = 8{,}5 \cdot 10^{28}\ \text{m}^{-3}$, carries $1\ \text{A}$
+    in a perpendicular field of $1{,}5\ \text{T}$. What Hall voltage appears? ($|q| = 1{,}6 \cdot 10^{-19}\
+    \text{C}$.)
+respuesta: 11 µV
+etiqueta:
+  es: $V_H =$
+  en: $V_H =$
+pistas:
+- es: $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+  en: $V_H = \dfrac{I\,B}{n\,|q|\,d}$.
+- es: $d$ es el **grosor**, en metros.
+  en: $d$ is the **thickness**, in metres.
+explicacion:
+  es: $V_H = \dfrac{1\ \text{A} \cdot 1{,}5\ \text{T}}{8{,}5 \cdot 10^{28}\ \text{m}^{-3} \cdot 1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 10\ \mu \text{m}} = 11\ \mu \text{V}$ ([[efecto-hall|efecto Hall]]).
+  en: $V_H = \dfrac{1\ \text{A} \cdot 1{,}5\ \text{T}}{8{,}5 \cdot 10^{28}\ \text{m}^{-3} \cdot 1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 10\ \mu \text{m}} = 11\ \mu \text{V}$ ([[efecto-hall|Hall effect]]).

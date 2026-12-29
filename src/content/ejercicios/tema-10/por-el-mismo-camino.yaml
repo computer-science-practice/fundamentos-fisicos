@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: Un protón se mueve en el **mismo** sentido que el campo magnético. ¿Qué le pasa?
+  en: A proton moves in the **same** direction as the magnetic field. What happens to it?
+opciones:
+- texto:
+    es: Se frena hasta pararse
+    en: It slows down to a stop
+  porque:
+    es: Un campo magnético no cambia la rapidez.
+    en: A magnetic field does not change the speed.
+- texto:
+    es: Sigue recto a la misma velocidad
+    en: It goes straight on at the same speed
+  correcta: true
+  porque:
+    es: '$\operatorname{sen} 0^\circ  = 0$: no hay fuerza.'
+    en: '$\operatorname{sen} 0^\circ  = 0$: there is no force.'
+- texto:
+    es: Gira en una circunferencia
+    en: It goes round in a circle
+  porque:
+    es: Eso pasa si entra perpendicular.
+    en: That happens if it enters perpendicularly.
+- texto:
+    es: Sigue recto y va cada vez más deprisa
+    en: It goes straight on, faster and faster
+  porque:
+    es: Eso lo hace un campo eléctrico.
+    en: An electric field does that.
+pistas:
+- es: ¿Qué ángulo forman $\vec v$ y $\vec B$?
+  en: What is the angle between $\vec v$ and $\vec B$?
+explicacion:
+  es: Con $\vec v$ paralela a $\vec B$, $\vec v \times \vec B = 0$ ([[fuerza-de-lorentz|fuerza magnética]]).
+  en: With $\vec v$ parallel to $\vec B$, $\vec v \times \vec B = 0$ ([[fuerza-de-lorentz|magnetic force]]).

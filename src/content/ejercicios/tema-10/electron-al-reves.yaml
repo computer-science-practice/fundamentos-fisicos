@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: Un protón y un electrón entran por el mismo sitio, con la misma velocidad, en el mismo campo. Las
+    fuerzas que notan son…
+  en: A proton and an electron enter at the same place, with the same velocity, in the same field. The
+    forces they feel are…
+opciones:
+- texto:
+    es: mayor la del protón, por su masa
+    en: larger for the proton, because of its mass
+  porque:
+    es: La masa no está en la fuerza.
+    en: The mass is not in the force.
+- texto:
+    es: iguales en módulo y en sentido
+    en: equal in magnitude and direction
+  porque:
+    es: El signo de la carga da la vuelta a la fuerza.
+    en: The sign of the charge reverses the force.
+- texto:
+    es: mayor la del electrón, por ser ligero
+    en: larger for the electron, for being light
+  porque:
+    es: Se desvía más, pero con la misma fuerza.
+    en: It is deflected more, but by the same force.
+- texto:
+    es: iguales en módulo y contrarias
+    en: equal in magnitude and opposite
+  correcta: true
+  porque:
+    es: Tienen la misma carga, con distinto signo.
+    en: They have the same charge, with opposite sign.
+pistas:
+- es: ¿De qué depende $q\,\vec v \times \vec B$?
+  en: What does $q\,\vec v \times \vec B$ depend on?
+explicacion:
+  es: $|q|\,v\,B$ es igual, y el signo de $q$ cambia el sentido. Lo que es distinto es cuánto se desvían,
+    por la masa ([[fuerza-de-lorentz|fuerza magnética]]).
+  en: $|q|\,v\,B$ is the same, and the sign of $q$ changes the direction. What differs is how much they
+    are deflected, because of the mass ([[fuerza-de-lorentz|magnetic force]]).

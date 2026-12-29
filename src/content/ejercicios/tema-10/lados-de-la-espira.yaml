@@ -1,0 +1,78 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Una espira rectangular está en el plano del papel, con la corriente en el sentido de las agujas
+    del reloj, y el campo **entra** en el papel. ¿Hacia dónde empujan las fuerzas a los cuatro lados?
+  en: A rectangular loop lies in the plane of the page, with a clockwise current, and the field goes **into**
+    the page. Which way do the forces push the four sides?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una espira rectangular con la corriente en el sentido de las agujas del reloj, en un
+      campo que entra en el papel|A rectangular loop with a clockwise current, in a field going into the
+      page
+    x:
+    - -2.6
+    - 2.8
+    y:
+    - -1.7
+    - 1.7
+    uniforme:
+      sentido: entra
+      region:
+      - -2.4
+      - -1.5
+      - 2.4
+      - 1.5
+      separacion: 0.8
+      nombre: B
+      rotulo:
+      - 2.6
+      - 1.3
+    espiras:
+    - de:
+      - -1.4
+      - -0.9
+      a:
+      - 1.4
+      - 0.9
+      corriente: horario
+      nombre: I
+opciones:
+- texto:
+    es: 'Todas hacia dentro: tienden a encogerla'
+    en: 'All inwards: they tend to shrink it'
+  porque:
+    es: Eso con la corriente al revés.
+    en: That is with the current reversed.
+- texto:
+    es: 'Todas hacia arriba: la levantan'
+    en: 'All upwards: they lift it'
+  porque:
+    es: En un campo uniforme la suma es cero.
+    en: In a uniform field the sum is zero.
+- texto:
+    es: 'Todas hacia fuera: tienden a estirarla'
+    en: 'All outwards: they tend to stretch it'
+  correcta: true
+  porque:
+    es: En el lado de arriba, $\vec L$ va a la derecha y la fuerza, hacia arriba.
+    en: On the top side, $\vec L$ points right and the force, up.
+- texto:
+    es: 'Hacia fuera del papel: la despegan'
+    en: 'Out of the page: they lift it off'
+  porque:
+    es: La fuerza es perpendicular a $\vec B$, que entra en el papel.
+    en: The force is perpendicular to $\vec B$, which goes into the page.
+pistas:
+- es: Empieza por el lado de arriba, con la corriente hacia la derecha.
+  en: Start with the top side, with the current to the right.
+- es: Derecha por entra da arriba.
+  en: Right cross into gives up.
+explicacion:
+  es: 'Arriba, la fuerza va hacia arriba; a la derecha, con la corriente hacia abajo, hacia la derecha,
+    y así en todos: hacia fuera ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).'
+  en: 'At the top the force points up; on the right, with the current down, to the right, and so on: outwards
+    ([[fuerza-sobre-un-cable|force on a wire]]).'

@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- selector-de-velocidades
+- fuerza-de-lorentz
+enunciado:
+  es: Una carga positiva va hacia la derecha en un campo magnético que **entra** en el papel. ¿Hacia dónde
+    tiene que ir el campo eléctrico para que siga recta?
+  en: A positive charge moves to the right in a magnetic field **into** the page. Which way must the electric
+    field point for it to go straight?
+opciones:
+- texto:
+    es: Hacia abajo
+    en: Down
+  correcta: true
+  porque:
+    es: La fuerza magnética va hacia arriba.
+    en: The magnetic force points up.
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: Se sumaría a la magnética.
+    en: It would add to the magnetic one.
+- texto:
+    es: Fuera del papel
+    en: Out of the page
+  porque:
+    es: No compensa una fuerza hacia arriba.
+    en: It does not balance an upward force.
+- texto:
+    es: Hacia la izquierda
+    en: To the left
+  porque:
+    es: La frenaría, y seguiría desviándose.
+    en: It would slow it down, and it would still be deflected.
+pistas:
+- es: Halla primero la fuerza magnética.
+  en: First find the magnetic force.
+- es: La eléctrica, en una carga positiva, va como el campo.
+  en: The electric one, on a positive charge, points like the field.
+explicacion:
+  es: $\vec v \times \vec B$ va hacia arriba, así que $\vec E$ tiene que ir hacia abajo ([[selector-de-velocidades|selector
+    de velocidades]]).
+  en: $\vec v \times \vec B$ points up, so $\vec E$ must point down ([[selector-de-velocidades|velocity
+    selector]]).

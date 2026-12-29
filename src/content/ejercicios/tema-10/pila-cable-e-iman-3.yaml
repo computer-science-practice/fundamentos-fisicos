@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- fuerza-sobre-un-cable
+- resistividad
+enunciado:
+  es: Un cable de cobre ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$) recto, de $6\ \text{m}$ y $1\
+    \text{mm}^2$, se conecta a $3\ \text{V}$. ¿Qué corriente pasa, y qué fuerza nota si todo él está en
+    un campo perpendicular de $300\ \text{mT}$?
+  en: A straight copper wire ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$), $6\ \text{m}$ long and
+    $1\ \text{mm}^2$ thick, is connected to $3\ \text{V}$. What current flows, and what force does it
+    feel if all of it is in a perpendicular field of $300\ \text{mT}$?
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 29,4 A
+  tolerancia: 0.02
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 52,9 N
+  tolerancia: 0.02
+pistas:
+- es: 'Primero la resistencia: $R = \dfrac{ρ\,L}{A}$.'
+  en: 'First the resistance: $R = \dfrac{ρ\,L}{A}$.'
+- es: Después, $I = \dfrac{V}{R}$ y $F = I\,L\,B$.
+  en: Then, $I = \dfrac{V}{R}$ and $F = I\,L\,B$.
+explicacion:
+  es: '$R = \dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 6\ \text{m}}{1\ \text{mm}^2} = 102\
+    \text{m}\Omega $, así que $I = \dfrac{3\ \text{V}}{102\ \text{m}\Omega } = 29{,}4\ \text{A}$ y $F
+    = 29{,}4\ \text{A} \cdot 6\ \text{m} \cdot 300\ \text{mT} = 52{,}9\ \text{N}$. La longitud se va:
+    con un cable más largo pasa menos corriente, pero hay más cable ([[fuerza-sobre-un-cable|fuerza sobre
+    un cable]]).'
+  en: '$R = \dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 6\ \text{m}}{1\ \text{mm}^2} = 102\
+    \text{m}\Omega $, so $I = \dfrac{3\ \text{V}}{102\ \text{m}\Omega } = 29{,}4\ \text{A}$ and $F = 29{,}4\
+    \text{A} \cdot 6\ \text{m} \cdot 300\ \text{mT} = 52{,}9\ \text{N}$. The length cancels: a longer
+    wire carries less current, but there is more wire ([[fuerza-sobre-un-cable|force on a wire]]).'

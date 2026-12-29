@@ -28,7 +28,7 @@ A full explanation of each topic in the subject.
 
 ## Magnetism
 
-10. Magnetic field and magnetic force
+10. [Magnetic field and magnetic force](tema-10/)
 11. The field created by a current: Ampère's law
 12. Induction: the Faraday-Lenz law
 13. Inductors, transformers and magnetic materials

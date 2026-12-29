@@ -1,0 +1,46 @@
+tipo: test
+dificultad: media
+conceptos:
+- lineas-de-campo-magnetico
+- flujo-en-una-superficie-cerrada
+enunciado:
+  es: Se encierra **solo** el polo norte de un imán en una bolsa cerrada, de la que sale el resto del
+    imán. ¿Qué flujo de $\vec B$ sale en total por la bolsa?
+  en: '**Only** the north pole of a magnet is enclosed in a closed bag, with the rest of the magnet sticking
+    out. What total flux of $\vec B$ leaves the bag?'
+opciones:
+- texto:
+    es: Negativo, porque es un polo
+    en: Negative, because it is a pole
+  porque:
+    es: No hay polos sueltos que sumen flujo.
+    en: There are no isolated poles to add flux.
+- texto:
+    es: Positivo, porque el norte echa líneas
+    en: Positive, because the north gives out lines
+  porque:
+    es: Falta contar las que entran por el imán.
+    en: Those coming in through the magnet are missing.
+- texto:
+    es: Cero
+    en: Zero
+  correcta: true
+  porque:
+    es: Las líneas que salen por fuera entran por dentro del imán.
+    en: The lines leaving outside come in through the inside of the magnet.
+- texto:
+    es: Depende de lo fuerte que sea el imán
+    en: It depends on how strong the magnet is
+  porque:
+    es: Es cero con cualquier imán.
+    en: It is zero for any magnet.
+pistas:
+- es: Las líneas magnéticas son cerradas.
+  en: Magnetic lines are closed.
+- es: La bolsa también corta el imán.
+  en: The bag also cuts through the magnet.
+explicacion:
+  es: 'Cada línea que sale vuelve a entrar: el flujo de $\vec B$ por una superficie cerrada es siempre
+    cero ([[lineas-de-campo-magnetico|líneas de campo magnético]]).'
+  en: 'Every line that leaves comes back in: the flux of $\vec B$ through a closed surface is always zero
+    ([[lineas-de-campo-magnetico|magnetic field lines]]).'

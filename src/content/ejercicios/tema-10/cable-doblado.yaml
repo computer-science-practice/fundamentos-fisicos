@@ -1,0 +1,28 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fuerza-sobre-un-cable
+- producto-vectorial
+enunciado:
+  es: Un cable con $2\ \text{A}$ va del origen al punto $(3; 0; 0)$ y de ahí al $(3; 4; 0)$, en metros,
+    en un campo uniforme $\vec B = (0; 0; 5) T$. Calcula la fuerza total, en newtons, como un punto.
+  en: A wire carrying $2\ \text{A}$ goes from the origin to the point $(3; 0; 0)$ and from there to $(3;
+    4; 0)$, in metres, in a uniform field $\vec B = (0; 0; 5) T$. Find the total force, in newtons, as
+    a point.
+respuesta:
+  punto:
+  - '40'
+  - '-30'
+  - '0'
+pistas:
+- es: Suma la fuerza de los dos tramos, o junta los tramos en un solo $\vec L$.
+  en: Add the force on the two stretches, or join them into a single $\vec L$.
+- es: 'En un campo uniforme solo cuenta el vector del principio al final: $(3; 4; 0)$.'
+  en: 'In a uniform field only the vector from start to end counts: $(3; 4; 0)$.'
+explicacion:
+  es: $\vec F = I\,(\vec L_1 + \vec L_2) \times \vec B$, con $\vec L_1 + \vec L_2 = (3; 4; 0)$. $(3; 4;
+    0) \times (0; 0; 5) = (20; -15; 0)$, y por $2$, $(40; -30; 0)$. La forma del cable no importa, solo
+    dónde empieza y acaba ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).
+  en: $\vec F = I\,(\vec L_1 + \vec L_2) \times \vec B$, with $\vec L_1 + \vec L_2 = (3; 4; 0)$. $(3;
+    4; 0) \times (0; 0; 5) = (20; -15; 0)$, and times $2$, $(40; -30; 0)$. The shape of the wire does
+    not matter, only where it starts and ends ([[fuerza-sobre-un-cable|force on a wire]]).

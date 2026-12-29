@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- fuerza-de-lorentz
+- campo-magnetico
+enunciado:
+  es: ¿A qué equivale un tesla?
+  en: What is a tesla equal to?
+opciones:
+- texto:
+    es: A un newton entre culombio
+    en: To a newton per coulomb
+  porque:
+    es: Esa es la unidad del campo eléctrico.
+    en: That is the unit of the electric field.
+- texto:
+    es: A un newton por amperio y metro
+    en: To a newton times ampere and metre
+  porque:
+    es: Se divide, no se multiplica.
+    en: It is divided, not multiplied.
+- texto:
+    es: A un newton entre amperio y metro
+    en: To a newton per ampere and metre
+  correcta: true
+  porque:
+    es: Sale de $B = \frac{F}{I\,L}$.
+    en: It comes from $B = \frac{F}{I\,L}$.
+- texto:
+    es: A un voltio entre metro
+    en: To a volt per metre
+  porque:
+    es: También es del campo eléctrico.
+    en: That is also for the electric field.
+pistas:
+- es: Usa una fórmula en la que salga $B$.
+  en: Use a formula with $B$ in it.
+- es: $F = I\,L\,B$.
+  en: $F = I\,L\,B$.
+explicacion:
+  es: '$B = \dfrac{F}{I\,L}$: $1\ \text{T} = 1\ \text{N}/(\text{A}\cdot \text{m})$. Con $F = q\,v\,B$
+    sale lo mismo, porque un amperio es un culombio por segundo ([[campo-magnetico|campo magnético]]).'
+  en: '$B = \dfrac{F}{I\,L}$: $1\ \text{T} = 1\ \text{N}/(\text{A}\cdot \text{m})$. $F = q\,v\,B$ gives
+    the same, because an ampere is a coulomb per second ([[campo-magnetico|magnetic field]]).'

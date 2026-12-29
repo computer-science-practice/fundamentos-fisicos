@@ -1,0 +1,38 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- fuerza-sobre-un-cable
+- resistividad
+enunciado:
+  es: Un cable de cobre ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$) recto, de $2\ \text{m}$ y $0{,}5\
+    \text{mm}^2$, se conecta a $1{,}5\ \text{V}$. ¿Qué corriente pasa, y qué fuerza nota si todo él está
+    en un campo perpendicular de $400\ \text{mT}$?
+  en: A straight copper wire ($ρ = 1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m}$), $2\ \text{m}$ long and
+    $0{,}5\ \text{mm}^2$ thick, is connected to $1{,}5\ \text{V}$. What current flows, and what force
+    does it feel if all of it is in a perpendicular field of $400\ \text{mT}$?
+casillas:
+- nombre:
+    es: $I$
+    en: $I$
+  respuesta: 22,1 A
+  tolerancia: 0.02
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 17,6 N
+  tolerancia: 0.02
+pistas:
+- es: 'Primero la resistencia: $R = \dfrac{ρ\,L}{A}$.'
+  en: 'First the resistance: $R = \dfrac{ρ\,L}{A}$.'
+- es: Después, $I = \dfrac{V}{R}$ y $F = I\,L\,B$.
+  en: Then, $I = \dfrac{V}{R}$ and $F = I\,L\,B$.
+explicacion:
+  es: '$R = \dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2\ \text{m}}{0{,}5\ \text{mm}^2} =
+    68\ \text{m}\Omega $, así que $I = \dfrac{1{,}5\ \text{V}}{68\ \text{m}\Omega } = 22{,}1\ \text{A}$
+    y $F = 22{,}1\ \text{A} \cdot 2\ \text{m} \cdot 400\ \text{mT} = 17{,}6\ \text{N}$. La longitud se
+    va: con un cable más largo pasa menos corriente, pero hay más cable ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).'
+  en: '$R = \dfrac{1{,}7 \cdot 10^{-8}\ \Omega \cdot \text{m} \cdot 2\ \text{m}}{0{,}5\ \text{mm}^2} =
+    68\ \text{m}\Omega $, so $I = \dfrac{1{,}5\ \text{V}}{68\ \text{m}\Omega } = 22{,}1\ \text{A}$ and
+    $F = 22{,}1\ \text{A} \cdot 2\ \text{m} \cdot 400\ \text{mT} = 17{,}6\ \text{N}$. The length cancels:
+    a longer wire carries less current, but there is more wire ([[fuerza-sobre-un-cable|force on a wire]]).'

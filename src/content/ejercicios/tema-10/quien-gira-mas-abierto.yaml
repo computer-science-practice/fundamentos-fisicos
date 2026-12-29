@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un protón y un electrón entran a la **misma velocidad** en el mismo campo. ¿Cuántas veces es mayor
+    el radio del protón? ($m_p = 1{,}67 \cdot 10^{-27}\ \text{kg}$, $m_e = 9{,}11 \cdot 10^{-31}\ \text{kg}$;
+    redondea a las unidades).
+  en: A proton and an electron enter the same field at the **same speed**. How many times larger is the
+    proton's radius? ($m_p = 1{,}67 \cdot 10^{-27}\ \text{kg}$, $m_e = 9{,}11 \cdot 10^{-31}\ \text{kg}$;
+    round to the nearest unit.)
+respuesta:
+  valor: '1833'
+pistas:
+- es: Tienen la misma carga, sin contar el signo.
+  en: They have the same charge, apart from the sign.
+- es: El radio es proporcional a la masa.
+  en: The radius is proportional to the mass.
+explicacion:
+  es: $\dfrac{r_p}{r_e} = \dfrac{m_p}{m_e} \approx 1833$, y además giran en sentidos contrarios ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).
+  en: $\dfrac{r_p}{r_e} = \dfrac{m_p}{m_e} \approx 1833$, and they also turn in opposite directions ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).

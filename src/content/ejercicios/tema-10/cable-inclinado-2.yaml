@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: Un cable de $10\ \text{cm}$ con $10\ \text{A}$ forma un ángulo de $45^\circ $ con un campo de $20\
+    \text{mT}$. ¿Qué fuerza nota?
+  en: A wire of $10\ \text{cm}$ carrying $10\ \text{A}$ is at an angle of $45^\circ $ to a field of $20\
+    \text{mT}$. What force does it feel?
+respuesta: 14,1 mN
+pistas:
+- es: Solo cuenta la parte del campo perpendicular al cable.
+  en: Only the part of the field perpendicular to the wire counts.
+explicacion:
+  es: $F = I\,L\,B \operatorname{sen} θ = 10\ \text{A} \cdot 0{,}1\ \text{m} \cdot 20\ \text{mT} \cdot
+    \operatorname{sen} 45^\circ  = 14{,}1\ \text{mN}$ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).
+  en: $F = I\,L\,B \operatorname{sen} θ = 10\ \text{A} \cdot 0{,}1\ \text{m} \cdot 20\ \text{mT} \cdot
+    \operatorname{sen} 45^\circ  = 14{,}1\ \text{mN}$ ([[fuerza-sobre-un-cable|force on a wire]]).

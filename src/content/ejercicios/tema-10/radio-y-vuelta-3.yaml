@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un electrón ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) entra a $1{,}2
+    \cdot 10^{7}\ \text{m}/\text{s}$ perpendicular a un campo de $50\ \mu \text{T}$. ¿Qué radio tiene
+    su círculo, y cuánto tarda en cada vuelta?
+  en: An electron ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) enters at $1{,}2
+    \cdot 10^{7}\ \text{m}/\text{s}$ perpendicular to a field of $50\ \mu \text{T}$. What is the radius
+    of its circle, and how long does each turn take?
+casillas:
+- nombre:
+    es: $r$
+    en: $r$
+  respuesta: 1,37 m
+- nombre:
+    es: $T$
+    en: $T$
+  respuesta: 715 ns
+pistas:
+- es: La fuerza magnética pone $\dfrac{m\,v^2}{r}$.
+  en: The magnetic force supplies $\dfrac{m\,v^2}{r}$.
+- es: $T$ es el perímetro entre la velocidad.
+  en: $T$ is the perimeter over the velocity.
+explicacion:
+  es: $r = \dfrac{m\,v}{|q|\,B} = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 1{,}2 \cdot 10^{7}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 50\ \mu \text{T}} = 1{,}37\ \text{m}$, y $T = \dfrac{2\pi\,r}{v} =
+    715\ \text{ns}$ ([[carga-en-un-campo-magnetico|carga en un campo magnético]]).
+  en: $r = \dfrac{m\,v}{|q|\,B} = \dfrac{9{,}11 \cdot 10^{-31}\ \text{kg} \cdot 1{,}2 \cdot 10^{7}\ \text{m}/\text{s}}{1{,}6
+    \cdot 10^{-19}\ \text{C} \cdot 50\ \mu \text{T}} = 1{,}37\ \text{m}$, and $T = \dfrac{2\pi\,r}{v}
+    = 715\ \text{ns}$ ([[carga-en-un-campo-magnetico|charge in a magnetic field]]).

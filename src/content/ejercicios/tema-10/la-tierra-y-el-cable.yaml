@@ -1,0 +1,25 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- fuerza-sobre-un-cable
+- campo-magnetico
+enunciado:
+  es: Un cable de $30\ \text{m}$ en el que pasan $100\ \text{A}$ va perpendicular al campo de la Tierra,
+    de $50\ \mu \text{T}$. ¿Cuántos **gramos** pesaría un objeto con el mismo peso que la fuerza que nota
+    el cable? ($g = 9{,}8\ \text{m}/\text{s}^2$).
+  en: A wire $30\ \text{m}$ long carrying $100\ \text{A}$ is perpendicular to the Earth's field, $50\
+    \mu \text{T}$. How many **grams** would an object weigh if its weight equalled the force on the wire?
+    ($g = 9{,}8\ \text{m}/\text{s}^2$.)
+respuesta: 15,3 g
+pistas:
+- es: Calcula la fuerza y divídela por $g$.
+  en: Work out the force and divide it by $g$.
+- es: $F = 100\ \text{A} \cdot 30\ \text{m} \cdot 50\ \mu \text{T}$.
+  en: $F = 100\ \text{A} \cdot 30\ \text{m} \cdot 50\ \mu \text{T}$.
+explicacion:
+  es: '$F = 100\ \text{A} \cdot 30\ \text{m} \cdot 50\ \mu \text{T} = 0{,}15\ \text{N}$, el peso de $\dfrac{0{,}15\
+    \text{N}}{9{,}8\ \text{m}/\text{s}^2} = 15{,}3\ \text{g}$: con el campo de la Tierra, casi nada ([[fuerza-sobre-un-cable|fuerza
+    sobre un cable]]).'
+  en: '$F = 100\ \text{A} \cdot 30\ \text{m} \cdot 50\ \mu \text{T} = 0{,}15\ \text{N}$, the weight of
+    $\dfrac{0{,}15\ \text{N}}{9{,}8\ \text{m}/\text{s}^2} = 15{,}3\ \text{g}$: with the Earth''s field,
+    almost nothing ([[fuerza-sobre-un-cable|force on a wire]]).'

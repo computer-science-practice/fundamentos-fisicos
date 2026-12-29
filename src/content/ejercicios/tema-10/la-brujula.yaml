@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- campo-magnetico
+enunciado:
+  es: ¿Hacia dónde apunta el **norte** de una brújula puesta en un campo magnético?
+  en: Which way does the **north** of a compass point when placed in a magnetic field?
+opciones:
+- texto:
+    es: En el sentido del campo
+    en: In the direction of the field
+  correcta: true
+  porque:
+    es: Es la definición práctica del sentido de $\vec B$.
+    en: It is the practical definition of the direction of $\vec B$.
+- texto:
+    es: Depende de lo fuerte que sea
+    en: It depends on how strong it is
+  porque:
+    es: Lo fuerte cambia lo deprisa que gira, no hacia dónde.
+    en: The strength changes how quickly it turns, not where to.
+- texto:
+    es: Perpendicular al campo
+    en: Perpendicular to the field
+  porque:
+    es: Entonces giraría hasta alinearse.
+    en: Then it would turn until it lined up.
+- texto:
+    es: En el sentido contrario al campo
+    en: Opposite to the field
+  porque:
+    es: Ahí apunta su sur.
+    en: That is where its south points.
+pistas:
+- es: La brújula es un imán que gira hasta alinearse.
+  en: The compass is a magnet that turns until it lines up.
+explicacion:
+  es: El norte de la brújula señala el sentido de $\vec B$ ([[campo-magnetico|campo magnético]]).
+  en: The north of the compass shows the direction of $\vec B$ ([[campo-magnetico|magnetic field]]).

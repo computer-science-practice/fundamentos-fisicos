@@ -1,0 +1,33 @@
+tipo: circuito
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: La bobina de un altavoz tiene $50$ vueltas de $10\ \text{mm}$ de radio, en un campo de $0{,}8\ \text{T}$
+    perpendicular al hilo en toda la vuelta. Con $100\ \text{mA}$, ¿qué fuerza nota, y qué aceleración
+    da a los $0{,}5\ \text{g}$ que se mueven?
+  en: The coil of a loudspeaker has $50$ turns of $10\ \text{mm}$ radius, in a field of $0{,}8\ \text{T}$
+    perpendicular to the wire all the way round. With $100\ \text{mA}$, what force does it feel, and what
+    acceleration does it give the $0{,}5\ \text{g}$ that move?
+casillas:
+- nombre:
+    es: $F$
+    en: $F$
+  respuesta: 251 mN
+- nombre:
+    es: $a$
+    en: $a$
+  respuesta: 503 m/s^2
+  tolerancia: 0.02
+pistas:
+- es: El hilo mide $N$ veces la longitud de la circunferencia.
+  en: The wire is $N$ times the length of the circumference.
+- es: $F = I\,L\,B$ y $a = \dfrac{F}{m}$.
+  en: $F = I\,L\,B$ and $a = \dfrac{F}{m}$.
+explicacion:
+  es: 'Hay $50 \cdot 2\pi \cdot 10\ \text{mm} = 3{,}14\ \text{m}$ de hilo: $F = 100\ \text{mA} \cdot 3{,}14\
+    \text{m} \cdot 0{,}8\ \text{T} = 251\ \text{mN}$. La aceleración es $\dfrac{F}{m} = \dfrac{251\ \text{mN}}{0{,}5\
+    \text{g}} = 503\ \text{m}/\text{s}^2$ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).'
+  en: 'There are $50 \cdot 2\pi \cdot 10\ \text{mm} = 3{,}14\ \text{m}$ of wire: $F = 100\ \text{mA} \cdot
+    3{,}14\ \text{m} \cdot 0{,}8\ \text{T} = 251\ \text{mN}$. The acceleration is $\dfrac{F}{m} = \dfrac{251\
+    \text{mN}}{0{,}5\ \text{g}} = 503\ \text{m}/\text{s}^2$ ([[fuerza-sobre-un-cable|force on a wire]]).'

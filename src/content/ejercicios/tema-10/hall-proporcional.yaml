@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- efecto-hall
+enunciado:
+  es: Un sensor Hall da $30\ \mu \text{V}$ en un campo de $40\ \mu \text{T}$. ¿Cuánto da en uno de $60\
+    \mu \text{T}$, con la misma corriente?
+  en: A Hall sensor gives $30\ \mu \text{V}$ in a field of $40\ \mu \text{T}$. What does it give in one
+    of $60\ \mu \text{T}$, with the same current?
+respuesta: 45 µV
+pistas:
+- es: $V_H$ es proporcional a $B$.
+  en: $V_H$ is proportional to $B$.
+explicacion:
+  es: $30\ \mu \text{V} \cdot \dfrac{60\ \mu \text{T}}{40\ \mu \text{T}} = 45\ \mu \text{V}$ ([[efecto-hall|efecto
+    Hall]]).
+  en: $30\ \mu \text{V} \cdot \dfrac{60\ \mu \text{T}}{40\ \mu \text{T}} = 45\ \mu \text{V}$ ([[efecto-hall|Hall
+    effect]]).

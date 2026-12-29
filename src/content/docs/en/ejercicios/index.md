@@ -27,3 +27,7 @@ is wrong you are told what: the number, the unit, the prefix or the sign.
 7. [Kirchhoff's laws and combining resistors](tema-7/) · [exam](tema-7/examen/)
 8. [Meshes and nodes](tema-8/) · [exam](tema-8/examen/)
 9. [Superposition, Thévenin and Norton](tema-9/) · [exam](tema-9/examen/)
+
+## Magnetism
+
+10. [Magnetic field and magnetic force](tema-10/) · [exam](tema-10/examen/)

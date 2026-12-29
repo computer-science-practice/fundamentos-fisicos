@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Una espira con corriente puede girar libremente en un campo uniforme. ¿Cómo queda al final?
+  en: A loop carrying a current can turn freely in a uniform field. How does it end up?
+opciones:
+- texto:
+    es: Con el campo atravesándola de frente
+    en: With the field going straight through it
+  correcta: true
+  porque:
+    es: Su vector superficie se alinea con $\vec B$.
+    en: Its area vector lines up with $\vec B$.
+- texto:
+    es: Girando sin parar para siempre
+    en: Turning for ever
+  porque:
+    es: Para eso un motor cambia la corriente.
+    en: A motor reverses the current for that.
+- texto:
+    es: Desplazada hacia el polo norte
+    en: Moved towards the north pole
+  porque:
+    es: En un campo uniforme las fuerzas se compensan.
+    en: In a uniform field the forces cancel out.
+- texto:
+    es: Con el campo metido en su plano
+    en: With the field lying in its plane
+  porque:
+    es: Ahí el giro es máximo.
+    en: The turning effect is largest there.
+pistas:
+- es: ¿Con qué ángulo es cero $\operatorname{sen} θ$?
+  en: At what angle is $\operatorname{sen} θ$ zero?
+explicacion:
+  es: Con $θ = 0^\circ $ ya no hay giro ([[momento-sobre-una-espira|giro de una espira]]).
+  en: At $θ = 0^\circ $ there is no more turning ([[momento-sobre-una-espira|torque on a loop]]).

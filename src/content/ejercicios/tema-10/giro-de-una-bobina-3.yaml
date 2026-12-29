@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Una bobina de $250$ vueltas y $2\ \text{cm}^2$ lleva $40\ \text{mA}$ en un campo de $0{,}5\ \text{T}$.
+    El campo y el vector superficie forman $45^\circ $. ¿Cuánto vale el momento?
+  en: A coil of $250$ turns and $2\ \text{cm}^2$ carries $40\ \text{mA}$ in a field of $0{,}5\ \text{T}$.
+    The field and the area vector are at $45^\circ $. What is the torque?
+respuesta: 0,707 mN·m
+etiqueta:
+  es: $M =$
+  en: $M =$
+pistas:
+- es: $M = N\,I\,A\,B \operatorname{sen} θ$, con el área en metros cuadrados.
+  en: $M = N\,I\,A\,B \operatorname{sen} θ$, with the area in square metres.
+- es: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+  en: $1\ \text{cm}^2 = 10^{-4}\ \text{m}^2$.
+explicacion:
+  es: $M = 250 \cdot 40\ \text{mA} \cdot 2 \cdot 10^{-4}\ \text{m}^2 \cdot 0{,}5\ \text{T} \cdot \operatorname{sen}
+    45^\circ  = 0{,}707\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|giro de una espira]]).
+  en: $M = 250 \cdot 40\ \text{mA} \cdot 2 \cdot 10^{-4}\ \text{m}^2 \cdot 0{,}5\ \text{T} \cdot \operatorname{sen}
+    45^\circ  = 0{,}707\ \text{mN}\cdot \text{m}$ ([[momento-sobre-una-espira|torque on a loop]]).

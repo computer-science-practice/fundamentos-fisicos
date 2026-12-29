@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fuerza-de-lorentz
+enunciado:
+  es: Una carga positiva que va hacia la derecha se desvía hacia **arriba**. Otra igual, que va hacia
+    **arriba**, se desvía hacia la **izquierda**. ¿Qué campo magnético hay?
+  en: A positive charge moving to the right is deflected **up**. Another equal one, moving **up**, is
+    deflected to the **left**. What magnetic field is there?
+opciones:
+- texto:
+    es: Uno que entra en el papel
+    en: One into the page
+  correcta: true
+  porque:
+    es: Explica las dos desviaciones.
+    en: It explains both deflections.
+- texto:
+    es: Uno que sale del papel
+    en: One out of the page
+  porque:
+    es: Desviaría la primera hacia abajo.
+    en: It would deflect the first one down.
+- texto:
+    es: Uno hacia arriba
+    en: One pointing up
+  porque:
+    es: No desviaría la segunda.
+    en: It would not deflect the second one.
+- texto:
+    es: Uno hacia la derecha
+    en: One to the right
+  porque:
+    es: No desviaría la primera.
+    en: It would not deflect the first one.
+pistas:
+- es: El campo es perpendicular a la fuerza en los dos casos.
+  en: The field is perpendicular to the force in both cases.
+- es: Solo puede entrar o salir. Prueba uno con la mano derecha.
+  en: It can only go in or out. Try one with the right hand.
+explicacion:
+  es: 'Derecha $\times$ entra da arriba, y arriba $\times$ entra da izquierda: es un giro contrario a
+    las agujas del reloj ([[fuerza-de-lorentz|fuerza magnética]]).'
+  en: 'Right $\times$ into gives up, and up $\times$ into gives left: an anticlockwise turn ([[fuerza-de-lorentz|magnetic
+    force]]).'

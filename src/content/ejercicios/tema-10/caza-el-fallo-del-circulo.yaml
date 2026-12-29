@@ -1,0 +1,48 @@
+tipo: test
+dificultad: alta
+conceptos:
+- sin-trabajo
+- carga-en-un-campo-magnetico
+enunciado:
+  es: 'Alguien razona: "(1) La fuerza magnética es perpendicular a la velocidad. (2) Una fuerza produce
+    una aceleración. (3) Si hay aceleración, la rapidez aumenta. (4) Entonces la carga gira cada vez más
+    deprisa". ¿Dónde está el fallo?'
+  en: 'Someone argues: "(1) The magnetic force is perpendicular to the velocity. (2) A force produces
+    an acceleration. (3) If there is an acceleration, the speed increases. (4) So the charge goes round
+    faster and faster". Where is the mistake?'
+opciones:
+- texto:
+    es: 'En ninguno: gira cada vez más deprisa'
+    en: 'Nowhere: it does go faster and faster'
+  porque:
+    es: El período es siempre el mismo y el radio también.
+    en: The period stays the same, and so does the radius.
+- texto:
+    es: 'En (2): esta fuerza no acelera nada'
+    en: 'In (2): this force accelerates nothing'
+  porque:
+    es: Sí hay aceleración, hacia el centro.
+    en: There is an acceleration, towards the centre.
+- texto:
+    es: 'En (1): la fuerza va hacia donde se mueve'
+    en: 'In (1): the force points along the motion'
+  porque:
+    es: Es siempre perpendicular.
+    en: It is always perpendicular.
+- texto:
+    es: 'En (3): puede cambiar solo la dirección'
+    en: 'In (3): only the direction may change'
+  correcta: true
+  porque:
+    es: Una aceleración perpendicular dobla el camino sin cambiar la rapidez.
+    en: A perpendicular acceleration bends the path without changing the speed.
+pistas:
+- es: 'La velocidad es un vector: tiene módulo y dirección.'
+  en: 'Velocity is a vector: it has magnitude and direction.'
+- es: ¿Qué trabajo hace la fuerza?
+  en: What work does the force do?
+explicacion:
+  es: 'Hay aceleración, pero perpendicular: cambia la dirección de $\vec v$ y no su módulo ([[sin-trabajo|sin
+    trabajo]]).'
+  en: 'There is an acceleration, but a perpendicular one: it changes the direction of $\vec v$, not its
+    magnitude ([[sin-trabajo|no work]]).'

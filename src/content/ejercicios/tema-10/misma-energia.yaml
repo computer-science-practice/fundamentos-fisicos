@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un protón y un núcleo de helio (el doble de carga y cuatro veces más masa) entran en el mismo campo
+    con la **misma energía cinética**. ¿Cuántas veces es mayor el radio del helio que el del protón?
+  en: A proton and a helium nucleus (twice the charge and four times the mass) enter the same field with
+    the **same kinetic energy**. How many times larger is the helium radius than the proton's?
+respuesta:
+  valor: '1'
+pistas:
+- es: $m\,v = \sqrt{2\,m\,E_c}$.
+  en: $m\,v = \sqrt{2\,m\,E_c}$.
+- es: '$r = \dfrac{\sqrt{2\,m\,E_c}}{|q|\,B}$: ¿cómo cambian la raíz y la carga?'
+  en: '$r = \dfrac{\sqrt{2\,m\,E_c}}{|q|\,B}$: how do the root and the charge change?'
+explicacion:
+  es: '$r = \dfrac{\sqrt{2\,m\,E_c}}{|q|\,B}$. Con cuatro veces más masa, la raíz es el doble; con el
+    doble de carga, el denominador también: los radios son iguales, $\dfrac{\sqrt{4}}{2} = 1$ ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).'
+  en: '$r = \dfrac{\sqrt{2\,m\,E_c}}{|q|\,B}$. With four times the mass, the root doubles; with twice
+    the charge, so does the denominator: the radii are equal, $\dfrac{\sqrt{4}}{2} = 1$ ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).'

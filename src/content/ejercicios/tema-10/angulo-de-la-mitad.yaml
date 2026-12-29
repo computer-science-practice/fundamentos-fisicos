@@ -1,0 +1,18 @@
+tipo: magnitud
+dificultad: media
+conceptos:
+- fuerza-sobre-un-cable
+enunciado:
+  es: ¿Qué ángulo (menor de $90^\circ $) forman un cable y el campo si la fuerza es la **mitad** de la
+    máxima?
+  en: What angle (less than $90^\circ $) is there between a wire and the field if the force is **half**
+    the maximum?
+respuesta: 30°
+pistas:
+- es: La fuerza va con $\operatorname{sen} θ$.
+  en: The force goes with $\operatorname{sen} θ$.
+- es: $\operatorname{sen} θ = 0{,}5$.
+  en: $\operatorname{sen} θ = 0{,}5$.
+explicacion:
+  es: $\operatorname{sen} θ = 0{,}5$ da $θ = 30^\circ $ ([[fuerza-sobre-un-cable|fuerza sobre un cable]]).
+  en: $\operatorname{sen} θ = 0{,}5$ gives $θ = 30^\circ $ ([[fuerza-sobre-un-cable|force on a wire]]).

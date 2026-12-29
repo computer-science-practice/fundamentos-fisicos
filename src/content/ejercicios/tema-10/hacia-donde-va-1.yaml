@@ -1,0 +1,79 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+- regla-de-la-mano-derecha
+enunciado:
+  es: ¿Hacia dónde va la fuerza magnética sobre esta carga?
+  en: Which way does the magnetic force on this charge point?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una carga positiva con la velocidad hacia arriba, en un campo magnético dentro del papel|A
+      positive charge with its velocity up, in a magnetic field into the page
+    x:
+    - -2.2
+    - 2.6
+    y:
+    - -1.7
+    - 1.7
+    uniforme:
+      sentido: entra
+      region:
+      - -2
+      - -1.5
+      - 2
+      - 1.5
+      separacion: 0.8
+      nombre: B
+      rotulo:
+      - 2.4
+      - 1.2
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 1
+    vectores:
+    - en:
+      - 0.0
+      - 0.28
+      v:
+      - 0.0
+      - 1.15
+      nombre: v
+      color: b
+      lado: e
+opciones:
+- texto:
+    es: Hacia la izquierda
+    en: To the left
+  correcta: true
+  porque:
+    es: Es el sentido de $q\,\vec v \times \vec B$.
+    en: It is the direction of $q\,\vec v \times \vec B$.
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: La fuerza es perpendicular a la velocidad.
+    en: The force is perpendicular to the velocity.
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  porque:
+    es: Es el de $\vec B \times \vec v$.
+    en: That is $\vec B \times \vec v$.
+- texto:
+    es: Entra en el papel
+    en: Into the page
+  porque:
+    es: La fuerza es perpendicular al campo.
+    en: The force is perpendicular to the field.
+pistas:
+- es: 'Los dedos en $\vec v$, ciérralos hacia $\vec B$: el pulgar da el sentido para una carga positiva.'
+  en: 'Fingers along $\vec v$, close them towards $\vec B$: the thumb gives the direction for a positive
+    charge.'
+explicacion:
+  es: $\vec v \times \vec B$ va a la izquierda. Es la [[regla-de-la-mano-derecha|regla de la mano derecha]].
+  en: $\vec v \times \vec B$ points to the left. This is the [[regla-de-la-mano-derecha|right-hand rule]].

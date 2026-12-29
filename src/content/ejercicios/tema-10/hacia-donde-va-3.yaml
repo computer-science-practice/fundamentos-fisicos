@@ -1,0 +1,80 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fuerza-de-lorentz
+- regla-de-la-mano-derecha
+enunciado:
+  es: ¿Hacia dónde va la fuerza magnética sobre esta carga?
+  en: Which way does the magnetic force on this charge point?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una carga positiva con la velocidad a la derecha, en un campo magnético hacia arriba|A
+      positive charge with its velocity to the right, in a magnetic field up
+    x:
+    - -2.2
+    - 2.6
+    y:
+    - -1.7
+    - 1.7
+    uniforme:
+      angulo: 90
+      region:
+      - -2
+      - -1.5
+      - 2
+      - 1.5
+      separacion: 0.8
+      nombre: B
+      rotulo:
+      - 2.4
+      - 1.2
+    cargas:
+    - en:
+      - 0
+      - 0
+      q: 1
+    vectores:
+    - en:
+      - 0.28
+      - 0.0
+      v:
+      - 1.15
+      - 0.0
+      nombre: v
+      color: b
+      lado: s
+opciones:
+- texto:
+    es: Hacia la derecha
+    en: To the right
+  porque:
+    es: La fuerza es perpendicular a la velocidad.
+    en: The force is perpendicular to the velocity.
+- texto:
+    es: Sale del papel
+    en: Out of the page
+  correcta: true
+  porque:
+    es: Es el sentido de $q\,\vec v \times \vec B$.
+    en: It is the direction of $q\,\vec v \times \vec B$.
+- texto:
+    es: Entra en el papel
+    en: Into the page
+  porque:
+    es: Es el de $\vec B \times \vec v$.
+    en: That is $\vec B \times \vec v$.
+- texto:
+    es: Hacia arriba
+    en: Up
+  porque:
+    es: La fuerza es perpendicular al campo.
+    en: The force is perpendicular to the field.
+pistas:
+- es: 'Los dedos en $\vec v$, ciérralos hacia $\vec B$: el pulgar da el sentido para una carga positiva.'
+  en: 'Fingers along $\vec v$, close them towards $\vec B$: the thumb gives the direction for a positive
+    charge.'
+explicacion:
+  es: $\vec v \times \vec B$ va fuera del papel. Es la [[regla-de-la-mano-derecha|regla de la mano derecha]].
+  en: $\vec v \times \vec B$ points out of the page. This is the [[regla-de-la-mano-derecha|right-hand
+    rule]].

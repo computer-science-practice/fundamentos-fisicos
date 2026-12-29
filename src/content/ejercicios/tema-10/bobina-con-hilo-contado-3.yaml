@@ -1,0 +1,32 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- momento-sobre-una-espira
+enunciado:
+  es: Con $2\ \text{m}$ de hilo se hace una bobina cuadrada de $2\ \text{cm}$ de lado. Lleva $1\ \text{A}$
+    en un campo de $0{,}1\ \text{T}$. ¿Cuántas vueltas tiene, y cuál es el momento máximo?
+  en: A square coil of side $2\ \text{cm}$ is made with $2\ \text{m}$ of wire. It carries $1\ \text{A}$
+    in a field of $0{,}1\ \text{T}$. How many turns does it have, and what is the largest torque?
+casillas:
+- nombre:
+    es: vueltas
+    en: turns
+  respuesta: '25'
+- nombre:
+    es: $M$
+    en: $M$
+  respuesta: 1 mN·m
+pistas:
+- es: Cada vuelta gasta cuatro lados.
+  en: Each turn uses four sides.
+- es: El momento es máximo con $\operatorname{sen} θ = 1$.
+  en: The torque is largest with $\operatorname{sen} θ = 1$.
+explicacion:
+  es: 'Cada vuelta gasta $4 \cdot 2\ \text{cm} = 8\ \text{cm}$: hay $25$ vueltas. $M = 25 \cdot 1\ \text{A}
+    \cdot (2\ \text{cm})^2 \cdot 0{,}1\ \text{T} = 1\ \text{mN}\cdot \text{m}$. Con el mismo hilo, una
+    bobina de lado doble tiene la mitad de vueltas y cuatro veces más área: gira con el doble ([[momento-sobre-una-espira|giro
+    de una espira]]).'
+  en: 'Each turn uses $4 \cdot 2\ \text{cm} = 8\ \text{cm}$: there are $25$ turns. $M = 25 \cdot 1\ \text{A}
+    \cdot (2\ \text{cm})^2 \cdot 0{,}1\ \text{T} = 1\ \text{mN}\cdot \text{m}$. With the same wire, a
+    coil twice as wide has half the turns and four times the area: it turns with twice the torque ([[momento-sobre-una-espira|torque
+    on a loop]]).'

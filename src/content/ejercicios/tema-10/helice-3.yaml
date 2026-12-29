@@ -1,0 +1,36 @@
+tipo: circuito
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un electrón ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) entra a $10^{6}\
+    \text{m}/\text{s}$ en un campo de $200\ \mu \text{T}$, con un ángulo de $45^\circ $ entre la velocidad
+    y el campo. ¿Qué radio tiene la hélice, y cuánto avanza en cada vuelta?
+  en: An electron ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) enters a field
+    of $200\ \mu \text{T}$ at $10^{6}\ \text{m}/\text{s}$, with an angle of $45^\circ $ between the velocity
+    and the field. What is the radius of the helix, and how far does it advance in each turn?
+casillas:
+- nombre:
+    es: radio
+    en: radius
+  respuesta: 20,1 mm
+  tolerancia: 0.02
+- nombre:
+    es: avance
+    en: advance
+  respuesta: 126 mm
+  tolerancia: 0.02
+pistas:
+- es: 'Separa la velocidad: la parte perpendicular da el radio y la paralela, el avance.'
+  en: 'Split the velocity: the perpendicular part gives the radius and the parallel one, the advance.'
+- es: $v_\perp = v \operatorname{sen} θ$, $v_\parallel = v \cos θ$ y $T = \dfrac{2\pi\,m}{|q|\,B}$.
+  en: $v_\perp = v \operatorname{sen} θ$, $v_\parallel = v \cos θ$ and $T = \dfrac{2\pi\,m}{|q|\,B}$.
+explicacion:
+  es: $v_\perp = 7{,}07 \cdot 10^{5}\ \text{m}/\text{s}$ y $v_\parallel = 7{,}07 \cdot 10^{5}\ \text{m}/\text{s}$.
+    El radio es $r = \dfrac{m\,v_\perp}{|q|\,B} = 20{,}1\ \text{mm}$. Cada vuelta dura $T = 179\ \text{ns}$,
+    y en ella avanza $v_\parallel\,T = 126\ \text{mm}$ ([[carga-en-un-campo-magnetico|carga en un campo
+    magnético]]).
+  en: $v_\perp = 7{,}07 \cdot 10^{5}\ \text{m}/\text{s}$ and $v_\parallel = 7{,}07 \cdot 10^{5}\ \text{m}/\text{s}$.
+    The radius is $r = \dfrac{m\,v_\perp}{|q|\,B} = 20{,}1\ \text{mm}$. Each turn takes $T = 179\ \text{ns}$,
+    and in it the electron advances $v_\parallel\,T = 126\ \text{mm}$ ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).

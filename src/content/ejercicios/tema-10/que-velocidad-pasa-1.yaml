@@ -1,0 +1,21 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- selector-de-velocidades
+enunciado:
+  es: Un selector de velocidades tiene $E = 60000\ \text{V}/\text{m}$ y $B = 300\ \text{mT}$, cruzados.
+    ¿A qué velocidad van las cargas que lo atraviesan rectas?
+  en: A velocity selector has $E = 60000\ \text{V}/\text{m}$ and $B = 300\ \text{mT}$, crossed. How fast
+    do the charges that go straight through move?
+respuesta: 2·10^5 m/s
+etiqueta:
+  es: $v =$
+  en: $v =$
+pistas:
+- es: 'Las dos fuerzas tienen que ser iguales: $q\,E = q\,v\,B$.'
+  en: 'The two forces must be equal: $q\,E = q\,v\,B$.'
+explicacion:
+  es: $v = \dfrac{E}{B} = \dfrac{60000\ \text{V}/\text{m}}{300\ \text{mT}} = 2 \cdot 10^{5}\ \text{m}/\text{s}$,
+    sea cual sea la carga ([[selector-de-velocidades|selector de velocidades]]).
+  en: $v = \dfrac{E}{B} = \dfrac{60000\ \text{V}/\text{m}}{300\ \text{mT}} = 2 \cdot 10^{5}\ \text{m}/\text{s}$,
+    whatever the charge ([[selector-de-velocidades|velocity selector]]).

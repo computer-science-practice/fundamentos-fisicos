@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Se quiere que un electrón ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$)
+    dé $2{,}45 \cdot 10^9$ vueltas por segundo, como en un microondas. ¿Qué campo hace falta?
+  en: An electron ($9{,}11 \cdot 10^{-31}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) is to go round
+    $2{,}45 \cdot 10^9$ times a second, as in a microwave oven. What field is needed?
+respuesta: 87,7 mT
+tolerancia: 0.02
+pistas:
+- es: Una vuelta dura $T = \dfrac{1}{2{,}45 \cdot 10^9}$ segundos.
+  en: One turn takes $T = \dfrac{1}{2{,}45 \cdot 10^9}$ seconds.
+- es: Despeja $B$ en $T = \dfrac{2\pi\,m}{|q|\,B}$.
+  en: Solve $T = \dfrac{2\pi\,m}{|q|\,B}$ for $B$.
+explicacion:
+  es: $T = 408\ \text{ps}$, y $B = \dfrac{2\pi\,m}{|q|\,T} = \dfrac{2\pi \cdot 9{,}11 \cdot 10^{-31}\
+    \text{kg}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 408\ \text{ps}} = 87{,}7\ \text{mT}$, sin que importe
+    la velocidad ([[carga-en-un-campo-magnetico|carga en un campo magnético]]).
+  en: $T = 408\ \text{ps}$, and $B = \dfrac{2\pi\,m}{|q|\,T} = \dfrac{2\pi \cdot 9{,}11 \cdot 10^{-31}\
+    \text{kg}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 408\ \text{ps}} = 87{,}7\ \text{mT}$, whatever the
+    speed ([[carga-en-un-campo-magnetico|charge in a magnetic field]]).

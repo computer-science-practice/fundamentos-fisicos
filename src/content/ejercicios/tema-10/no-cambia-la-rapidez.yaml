@@ -1,0 +1,16 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- sin-trabajo
+enunciado:
+  es: Una carga entra en un campo magnético a $4 \cdot 10^5\ \text{m}/\text{s}$ y sale desviada $90^\circ
+    $. ¿A qué velocidad sale?
+  en: A charge enters a magnetic field at $4 \cdot 10^5\ \text{m}/\text{s}$ and leaves deflected by $90^\circ
+    $. How fast does it leave?
+respuesta: 4·10^5 m/s
+pistas:
+- es: ¿Qué trabajo hace una fuerza perpendicular al movimiento?
+  en: What work does a force perpendicular to the motion do?
+explicacion:
+  es: 'A la misma: la fuerza magnética [[sin-trabajo|no hace trabajo]], solo cambia la dirección.'
+  en: 'At the same speed: the magnetic force [[sin-trabajo|does no work]], it only changes the direction.'

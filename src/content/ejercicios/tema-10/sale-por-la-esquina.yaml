@@ -1,0 +1,84 @@
+tipo: magnitud
+dificultad: alta
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Un protón ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) entra a $2 \cdot
+    10^5\ \text{m}/\text{s}$ por el centro del lado izquierdo de una zona cuadrada de $20\ \text{cm}$
+    de lado, perpendicular a ese lado, y sale por el centro del lado de **arriba**. ¿Qué campo hay?
+  en: A proton ($1{,}67 \cdot 10^{-27}\ \text{kg}$, $1{,}6 \cdot 10^{-19}\ \text{C}$) enters at $2 \cdot
+    10^5\ \text{m}/\text{s}$ through the middle of the left side of a square region of side $20\ \text{cm}$,
+    perpendicular to that side, and leaves through the middle of the **top** side. What is the field?
+figura:
+  diagrama:
+    tipo: campo
+    descripcion: Una zona cuadrada con campo que entra en el papel. Un protón entra por el centro del
+      lado izquierdo y sale por el centro del lado de arriba|A square region with a field into the page.
+      A proton enters through the middle of the left side and leaves through the middle of the top side
+    x:
+    - -3
+    - 2
+    y:
+    - -1.7
+    - 2.6
+    uniforme:
+      sentido: entra
+      region:
+      - -1.5
+      - -1.5
+      - 1.5
+      - 1.5
+      separacion: 0.75
+      nombre: B
+      rotulo:
+      - 1.85
+      - -1.2
+      borde: true
+    circulos:
+    - centro:
+      - -1.5
+      - 1.5
+      radio: 1.5
+      desde: -90
+      hasta: 0
+      clase: trayectoria
+    cargas:
+    - en:
+      - -2.7
+      - 0
+      q: 1
+    vectores:
+    - en:
+      - -2.45
+      - 0
+      v:
+      - 0.9
+      - 0
+      nombre: v
+      color: b
+      lado: s
+    - en:
+      - 0
+      - 1.55
+      v:
+      - 0
+      - 0.9
+      nombre: v
+      color: b
+      lado: e
+respuesta: 20,9 mT
+tolerancia: 0.02
+pistas:
+- es: El camino es un cuarto de circunferencia. ¿Dónde está el centro?
+  en: The path is a quarter of a circle. Where is the centre?
+- es: 'El centro está en la esquina de arriba a la izquierda: $r$ es medio lado.'
+  en: 'The centre is at the top left corner: $r$ is half a side.'
+explicacion:
+  es: 'Entra horizontal y sale vertical: un cuarto de vuelta con centro en la esquina, de radio $r = 10\
+    \text{cm}$. $B = \dfrac{m\,v}{|q|\,r} = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 2 \cdot 10^5\
+    \text{m}/\text{s}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 0{,}1\ \text{m}} = 20{,}9\ \text{mT}$ ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).'
+  en: 'It enters horizontally and leaves vertically: a quarter turn centred on the corner, of radius $r
+    = 10\ \text{cm}$. $B = \dfrac{m\,v}{|q|\,r} = \dfrac{1{,}67 \cdot 10^{-27}\ \text{kg} \cdot 2 \cdot
+    10^5\ \text{m}/\text{s}}{1{,}6 \cdot 10^{-19}\ \text{C} \cdot 0{,}1\ \text{m}} = 20{,}9\ \text{mT}$
+    ([[carga-en-un-campo-magnetico|charge in a magnetic field]]).'

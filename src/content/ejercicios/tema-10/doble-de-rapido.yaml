@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: Una carga gira en un campo uniforme. Si fuera al **doble** de velocidad…
+  en: A charge goes round in a uniform field. If it went **twice** as fast…
+opciones:
+- texto:
+    es: el radio sería el mismo y el período, la mitad
+    en: the radius would be the same and the period half
+  porque:
+    es: El radio crece con la velocidad.
+    en: The radius grows with the velocity.
+- texto:
+    es: el radio sería el doble y el período, el mismo
+    en: the radius would be twice as large and the period the same
+  correcta: true
+  porque:
+    es: Recorre el doble al doble de velocidad.
+    en: It covers twice the distance at twice the speed.
+- texto:
+    es: el radio sería cuatro veces mayor
+    en: the radius would be four times as large
+  porque:
+    es: $r$ es proporcional a $v$, no a $v^2$.
+    en: $r$ is proportional to $v$, not to $v^2$.
+- texto:
+    es: el radio y el período serían el doble
+    en: the radius and the period would double
+  porque:
+    es: $T$ no depende de $v$.
+    en: $T$ does not depend on $v$.
+pistas:
+- es: Mira las fórmulas de $r$ y de $T$.
+  en: Look at the formulas for $r$ and $T$.
+- es: ¿Aparece $v$ en $T = \dfrac{2\pi\,m}{|q|\,B}$?
+  en: Does $v$ appear in $T = \dfrac{2\pi\,m}{|q|\,B}$?
+explicacion:
+  es: $r = \dfrac{m\,v}{|q|\,B}$ se duplica y $T = \dfrac{2\pi\,m}{|q|\,B}$ no cambia ([[carga-en-un-campo-magnetico|carga
+    en un campo magnético]]).
+  en: $r = \dfrac{m\,v}{|q|\,B}$ doubles and $T = \dfrac{2\pi\,m}{|q|\,B}$ does not change ([[carga-en-un-campo-magnetico|charge
+    in a magnetic field]]).

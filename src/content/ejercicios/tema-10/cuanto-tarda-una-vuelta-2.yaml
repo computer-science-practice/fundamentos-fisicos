@@ -1,0 +1,23 @@
+tipo: magnitud
+dificultad: baja
+conceptos:
+- carga-en-un-campo-magnetico
+enunciado:
+  es: ¿Cuánto tarda en dar una vuelta un protón en un campo perpendicular de $500\ \text{mT}$? Su masa
+    es $1{,}67 \cdot 10^{-27}\ \text{kg}$ y su carga, $1{,}6 \cdot 10^{-19}\ \text{C}$.
+  en: How long does a proton take to go round once in a perpendicular field of $500\ \text{mT}$? Its mass
+    is $1{,}67 \cdot 10^{-27}\ \text{kg}$ and its charge, $1{,}6 \cdot 10^{-19}\ \text{C}$.
+respuesta: 131 ns
+etiqueta:
+  es: $T =$
+  en: $T =$
+pistas:
+- es: No hace falta la velocidad.
+  en: The velocity is not needed.
+explicacion:
+  es: $T = \dfrac{2\pi\,m}{|q|\,B} = \dfrac{2\pi \cdot 1{,}67 \cdot 10^{-27}\ \text{kg}}{1{,}6 \cdot 10^{-19}\
+    \text{C} \cdot 0{,}5\ \text{T}} = 131\ \text{ns}$ ([[carga-en-un-campo-magnetico|carga en un campo
+    magnético]]).
+  en: $T = \dfrac{2\pi\,m}{|q|\,B} = \dfrac{2\pi \cdot 1{,}67 \cdot 10^{-27}\ \text{kg}}{1{,}6 \cdot 10^{-19}\
+    \text{C} \cdot 0{,}5\ \text{T}} = 131\ \text{ns}$ ([[carga-en-un-campo-magnetico|charge in a magnetic
+    field]]).

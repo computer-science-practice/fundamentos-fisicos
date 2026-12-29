@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- lineas-de-campo-magnetico
+enunciado:
+  es: En el dibujo de las líneas de campo de un imán, ¿dónde es más fuerte el campo?
+  en: In the drawing of the field lines of a magnet, where is the field strongest?
+opciones:
+- texto:
+    es: Donde las líneas están más separadas
+    en: Where the lines are furthest apart
+  porque:
+    es: Ahí es más débil.
+    en: It is weakest there.
+- texto:
+    es: Donde las líneas se cruzan
+    en: Where the lines cross
+  porque:
+    es: 'Nunca se cruzan: en cada punto hay un solo campo.'
+    en: 'They never cross: there is a single field at each point.'
+- texto:
+    es: Donde las líneas están más juntas
+    en: Where the lines are closest together
+  correcta: true
+  porque:
+    es: Pasa junto a los polos.
+    en: That happens next to the poles.
+- texto:
+    es: Igual en todas partes
+    en: The same everywhere
+  porque:
+    es: Eso es un campo uniforme, con líneas paralelas.
+    en: That is a uniform field, with parallel lines.
+pistas:
+- es: Se leen igual que las del campo eléctrico.
+  en: They are read like those of the electric field.
+explicacion:
+  es: Las líneas más juntas indican más campo ([[lineas-de-campo-magnetico|líneas de campo magnético]]).
+  en: Closer lines mean a stronger field ([[lineas-de-campo-magnetico|magnetic field lines]]).
